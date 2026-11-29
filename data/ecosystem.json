@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-29T13:19:41Z",
+  "checked_at": "2026-11-29T22:40:51Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -13,25 +13,25 @@
     "qa_per_language": 9
   },
   "status": {
+    "daf": {
+      "state": "ok",
+      "checked_at": "2026-11-29T22:40:51Z"
+    },
     "zohar": {
       "state": "ok",
-      "checked_at": "2026-11-29T13:19:41Z"
+      "checked_at": "2026-11-29T22:40:51Z"
     },
     "shiurim": {
       "state": "ok",
-      "checked_at": "2026-11-29T13:19:41Z"
-    },
-    "daf": {
-      "state": "ok",
-      "checked_at": "2026-11-29T13:19:41Z"
+      "checked_at": "2026-11-29T22:40:51Z"
     },
     "music": {
       "state": "ok",
-      "checked_at": "2026-11-29T13:19:41Z"
+      "checked_at": "2026-11-29T22:40:51Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-11-29T13:19:41Z"
+      "checked_at": "2026-11-29T22:40:51Z"
     }
   },
   "music": [
@@ -45354,6 +45354,1672 @@
         "target_shabbat": "2033-02-16",
         "category": "talmud",
         "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-horayot-14/"
+      },
+      {
+        "id": "cycle-15-zevachim-2",
+        "title": {
+          "en": "Zevachim 2 — Not for Their Own Sake — Intent, Sanctity, and the Unspecified Act",
+          "he": "שלא לשמן — כוונה, קדושה ומעשה סתם"
+        },
+        "parashah": {
+          "en": "Zevachim 2",
+          "he": "זבחים דף 2"
+        },
+        "target_shabbat": "2033-02-17",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-2/"
+      },
+      {
+        "id": "cycle-15-zevachim-3",
+        "title": {
+          "en": "Zevachim 3 — Same Kind, Other Kind: When a Wrong Intent Ruins",
+          "he": "מינו ושאינו מינו: מתי כוונה זרה פוסלת"
+        },
+        "parashah": {
+          "en": "Zevachim 3",
+          "he": "זבחים דף 3"
+        },
+        "target_shabbat": "2033-02-18",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-3/"
+      },
+      {
+        "id": "cycle-15-zevachim-4",
+        "title": {
+          "en": "Zevachim 4 — Every Rite for Its Own Sake: Building the Rule Verse by Verse",
+          "he": "כל עבודה לשמה: בניית הדין פסוק אחר פסוק"
+        },
+        "parashah": {
+          "en": "Zevachim 4",
+          "he": "זבחים דף 4"
+        },
+        "target_shabbat": "2033-02-19",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-4/"
+      },
+      {
+        "id": "cycle-15-zevachim-5",
+        "title": {
+          "en": "Zevachim 5 — Fit but Not Propitiating: Reish Lakish’s Question",
+          "he": "כשרים ואינם מרצים: קושיית ריש לקיש"
+        },
+        "parashah": {
+          "en": "Zevachim 5",
+          "he": "זבחים דף 5"
+        },
+        "target_shabbat": "2033-02-20",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-5/"
+      },
+      {
+        "id": "cycle-15-zevachim-6",
+        "title": {
+          "en": "Zevachim 6 — Whose Offering, Which Sin: Ownership and the Reach of Atonement",
+          "he": "של מי הקרבן ועל איזה חטא: בעלות וגבולות הכפרה"
+        },
+        "parashah": {
+          "en": "Zevachim 6",
+          "he": "זבחים דף 6"
+        },
+        "target_shabbat": "2033-02-21",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-6/"
+      },
+      {
+        "id": "cycle-15-zevachim-7",
+        "title": {
+          "en": "Zevachim 7 — The Advocate and the Gift: Rava’s Rulings on Sin and Burnt Offerings",
+          "he": "הפרקליט והדורון: מימרות רבא בחטאת ובעולה"
+        },
+        "parashah": {
+          "en": "Zevachim 7",
+          "he": "זבחים דף 7"
+        },
+        "target_shabbat": "2033-02-22",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-7/"
+      },
+      {
+        "id": "cycle-15-zevachim-8",
+        "title": {
+          "en": "Zevachim 8 — Sin Offerings Compared: Mitzva, Indispensability, and the Paschal Offering Out of Season",
+          "he": "השוואת החטאות: מצוה, עיכוב, ופסח שלא בזמנו"
+        },
+        "parashah": {
+          "en": "Zevachim 8",
+          "he": "זבחים דף 8"
+        },
+        "target_shabbat": "2033-02-23",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-8/"
+      },
+      {
+        "id": "cycle-15-zevachim-9",
+        "title": {
+          "en": "Zevachim 9 — What a Leftover Paschal Offering Becomes, and Nahshon’s Sin Offering",
+          "he": "למה נעשה מותר הפסח, וחטאת נחשון"
+        },
+        "parashah": {
+          "en": "Zevachim 9",
+          "he": "זבחים דף 9"
+        },
+        "target_shabbat": "2033-02-24",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-9/"
+      },
+      {
+        "id": "cycle-15-zevachim-10",
+        "title": {
+          "en": "Zevachim 10 — Intent Across Rites and the Guilt Offering Debate",
+          "he": "מחשבה מעבודה לעבודה וויכוח האשם"
+        },
+        "parashah": {
+          "en": "Zevachim 10",
+          "he": "זבחים דף 10"
+        },
+        "target_shabbat": "2033-02-25",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-10/"
+      },
+      {
+        "id": "cycle-15-zevachim-11",
+        "title": {
+          "en": "Zevachim 11 — Higher and Lower: Ranking Offerings and Ben Beteira’s Morning Paschal Offering",
+          "he": "גבוה ונמוך: דירוג קרבנות ופסח של שחרית לבן בתירא"
+        },
+        "parashah": {
+          "en": "Zevachim 11",
+          "he": "זבחים דף 11"
+        },
+        "target_shabbat": "2033-02-26",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-11/"
+      },
+      {
+        "id": "cycle-15-zevachim-12",
+        "title": {
+          "en": "Zevachim 12 — Rejection: When an Offering Is Pushed Aside for Good",
+          "he": "דחייה: מתי קרבן נדחה לעולם"
+        },
+        "parashah": {
+          "en": "Zevachim 12",
+          "he": "זבחים דף 12"
+        },
+        "target_shabbat": "2033-02-27",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-12/"
+      },
+      {
+        "id": "cycle-15-zevachim-13",
+        "title": {
+          "en": "Zevachim 13 — Four Rites That Can Disqualify, and Rabbi Akiva’s Explanation",
+          "he": "ארבע עבודות שפוסלות, ופירושו של רבי עקיבא"
+        },
+        "parashah": {
+          "en": "Zevachim 13",
+          "he": "זבחים דף 13"
+        },
+        "target_shabbat": "2033-02-28",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-13/"
+      },
+      {
+        "id": "cycle-15-zevachim-14",
+        "title": {
+          "en": "Zevachim 14 — Conveying the Blood: Space, Persons, and Movement",
+          "he": "הולכת הדם: מקום, אדם ותנועה"
+        },
+        "parashah": {
+          "en": "Zevachim 14",
+          "he": "זבחים דף 14"
+        },
+        "target_shabbat": "2033-03-01",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-14/"
+      },
+      {
+        "id": "cycle-15-zevachim-15",
+        "title": {
+          "en": "Zevachim 15 — Can a Flawed Conveying Be Corrected?",
+          "he": "האם הולכה פסולה ניתנת לתיקון?"
+        },
+        "parashah": {
+          "en": "Zevachim 15",
+          "he": "זבחים דף 15"
+        },
+        "target_shabbat": "2033-03-02",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-15/"
+      },
+      {
+        "id": "cycle-15-zevachim-16",
+        "title": {
+          "en": "Zevachim 16 — Profaning the Service: Non-Priest, Mourner, and the Limits of A Fortiori",
+          "he": "חילול העבודה: זר, אונן וגבולות הקל וחומר"
+        },
+        "parashah": {
+          "en": "Zevachim 16",
+          "he": "זבחים דף 16"
+        },
+        "target_shabbat": "2033-03-03",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-16/"
+      },
+      {
+        "id": "cycle-15-zevachim-17",
+        "title": {
+          "en": "Zevachim 17 — Degrees of Impurity and the Priest’s Garments",
+          "he": "דרגות טומאה ובגדי הכהונה"
+        },
+        "parashah": {
+          "en": "Zevachim 17",
+          "he": "זבחים דף 17"
+        },
+        "target_shabbat": "2033-03-04",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-17/"
+      },
+      {
+        "id": "cycle-15-zevachim-18",
+        "title": {
+          "en": "Zevachim 18 — The Priest’s Garments: Lack, Excess, and Fine Linen",
+          "he": "בגדי הכהן: חסר, יתר ובוץ"
+        },
+        "parashah": {
+          "en": "Zevachim 18",
+          "he": "זבחים דף 18"
+        },
+        "target_shabbat": "2033-03-05",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-18/"
+      },
+      {
+        "id": "cycle-15-zevachim-19",
+        "title": {
+          "en": "Zevachim 19 — What Stands Between the Priest and His Garment",
+          "he": "מה חוצץ בין הכהן לבגדו"
+        },
+        "parashah": {
+          "en": "Zevachim 19",
+          "he": "זבחים דף 19"
+        },
+        "target_shabbat": "2033-03-06",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-19/"
+      },
+      {
+        "id": "cycle-15-zevachim-20",
+        "title": {
+          "en": "Zevachim 20 — Does Sanctification Last? Night, Leaving, and Impurity",
+          "he": "האם הקידוש נמשך? לינה, יציאה וטומאה"
+        },
+        "parashah": {
+          "en": "Zevachim 20",
+          "he": "זבחים דף 20"
+        },
+        "target_shabbat": "2033-03-07",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-20/"
+      },
+      {
+        "id": "cycle-15-zevachim-21",
+        "title": {
+          "en": "Zevachim 21 — The Basin at Night: Sinking, Raising, and Washing",
+          "he": "הכיור בלילה: שיקוע, העלאה ורחיצה"
+        },
+        "parashah": {
+          "en": "Zevachim 21",
+          "he": "זבחים דף 21"
+        },
+        "target_shabbat": "2033-03-08",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-21/"
+      },
+      {
+        "id": "cycle-15-zevachim-22",
+        "title": {
+          "en": "Zevachim 22 — Vessel and Water, Heart and Flesh, Corpse and Creeping Animal",
+          "he": "כלי ומים, ערלת לב וערלת בשר, טמא מת וטמא שרץ"
+        },
+        "parashah": {
+          "en": "Zevachim 22",
+          "he": "זבחים דף 22"
+        },
+        "target_shabbat": "2033-03-09",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-22/"
+      },
+      {
+        "id": "cycle-15-zevachim-23",
+        "title": {
+          "en": "Zevachim 23 — Impurity of the Body, Impurity of the Depths, and Standing to Serve",
+          "he": "טומאת הגוף, טומאת התהום, ועמידה לשרת"
+        },
+        "parashah": {
+          "en": "Zevachim 23",
+          "he": "זבחים דף 23"
+        },
+        "target_shabbat": "2033-03-10",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-23/"
+      },
+      {
+        "id": "cycle-15-zevachim-24",
+        "title": {
+          "en": "Zevachim 24 — Floor and Right Hand: The Body’s Contact with the Service",
+          "he": "רצפה ויד ימין: מגע הגוף בעבודה"
+        },
+        "parashah": {
+          "en": "Zevachim 24",
+          "he": "זבחים דף 24"
+        },
+        "target_shabbat": "2033-03-11",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-24/"
+      },
+      {
+        "id": "cycle-15-zevachim-25",
+        "title": {
+          "en": "Zevachim 25 — Collecting the Blood: From the Animal, into the Vessel, Whole",
+          "he": "קבלת הדם: מן הבהמה, אל הכלי, בשלמותה"
+        },
+        "parashah": {
+          "en": "Zevachim 25",
+          "he": "זבחים דף 25"
+        },
+        "target_shabbat": "2033-03-12",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-25/"
+      },
+      {
+        "id": "cycle-15-zevachim-26",
+        "title": {
+          "en": "Zevachim 26 — Inside and Outside, North and South, Above and Below",
+          "he": "בפנים ובחוץ, בצפון ובדרום, למעלה ולמטה"
+        },
+        "parashah": {
+          "en": "Zevachim 26",
+          "he": "זבחים דף 26"
+        },
+        "target_shabbat": "2033-03-13",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-26/"
+      },
+      {
+        "id": "cycle-15-zevachim-27",
+        "title": {
+          "en": "Zevachim 27 — Misplaced Blood, Piggul, and the Altar That Sanctifies",
+          "he": "דם שלא במקומו, פיגול, ומזבח המקדש"
+        },
+        "parashah": {
+          "en": "Zevachim 27",
+          "he": "זבחים דף 27"
+        },
+        "target_shabbat": "2033-03-14",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-27/"
+      },
+      {
+        "id": "cycle-15-zevachim-28",
+        "title": {
+          "en": "Zevachim 28 — Beyond Its Time and Outside Its Place: Finding Two Verses",
+          "he": "חוץ לזמנו וחוץ למקומו: חיפוש שני פסוקים"
+        },
+        "parashah": {
+          "en": "Zevachim 28",
+          "he": "זבחים דף 28"
+        },
+        "target_shabbat": "2033-03-15",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-28/"
+      },
+      {
+        "id": "cycle-15-zevachim-29",
+        "title": {
+          "en": "Zevachim 29 — When Piggul Takes Hold: Intent, Order, and the Permitting Factor",
+          "he": "מתי פיגול חל: מחשבה, סדר, והמתיר"
+        },
+        "parashah": {
+          "en": "Zevachim 29",
+          "he": "זבחים דף 29"
+        },
+        "target_shabbat": "2033-03-16",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-29/"
+      },
+      {
+        "id": "cycle-15-zevachim-30",
+        "title": {
+          "en": "Zevachim 30 — Two Statements in One Breath: Order and Combination of Intents",
+          "he": "שני דיבורים בנשימה אחת: סדר וצירוף מחשבות"
+        },
+        "parashah": {
+          "en": "Zevachim 30",
+          "he": "זבחים דף 30"
+        },
+        "target_shabbat": "2033-03-17",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-30/"
+      },
+      {
+        "id": "cycle-15-zevachim-31",
+        "title": {
+          "en": "Zevachim 31 — Half an Olive-Bulk at a Time: Combining, Separating, and Who May Slaughter",
+          "he": "חצי זית בכל פעם: צירוף, הפרדה, ומי כשר לשחוט"
+        },
+        "parashah": {
+          "en": "Zevachim 31",
+          "he": "זבחים דף 31"
+        },
+        "target_shabbat": "2033-03-18",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-31/"
+      },
+      {
+        "id": "cycle-15-zevachim-32",
+        "title": {
+          "en": "Zevachim 32 — Slaughter by Anyone, Entry by Part of the Body",
+          "he": "שחיטה בכל אדם, ביאה במקצת הגוף"
+        },
+        "parashah": {
+          "en": "Zevachim 32",
+          "he": "זבחים דף 32"
+        },
+        "target_shabbat": "2033-03-19",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-32/"
+      },
+      {
+        "id": "cycle-15-zevachim-33",
+        "title": {
+          "en": "Zevachim 33 — The Leper at the Nicanor Gate and the Impure Who Touches Holy Food",
+          "he": "המצורע בשער נקנור והטמא שנגע בקודש"
+        },
+        "parashah": {
+          "en": "Zevachim 33",
+          "he": "זבחים דף 33"
+        },
+        "target_shabbat": "2033-03-20",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-33/"
+      },
+      {
+        "id": "cycle-15-zevachim-34",
+        "title": {
+          "en": "Zevachim 34 — Lashes, Remainders, and Blood That Is Not Rejected",
+          "he": "מלקות, שירים, ודם שאינו נדחה"
+        },
+        "parashah": {
+          "en": "Zevachim 34",
+          "he": "זבחים דף 34"
+        },
+        "target_shabbat": "2033-03-21",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-34/"
+      },
+      {
+        "id": "cycle-15-zevachim-35",
+        "title": {
+          "en": "Zevachim 35 — Walking in Blood, and the Parts That Do Not Become Piggul",
+          "he": "הליכה בדם, והחלקים שאינם מתפגלים"
+        },
+        "parashah": {
+          "en": "Zevachim 35",
+          "he": "זבחים דף 35"
+        },
+        "target_shabbat": "2033-03-22",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-35/"
+      },
+      {
+        "id": "cycle-15-zevachim-36",
+        "title": {
+          "en": "Zevachim 36 — Rabbi Yehuda’s Intent to Leave, and One Placement That Atones",
+          "he": "מחשבת הנחה של רבי יהודה, ומתנה אחת המכפרת"
+        },
+        "parashah": {
+          "en": "Zevachim 36",
+          "he": "זבחים דף 36"
+        },
+        "target_shabbat": "2033-03-23",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-36/"
+      },
+      {
+        "id": "cycle-15-zevachim-37",
+        "title": {
+          "en": "Zevachim 37 — One Verse, Many Claims: “The Blood of Your Offerings Shall Be Poured”",
+          "he": "פסוק אחד, תביעות רבות: ״ודם זבחיך ישפך״"
+        },
+        "parashah": {
+          "en": "Zevachim 37",
+          "he": "זבחים דף 37"
+        },
+        "target_shabbat": "2033-03-24",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-37/"
+      },
+      {
+        "id": "cycle-15-zevachim-38",
+        "title": {
+          "en": "Zevachim 38 — “And He Shall Atone”: Counting Placements in the Sin Offering",
+          "he": "״וכפר״: מניין המתנות בחטאת"
+        },
+        "parashah": {
+          "en": "Zevachim 38",
+          "he": "זבחים דף 38"
+        },
+        "target_shabbat": "2033-03-25",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-38/"
+      },
+      {
+        "id": "cycle-15-zevachim-39",
+        "title": {
+          "en": "Zevachim 39 — Laundering, Remainders, and the Inner Placements That Cannot Be Skipped",
+          "he": "כיבוס, שירים, והמתנות הפנימיות שאין לדלג עליהן"
+        },
+        "parashah": {
+          "en": "Zevachim 39",
+          "he": "זבחים דף 39"
+        },
+        "target_shabbat": "2033-03-26",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-39/"
+      },
+      {
+        "id": "cycle-15-zevachim-40",
+        "title": {
+          "en": "Zevachim 40 — “So Shall He Do”: Equating the Bulls of the Inner Altar",
+          "he": "״כן יעשה״: השוואת הפרים של המזבח הפנימי"
+        },
+        "parashah": {
+          "en": "Zevachim 40",
+          "he": "זבחים דף 40"
+        },
+        "target_shabbat": "2033-03-27",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-40/"
+      },
+      {
+        "id": "cycle-15-zevachim-41",
+        "title": {
+          "en": "Zevachim 41 — The King and His Beloved: Equating the Bulls, and Piggul by Half",
+          "he": "המלך ואוהבו: השוואת הפרים, ופיגול בחצי מתיר"
+        },
+        "parashah": {
+          "en": "Zevachim 41",
+          "he": "זבחים דף 41"
+        },
+        "target_shabbat": "2033-03-28",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-41/"
+      },
+      {
+        "id": "cycle-15-zevachim-42",
+        "title": {
+          "en": "Zevachim 42 — Forty-Three Sprinklings and the Limits of Piggul",
+          "he": "ארבעים ושלש הזאות וגבולות הפיגול"
+        },
+        "parashah": {
+          "en": "Zevachim 42",
+          "he": "זבחים דף 42"
+        },
+        "target_shabbat": "2033-03-29",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-42/"
+      },
+      {
+        "id": "cycle-15-zevachim-43",
+        "title": {
+          "en": "Zevachim 43 — Permitting Factors, the Altar as Purifier, and “His Impurity upon Him”",
+          "he": "מתירין, המזבח כמטהר, ו״וטומאתו עליו״"
+        },
+        "parashah": {
+          "en": "Zevachim 43",
+          "he": "זבחים דף 43"
+        },
+        "target_shabbat": "2033-03-30",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-43/"
+      },
+      {
+        "id": "cycle-15-zevachim-44",
+        "title": {
+          "en": "Zevachim 44 — Like the Peace Offering: The Reach of Piggul",
+          "he": "כשלמים: היקפו של פיגול"
+        },
+        "parashah": {
+          "en": "Zevachim 44",
+          "he": "זבחים דף 44"
+        },
+        "target_shabbat": "2033-03-31",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-44/"
+      },
+      {
+        "id": "cycle-15-zevachim-45",
+        "title": {
+          "en": "Zevachim 45 — Study for the Messianic Age, and the Offerings of Gentiles",
+          "he": "הלכתא למשיחא, וקרבנות נכרים"
+        },
+        "parashah": {
+          "en": "Zevachim 45",
+          "he": "זבחים דף 45"
+        },
+        "target_shabbat": "2033-04-01",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-45/"
+      },
+      {
+        "id": "cycle-15-zevachim-46",
+        "title": {
+          "en": "Zevachim 46 — Blood Given for Atonement, and the Six Intentions of an Offering",
+          "he": "דם שניתן לכפרה, וששת הדברים שלשמם הזבח נזבח"
+        },
+        "parashah": {
+          "en": "Zevachim 46",
+          "he": "זבחים דף 46"
+        },
+        "target_shabbat": "2033-04-02",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-46/"
+      },
+      {
+        "id": "cycle-15-zevachim-47",
+        "title": {
+          "en": "Zevachim 47 — Whose Intention Counts, and the Place of the Most Sacred Offerings",
+          "he": "של מי המחשבה, ומקומן של קדשי קדשים"
+        },
+        "parashah": {
+          "en": "Zevachim 47",
+          "he": "זבחים דף 47"
+        },
+        "target_shabbat": "2033-04-03",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-47/"
+      },
+      {
+        "id": "cycle-15-zevachim-48",
+        "title": {
+          "en": "Zevachim 48 — The North: Sources for Burnt Offerings and Sin Offerings",
+          "he": "הצפון: מקורות לעולה ולחטאת"
+        },
+        "parashah": {
+          "en": "Zevachim 48",
+          "he": "זבחים דף 48"
+        },
+        "target_shabbat": "2033-04-04",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-48/"
+      },
+      {
+        "id": "cycle-15-zevachim-49",
+        "title": {
+          "en": "Zevachim 49 — The Guilt Offering in the North, and the Limits of Juxtaposition",
+          "he": "האשם בצפון, וגבולות ההיקש"
+        },
+        "parashah": {
+          "en": "Zevachim 49",
+          "he": "זבחים דף 49"
+        },
+        "target_shabbat": "2033-04-05",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-49/"
+      },
+      {
+        "id": "cycle-15-zevachim-50",
+        "title": {
+          "en": "Zevachim 50 — The Grid of Derivations: What a Derived Law May Teach",
+          "he": "רשת המדות: מה דבר הלמד חוזר ומלמד"
+        },
+        "parashah": {
+          "en": "Zevachim 50",
+          "he": "זבחים דף 50"
+        },
+        "target_shabbat": "2033-04-06",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-50/"
+      },
+      {
+        "id": "cycle-15-zevachim-51",
+        "title": {
+          "en": "Zevachim 51 — The Paradigm as a Source, and the Base of the Altar",
+          "he": "בנין אב כמקור, ויסוד המזבח"
+        },
+        "parashah": {
+          "en": "Zevachim 51",
+          "he": "זבחים דף 51"
+        },
+        "target_shabbat": "2033-04-07",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-51/"
+      },
+      {
+        "id": "cycle-15-zevachim-52",
+        "title": {
+          "en": "Zevachim 52 — Does the Remaining Blood Hold Back Atonement?",
+          "he": "האם שירים מעכבים?"
+        },
+        "parashah": {
+          "en": "Zevachim 52",
+          "he": "זבחים דף 52"
+        },
+        "target_shabbat": "2033-04-08",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-52/"
+      },
+      {
+        "id": "cycle-15-zevachim-53",
+        "title": {
+          "en": "Zevachim 53 — Corners, the Red Line, and the Strip of Judah in Benjamin’s Land",
+          "he": "הקרנות, חוט הסיקרא ורצועת יהודה בחלק בנימין"
+        },
+        "parashah": {
+          "en": "Zevachim 53",
+          "he": "זבחים דף 53"
+        },
+        "target_shabbat": "2033-04-09",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-53/"
+      },
+      {
+        "id": "cycle-15-zevachim-54",
+        "title": {
+          "en": "Zevachim 54 — Building the Altar and Finding the Place of the Temple",
+          "he": "בניין המזבח ומציאת מקום המקדש"
+        },
+        "parashah": {
+          "en": "Zevachim 54",
+          "he": "זבחים דף 54"
+        },
+        "target_shabbat": "2033-04-10",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-54/"
+      },
+      {
+        "id": "cycle-15-zevachim-55",
+        "title": {
+          "en": "Zevachim 55 — Communal Peace Offerings, Offerings of Lesser Sanctity, and the Open Doors",
+          "he": "שלמי צבור, קדשים קלים ופתחי ההיכל הפתוחים"
+        },
+        "parashah": {
+          "en": "Zevachim 55",
+          "he": "זבחים דף 55"
+        },
+        "target_shabbat": "2033-04-11",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-55/"
+      },
+      {
+        "id": "cycle-15-zevachim-56",
+        "title": {
+          "en": "Zevachim 56 — The Bounds of the Courtyard, Sunset, and the Night After the Second Day",
+          "he": "גבולות העזרה, שקיעת החמה, וליל שלישי"
+        },
+        "parashah": {
+          "en": "Zevachim 56",
+          "he": "זבחים דף 56"
+        },
+        "target_shabbat": "2033-04-12",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-56/"
+      },
+      {
+        "id": "cycle-15-zevachim-57",
+        "title": {
+          "en": "Zevachim 57 — How Long Is a Firstborn Eaten? The Debate in the Vineyard of Yavne",
+          "he": "כמה זמן נאכל הבכור? הוויכוח בכרם ביבנה"
+        },
+        "parashah": {
+          "en": "Zevachim 57",
+          "he": "זבחים דף 57"
+        },
+        "target_shabbat": "2033-04-13",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-57/"
+      },
+      {
+        "id": "cycle-15-zevachim-58",
+        "title": {
+          "en": "Zevachim 58 — Slaughter on Top of the Altar, and Where the Altar Stood",
+          "he": "שחיטה בראש המזבח, והיכן עמד המזבח"
+        },
+        "parashah": {
+          "en": "Zevachim 58",
+          "he": "זבחים דף 58"
+        },
+        "target_shabbat": "2033-04-14",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-58/"
+      },
+      {
+        "id": "cycle-15-zevachim-59",
+        "title": {
+          "en": "Zevachim 59 — The Basin, a Damaged Altar, and the Size of the Altar of Moses",
+          "he": "הכיור, מזבח שנפגם, ומידותיו של מזבח משה"
+        },
+        "parashah": {
+          "en": "Zevachim 59",
+          "he": "זבחים דף 59"
+        },
+        "target_shabbat": "2033-04-15",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-59/"
+      },
+      {
+        "id": "cycle-15-zevachim-60",
+        "title": {
+          "en": "Zevachim 60 — Altar Dimensions, the Damaged Altar, and Second Tithe After the Destruction",
+          "he": "מידות המזבח, מזבח פגום, ומעשר שני אחר החורבן"
+        },
+        "parashah": {
+          "en": "Zevachim 60",
+          "he": "זבחים דף 60"
+        },
+        "target_shabbat": "2033-04-16",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-60/"
+      },
+      {
+        "id": "cycle-15-zevachim-61",
+        "title": {
+          "en": "Zevachim 61 — The Tent on the Journey, the Altar of Shiloh, and the Fire from Heaven",
+          "he": "האהל במסעות, מזבח שילה ואש של שמים"
+        },
+        "parashah": {
+          "en": "Zevachim 61",
+          "he": "זבחים דף 61"
+        },
+        "target_shabbat": "2033-04-17",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-61/"
+      },
+      {
+        "id": "cycle-15-zevachim-62",
+        "title": {
+          "en": "Zevachim 62 — Rebuilding the Altar: Its Place, Its Essential Features, and the Ramp",
+          "he": "בניין המזבח מחדש: מקומו, יסודותיו המעכבים והכבש"
+        },
+        "parashah": {
+          "en": "Zevachim 62",
+          "he": "זבחים דף 62"
+        },
+        "target_shabbat": "2033-04-18",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-62/"
+      },
+      {
+        "id": "cycle-15-zevachim-63",
+        "title": {
+          "en": "Zevachim 63 — The Handful of the Meal Offering and the Southwest Corner",
+          "he": "הקמיצה במנחה והקרן המערבית דרומית"
+        },
+        "parashah": {
+          "en": "Zevachim 63",
+          "he": "זבחים דף 63"
+        },
+        "target_shabbat": "2033-04-19",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-63/"
+      },
+      {
+        "id": "cycle-15-zevachim-64",
+        "title": {
+          "en": "Zevachim 64 — The Bird Offerings: Corners, Smoke, and the Art of Pinching",
+          "he": "קרבנות העוף: קרנות, עשן ומלאכת המליקה"
+        },
+        "parashah": {
+          "en": "Zevachim 64",
+          "he": "זבחים דף 64"
+        },
+        "target_shabbat": "2033-04-20",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-64/"
+      },
+      {
+        "id": "cycle-15-zevachim-65",
+        "title": {
+          "en": "Zevachim 65 — Exegesis of the Bird Burnt Offering, and Severing the Bird Sin Offering",
+          "he": "דרשות עולת העוף, והבדלה בחטאת העוף"
+        },
+        "parashah": {
+          "en": "Zevachim 65",
+          "he": "זבחים דף 65"
+        },
+        "target_shabbat": "2033-04-21",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-65/"
+      },
+      {
+        "id": "cycle-15-zevachim-66",
+        "title": {
+          "en": "Zevachim 66 — A Bird Offered in the Wrong Manner",
+          "he": "עוף שנעשה שלא כמשפטו"
+        },
+        "parashah": {
+          "en": "Zevachim 66",
+          "he": "זבחים דף 66"
+        },
+        "target_shabbat": "2033-04-22",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-66/"
+      },
+      {
+        "id": "cycle-15-zevachim-67",
+        "title": {
+          "en": "Zevachim 67 — Rabbi Eliezer and Rabbi Yehoshua: When Does a Burnt Offering Become a Sin Offering?",
+          "he": "רבי אליעזר ורבי יהושע: מתי עולה נעשית חטאת?"
+        },
+        "parashah": {
+          "en": "Zevachim 67",
+          "he": "זבחים דף 67"
+        },
+        "target_shabbat": "2033-04-23",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-67/"
+      },
+      {
+        "id": "cycle-15-zevachim-68",
+        "title": {
+          "en": "Zevachim 68 — Improper Pinching and Impurity in the Throat",
+          "he": "מליקה פסולה וטומאת בית הבליעה"
+        },
+        "parashah": {
+          "en": "Zevachim 68",
+          "he": "זבחים דף 68"
+        },
+        "target_shabbat": "2033-04-24",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-68/"
+      },
+      {
+        "id": "cycle-15-zevachim-69",
+        "title": {
+          "en": "Zevachim 69 — Pinching That Permits, and the Bird Found to Be a Tereifa",
+          "he": "מליקה המתירה, ועוף שנמצא טריפה"
+        },
+        "parashah": {
+          "en": "Zevachim 69",
+          "he": "זבחים דף 69"
+        },
+        "target_shabbat": "2033-04-25",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-69/"
+      },
+      {
+        "id": "cycle-15-zevachim-70",
+        "title": {
+          "en": "Zevachim 70 — The Word “Tereifa,” Fat, and the Heifer Whose Neck Was Broken",
+          "he": "המילה ״טרפה״, החלב, ועגלה ערופה"
+        },
+        "parashah": {
+          "en": "Zevachim 70",
+          "he": "זבחים דף 70"
+        },
+        "target_shabbat": "2033-04-26",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-70/"
+      },
+      {
+        "id": "cycle-15-zevachim-71",
+        "title": {
+          "en": "Zevachim 71 — Offerings Mixed with Animals Unfit for the Altar",
+          "he": "זבחים שנתערבו בבהמות הפסולות למזבח"
+        },
+        "parashah": {
+          "en": "Zevachim 71",
+          "he": "זבחים דף 71"
+        },
+        "target_shabbat": "2033-04-27",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-71/"
+      },
+      {
+        "id": "cycle-15-zevachim-72",
+        "title": {
+          "en": "Zevachim 72 — Why the Forbidden Animal Is Not Nullified in the Majority",
+          "he": "מדוע הבהמה האסורה אינה בטלה ברוב"
+        },
+        "parashah": {
+          "en": "Zevachim 72",
+          "he": "זבחים דף 72"
+        },
+        "target_shabbat": "2033-04-28",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-72/"
+      },
+      {
+        "id": "cycle-15-zevachim-73",
+        "title": {
+          "en": "Zevachim 73 — Counted Items, Fixed Places, and Offering from a Mixture",
+          "he": "דבר שבמנין, קבוע, והקרבה מן התערובת"
+        },
+        "parashah": {
+          "en": "Zevachim 73",
+          "he": "זבחים דף 73"
+        },
+        "target_shabbat": "2033-04-29",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-73/"
+      },
+      {
+        "id": "cycle-15-zevachim-74",
+        "title": {
+          "en": "Zevachim 74 — A Ring of Idolatry, a Barrel of Teruma, and the Doubtful Tereifa",
+          "he": "טבעת של עבודה זרה, חבית של תרומה, וטריפה בתערובת"
+        },
+        "parashah": {
+          "en": "Zevachim 74",
+          "he": "זבחים דף 74"
+        },
+        "target_shabbat": "2033-04-30",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-74/"
+      },
+      {
+        "id": "cycle-15-zevachim-75",
+        "title": {
+          "en": "Zevachim 75 — Mixed Blood, the Firstborn’s Substitute, and Bringing Offerings to Unfitness",
+          "he": "דמים מעורבים, תמורת בכור, והבאת קדשים לבית הפסול"
+        },
+        "parashah": {
+          "en": "Zevachim 75",
+          "he": "זבחים דף 75"
+        },
+        "target_shabbat": "2033-05-01",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-75/"
+      },
+      {
+        "id": "cycle-15-zevachim-76",
+        "title": {
+          "en": "Zevachim 76 — Teruma, Sabbatical Produce, and the Doubtful Leper’s Guilt Offering",
+          "he": "תרומה, פירות שביעית ואשם מצורע מסופק"
+        },
+        "parashah": {
+          "en": "Zevachim 76",
+          "he": "זבחים דף 76"
+        },
+        "target_shabbat": "2033-05-02",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-76/"
+      },
+      {
+        "id": "cycle-15-zevachim-77",
+        "title": {
+          "en": "Zevachim 77 — Limbs of a Sin Offering on the Altar “As Wood”",
+          "he": "אברי חטאת על המזבח ״לשום עצים״"
+        },
+        "parashah": {
+          "en": "Zevachim 77",
+          "he": "זבחים דף 77"
+        },
+        "target_shabbat": "2033-05-03",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-77/"
+      },
+      {
+        "id": "cycle-15-zevachim-78",
+        "title": {
+          "en": "Zevachim 78 — Blood in Water, and How Mixtures Are Measured",
+          "he": "דם במים, וכיצד משערים תערובות"
+        },
+        "parashah": {
+          "en": "Zevachim 78",
+          "he": "זבחים דף 78"
+        },
+        "target_shabbat": "2033-05-04",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-78/"
+      },
+      {
+        "id": "cycle-15-zevachim-79",
+        "title": {
+          "en": "Zevachim 79 — Taste, Majority and Appearance; Upper and Lower Blood Mixed",
+          "he": "טעם, רוב ומראה; דמים עליונים ותחתונים שנתערבו"
+        },
+        "parashah": {
+          "en": "Zevachim 79",
+          "he": "זבחים דף 79"
+        },
+        "target_shabbat": "2033-05-05",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-79/"
+      },
+      {
+        "id": "cycle-15-zevachim-80",
+        "title": {
+          "en": "Zevachim 80 — Adding and Diminishing: One Placement Mixed with Four",
+          "he": "בל תוסיף ובל תגרע: מתנה אחת שנתערבה בארבע"
+        },
+        "parashah": {
+          "en": "Zevachim 80",
+          "he": "זבחים דף 80"
+        },
+        "target_shabbat": "2033-05-06",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-80/"
+      },
+      {
+        "id": "cycle-15-zevachim-81",
+        "title": {
+          "en": "Zevachim 81 — Mixed Bowls and Separate Cups; Remainder and Burnt Offering; Inner and Outer Blood",
+          "he": "בלילה וכוסות; שירים ועולה; דם פנימי וחיצון"
+        },
+        "parashah": {
+          "en": "Zevachim 81",
+          "he": "זבחים דף 81"
+        },
+        "target_shabbat": "2033-05-07",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-81/"
+      },
+      {
+        "id": "cycle-15-zevachim-82",
+        "title": {
+          "en": "Zevachim 82 — Blood That Entered the Sanctuary",
+          "he": "דם שנכנס להיכל"
+        },
+        "parashah": {
+          "en": "Zevachim 82",
+          "he": "זבחים דף 82"
+        },
+        "target_shabbat": "2033-05-08",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-82/"
+      },
+      {
+        "id": "cycle-15-zevachim-83",
+        "title": {
+          "en": "Zevachim 83 — The Altar Sanctifies What Is Fit for It",
+          "he": "המזבח מקדש את הראוי לו"
+        },
+        "parashah": {
+          "en": "Zevachim 83",
+          "he": "זבחים דף 83"
+        },
+        "target_shabbat": "2033-05-09",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-83/"
+      },
+      {
+        "id": "cycle-15-zevachim-84",
+        "title": {
+          "en": "Zevachim 84 — Disqualified Offerings That Do Not Come Down from the Altar",
+          "he": "פסולים שאם עלו לא ירדו"
+        },
+        "parashah": {
+          "en": "Zevachim 84",
+          "he": "זבחים דף 84"
+        },
+        "target_shabbat": "2033-05-10",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-84/"
+      },
+      {
+        "id": "cycle-15-zevachim-85",
+        "title": {
+          "en": "Zevachim 85 — Portions Burned Before the Blood, and What Must Come Down",
+          "he": "אימורים שהועלו קודם זריקה, ומה שאם עלה ירד"
+        },
+        "parashah": {
+          "en": "Zevachim 85",
+          "he": "זבחים דף 85"
+        },
+        "target_shabbat": "2033-05-11",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-85/"
+      },
+      {
+        "id": "cycle-15-zevachim-86",
+        "title": {
+          "en": "Zevachim 86 — Bones, Tendons, and Limbs Dislodged from the Altar",
+          "he": "עצמות, גידים ואברים שפקעו מעל המזבח"
+        },
+        "parashah": {
+          "en": "Zevachim 86",
+          "he": "זבחים דף 86"
+        },
+        "target_shabbat": "2033-05-12",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-86/"
+      },
+      {
+        "id": "cycle-15-zevachim-87",
+        "title": {
+          "en": "Zevachim 87 — Midnight, Dawn and the Airspace of the Altar",
+          "he": "חצות, עמוד השחר ואויר המזבח"
+        },
+        "parashah": {
+          "en": "Zevachim 87",
+          "he": "זבחים דף 87"
+        },
+        "target_shabbat": "2033-05-13",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-87/"
+      },
+      {
+        "id": "cycle-15-zevachim-88",
+        "title": {
+          "en": "Zevachim 88 — Service Vessels That Sanctify, and the Priestly Garments That Atone",
+          "he": "כלי שרת המקדשים, ובגדי כהונה המכפרים"
+        },
+        "parashah": {
+          "en": "Zevachim 88",
+          "he": "זבחים דף 88"
+        },
+        "target_shabbat": "2033-05-14",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-88/"
+      },
+      {
+        "id": "cycle-15-zevachim-89",
+        "title": {
+          "en": "Zevachim 89 — The Order of Precedence among Offerings",
+          "he": "סדר הקדימה בין הקרבנות"
+        },
+        "parashah": {
+          "en": "Zevachim 89",
+          "he": "זבחים דף 89"
+        },
+        "target_shabbat": "2033-05-15",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-89/"
+      },
+      {
+        "id": "cycle-15-zevachim-90",
+        "title": {
+          "en": "Zevachim 90 — Precedence Continued: Meal Offerings, Bird Offerings and a Circle with No End",
+          "he": "המשך הקדימה: מנחות, עופות ומעגל שאין לו סוף"
+        },
+        "parashah": {
+          "en": "Zevachim 90",
+          "he": "זבחים דף 90"
+        },
+        "target_shabbat": "2033-05-16",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-90/"
+      },
+      {
+        "id": "cycle-15-zevachim-91",
+        "title": {
+          "en": "Zevachim 91 — Frequent or Sacred, and the Oil Distributed in the Courtyard",
+          "he": "תדיר או מקודש, והשמן המתחלק בעזרה"
+        },
+        "parashah": {
+          "en": "Zevachim 91",
+          "he": "זבחים דף 91"
+        },
+        "target_shabbat": "2033-05-17",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-91/"
+      },
+      {
+        "id": "cycle-15-zevachim-92",
+        "title": {
+          "en": "Zevachim 92 — Impure Libations, and Laundering Garments Spattered with Sin-Offering Blood",
+          "he": "נסכים שנטמאו, וכיבוס בגד שנתז עליו מדם החטאת"
+        },
+        "parashah": {
+          "en": "Zevachim 92",
+          "he": "זבחים דף 92"
+        },
+        "target_shabbat": "2033-05-18",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-92/"
+      },
+      {
+        "id": "cycle-15-zevachim-93",
+        "title": {
+          "en": "Zevachim 93 — Which Blood Requires Laundering, and on Which Garments",
+          "he": "איזה דם טעון כיבוס, ועל אילו בגדים"
+        },
+        "parashah": {
+          "en": "Zevachim 93",
+          "he": "זבחים דף 93"
+        },
+        "target_shabbat": "2033-05-19",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-93/"
+      },
+      {
+        "id": "cycle-15-zevachim-94",
+        "title": {
+          "en": "Zevachim 94 — What Counts as Laundering, and Where It Is Done",
+          "he": "מהו כיבוס, והיכן הוא נעשה"
+        },
+        "parashah": {
+          "en": "Zevachim 94",
+          "he": "זבחים דף 94"
+        },
+        "target_shabbat": "2033-05-20",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-94/"
+      },
+      {
+        "id": "cycle-15-zevachim-95",
+        "title": {
+          "en": "Zevachim 95 — Scouring and Rinsing, and Vessels That Absorb",
+          "he": "מריקה ושטיפה, וכלים הבולעים"
+        },
+        "parashah": {
+          "en": "Zevachim 95",
+          "he": "זבחים דף 95"
+        },
+        "target_shabbat": "2033-05-21",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-95/"
+      },
+      {
+        "id": "cycle-15-zevachim-96",
+        "title": {
+          "en": "Zevachim 96 — Breaking Pots in the Temple, and Scouring Part of a Vessel",
+          "he": "שבירת קדירות במקדש, ומריקת מקצת הכלי"
+        },
+        "parashah": {
+          "en": "Zevachim 96",
+          "he": "זבחים דף 96"
+        },
+        "target_shabbat": "2033-05-22",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-96/"
+      },
+      {
+        "id": "cycle-15-zevachim-97",
+        "title": {
+          "en": "Zevachim 97 — The Time for Scouring, Mixed Cooking, and What Absorbs Sanctity",
+          "he": "זמן המריקה, בישול מעורב, ומה שבולע קדושה"
+        },
+        "parashah": {
+          "en": "Zevachim 97",
+          "he": "זבחים דף 97"
+        },
+        "target_shabbat": "2033-05-23",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-97/"
+      },
+      {
+        "id": "cycle-15-zevachim-98",
+        "title": {
+          "en": "Zevachim 98 — “This Is the Law”: Rules Shared by All Offerings, and Who Receives a Share",
+          "he": "״זאת התורה״: דינים המשותפים לכל הקרבנות, ומי חולק בבשר"
+        },
+        "parashah": {
+          "en": "Zevachim 98",
+          "he": "זבחים דף 98"
+        },
+        "target_shabbat": "2033-05-24",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-98/"
+      },
+      {
+        "id": "cycle-15-zevachim-99",
+        "title": {
+          "en": "Zevachim 99 — “The Priest Who Atones Shall Eat It”: Shares, Mourners and Partial Watchfulness",
+          "he": "״הכהן המחטא אותה יאכלנה״: חלוקה, אונן ושמירה לחצאין"
+        },
+        "parashah": {
+          "en": "Zevachim 99",
+          "he": "זבחים דף 99"
+        },
+        "target_shabbat": "2033-05-25",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-99/"
+      },
+      {
+        "id": "cycle-15-zevachim-100",
+        "title": {
+          "en": "Zevachim 100 — Mourning and the Paschal Offering",
+          "he": "אנינות וקרבן פסח"
+        },
+        "parashah": {
+          "en": "Zevachim 100",
+          "he": "זבחים דף 100"
+        },
+        "target_shabbat": "2033-05-26",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-100/"
+      },
+      {
+        "id": "cycle-15-zevachim-101",
+        "title": {
+          "en": "Zevachim 101 — Moses and Aaron on the Day of Mourning: Why Was the Sin Offering Burned?",
+          "he": "משה ואהרן ביום האנינות: מדוע נשרפה החטאת?"
+        },
+        "parashah": {
+          "en": "Zevachim 101",
+          "he": "זבחים דף 101"
+        },
+        "target_shabbat": "2033-05-27",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-101/"
+      },
+      {
+        "id": "cycle-15-zevachim-102",
+        "title": {
+          "en": "Zevachim 102 — Was Moses a Priest or a King? And the Debate of the Disqualified Priests",
+          "he": "האם משה היה כהן או מלך? והוויכוח של הכהנים הפסולים"
+        },
+        "parashah": {
+          "en": "Zevachim 102",
+          "he": "זבחים דף 102"
+        },
+        "target_shabbat": "2033-05-28",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-102/"
+      },
+      {
+        "id": "cycle-15-zevachim-103",
+        "title": {
+          "en": "Zevachim 103 — The Hides of Offerings",
+          "he": "עורות הקדשים"
+        },
+        "parashah": {
+          "en": "Zevachim 103",
+          "he": "זבחים דף 103"
+        },
+        "target_shabbat": "2033-05-29",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-103/"
+      },
+      {
+        "id": "cycle-15-zevachim-104",
+        "title": {
+          "en": "Zevachim 104 — Hides After Disqualification, and the Burning of the Bulls and Goats",
+          "he": "עורות לאחר פסול, ושריפת הפרים והשעירים"
+        },
+        "parashah": {
+          "en": "Zevachim 104",
+          "he": "זבחים דף 104"
+        },
+        "target_shabbat": "2033-05-30",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-104/"
+      },
+      {
+        "id": "cycle-15-zevachim-105",
+        "title": {
+          "en": "Zevachim 105 — When Do the Burned Bulls Render Impure?",
+          "he": "מתי הפרים הנשרפים מטמאים?"
+        },
+        "parashah": {
+          "en": "Zevachim 105",
+          "he": "זבחים דף 105"
+        },
+        "target_shabbat": "2033-05-31",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-105/"
+      },
+      {
+        "id": "cycle-15-zevachim-106",
+        "title": {
+          "en": "Zevachim 106 — Burning Outside the Camps, and Slaughter and Offering Outside the Temple",
+          "he": "שריפה חוץ למחנות, ושחיטה והעלאה בחוץ"
+        },
+        "parashah": {
+          "en": "Zevachim 106",
+          "he": "זבחים דף 106"
+        },
+        "target_shabbat": "2033-06-01",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-106/"
+      },
+      {
+        "id": "cycle-15-zevachim-107",
+        "title": {
+          "en": "Zevachim 107 — The Prohibitions of Offering Outside, Sprinkling Outside, and Offering Today",
+          "he": "אזהרות העלאה בחוץ, זריקה בחוץ, והעלאה בזמן הזה"
+        },
+        "parashah": {
+          "en": "Zevachim 107",
+          "he": "זבחים דף 107"
+        },
+        "target_shabbat": "2033-06-02",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-107/"
+      },
+      {
+        "id": "cycle-15-zevachim-108",
+        "title": {
+          "en": "Zevachim 108 — Stringencies of Slaughtering and Offering Outside",
+          "he": "חומרות השחיטה וההעלאה בחוץ"
+        },
+        "parashah": {
+          "en": "Zevachim 108",
+          "he": "זבחים דף 108"
+        },
+        "target_shabbat": "2033-06-03",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-108/"
+      },
+      {
+        "id": "cycle-15-zevachim-109",
+        "title": {
+          "en": "Zevachim 109 — What Counts as Offering Outside",
+          "he": "מה נחשב העלאה בחוץ"
+        },
+        "parashah": {
+          "en": "Zevachim 109",
+          "he": "זבחים דף 109"
+        },
+        "target_shabbat": "2033-06-04",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-109/"
+      },
+      {
+        "id": "cycle-15-zevachim-110",
+        "title": {
+          "en": "Zevachim 110 — Measures, Lacks and the Water Libation Outside",
+          "he": "שיעורים, חסרונות וניסוך המים בחוץ"
+        },
+        "parashah": {
+          "en": "Zevachim 110",
+          "he": "זבחים דף 110"
+        },
+        "target_shabbat": "2033-06-05",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-110/"
+      },
+      {
+        "id": "cycle-15-zevachim-111",
+        "title": {
+          "en": "Zevachim 111 — Libations, Remainders and the Bird Offered Outside",
+          "he": "נסכים, שיריים והעוף שהועלה בחוץ"
+        },
+        "parashah": {
+          "en": "Zevachim 111",
+          "he": "זבחים דף 111"
+        },
+        "target_shabbat": "2033-06-06",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-111/"
+      },
+      {
+        "id": "cycle-15-zevachim-112",
+        "title": {
+          "en": "Zevachim 112 — What Is Not Liable Outside, and the Eras of the Altars",
+          "he": "מה אינו חייב בחוץ, ותקופות הבמות"
+        },
+        "parashah": {
+          "en": "Zevachim 112",
+          "he": "זבחים דף 112"
+        },
+        "target_shabbat": "2033-06-07",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-112/"
+      },
+      {
+        "id": "cycle-15-zevachim-113",
+        "title": {
+          "en": "Zevachim 113 — The Red Heifer’s Place and the Flood in the Land of Israel",
+          "he": "מקום הפרה והמבול בארץ ישראל"
+        },
+        "parashah": {
+          "en": "Zevachim 113",
+          "he": "זבחים דף 113"
+        },
+        "target_shabbat": "2033-06-08",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-113/"
+      },
+      {
+        "id": "cycle-15-zevachim-114",
+        "title": {
+          "en": "Zevachim 114 — Unfit Animals and Rabbi Shimon’s Prohibition",
+          "he": "הפסולים ולאו של רבי שמעון"
+        },
+        "parashah": {
+          "en": "Zevachim 114",
+          "he": "זבחים דף 114"
+        },
+        "target_shabbat": "2033-06-09",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-114/"
+      },
+      {
+        "id": "cycle-15-zevachim-115",
+        "title": {
+          "en": "Zevachim 115 — Not for Its Own Sake, and the Silence of Aaron",
+          "he": "שלא לשמו, ושתיקת אהרן"
+        },
+        "parashah": {
+          "en": "Zevachim 115",
+          "he": "זבחים דף 115"
+        },
+        "target_shabbat": "2033-06-10",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-115/"
+      },
+      {
+        "id": "cycle-15-zevachim-116",
+        "title": {
+          "en": "Zevachim 116 — Noah’s Offerings, Yitro’s Tidings and Gentile Sacrifices",
+          "he": "קרבנות נח, שמועת יתרו וקרבנות הגויים"
+        },
+        "parashah": {
+          "en": "Zevachim 116",
+          "he": "זבחים דף 116"
+        },
+        "target_shabbat": "2033-06-11",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-116/"
+      },
+      {
+        "id": "cycle-15-zevachim-117",
+        "title": {
+          "en": "Zevachim 117 — The Camps of Shiloh and the Altars of Gilgal",
+          "he": "מחנות שילה ובמות גלגל"
+        },
+        "parashah": {
+          "en": "Zevachim 117",
+          "he": "זבחים דף 117"
+        },
+        "target_shabbat": "2033-06-12",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-117/"
+      },
+      {
+        "id": "cycle-15-zevachim-118",
+        "title": {
+          "en": "Zevachim 118 — Shiloh, the Portion of Benjamin and the Years of the Tabernacle",
+          "he": "שילה, חלק בנימין ושנות המשכן"
+        },
+        "parashah": {
+          "en": "Zevachim 118",
+          "he": "זבחים דף 118"
+        },
+        "target_shabbat": "2033-06-13",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-118/"
+      },
+      {
+        "id": "cycle-15-zevachim-119",
+        "title": {
+          "en": "Zevachim 119 — “The Rest and the Inheritance”",
+          "he": "״המנוחה והנחלה״"
+        },
+        "parashah": {
+          "en": "Zevachim 119",
+          "he": "זבחים דף 119"
+        },
+        "target_shabbat": "2033-06-14",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-119/"
+      },
+      {
+        "id": "cycle-15-zevachim-120",
+        "title": {
+          "en": "Zevachim 120 — The Private Altar’s Burnt Offering and the End of Zevachim",
+          "he": "עולת במת יחיד וסיום מסכת זבחים"
+        },
+        "parashah": {
+          "en": "Zevachim 120",
+          "he": "זבחים דף 120"
+        },
+        "target_shabbat": "2033-06-15",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-zevachim-120/"
       }
     ],
     "calendar": {
@@ -50310,378 +51976,378 @@
     "total": 71033,
     "cards": [
       {
-        "id": "ye-74059",
-        "title": "Living as Jewish before conversion?",
+        "id": "ye-74008",
+        "title": "Are there any Talmudic debates about the nature of the socialist idea?",
         "titles": {
-          "en": "Living as Jewish before conversion?",
+          "en": "Are there any Talmudic debates about the nature of the socialist idea?",
           "he": ""
         },
         "language": "en",
-        "question": "I would like to know about the acceptability of a person living as fully Jewish before a conversion. I know someone who did: Payos, Side-locks, Kippah, etc - fully as a Jew. Is this common? Are there ",
-        "answer": "While someone is preparing to convert, his rabbi will have him take on various Jewish observances. This is because you can't just dive in full-force and expect to thrive; it's one thing to learn intellectually about prayer, kashrut, Shabbat, business",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-74059",
-        "source_url": "https://judaism.stackexchange.com/questions/74059/living-as-jewish-before-conversion",
-        "author": "Monica Cellio",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-4b3586a0ba431946315f1205"
-      },
-      {
-        "id": "ye-56967",
-        "title": "What is Chesron Mamon and why is it enough to allow melachos on Chol Hamoed?",
-        "titles": {
-          "en": "What is Chesron Mamon and why is it enough to allow melachos on Chol Hamoed?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "I asked a question on here regarding being able to purchase a car on hol hamoed and one of the answers given mentioned that if you are afraid to lose the deal then it's permitted. It seems that most m",
-        "answer": "One way to understand this is that the restrictions are Rabbinic (Tosfos, Maggid Mishna to the Rambam Shvisas Yom Tov 7:1 and others), and they built-in this exception. Rabbinic decrees often have such trap doors in order to ensure that they are mana",
+        "question": "“The Economist”, 23 Jul 16, p 22 contains the sentence, Neither faction is well aligned with Labour voters in cities like Sunderland and dozens of other towns across the north, who are more likely to ",
+        "answer": "As noted by @Danno, Avoth 5:10 encapsulates the concept very tersely: אַרְבַּע מִדּוֹת בָּאָדָם. הָאוֹמֵר שֶׁלִּי שֶׁלִּי וְשֶׁלְּךָ שֶׁלָּךְ, זוֹ מִדָּה בֵינוֹנִית. וְיֵשׁ אוֹמְרִים, זוֹ מִדַּת סְדוֹם. שֶׁלִּי שֶׁלְּךָ וְשֶׁלְּךָ שֶׁלִּי, עַם הָאָרֶ",
         "answer_count": 2,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-56967",
-        "source_url": "https://judaism.stackexchange.com/questions/56967/what-is-chesron-mamon-and-why-is-it-enough-to-allow-melachos-on-chol-hamoed",
-        "author": "Yishai",
+        "url": "https://shekhina.org/qa.html?id=ye-74008",
+        "source_url": "https://judaism.stackexchange.com/questions/74008/are-there-any-talmudic-debates-about-the-nature-of-the-socialist-idea",
+        "author": "Loewian",
         "author_url": null,
         "license": "CC BY-SA 3.0",
         "snapshot": "v1-4b3586a0ba431946315f1205"
       },
       {
-        "id": "ye-36969",
-        "title": "Why does \"aseh doche lo saaseh\"?",
+        "id": "ye-56937",
+        "title": "Which parts of Shacharit are skippable, optional, or not universally recited?",
         "titles": {
-          "en": "Why does \"aseh doche lo saaseh\"?",
+          "en": "Which parts of Shacharit are skippable, optional, or not universally recited?",
           "he": ""
         },
         "language": "en",
-        "question": "There is a halachic principle that עשה דוחה לא תעשה - when a positive and negative mitzvah conflict, we obey the positive one. The Talmud learns this out of pesukim , but what is the hashkafic /philos",
-        "answer": "The Ramban ( Sh'mos 20:8) says that because positive mitzvos stem from loving HASHEM while negative mitzvos stem from fear of HASHEM and love is greater than fear.",
-        "answer_count": 4,
+        "question": "A newcomer to traditional Jewish prayer is often confused or overwhelmed by modern siddurim, in particular those of Artscroll, which contain a number of prayers that are required, and not said by most",
+        "answer": "In most German Siddurim, one will not find Parashat haAkeidah within birchot hashachar. According to an exchange I had with Mori Doweedh Ya3aqob, it is also omitted in nusach Teiman. According to him, it is a kabbalistic insertion of relatively late ",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-56937",
+        "source_url": "https://judaism.stackexchange.com/questions/56937/which-parts-of-shacharit-are-skippable-optional-or-not-universally-recited",
+        "author": "Noach MiFrankfurt",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-4b3586a0ba431946315f1205"
+      },
+      {
+        "id": "ye-36929",
+        "title": "amount of wood needed for the mizbeach (altar)",
+        "titles": {
+          "en": "amount of wood needed for the mizbeach (altar)",
+          "he": ""
+        },
+        "language": "en",
+        "question": "The Talmud ( Yoma 39a ) says that during the 40 years shimon hatzadik was high priest only two logs were added to the altar in the temple every day. Is this to be taken literally? Also, what was the a",
+        "answer": "Rashi clearly states that this refers to the bonfire after it was set up in the morning - משסדרוהו שחרית. The Mishna at the end of the 4th Perek discusses how many new bonfires were required to be set up each day and the Gemara discusses how they wer",
+        "answer_count": 2,
         "provider": "miyodeya",
         "category": "talmud",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-36969",
-        "source_url": "https://judaism.stackexchange.com/questions/36969/why-does-aseh-doche-lo-saaseh",
-        "author": "Shlomy",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-36929",
+        "source_url": "https://judaism.stackexchange.com/questions/36929/amount-of-wood-needed-for-the-mizbeach-altar",
+        "author": "Danny Schoemann",
         "author_url": null,
         "license": "CC BY-SA 3.0",
         "snapshot": "v1-4b3586a0ba431946315f1205"
       },
       {
-        "id": "ye-20395",
-        "title": "Does a Chalav Yisroel milk bottle help?",
+        "id": "ye-20364",
+        "title": "Nebulizer on Yom Kippur",
         "titles": {
-          "en": "Does a Chalav Yisroel milk bottle help?",
+          "en": "Nebulizer on Yom Kippur",
           "he": ""
         },
         "language": "en",
-        "question": "There are many stores out there (e.g. Coffee shops) that have a hechsher, but are Chalav Stam. To get around this issue, some of these stores offer the option to request Chalav Yisroel milk for those ",
-        "answer": "Per Ohr Yisroel 20:186 this is indeed a problem and it would be inappropriate to drink such milk if one is Makpid on Chalav Yisroel.",
-        "answer_count": 1,
+        "question": "Is someone who suffers from asthma and needs to use a nebulizer to make it easier for them to breath (not pekuach nefesh) allowed to use it on Yom Kippur? (In a way of course that it'll be turned on f",
+        "answer": "I asked this very question (for a family member) to Rabbi Gedalia Anemer, zt'l, regarding Shabboss and all yom tovim (including Yom Kippur). He said it was not a problem.",
+        "answer_count": 3,
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-20364",
+        "source_url": "https://judaism.stackexchange.com/questions/20364/nebulizer-on-yom-kippur",
+        "author": "Bruce James",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-4b3586a0ba431946315f1205"
+      },
+      {
+        "id": "ye-5522",
+        "title": "Can someone recommend a niggunim / Jewish melodies book",
+        "titles": {
+          "en": "Can someone recommend a niggunim / Jewish melodies book",
+          "he": ""
+        },
+        "language": "en",
+        "question": "I read notes well enough to sing them. I need two things: Niggunim/Jewish melodies song book Niggunim/Jewish melodies ADVANCED for piano",
+        "answer": "Look for anything by Velvel Pasternak. For example, The Jewish Fake Book or The Ultimate Jewish Piano Book (both on JewishMusic.com). There are also more specialized collections, such as Sefer Hanigunim (2 vols.), a collection of Chabad niggunim.",
+        "answer_count": 2,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-20395",
-        "source_url": "https://judaism.stackexchange.com/questions/20395/does-a-chalav-yisroel-milk-bottle-help",
-        "author": "Gershon Gold",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-4b3586a0ba431946315f1205"
-      },
-      {
-        "id": "ye-5537",
-        "title": "Are Jews permitted to work out?",
-        "titles": {
-          "en": "Are Jews permitted to work out?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Are Jews allowed to pump their muscles? What if the intent is to make yourself look good?",
-        "answer": "The Rambam (Hil. De'os 4:2,14) recommends exercising (and then resting briefly) before eating.",
-        "answer_count": 4,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-5537",
-        "source_url": "https://judaism.stackexchange.com/questions/5537/are-jews-permitted-to-work-out",
+        "url": "https://shekhina.org/qa.html?id=ye-5522",
+        "source_url": "https://judaism.stackexchange.com/questions/5522/can-someone-recommend-a-niggunim-jewish-melodies-book",
         "author": "Alex",
         "author_url": null,
-        "license": "CC BY-SA 3.0",
+        "license": "CC BY-SA 2.5",
         "snapshot": "v1-4b3586a0ba431946315f1205"
       },
       {
-        "id": "ye-143439",
-        "title": "Does a Pyramid Temple need to be destroyed in Chutz LaAretz or can it be made into a Synagogue",
+        "id": "ye-143411",
+        "title": "Could someone translate & explain the Mesorah?",
         "titles": {
-          "en": "Does a Pyramid Temple need to be destroyed in Chutz LaAretz or can it be made into a Synagogue",
+          "en": "Could someone translate & explain the Mesorah?",
           "he": ""
         },
         "language": "en",
-        "question": "BH Correct me if I'm wrong; I heard that it is forbidden for Avoda Zara temples to exist in Israel. What about in Chutz LaAretz? Must they be destroyed or may one make a synagogue out of it?",
-        "answer": "See this article : Smash!: The obligation to destroy idols by Rabbi Jack Abramowitz (extracts copied below). You shall utterly destroy the places where the nations…worshipped their idols… (Deuteronomy 12:2) It is a mitzvah to destroy idolatrous place",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-143439",
-        "source_url": "https://judaism.stackexchange.com/questions/143439/does-a-pyramid-temple-need-to-be-destroyed-in-chutz-laaretz-or-can-it-be-made-in",
-        "author": "Edward B",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-4b3586a0ba431946315f1205"
-      },
-      {
-        "id": "ye-127732",
-        "title": "Introduction to Responsa Literature",
-        "titles": {
-          "en": "Introduction to Responsa Literature",
-          "he": ""
-        },
-        "language": "en",
-        "question": "I haven't spent much time studying Responsa Literature. Which works would serve as a good introduction? Which respona are essential to a good personal learning program?",
-        "answer": "Based on your question, it sounds like you would appreciate some halachic works that bring and reference various responsa on the topic. I can recommend the following for Masechet Berachot, which you mentioned that you were studying. On Orach Chaim, w",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-127732",
-        "source_url": "https://judaism.stackexchange.com/questions/127732/introduction-to-responsa-literature",
-        "author": "רבות מחשבות",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-4b3586a0ba431946315f1205"
-      },
-      {
-        "id": "ye-106653",
-        "title": "Female name starting with Samech in the Torah",
-        "titles": {
-          "en": "Female name starting with Samech in the Torah",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Is there a female name beginning with the letter Samech in the Torah not the rest of Nach?",
-        "answer": "There are none, according to the full list on WIKI: https://en.wikipedia.org/wiki/List_of_women_in_the_Bible#S",
+        "question": "I stumbled across this unusual Mesorah note and was wondering if someone could translate & explain it. I've not noticed this before in any other Tanakh and so I'm curious.",
+        "answer": "There is a practice of certain soferim (mentioned for example in Rema Yoreh Dei'ah 273:6 ) to write six specific words in a sefer torah at the head of a column. The acronym for the six words is ביה שמו, but there is some debate as to the precise iden",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "tanach",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-106653",
-        "source_url": "https://judaism.stackexchange.com/questions/106653/female-name-starting-with-samech-in-the-torah",
-        "author": "Al Berko",
+        "url": "https://shekhina.org/qa.html?id=ye-143411",
+        "source_url": "https://judaism.stackexchange.com/questions/143411/could-someone-translate-explain-the-mesorah",
+        "author": "Joel K",
         "author_url": null,
         "license": "CC BY-SA 4.0",
         "snapshot": "v1-4b3586a0ba431946315f1205"
       },
       {
-        "id": "ye-90309",
-        "title": "Shabbat and Mishkan - Order of items",
+        "id": "ye-127690",
+        "title": "Why does Jeremiah 27.9 speak of a city instead of kingdom?",
         "titles": {
-          "en": "Shabbat and Mishkan - Order of items",
+          "en": "Why does Jeremiah 27.9 speak of a city instead of kingdom?",
           "he": ""
         },
         "language": "en",
-        "question": "I noticed an interesting \"anomaly\". From the beginning of parshat Terumah through Tetzaveh and into the beginning of Ki Tissa , G-d details numerous laws of the mishkan (Tabernacle). At the end, G-d m",
-        "answer": "This question is addressed by Ralbag in the beginning of Parshas Vayakhel: הנה הקדים משה בזה הסיפור זכרון שמירת השבת לעשית המשכן וכל אשר בו אע\"פ שהיה מאוחר במה שקדם מדברי השם יתע' אלא לפי שהכוונה בזה הוא להודיע שאין מלאכת המשכן דוחה שבת והקדימו משה מ",
-        "answer_count": 1,
+        "question": "On the DD\"M wave, Jeremiah writes (29:7) : \"וְדִרְשׁ֞וּ אֶת־שְׁל֣וֹם הָעִ֗יר אֲשֶׁ֨ר הִגְלֵ֤יתִי אֶתְכֶם֙ שָׁ֔מָּה וְהִתְפַּֽלְל֥וּ בַעֲדָ֖הּ אֶל־ה' כִּ֣י בִשְׁלוֹמָ֔הּ יִהְיֶ֥ה לָכֶ֖ם שָׁלֽוֹם׃\" \"And",
+        "answer": "Rabbi Samson Raphael Hirsch in his Nineteen Letters writes on this pasuk in Jeremiah that \"And seek the peace of the city whither I have exiled you, and pray for it to the Lord, for in its peace there will be unto you peace.\"- means that \"it is our d",
+        "answer_count": 2,
         "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-90309",
-        "source_url": "https://judaism.stackexchange.com/questions/90309/shabbat-and-mishkan-order-of-items",
-        "author": "Alex",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-4b3586a0ba431946315f1205"
-      },
-      {
-        "id": "ye-2023093011715385",
-        "title": "גרף של רעי וסוכה בחצר",
-        "titles": {
-          "en": "",
-          "he": "גרף של רעי וסוכה בחצר"
-        },
-        "language": "he",
-        "question": "אסלה של שירותים שנותקה ממקומה ומשתמשים בה בחצר הבית בשביל שתילת צמחים עם אדמה בפנים, כאשר היא ליד הסוכה- יש בעיה של גרף של רעי מבחינת דברים שבקדושה או שהסוכה נחשבת לרשות בפני עצמה ואם אין ריח אז אין ב",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-2023093011715385",
-        "source_url": "https://din.org.il/2023/09/30/%d7%92%d7%a8%d7%a3-%d7%a9%d7%9c-%d7%a8%d7%a2%d7%99-%d7%95%d7%a1%d7%95%d7%9b%d7%94-%d7%91%d7%97%d7%a6%d7%a8/",
-        "author": "רבני בית הוראה",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-4b3586a0ba431946315f1205"
-      },
-      {
-        "id": "ye-2022100315165333",
-        "title": "שינה במיטה יחד ביו\"כ",
-        "titles": {
-          "en": "",
-          "he": "שינה במיטה יחד ביו\"כ"
-        },
-        "language": "he",
-        "question": "שלום. בענין מה שכתוב בשו\"ע בסימן תרט\"ו שלא לישן עם אשתו במיטה ביו\"כ, האם הכוונה שממש צריך לעשות הרחקה בין המיטות כמו בזמן נידה? תודה לכם כן, יש לנהוג דיני הרחקה אלו ביום הכיפורים. ביום הכיפורים מחמירי",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-2022100315165333",
-        "source_url": "https://din.org.il/2022/10/03/%d7%a9%d7%99%d7%a0%d7%94-%d7%91%d7%9e%d7%99%d7%98%d7%94-%d7%99%d7%97%d7%93-%d7%91%d7%99%d7%95%d7%9b/",
-        "author": "רבני בית הוראה",
+        "url": "https://shekhina.org/qa.html?id=ye-127690",
+        "source_url": "https://judaism.stackexchange.com/questions/127690/why-does-jeremiah-27-9-speak-of-a-city-instead-of-kingdom",
+        "author": "Shmuel",
         "author_url": null,
-        "license": "",
+        "license": "CC BY-SA 4.0",
         "snapshot": "v1-4b3586a0ba431946315f1205"
       },
       {
-        "id": "ye-141268",
-        "title": "תפילה בבית לפני הנץ או תפילה בזמן לאחר היציאה לדרך",
+        "id": "ye-106608",
+        "title": "Inner meaning of Ein k'Eloheinu",
         "titles": {
-          "en": "",
-          "he": "תפילה בבית לפני הנץ או תפילה בזמן לאחר היציאה לדרך"
+          "en": "Inner meaning of Ein k'Eloheinu",
+          "he": ""
         },
-        "language": "he",
-        "question": "שלום הרב, בבקרים אני צריך לצאת מוקדם מהבית לעבודה. הרבה פעמים אני יוצא לפני שעת נץ החמה. מה עדיף, להתפלל בבית לפני הנץ או לצאת לדרך ולהתפלל אחרי שאני יורד מהאוטובוס אחרי הנץ? תודה רבה שלום וברכה, נראה",
-        "answer": "",
+        "language": "en",
+        "question": "In our daily prayers we find, \"Ein k'Eloheinu\" - \"There's no one like our G-d\" Ben Ish chai mentions that there are big kabbalistic intentions in it. What is the inner meaning of the prayer? What are ",
+        "answer": "En Kelohenu calls God by four names in the order in which they appear in the Torah (Elokim, Adonenu, Melech, Moshia) [Genesis 1:1, 15:2, Exodus 15:18, Deuteronomy 33:29], symbolizing the four worlds of the kabbalah. Source: pp 214-5 of Rabbi Donin's ",
         "answer_count": 1,
-        "provider": "yeshiva",
-        "category": "talmud",
+        "provider": "miyodeya",
+        "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-141268",
-        "source_url": "https://www.yeshiva.org.il/ask/141268",
-        "author": "הרב דניאל קירש",
+        "url": "https://shekhina.org/qa.html?id=ye-106608",
+        "source_url": "https://judaism.stackexchange.com/questions/106608/inner-meaning-of-ein-keloheinu",
+        "author": "Maurice Mizrahi",
         "author_url": null,
-        "license": "",
+        "license": "CC BY-SA 4.0",
         "snapshot": "v1-4b3586a0ba431946315f1205"
       },
       {
-        "id": "ye-150408",
-        "title": "צעיף של קבוצת כדורגל שיש בו גם צלב",
+        "id": "ye-90265",
+        "title": "May a shul change its nusach?",
         "titles": {
-          "en": "",
-          "he": "צעיף של קבוצת כדורגל שיש בו גם צלב"
-        },
-        "language": "he",
-        "question": "יש ברשותי כמה צעיפים של קבוצת כדורגל מסוימת. על הצעיף מוטבע הסמל של הקבוצה ובחלק ממנו יש גם צורת צלב. האם מותר להחזיק צעיפים אלו ולהשתמש בהם? בשו\"ת יחווה דעת חלק ג סימן סה. כתב שצלב שנועד לסימן בלבד ו",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "yeshiva",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-150408",
-        "source_url": "https://www.yeshiva.org.il/ask/150408",
-        "author": "הרב מיכאל יומטוביאן",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-4b3586a0ba431946315f1205"
-      },
-      {
-        "id": "din-url-ac36bff222f6c8d5219efedf",
-        "title": "חיתוך עלי בצל המתגדל במים בצנצנת זכוכית בשבת",
-        "titles": {
-          "en": "",
+          "en": "May a shul change its nusach?",
           "he": ""
         },
+        "language": "en",
+        "question": "I think I had heard or read somewhere in O.C. that a shul must keep its nuscha'ot and minhagim indefinitely. I have, OTOH, seen shul buildings change demographics and sometimes, owners. A shul that I ",
+        "answer": "I was there when the leaders of one shul asked R Eliezer Melamed (Rosh Yeshiva of Har Bracha and author of the very popular Peninei Halacha series of halacha books) whether they could change the nusach of their shul, something that was desired by som",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-90265",
+        "source_url": "https://judaism.stackexchange.com/questions/90265/may-a-shul-change-its-nusach",
+        "author": "mbloch",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-4b3586a0ba431946315f1205"
+      },
+      {
+        "id": "ye-202309288193978",
+        "title": "הדס שנשר עלה אחד או שניים",
+        "titles": {
+          "en": "",
+          "he": "הדס שנשר עלה אחד או שניים"
+        },
         "language": "he",
-        "question": "האם מותר לחתוך עלי בצל שמגדלים בבית בתוך צנצנת זכוכית המלאה במים? ואם אסור – האם זה איסור תורה או מדרבנן?",
+        "question": "הדס משולש, אבל עלה אחד או שניים לאורך ההדס נשרו [ורואים שבמקור היה משולש]. האם זה כשר לכתחילה. או שנחשב רק כמו רובו משולש? אם נשר עלה בתוך שיעור ההדס המחוייב הוא פחות מהודר. עי' שו\"ע סי' תרמו ס\"ה, שהה",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=din-url-ac36bff222f6c8d5219efedf",
-        "source_url": "https://din.org.il/2021/09/24/%d7%97%d7%99%d7%aa%d7%95%d7%9a-%d7%a2%d7%9c%d7%99-%d7%91%d7%a6%d7%9c-%d7%94%d7%9e%d7%aa%d7%92%d7%93%d7%9c-%d7%91%d7%9e%d7%99%d7%9d-%d7%91%d7%a6%d7%a0%d7%a6%d7%a0%d7%aa-%d7%96%d7%9b%d7%95%d7%9b%d7%99/",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-202309288193978",
+        "source_url": "https://din.org.il/2023/09/28/%d7%94%d7%93%d7%a1-%d7%a9%d7%a0%d7%a9%d7%a8-%d7%a2%d7%9c%d7%94-%d7%90%d7%97%d7%93-%d7%90%d7%95-%d7%a9%d7%a0%d7%99%d7%99%d7%9d/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
         "snapshot": "v1-4b3586a0ba431946315f1205"
       },
       {
-        "id": "up-din-65697",
-        "title": "האם מותר לומר לגוי לחמם מים ליהודי בשבת?",
+        "id": "ye-2022100312124214",
+        "title": "פתיחת הארון בתפילות ראש השנה ויום כיפור",
+        "titles": {
+          "en": "",
+          "he": "פתיחת הארון בתפילות ראש השנה ויום כיפור"
+        },
+        "language": "he",
+        "question": "במהלך חזרת הש\"ץ בראש השנה, ישנם כמה פעמים שפותחיםסוגרים את ארון הקודש.רציתי להבין מדוע עושים זאת? מתי עושים זאת? והאם יש בזה כללים מסויימים או שזה פשוט מנהגים שונים? שלום וברכה פתיחת ארון הקודש זה אקט",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-2022100312124214",
+        "source_url": "https://din.org.il/2022/10/03/%d7%a4%d7%aa%d7%99%d7%97%d7%aa-%d7%94%d7%90%d7%a8%d7%95%d7%9f-%d7%91%d7%aa%d7%a4%d7%99%d7%9c%d7%95%d7%aa-%d7%a8%d7%90%d7%a9-%d7%94%d7%a9%d7%a0%d7%94-%d7%95%d7%99%d7%95%d7%9d-%d7%9b%d7%99%d7%a4%d7%95/",
+        "author": "רבני בית הוראה",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-4b3586a0ba431946315f1205"
+      },
+      {
+        "id": "ye-141213",
+        "title": "הרהור על תמונות של רגליים",
+        "titles": {
+          "en": "",
+          "he": "הרהור על תמונות של רגליים"
+        },
+        "language": "he",
+        "question": "שלום וברכה מדובר פה על אדם שמאוד מתאפק לא לא להסתכל על תמונות לא צנועות אך מרוב שהוא כבר מתאפק (זמן רב-מעל חודש וחצי) הדבר היחיד שעוד ירגיע אותו זה להסתכל על תמונות של רגליים מה הדין? שלום. תרגיל את ע",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "yeshiva",
+        "category": "halacha",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-141213",
+        "source_url": "https://www.yeshiva.org.il/ask/141213",
+        "author": "הרב אליקים לבנון",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-4b3586a0ba431946315f1205"
+      },
+      {
+        "id": "ye-150365",
+        "title": "שאלה בנושא זוגיות - האם לחכות לאחר פרידה מבחור?",
+        "titles": {
+          "en": "",
+          "he": "שאלה בנושא זוגיות - האם לחכות לאחר פרידה מבחור?"
+        },
+        "language": "he",
+        "question": "שלום כבוד הרב, אני בת 23 תכף, עד היום הייתי בזוגיות של שנתיים עם בחור טוב נפרדנו היום כי הוא היה מבולבל לגבי רגשותיו , אבל אהב אותי מאוד , משהו בקשר הזה מרגיש לי לא סתם ואני מפחדת לפתח תקוות וציפיות ל",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "yeshiva",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-150365",
+        "source_url": "https://www.yeshiva.org.il/ask/150365",
+        "author": "הרב אליקים לבנון",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-4b3586a0ba431946315f1205"
+      },
+      {
+        "id": "din-url-abaa47b1d491615637e85b11",
+        "title": "הורדת שכבת פלאק מהשיניים עם היד – בשבת",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "אירוע של שבת חתן /,אדם שמתארח בבית מלון ..האם מותר לגוי להרתיח מים לאורחים בשבת?",
+        "question": "שלום הרב,האם מותר לגרד עם הציפורן את שכבת הפלאק שמצטברת בשבת על השיניים? בברכה",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-65697",
-        "source_url": "https://din.org.il/2014/01/12/%d7%94%d7%90%d7%9d-%d7%9e%d7%95%d7%aa%d7%a8-%d7%9c%d7%95%d7%9e%d7%a8-%d7%9c%d7%92%d7%95%d7%99-%d7%9c%d7%97%d7%9e%d7%9d-%d7%9e%d7%99%d7%9d-%d7%9c%d7%99%d7%94%d7%95%d7%93%d7%99-%d7%91%d7%a9%d7%91%d7%aa/",
+        "url": "https://shekhina.org/qa.html?id=din-url-abaa47b1d491615637e85b11",
+        "source_url": "https://din.org.il/2020/05/31/%d7%94%d7%95%d7%a8%d7%93%d7%aa-%d7%a9%d7%9b%d7%91%d7%aa-%d7%a4%d7%9c%d7%90%d7%a7-%d7%9e%d7%94%d7%a9%d7%99%d7%a0%d7%99%d7%99%d7%9d-%d7%a2%d7%9d-%d7%94%d7%99%d7%93-%d7%91%d7%a9%d7%91%d7%aa/",
+        "author": "רבני בית הוראה",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-4b3586a0ba431946315f1205"
+      },
+      {
+        "id": "up-din-64658",
+        "title": "מדוע אסור להרים כלב בשבת?",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "מדוע אסור להרים כלב בשבת?",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-din-64658",
+        "source_url": "https://din.org.il/2014/01/01/%d7%9e%d7%93%d7%95%d7%a2-%d7%90%d7%a1%d7%95%d7%a8-%d7%9c%d7%94%d7%a8%d7%99%d7%9d-%d7%9b%d7%9c%d7%91-%d7%91%d7%a9%d7%91%d7%aa/",
         "author": "רבני בית ההוראה",
         "author_url": null,
         "license": "",
         "snapshot": "v1-4b3586a0ba431946315f1205"
       },
       {
-        "id": "up-din-139137",
-        "title": "ברכת שהחיינו בלילות ראש השנה",
+        "id": "up-din-138496",
+        "title": "שברים תרועה בנשימה אחת",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "בס\"ד שלום רב האם מברכים ברכת שהחיינו בשתי הלילות של ראש השנה בקידוש או בהדלקת הנרות או על פרי חדש ? 2. אין לי כרגע נעלי שבת / חג . אני מתכוונת ללכת לבית הכנסת בראש השנה בלי נדר. האם אני יכולה לנעול נע",
+        "question": "שלום הרב האם בתקיעת השופר חייב בכל תקיעות התשר\"ת בנשימה אחת? והאם כל סדר תש\"ת תר\"ת גם צריך בנשימה אחת? או שאפשר לקחת אוויר בינהם?",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-139137",
-        "source_url": "https://din.org.il/2016/09/19/%d7%91%d7%a8%d7%9b%d7%aa-%d7%a9%d7%94%d7%97%d7%99%d7%99%d7%a0%d7%95-%d7%91%d7%9c%d7%99%d7%9c%d7%95%d7%aa-%d7%a8%d7%90%d7%a9-%d7%94%d7%a9%d7%a0%d7%94/",
+        "url": "https://shekhina.org/qa.html?id=up-din-138496",
+        "source_url": "https://din.org.il/2016/09/12/%d7%a9%d7%91%d7%a8%d7%99%d7%9d-%d7%aa%d7%a8%d7%95%d7%a2%d7%94-%d7%91%d7%a0%d7%a9%d7%99%d7%9e%d7%94-%d7%90%d7%97%d7%aa/",
         "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
         "snapshot": "v1-4b3586a0ba431946315f1205"
       },
       {
-        "id": "up-din-201807176560703",
-        "title": "תשמיש המיטה בתשעה באב שחל בשבת – ליל טבילה",
+        "id": "up-din-2018071713000108",
+        "title": "תשמיש המיטה בשבת תשעה באב",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "בשבת תשעה באב נוהג אבילות בצנעה. מה הדין לגבי ליל טבילה ? ומה הדין לגבי מצות עונה ?",
+        "question": "שלום רב ידוע שתשמיש אסור בט׳ באב. מה הדין בערב שבת הבאה שהוא ערב ט׳ באב (אבל נידחה) לענין תשמיש? מה הדין לחתן באותו ענין? תודה. מימון.",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-201807176560703",
-        "source_url": "https://din.org.il/2018/07/17/%d7%aa%d7%a9%d7%9e%d7%99%d7%a9-%d7%94%d7%9e%d7%99%d7%98%d7%94-%d7%91%d7%aa%d7%a9%d7%a2%d7%94-%d7%91%d7%90%d7%91-%d7%a9%d7%97%d7%9c-%d7%91%d7%a9%d7%91%d7%aa-%d7%9c%d7%99%d7%9c-%d7%98%d7%91%d7%99/",
-        "author": "הרב ירוחם ארלנגר‎",
+        "url": "https://shekhina.org/qa.html?id=up-din-2018071713000108",
+        "source_url": "https://din.org.il/2018/07/17/%d7%aa%d7%a9%d7%9e%d7%99%d7%a9-%d7%94%d7%9e%d7%99%d7%98%d7%94-%d7%91%d7%a9%d7%91%d7%aa-%d7%aa%d7%a9%d7%a2%d7%94-%d7%91%d7%90%d7%91/",
+        "author": "Din Online",
         "author_url": null,
         "license": "",
         "snapshot": "v1-4b3586a0ba431946315f1205"
       },
       {
-        "id": "up-din-2018031111263136",
-        "title": "איך מנקים לפסח את ה\"שחור\" הדבוק בכלים",
+        "id": "up-din-2018030610285476",
+        "title": "בדיקת חמץ מחתיכות קטנות שאינן מאוסות – ספרים",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום הרב, מה הדין ב\"שחור\" הדבוק בכלים, כזה שיורד לאחר עבודה ומאמץ רב – וודאי שכבר מזמן אינו ראוי לאכילת כלב, מאידך – יש בו ממשות (אם מקלפים אותו יש מעין \"אפר\") מה דינו בנקיונות לפסח? אם הרב יוכל לפרט ",
+        "question": "שלום וברכה, רציתי לשאול בעניין \"בל יראה ובל ימצא\" – האם דינו של שקד מרק הוא כמו פירור מלוכלך שאין חובה לבערו, או שדינו כגלוסקא מכיוון שהוא דבר שלם, ואז יש צורך בזהירות מיוחדת למצוא כל שקד מרק שבבית. ת",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-2018031111263136",
-        "source_url": "https://din.org.il/2018/03/11/%d7%90%d7%99%d7%9a-%d7%9e%d7%a0%d7%a7%d7%99%d7%9d-%d7%9c%d7%a4%d7%a1%d7%97-%d7%90%d7%aa-%d7%94%d7%a9%d7%97%d7%95%d7%a8-%d7%94%d7%93%d7%91%d7%95%d7%a7-%d7%91%d7%9b%d7%9c%d7%99%d7%9d/",
+        "url": "https://shekhina.org/qa.html?id=up-din-2018030610285476",
+        "source_url": "https://din.org.il/2018/03/06/%d7%91%d7%93%d7%99%d7%a7%d7%aa-%d7%97%d7%9e%d7%a5-%d7%9e%d7%97%d7%aa%d7%99%d7%9b%d7%95%d7%aa-%d7%a7%d7%98%d7%a0%d7%95%d7%aa-%d7%a9%d7%90%d7%99%d7%a0%d7%9f-%d7%9e%d7%90%d7%95%d7%a1%d7%95%d7%aa-%d7%a1/",
         "author": "Din Online",
         "author_url": null,
         "license": "",
