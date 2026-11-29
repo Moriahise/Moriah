@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-29T01:15:24Z",
+  "checked_at": "2026-11-29T13:19:41Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -13,25 +13,25 @@
     "qa_per_language": 9
   },
   "status": {
-    "daf": {
-      "state": "ok",
-      "checked_at": "2026-11-29T01:15:24Z"
-    },
     "zohar": {
       "state": "ok",
-      "checked_at": "2026-11-29T01:15:24Z"
-    },
-    "music": {
-      "state": "ok",
-      "checked_at": "2026-11-29T01:15:24Z"
+      "checked_at": "2026-11-29T13:19:41Z"
     },
     "shiurim": {
       "state": "ok",
-      "checked_at": "2026-11-29T01:15:24Z"
+      "checked_at": "2026-11-29T13:19:41Z"
+    },
+    "daf": {
+      "state": "ok",
+      "checked_at": "2026-11-29T13:19:41Z"
+    },
+    "music": {
+      "state": "ok",
+      "checked_at": "2026-11-29T13:19:41Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-11-29T01:15:24Z"
+      "checked_at": "2026-11-29T13:19:41Z"
     }
   },
   "music": [
@@ -49476,6 +49476,22 @@
         "festival": null,
         "festival_he": null,
         "has_weekly_parashah": true
+      },
+      {
+        "target_shabbat": "2027-11-27",
+        "hebrew_date": "כ״ז חשון תשפ״ח",
+        "israel": {
+          "en": "Chayei Sarah",
+          "he": "חיי שרה"
+        },
+        "diaspora": {
+          "en": "Chayei Sarah",
+          "he": "חיי שרה"
+        },
+        "different_readings": false,
+        "festival": null,
+        "festival_he": null,
+        "has_weekly_parashah": true
       }
     ],
     "haftarot": [
@@ -50290,386 +50306,386 @@
     ]
   },
   "qa": {
-    "release": "v1-f22c70a0ef40b0a2f7f49fa2",
+    "release": "v1-4b3586a0ba431946315f1205",
     "total": 71033,
     "cards": [
       {
-        "id": "ye-69708",
-        "title": "Does a dead man walking get saved on Shobbos?",
+        "id": "ye-74059",
+        "title": "Living as Jewish before conversion?",
         "titles": {
-          "en": "Does a dead man walking get saved on Shobbos?",
+          "en": "Living as Jewish before conversion?",
           "he": ""
         },
         "language": "en",
-        "question": "There's a man who's חייב מיתה by the kingdom. He's in jail waiting to be executed when he slips and falls and bashes his head on Shobbos. There a guards that could save him. Do the guards have to save",
-        "answer": "This is addressed by Rashi's comments to Sanhedrin 72b . Rashi there says: לפקח עליו את הגל - אם כשהיה חותר נפל עליו (את) הגל מפקחין עליו היכא דלא בא על עסקי נפשות אבל אם בא על עסקי נפשות כיון דניתן להרגו בלא התראה גברא קטילא הוא משעת (סתירה): If whe",
+        "question": "I would like to know about the acceptability of a person living as fully Jewish before a conversion. I know someone who did: Payos, Side-locks, Kippah, etc - fully as a Jew. Is this common? Are there ",
+        "answer": "While someone is preparing to convert, his rabbi will have him take on various Jewish observances. This is because you can't just dive in full-force and expect to thrive; it's one thing to learn intellectually about prayer, kashrut, Shabbat, business",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-74059",
+        "source_url": "https://judaism.stackexchange.com/questions/74059/living-as-jewish-before-conversion",
+        "author": "Monica Cellio",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-4b3586a0ba431946315f1205"
+      },
+      {
+        "id": "ye-56967",
+        "title": "What is Chesron Mamon and why is it enough to allow melachos on Chol Hamoed?",
+        "titles": {
+          "en": "What is Chesron Mamon and why is it enough to allow melachos on Chol Hamoed?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "I asked a question on here regarding being able to purchase a car on hol hamoed and one of the answers given mentioned that if you are afraid to lose the deal then it's permitted. It seems that most m",
+        "answer": "One way to understand this is that the restrictions are Rabbinic (Tosfos, Maggid Mishna to the Rambam Shvisas Yom Tov 7:1 and others), and they built-in this exception. Rabbinic decrees often have such trap doors in order to ensure that they are mana",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-56967",
+        "source_url": "https://judaism.stackexchange.com/questions/56967/what-is-chesron-mamon-and-why-is-it-enough-to-allow-melachos-on-chol-hamoed",
+        "author": "Yishai",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-4b3586a0ba431946315f1205"
+      },
+      {
+        "id": "ye-36969",
+        "title": "Why does \"aseh doche lo saaseh\"?",
+        "titles": {
+          "en": "Why does \"aseh doche lo saaseh\"?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "There is a halachic principle that עשה דוחה לא תעשה - when a positive and negative mitzvah conflict, we obey the positive one. The Talmud learns this out of pesukim , but what is the hashkafic /philos",
+        "answer": "The Ramban ( Sh'mos 20:8) says that because positive mitzvos stem from loving HASHEM while negative mitzvos stem from fear of HASHEM and love is greater than fear.",
+        "answer_count": 4,
+        "provider": "miyodeya",
+        "category": "talmud",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-36969",
+        "source_url": "https://judaism.stackexchange.com/questions/36969/why-does-aseh-doche-lo-saaseh",
+        "author": "Shlomy",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-4b3586a0ba431946315f1205"
+      },
+      {
+        "id": "ye-20395",
+        "title": "Does a Chalav Yisroel milk bottle help?",
+        "titles": {
+          "en": "Does a Chalav Yisroel milk bottle help?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "There are many stores out there (e.g. Coffee shops) that have a hechsher, but are Chalav Stam. To get around this issue, some of these stores offer the option to request Chalav Yisroel milk for those ",
+        "answer": "Per Ohr Yisroel 20:186 this is indeed a problem and it would be inappropriate to drink such milk if one is Makpid on Chalav Yisroel.",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-20395",
+        "source_url": "https://judaism.stackexchange.com/questions/20395/does-a-chalav-yisroel-milk-bottle-help",
+        "author": "Gershon Gold",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-4b3586a0ba431946315f1205"
+      },
+      {
+        "id": "ye-5537",
+        "title": "Are Jews permitted to work out?",
+        "titles": {
+          "en": "Are Jews permitted to work out?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Are Jews allowed to pump their muscles? What if the intent is to make yourself look good?",
+        "answer": "The Rambam (Hil. De'os 4:2,14) recommends exercising (and then resting briefly) before eating.",
+        "answer_count": 4,
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-5537",
+        "source_url": "https://judaism.stackexchange.com/questions/5537/are-jews-permitted-to-work-out",
+        "author": "Alex",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-4b3586a0ba431946315f1205"
+      },
+      {
+        "id": "ye-143439",
+        "title": "Does a Pyramid Temple need to be destroyed in Chutz LaAretz or can it be made into a Synagogue",
+        "titles": {
+          "en": "Does a Pyramid Temple need to be destroyed in Chutz LaAretz or can it be made into a Synagogue",
+          "he": ""
+        },
+        "language": "en",
+        "question": "BH Correct me if I'm wrong; I heard that it is forbidden for Avoda Zara temples to exist in Israel. What about in Chutz LaAretz? Must they be destroyed or may one make a synagogue out of it?",
+        "answer": "See this article : Smash!: The obligation to destroy idols by Rabbi Jack Abramowitz (extracts copied below). You shall utterly destroy the places where the nations…worshipped their idols… (Deuteronomy 12:2) It is a mitzvah to destroy idolatrous place",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-69708",
-        "source_url": "https://judaism.stackexchange.com/questions/69708/does-a-dead-man-walking-get-saved-on-shobbos",
+        "url": "https://shekhina.org/qa.html?id=ye-143439",
+        "source_url": "https://judaism.stackexchange.com/questions/143439/does-a-pyramid-temple-need-to-be-destroyed-in-chutz-laaretz-or-can-it-be-made-in",
+        "author": "Edward B",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-4b3586a0ba431946315f1205"
+      },
+      {
+        "id": "ye-127732",
+        "title": "Introduction to Responsa Literature",
+        "titles": {
+          "en": "Introduction to Responsa Literature",
+          "he": ""
+        },
+        "language": "en",
+        "question": "I haven't spent much time studying Responsa Literature. Which works would serve as a good introduction? Which respona are essential to a good personal learning program?",
+        "answer": "Based on your question, it sounds like you would appreciate some halachic works that bring and reference various responsa on the topic. I can recommend the following for Masechet Berachot, which you mentioned that you were studying. On Orach Chaim, w",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-127732",
+        "source_url": "https://judaism.stackexchange.com/questions/127732/introduction-to-responsa-literature",
         "author": "רבות מחשבות",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-f22c70a0ef40b0a2f7f49fa2"
+        "snapshot": "v1-4b3586a0ba431946315f1205"
       },
       {
-        "id": "ye-53274",
-        "title": "Why is Avigayil still called \"Naval's wife\" after she marries David?",
+        "id": "ye-106653",
+        "title": "Female name starting with Samech in the Torah",
         "titles": {
-          "en": "Why is Avigayil still called \"Naval's wife\" after she marries David?",
+          "en": "Female name starting with Samech in the Torah",
           "he": ""
         },
         "language": "en",
-        "question": "In Shmuel Alef 25:39 , David finds out that Naval is dead, and marries Naval's wife Avigayil. Okay, good. Then, in 27:3 , it says: וַיֵּשֶׁב֩ דָּוִ֨ד עִם־אָכִ֥ישׁ בְּגַ֛ת ה֥וּא וַאֲנָשָׁ֖יו אִ֣ישׁ וּב",
-        "answer": "Notice that she is indeed called King David's wife. This is an idiomatic way of identifying her. Just as אֲחִינֹ֙עַם֙ הַיִּזְרְעֵאלִ֔ית is identified by where she came from, אֲבִיגַ֥יִל is identified as what she was known as, אֵֽשֶׁת־נָבָ֖ל הַֽכַּרְמ",
+        "question": "Is there a female name beginning with the letter Samech in the Torah not the rest of Nach?",
+        "answer": "There are none, according to the full list on WIKI: https://en.wikipedia.org/wiki/List_of_women_in_the_Bible#S",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "tanach",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-53274",
-        "source_url": "https://judaism.stackexchange.com/questions/53274/why-is-avigayil-still-called-navals-wife-after-she-marries-david",
-        "author": "sabbahillel",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-106653",
+        "source_url": "https://judaism.stackexchange.com/questions/106653/female-name-starting-with-samech-in-the-torah",
+        "author": "Al Berko",
         "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-f22c70a0ef40b0a2f7f49fa2"
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-4b3586a0ba431946315f1205"
       },
       {
-        "id": "ye-33955",
-        "title": "Elohim - Female Image of G-d",
+        "id": "ye-90309",
+        "title": "Shabbat and Mishkan - Order of items",
         "titles": {
-          "en": "Elohim - Female Image of G-d",
+          "en": "Shabbat and Mishkan - Order of items",
           "he": ""
         },
         "language": "en",
-        "question": "There is a group that teaches that analyzing the words in Genesis 1:26 : And God said, \"Let us make man in our image, after our likeness, and they shall rule over the fish of the sea and over the fowl",
-        "answer": "It is important to keep in mind that the effectively universal opinion 1 in Orthodox Judaism is that Gd takes no image. So when Gd is described as anthropomorphic in any Jewish literature, in order to understand that description, we must think in an ",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-33955",
-        "source_url": "https://judaism.stackexchange.com/questions/33955/elohim-female-image-of-g-d",
-        "author": "Baby Seal",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-f22c70a0ef40b0a2f7f49fa2"
-      },
-      {
-        "id": "ye-16797",
-        "title": "Does one have to return the specific bills that one stole?",
-        "titles": {
-          "en": "Does one have to return the specific bills that one stole?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "If one stole a hundred dollars in regular cash (e.g. no rare bill editions), and still has those bills, does he have to return those particular bills or can he return any hundred dollars?",
-        "answer": "It may depend on the condition of the bills when he stole them and when he's repaying the theft. Shulchan Aruch, Choshen Mishpat 360:7 (from Bava Kamma 96b) states: הגוזל מעות ישנות ושיפן וחידשן לא קנה שהרי מתיישנין וחוזרים כשהיו. גזל מעות חדשים וישנ",
+        "question": "I noticed an interesting \"anomaly\". From the beginning of parshat Terumah through Tetzaveh and into the beginning of Ki Tissa , G-d details numerous laws of the mishkan (Tabernacle). At the end, G-d m",
+        "answer": "This question is addressed by Ralbag in the beginning of Parshas Vayakhel: הנה הקדים משה בזה הסיפור זכרון שמירת השבת לעשית המשכן וכל אשר בו אע\"פ שהיה מאוחר במה שקדם מדברי השם יתע' אלא לפי שהכוונה בזה הוא להודיע שאין מלאכת המשכן דוחה שבת והקדימו משה מ",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-16797",
-        "source_url": "https://judaism.stackexchange.com/questions/16797/does-one-have-to-return-the-specific-bills-that-one-stole",
+        "url": "https://shekhina.org/qa.html?id=ye-90309",
+        "source_url": "https://judaism.stackexchange.com/questions/90309/shabbat-and-mishkan-order-of-items",
         "author": "Alex",
         "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-f22c70a0ef40b0a2f7f49fa2"
-      },
-      {
-        "id": "aish-url-3c4cfd093e56971534c9c24d",
-        "title": "Cholov Yisrael Milk",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "en",
-        "question": "I live in rural Montana where the Cholov Yisrael milk is difficult to obtain and very expensive. So I drink regular milk. What is your view on this?",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "aish",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=aish-url-3c4cfd093e56971534c9c24d",
-        "source_url": "https://aish.com/cholov_yisrael_milk/",
-        "author": "Aish.com Staff",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-f22c70a0ef40b0a2f7f49fa2"
-      },
-      {
-        "id": "my-140078",
-        "title": "Why wait until Shabbos to eat from the Tree of Knowledge?",
-        "titles": {
-          "en": "Why wait until Shabbos to eat from the Tree of Knowledge?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "In Bereishis 1:29 we read: And G-d said, Behold I have given you every herb bearing seed, which is upon the face of all the earth, and every tree, on which is the fruit yielding seed; to you it shall ",
-        "answer": "One is not supposed to eat or drink on Friday more than other days of the week. After the 9th hour one should not eat any meal ( S\"A O\"H 249:2 ). Adam was commanded not to eat from the ninth hour and he ate in the tenth hour ( Sanhedrin 38b ). On tha",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=my-140078",
-        "source_url": "https://judaism.stackexchange.com/questions/140078/why-wait-until-shabbos-to-eat-from-the-tree-of-knowledge",
-        "author": "Mordechai",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-f22c70a0ef40b0a2f7f49fa2"
-      },
-      {
-        "id": "ye-122220",
-        "title": "Classic Achronim and Rishonim",
-        "titles": {
-          "en": "Classic Achronim and Rishonim",
-          "he": ""
-        },
-        "language": "en",
-        "question": "People often say they learn Shas with Achronim and Rishonim. I'm curious, what are the mainstream Rishonim and Achronim that are generally learnt throughout Shas?",
-        "answer": "It depends on the person, but the most common that are on most masechtos are: Rishonim: Besides Rashi and Tosafos: Rif, Ramban, Rashba, Rosh, Ran, Ritva, Tosafos HaRosh, Nimukei Yosef. Acharonim: Maharsha, Pnei Yehoshua, R' Akiva Eiger, Chasam Sofer,",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-122220",
-        "source_url": "https://judaism.stackexchange.com/questions/122220/classic-achronim-and-rishonim",
-        "author": "N.T.",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-f22c70a0ef40b0a2f7f49fa2"
-      },
-      {
-        "id": "ye-103335",
-        "title": "Meaning of the last sentence of the kaddish?",
-        "titles": {
-          "en": "Meaning of the last sentence of the kaddish?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "The last sentence of the kaddish - \"עושה שלום במרומיו\" -refers to Gd making peace on high. What does that mean? Is peace considered the opposite of chaos? Could someone restate the last sentence of th",
-        "answer": "The complete text you are quoting from Kaddish requests that G-d make peace , as in making complementing harmony, completeness and perfection (שלמות) both in the Heavens above and below, upon us. That part of the revelation of G-d's unity is the comp",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-103335",
-        "source_url": "https://judaism.stackexchange.com/questions/103335/meaning-of-the-last-sentence-of-the-kaddish",
-        "author": "Yaacov Deane",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-f22c70a0ef40b0a2f7f49fa2"
-      },
-      {
-        "id": "ye-86831",
-        "title": "Was Avrohom really born in 1948?",
-        "titles": {
-          "en": "Was Avrohom really born in 1948?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "I have always been told that Avrohom Ovinu was born 1948 years after Odom was created. I recently thought I would add up the relevant figures in Sidra Bereisis and Sidra Noach to see what number I wou",
-        "answer": "For example, the posuk (5:32) says that Noach begot Sheim (Chom and Yefes) when he was 500 so I added 500 on to 1056 and got 1556. But it doesn't say what order they were born in. Rashi later on (10:21) points out that Yefet is older since we know (1",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-86831",
-        "source_url": "https://judaism.stackexchange.com/questions/86831/was-avrohom-really-born-in-1948",
-        "author": "Double AA",
-        "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-f22c70a0ef40b0a2f7f49fa2"
+        "snapshot": "v1-4b3586a0ba431946315f1205"
       },
       {
-        "id": "ye-202010081935637",
-        "title": "סוכה שחמתה מרובה מצילתה",
+        "id": "ye-2023093011715385",
+        "title": "גרף של רעי וסוכה בחצר",
         "titles": {
           "en": "",
-          "he": "סוכה שחמתה מרובה מצילתה"
+          "he": "גרף של רעי וסוכה בחצר"
         },
         "language": "he",
-        "question": "מה הדין של סוכה שחמתה מרובה מצילתה ואין בה ג טפחים של אויר מרוכזים במקום האם הסוכה כשרה? תודה רבה אם חמתה מרובה היא פסולה גם כשאין ג' טפחים אויר במקום אחד, בסכך לא די בלבוד שזו הגדרה של דופן, אלא צריך",
+        "question": "אסלה של שירותים שנותקה ממקומה ומשתמשים בה בחצר הבית בשביל שתילת צמחים עם אדמה בפנים, כאשר היא ליד הסוכה- יש בעיה של גרף של רעי מבחינת דברים שבקדושה או שהסוכה נחשבת לרשות בפני עצמה ואם אין ריח אז אין ב",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-202010081935637",
-        "source_url": "https://din.org.il/2020/10/08/%d7%a1%d7%95%d7%9b%d7%94-%d7%a9%d7%97%d7%9e%d7%aa%d7%94-%d7%9e%d7%a8%d7%95%d7%91%d7%94-%d7%9e%d7%a6%d7%99%d7%9c%d7%aa%d7%94/",
+        "url": "https://shekhina.org/qa.html?id=ye-2023093011715385",
+        "source_url": "https://din.org.il/2023/09/30/%d7%92%d7%a8%d7%a3-%d7%a9%d7%9c-%d7%a8%d7%a2%d7%99-%d7%95%d7%a1%d7%95%d7%9b%d7%94-%d7%91%d7%97%d7%a6%d7%a8/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-f22c70a0ef40b0a2f7f49fa2"
+        "snapshot": "v1-4b3586a0ba431946315f1205"
       },
       {
-        "id": "ye-201809166668240",
-        "title": "יום כיפור",
+        "id": "ye-2022100315165333",
+        "title": "שינה במיטה יחד ביו\"כ",
         "titles": {
           "en": "",
-          "he": "יום כיפור"
+          "he": "שינה במיטה יחד ביו\"כ"
         },
         "language": "he",
-        "question": "לר ירוחם האם מותר לבלוע אקמול בלי מים למי שיש כאב ראש לכתחילה נמק בחוברת של בית ההוראה של הרב וואזנר שעל פי יענו הערב בבית ההוראה סאווראן במענה הטלפוני, כותבים שכאשר הכאב ראש הוא כזה של נופל למשכב [אח",
+        "question": "שלום. בענין מה שכתוב בשו\"ע בסימן תרט\"ו שלא לישן עם אשתו במיטה ביו\"כ, האם הכוונה שממש צריך לעשות הרחקה בין המיטות כמו בזמן נידה? תודה לכם כן, יש לנהוג דיני הרחקה אלו ביום הכיפורים. ביום הכיפורים מחמירי",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
-        "category": "halacha",
+        "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-201809166668240",
-        "source_url": "https://din.org.il/2018/09/16/%d7%99%d7%95%d7%9d-%d7%9b%d7%99%d7%a4%d7%95%d7%a8-3/",
-        "author": "Din Online",
+        "url": "https://shekhina.org/qa.html?id=ye-2022100315165333",
+        "source_url": "https://din.org.il/2022/10/03/%d7%a9%d7%99%d7%a0%d7%94-%d7%91%d7%9e%d7%99%d7%98%d7%94-%d7%99%d7%97%d7%93-%d7%91%d7%99%d7%95%d7%9b/",
+        "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-f22c70a0ef40b0a2f7f49fa2"
+        "snapshot": "v1-4b3586a0ba431946315f1205"
       },
       {
-        "id": "ye-143962",
-        "title": "חשוב לדעת",
+        "id": "ye-141268",
+        "title": "תפילה בבית לפני הנץ או תפילה בזמן לאחר היציאה לדרך",
         "titles": {
           "en": "",
-          "he": "חשוב לדעת"
+          "he": "תפילה בבית לפני הנץ או תפילה בזמן לאחר היציאה לדרך"
         },
         "language": "he",
-        "question": "אם קין נשא את אחותו וכך נוצר האנשים , מאיפה בא איסור גילוי עריות איסור לא \"נוצר\". איסור הוא מה שהקב\"ה אסר לנו בתורה. בעל ספר החינוך (מצווה לה) מסביר את טעם איסור העריות, שהקב\"ה רצה שהעולם יתקיים בסדר ",
+        "question": "שלום הרב, בבקרים אני צריך לצאת מוקדם מהבית לעבודה. הרבה פעמים אני יוצא לפני שעת נץ החמה. מה עדיף, להתפלל בבית לפני הנץ או לצאת לדרך ולהתפלל אחרי שאני יורד מהאוטובוס אחרי הנץ? תודה רבה שלום וברכה, נראה",
         "answer": "",
         "answer_count": 1,
         "provider": "yeshiva",
-        "category": "tanach",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-143962",
-        "source_url": "https://www.yeshiva.org.il/ask/143962",
-        "author": "הרב בנימין במברגר",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-f22c70a0ef40b0a2f7f49fa2"
-      },
-      {
-        "id": "ye-134444",
-        "title": "Why doesn’t רבי שמעון בר נחמי accept רב שמן בר אבא explanation about בזמניהם?",
-        "titles": {
-          "en": "",
-          "he": "Why doesn’t רבי שמעון בר נחמי accept רב שמן בר אבא explanation about בזמניהם?"
-        },
-        "language": "he",
-        "question": "On מגילה: דף ב:א there's a מחלוקת between רבי שמעון בר נחמי & רב שמן בר אבא about where in the תורה is it hinted that we read the מגילה on י\"א י\"ב & י\"ג. I have thought of a question on רבי שמעון בר נ",
-        "answer": "According to the Gemara you quoted it asks this very valid question. It says that רב שמן בר אבא says that the word \"כימים\" is for generations (\"דורות\"). This means according to Rashi, that just like this generation made the 14th and 15th different ba",
-        "answer_count": 1,
-        "provider": "miyodeya",
         "category": "talmud",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-134444",
-        "source_url": "https://judaism.stackexchange.com/questions/134444/why-doesn-t-%d7%a8%d7%91%d7%99-%d7%a9%d7%9e%d7%a2%d7%95%d7%9f-%d7%91%d7%a8-%d7%a0%d7%97%d7%9e%d7%99-accept-%d7%a8%d7%91-%d7%a9%d7%9e%d7%9f-%d7%91%d7%a8-%d7%90%d7%91%d7%90-explanation-about-%d7%91%d7%96%d7%9e%d7%a0%d7%99%d7%94%d7%9d",
-        "author": "msj121",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-f22c70a0ef40b0a2f7f49fa2"
-      },
-      {
-        "id": "din-url-93fca7064a07980df31892ad",
-        "title": "הכנת מנה חמה בשבת",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "הם מותר להכין מנה חמה או מרק מאבקת מרק בשבת,אם מותר האם זה כלי ראשון או שני",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=din-url-93fca7064a07980df31892ad",
-        "source_url": "https://din.org.il/2022/02/06/%d7%94%d7%9b%d7%a0%d7%aa-%d7%9e%d7%a0%d7%94-%d7%97%d7%9e%d7%94-%d7%91%d7%a9%d7%91%d7%aa-3/",
-        "author": "הרב ירוחם ארלנגר‎",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-141268",
+        "source_url": "https://www.yeshiva.org.il/ask/141268",
+        "author": "הרב דניאל קירש",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-f22c70a0ef40b0a2f7f49fa2"
+        "snapshot": "v1-4b3586a0ba431946315f1205"
       },
       {
-        "id": "up-din-490323",
-        "title": "אכילה אחרי תענית לפני ערבית",
+        "id": "ye-150408",
+        "title": "צעיף של קבוצת כדורגל שיש בו גם צלב",
+        "titles": {
+          "en": "",
+          "he": "צעיף של קבוצת כדורגל שיש בו גם צלב"
+        },
+        "language": "he",
+        "question": "יש ברשותי כמה צעיפים של קבוצת כדורגל מסוימת. על הצעיף מוטבע הסמל של הקבוצה ובחלק ממנו יש גם צורת צלב. האם מותר להחזיק צעיפים אלו ולהשתמש בהם? בשו\"ת יחווה דעת חלק ג סימן סה. כתב שצלב שנועד לסימן בלבד ו",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "yeshiva",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-150408",
+        "source_url": "https://www.yeshiva.org.il/ask/150408",
+        "author": "הרב מיכאל יומטוביאן",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-4b3586a0ba431946315f1205"
+      },
+      {
+        "id": "din-url-ac36bff222f6c8d5219efedf",
+        "title": "חיתוך עלי בצל המתגדל במים בצנצנת זכוכית בשבת",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "האם יש לקבוע סעודה לפת וכיצ\"ב אחרי צאת הכוכבים במצאי תענית אם בדרך כלל מתפללין במנין קבוע ?",
+        "question": "האם מותר לחתוך עלי בצל שמגדלים בבית בתוך צנצנת זכוכית המלאה במים? ואם אסור – האם זה איסור תורה או מדרבנן?",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-490323",
-        "source_url": "https://din.org.il/2025/05/16/%d7%90%d7%9b%d7%99%d7%9c%d7%94-%d7%90%d7%97%d7%a8%d7%99-%d7%aa%d7%a2%d7%a0%d7%99%d7%aa-%d7%9c%d7%a4%d7%a0%d7%99-%d7%a2%d7%a8%d7%91%d7%99%d7%aa/",
+        "url": "https://shekhina.org/qa.html?id=din-url-ac36bff222f6c8d5219efedf",
+        "source_url": "https://din.org.il/2021/09/24/%d7%97%d7%99%d7%aa%d7%95%d7%9a-%d7%a2%d7%9c%d7%99-%d7%91%d7%a6%d7%9c-%d7%94%d7%9e%d7%aa%d7%92%d7%93%d7%9c-%d7%91%d7%9e%d7%99%d7%9d-%d7%91%d7%a6%d7%a0%d7%a6%d7%a0%d7%aa-%d7%96%d7%9b%d7%95%d7%9b%d7%99/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-f22c70a0ef40b0a2f7f49fa2"
+        "snapshot": "v1-4b3586a0ba431946315f1205"
       },
       {
-        "id": "up-din-95236",
-        "title": "גילוח שיער הגוף בספירת העומר",
+        "id": "up-din-65697",
+        "title": "האם מותר לומר לגוי לחמם מים ליהודי בשבת?",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "אני מובך ומבולבל מהתשובות של הרבנים פה באתר.ראיתי תשובה אחת שרב אומר פה למישהו שאסור להסיר שיער מהגוף בעומר.ורב אחר כתב תשובה שאין איסור מהגוף אלא רק הראש והזקן. אנא פרסמו את זה ברבים כדי להוציא את הב",
+        "question": "אירוע של שבת חתן /,אדם שמתארח בבית מלון ..האם מותר לגוי להרתיח מים לאורחים בשבת?",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-95236",
-        "source_url": "https://din.org.il/2015/04/19/%d7%92%d7%99%d7%9c%d7%95%d7%97-%d7%a9%d7%99%d7%a2%d7%a8-%d7%94%d7%92%d7%95%d7%a3-%d7%91%d7%a1%d7%a4%d7%99%d7%a8%d7%aa-%d7%94%d7%a2%d7%95%d7%9e%d7%a8/",
+        "url": "https://shekhina.org/qa.html?id=up-din-65697",
+        "source_url": "https://din.org.il/2014/01/12/%d7%94%d7%90%d7%9d-%d7%9e%d7%95%d7%aa%d7%a8-%d7%9c%d7%95%d7%9e%d7%a8-%d7%9c%d7%92%d7%95%d7%99-%d7%9c%d7%97%d7%9e%d7%9d-%d7%9e%d7%99%d7%9d-%d7%9c%d7%99%d7%94%d7%95%d7%93%d7%99-%d7%91%d7%a9%d7%91%d7%aa/",
         "author": "רבני בית ההוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-f22c70a0ef40b0a2f7f49fa2"
+        "snapshot": "v1-4b3586a0ba431946315f1205"
       },
       {
-        "id": "up-din-201608145814069",
-        "title": "שירה ווקאלית בתשעה באב",
+        "id": "up-din-139137",
+        "title": "ברכת שהחיינו בלילות ראש השנה",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "האם מותר לשמוע שירים ווקאלים בצום תשעה באב?",
+        "question": "בס\"ד שלום רב האם מברכים ברכת שהחיינו בשתי הלילות של ראש השנה בקידוש או בהדלקת הנרות או על פרי חדש ? 2. אין לי כרגע נעלי שבת / חג . אני מתכוונת ללכת לבית הכנסת בראש השנה בלי נדר. האם אני יכולה לנעול נע",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-201608145814069",
-        "source_url": "https://din.org.il/2016/08/14/%d7%a9%d7%99%d7%a8%d7%94-%d7%95%d7%95%d7%a7%d7%90%d7%9c%d7%99%d7%aa-%d7%91%d7%aa%d7%a9%d7%a2%d7%94-%d7%91%d7%90%d7%91/",
-        "author": "Din Online",
+        "url": "https://shekhina.org/qa.html?id=up-din-139137",
+        "source_url": "https://din.org.il/2016/09/19/%d7%91%d7%a8%d7%9b%d7%aa-%d7%a9%d7%94%d7%97%d7%99%d7%99%d7%a0%d7%95-%d7%91%d7%9c%d7%99%d7%9c%d7%95%d7%aa-%d7%a8%d7%90%d7%a9-%d7%94%d7%a9%d7%a0%d7%94/",
+        "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-f22c70a0ef40b0a2f7f49fa2"
+        "snapshot": "v1-4b3586a0ba431946315f1205"
       },
       {
-        "id": "up-din-2016042714892968",
-        "title": "האם מותר להגעיל כלים בתוך חול המועד?",
+        "id": "up-din-201807176560703",
+        "title": "תשמיש המיטה בתשעה באב שחל בשבת – ליל טבילה",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "בס\"ד האם מותר להגעיל סיר לצורך חול המועד ומועד בזמן חול המועד?",
+        "question": "בשבת תשעה באב נוהג אבילות בצנעה. מה הדין לגבי ליל טבילה ? ומה הדין לגבי מצות עונה ?",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-2016042714892968",
-        "source_url": "https://din.org.il/2016/04/27/%d7%94%d7%90%d7%9d-%d7%9e%d7%95%d7%aa%d7%a8-%d7%9c%d7%94%d7%92%d7%a2%d7%99%d7%9c-%d7%9b%d7%9c%d7%99%d7%9d-%d7%91%d7%aa%d7%95%d7%9a-%d7%97%d7%95%d7%9c-%d7%94%d7%9e%d7%95%d7%a2%d7%93/",
+        "url": "https://shekhina.org/qa.html?id=up-din-201807176560703",
+        "source_url": "https://din.org.il/2018/07/17/%d7%aa%d7%a9%d7%9e%d7%99%d7%a9-%d7%94%d7%9e%d7%99%d7%98%d7%94-%d7%91%d7%aa%d7%a9%d7%a2%d7%94-%d7%91%d7%90%d7%91-%d7%a9%d7%97%d7%9c-%d7%91%d7%a9%d7%91%d7%aa-%d7%9c%d7%99%d7%9c-%d7%98%d7%91%d7%99/",
+        "author": "הרב ירוחם ארלנגר‎",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-4b3586a0ba431946315f1205"
+      },
+      {
+        "id": "up-din-2018031111263136",
+        "title": "איך מנקים לפסח את ה\"שחור\" הדבוק בכלים",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "שלום הרב, מה הדין ב\"שחור\" הדבוק בכלים, כזה שיורד לאחר עבודה ומאמץ רב – וודאי שכבר מזמן אינו ראוי לאכילת כלב, מאידך – יש בו ממשות (אם מקלפים אותו יש מעין \"אפר\") מה דינו בנקיונות לפסח? אם הרב יוכל לפרט ",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-din-2018031111263136",
+        "source_url": "https://din.org.il/2018/03/11/%d7%90%d7%99%d7%9a-%d7%9e%d7%a0%d7%a7%d7%99%d7%9d-%d7%9c%d7%a4%d7%a1%d7%97-%d7%90%d7%aa-%d7%94%d7%a9%d7%97%d7%95%d7%a8-%d7%94%d7%93%d7%91%d7%95%d7%a7-%d7%91%d7%9b%d7%9c%d7%99%d7%9d/",
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-f22c70a0ef40b0a2f7f49fa2"
+        "snapshot": "v1-4b3586a0ba431946315f1205"
       }
     ]
   }
