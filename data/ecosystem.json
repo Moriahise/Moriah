@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-30T21:23:46Z",
+  "checked_at": "2026-12-01T16:00:42Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -13,25 +13,25 @@
     "qa_per_language": 9
   },
   "status": {
-    "daf": {
-      "state": "ok",
-      "checked_at": "2026-11-30T21:23:46Z"
-    },
     "zohar": {
       "state": "ok",
-      "checked_at": "2026-11-30T21:23:46Z"
+      "checked_at": "2026-12-01T16:00:42Z"
     },
-    "shiurim": {
+    "daf": {
       "state": "ok",
-      "checked_at": "2026-11-30T21:23:46Z"
+      "checked_at": "2026-12-01T16:00:42Z"
     },
     "music": {
       "state": "ok",
-      "checked_at": "2026-11-30T21:23:46Z"
+      "checked_at": "2026-12-01T16:00:42Z"
+    },
+    "shiurim": {
+      "state": "ok",
+      "checked_at": "2026-12-01T16:00:42Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-11-30T21:23:46Z"
+      "checked_at": "2026-12-01T16:00:42Z"
     }
   },
   "music": [
@@ -48546,6 +48546,1980 @@
         "target_shabbat": "2033-10-02",
         "category": "talmud",
         "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-menachot-110/"
+      },
+      {
+        "id": "cycle-15-chullin-2",
+        "title": {
+          "en": "Chullin 2 — Who May Slaughter, and What the Word “Everyone” Implies",
+          "he": "חולין ב׳ — מי שוחט, ומה מלמדת המילה ״הכל״"
+        },
+        "parashah": {
+          "en": "Chullin 2",
+          "he": "חולין דף 2"
+        },
+        "target_shabbat": "2033-10-03",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-2/"
+      },
+      {
+        "id": "cycle-15-chullin-3",
+        "title": {
+          "en": "Chullin 3 — Five Readings of One Mishna",
+          "he": "חולין ג׳ — חמש קריאות במשנה אחת"
+        },
+        "parashah": {
+          "en": "Chullin 3",
+          "he": "חולין דף 3"
+        },
+        "target_shabbat": "2033-10-04",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-3/"
+      },
+      {
+        "id": "cycle-15-chullin-4",
+        "title": {
+          "en": "Chullin 4 — Trusting the Samaritan and the Transgressor",
+          "he": "חולין ד׳ — נאמנות הכותי והמומר"
+        },
+        "parashah": {
+          "en": "Chullin 4",
+          "he": "חולין דף 4"
+        },
+        "target_shabbat": "2033-10-05",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-4/"
+      },
+      {
+        "id": "cycle-15-chullin-5",
+        "title": {
+          "en": "Chullin 5 — Rav Anan Refuted and the Ban on Samaritan Slaughter",
+          "he": "חולין ה׳ — הפרכת רב ענן ואיסור שחיטת כותי"
+        },
+        "parashah": {
+          "en": "Chullin 5",
+          "he": "חולין דף 5"
+        },
+        "target_shabbat": "2033-10-06",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-5/"
+      },
+      {
+        "id": "cycle-15-chullin-6",
+        "title": {
+          "en": "Chullin 6 — Why the Samaritans Became “Full Gentiles”",
+          "he": "חולין ו׳ — מדוע נעשו הכותים ״גויים גמורים״"
+        },
+        "parashah": {
+          "en": "Chullin 6",
+          "he": "חולין דף 6"
+        },
+        "target_shabbat": "2033-10-07",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-6/"
+      },
+      {
+        "id": "cycle-15-chullin-7",
+        "title": {
+          "en": "Chullin 7 — Room Left for a Later Generation",
+          "he": "חולין ז׳ — מקום הניחו לו אבותיו"
+        },
+        "parashah": {
+          "en": "Chullin 7",
+          "he": "חולין דף 7"
+        },
+        "target_shabbat": "2033-10-08",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-7/"
+      },
+      {
+        "id": "cycle-15-chullin-8",
+        "title": {
+          "en": "Chullin 8 — Heat, Absorption, and the Slaughterer’s Knife",
+          "he": "חולין ח׳ — חום, בליעה וסכין השוחט"
+        },
+        "parashah": {
+          "en": "Chullin 8",
+          "he": "חולין דף 8"
+        },
+        "target_shabbat": "2033-10-09",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-8/"
+      },
+      {
+        "id": "cycle-15-chullin-9",
+        "title": {
+          "en": "Chullin 9 — Knowledge, Examination, and Presumption",
+          "he": "חולין ט׳ — ידיעה, בדיקה וחזקה"
+        },
+        "parashah": {
+          "en": "Chullin 9",
+          "he": "חולין דף 9"
+        },
+        "target_shabbat": "2033-10-10",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-9/"
+      },
+      {
+        "id": "cycle-15-chullin-10",
+        "title": {
+          "en": "Chullin 10 — The Notched Knife and the Source of Ḥazaka",
+          "he": "חולין י׳ — הסכין הפגומה ומקור החזקה"
+        },
+        "parashah": {
+          "en": "Chullin 10",
+          "he": "חולין דף 10"
+        },
+        "target_shabbat": "2033-10-11",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-10/"
+      },
+      {
+        "id": "cycle-15-chullin-11",
+        "title": {
+          "en": "Chullin 11 — Where Does the Torah Teach Us to Follow the Majority?",
+          "he": "חולין י״א — מניין שהולכים אחר הרוב?"
+        },
+        "parashah": {
+          "en": "Chullin 11",
+          "he": "חולין דף 11"
+        },
+        "target_shabbat": "2033-10-12",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-11/"
+      },
+      {
+        "id": "cycle-15-chullin-12",
+        "title": {
+          "en": "Chullin 12 — Most Slaughterers Are Experts",
+          "he": "חולין י״ב — רוב מצויין אצל שחיטה מומחין הן"
+        },
+        "parashah": {
+          "en": "Chullin 12",
+          "he": "חולין דף 12"
+        },
+        "target_shabbat": "2033-10-13",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-12/"
+      },
+      {
+        "id": "cycle-15-chullin-13",
+        "title": {
+          "en": "Chullin 13 — Intent, the Gentile’s Slaughter, and the Heretic",
+          "he": "חולין י״ג — כוונה, שחיטת נכרי והמין"
+        },
+        "parashah": {
+          "en": "Chullin 13",
+          "he": "חולין דף 13"
+        },
+        "target_shabbat": "2033-10-14",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-13/"
+      },
+      {
+        "id": "cycle-15-chullin-14",
+        "title": {
+          "en": "Chullin 14 — Slaughter on Shabbat: Valid but Forbidden for the Day",
+          "he": "חולין י״ד — השוחט בשבת: כשרה אך אסורה באותו היום"
+        },
+        "parashah": {
+          "en": "Chullin 14",
+          "he": "חולין דף 14"
+        },
+        "target_shabbat": "2033-10-15",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-14/"
+      },
+      {
+        "id": "cycle-15-chullin-15",
+        "title": {
+          "en": "Chullin 15 — Cooking, Slaughtering, and the Sick on Shabbat; Valid Blades",
+          "he": "חולין ט״ו — מבשל, שוחט וחולה בשבת; כלים כשרים לשחיטה"
+        },
+        "parashah": {
+          "en": "Chullin 15",
+          "he": "חולין דף 15"
+        },
+        "target_shabbat": "2033-10-16",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-15/"
+      },
+      {
+        "id": "cycle-15-chullin-16",
+        "title": {
+          "en": "Chullin 16 — Attached, Detached, and the Knife of Abraham",
+          "he": "חולין ט״ז — מחובר, תלוש ומאכלת אברהם"
+        },
+        "parashah": {
+          "en": "Chullin 16",
+          "he": "חולין דף 16"
+        },
+        "target_shabbat": "2033-10-17",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-16/"
+      },
+      {
+        "id": "cycle-15-chullin-17",
+        "title": {
+          "en": "Chullin 17 — Meat of Stabbing, Meat of Desire, and the Notched Knife",
+          "he": "חולין י״ז — בשר נחירה, בשר תאוה והסכין הפגומה"
+        },
+        "parashah": {
+          "en": "Chullin 17",
+          "he": "חולין דף 17"
+        },
+        "target_shabbat": "2033-10-18",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-17/"
+      },
+      {
+        "id": "cycle-15-chullin-18",
+        "title": {
+          "en": "Chullin 18 — Authority, Custom, and the Upper Limit of Slaughter",
+          "he": "חולין י״ח — סמכות, מנהג והגבול העליון של השחיטה"
+        },
+        "parashah": {
+          "en": "Chullin 18",
+          "he": "חולין דף 18"
+        },
+        "target_shabbat": "2033-10-19",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-18/"
+      },
+      {
+        "id": "cycle-15-chullin-19",
+        "title": {
+          "en": "Chullin 19 — Thirds of the Windpipe and the Moment Life Departs",
+          "he": "חולין י״ט — שלישי הקנה ורגע יציאת הנפש"
+        },
+        "parashah": {
+          "en": "Chullin 19",
+          "he": "חולין דף 19"
+        },
+        "target_shabbat": "2033-10-20",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-19/"
+      },
+      {
+        "id": "cycle-15-chullin-20",
+        "title": {
+          "en": "Chullin 20 — Pinching, Ripping, and the Broken Neck",
+          "he": "חולין כ׳ — מליקה, עיקור ושבירת המפרקת"
+        },
+        "parashah": {
+          "en": "Chullin 20",
+          "he": "חולין דף 20"
+        },
+        "target_shabbat": "2033-10-21",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-20/"
+      },
+      {
+        "id": "cycle-15-chullin-21",
+        "title": {
+          "en": "Chullin 21 — When Is a Living Body Already Dead?",
+          "he": "חולין כ״א — מתי גוף חי כבר נחשב מת?"
+        },
+        "parashah": {
+          "en": "Chullin 21",
+          "he": "חולין דף 21"
+        },
+        "target_shabbat": "2033-10-22",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-21/"
+      },
+      {
+        "id": "cycle-15-chullin-22",
+        "title": {
+          "en": "Chullin 22 — The Bird Burnt Offering and the Age of Doves and Pigeons",
+          "he": "חולין כ״ב — עולת העוף וגיל התורים ובני היונה"
+        },
+        "parashah": {
+          "en": "Chullin 22",
+          "he": "חולין דף 22"
+        },
+        "target_shabbat": "2033-10-23",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-22/"
+      },
+      {
+        "id": "cycle-15-chullin-23",
+        "title": {
+          "en": "Chullin 23 — Entities in Between: Palges, Siur, and the Two Heifers",
+          "he": "חולין כ״ג — ביניים: פלגס, שיאור ושתי העגלות"
+        },
+        "parashah": {
+          "en": "Chullin 23",
+          "he": "חולין דף 23"
+        },
+        "target_shabbat": "2033-10-24",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-23/"
+      },
+      {
+        "id": "cycle-15-chullin-24",
+        "title": {
+          "en": "Chullin 24 — Fitness by Age, Blemish, and Voice",
+          "he": "חולין כ״ד — כשרות לפי שנים, מום וקול"
+        },
+        "parashah": {
+          "en": "Chullin 24",
+          "he": "חולין דף 24"
+        },
+        "target_shabbat": "2033-10-25",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-24/"
+      },
+      {
+        "id": "cycle-15-chullin-25",
+        "title": {
+          "en": "Chullin 25 — Inside and Outside, Wood and Metal",
+          "he": "חולין כ״ה — תוך וגב, עץ ומתכת"
+        },
+        "parashah": {
+          "en": "Chullin 25",
+          "he": "חולין דף 25"
+        },
+        "target_shabbat": "2033-10-26",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-25/"
+      },
+      {
+        "id": "cycle-15-chullin-26",
+        "title": {
+          "en": "Chullin 26 — Retroactive Clarification and Mutually Exclusive Stages",
+          "he": "חולין כ״ו — הוברר הדבר למפרע ושלבים השוללים זה את זה"
+        },
+        "parashah": {
+          "en": "Chullin 26",
+          "he": "חולין דף 26"
+        },
+        "target_shabbat": "2033-10-27",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-26/"
+      },
+      {
+        "id": "cycle-15-chullin-27",
+        "title": {
+          "en": "Chullin 27 — Why Slaughter at the Neck, and Why Birds Need One Siman",
+          "he": "חולין כ״ז — מניין לשחיטה שהיא מן הצוואר, ומדוע עוף בסימן אחד"
+        },
+        "parashah": {
+          "en": "Chullin 27",
+          "he": "חולין דף 27"
+        },
+        "target_shabbat": "2033-10-28",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-27/"
+      },
+      {
+        "id": "cycle-15-chullin-28",
+        "title": {
+          "en": "Chullin 28 — Which Siman for a Bird, the Veins, and Whether Half Is a Majority",
+          "he": "חולין כ״ח — איזה סימן בעוף, הוורידין, והאם מחצה כרוב"
+        },
+        "parashah": {
+          "en": "Chullin 28",
+          "he": "חולין דף 28"
+        },
+        "target_shabbat": "2033-10-29",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-28/"
+      },
+      {
+        "id": "cycle-15-chullin-29",
+        "title": {
+          "en": "Chullin 29 — Visible Majority, Sacred and Non-Sacred, and When Slaughter Happens",
+          "he": "חולין כ״ט — רוב הניכר, חולין וקדשים, ומתי נעשית השחיטה"
+        },
+        "parashah": {
+          "en": "Chullin 29",
+          "he": "חולין דף 29"
+        },
+        "target_shabbat": "2033-10-30",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-29/"
+      },
+      {
+        "id": "cycle-15-chullin-30",
+        "title": {
+          "en": "Chullin 30 — A Clear and Drawn Slaughter",
+          "he": "חולין ל׳ — שחיטה מפורעת והולכת"
+        },
+        "parashah": {
+          "en": "Chullin 30",
+          "he": "חולין דף 30"
+        },
+        "target_shabbat": "2033-10-31",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-30/"
+      },
+      {
+        "id": "cycle-15-chullin-31",
+        "title": {
+          "en": "Chullin 31 — Slaughter and Immersion Without Intent",
+          "he": "חולין ל״א — שחיטה וטבילה בלא כוונה"
+        },
+        "parashah": {
+          "en": "Chullin 31",
+          "he": "חולין דף 31"
+        },
+        "target_shabbat": "2033-11-01",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-31/"
+      },
+      {
+        "id": "cycle-15-chullin-32",
+        "title": {
+          "en": "Chullin 32 — Pausing, and Carcass Versus Tereifa",
+          "he": "חולין ל״ב — שהייה, ונבילה לעומת טרפה"
+        },
+        "parashah": {
+          "en": "Chullin 32",
+          "he": "חולין דף 32"
+        },
+        "target_shabbat": "2033-11-02",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-32/"
+      },
+      {
+        "id": "cycle-15-chullin-33",
+        "title": {
+          "en": "Chullin 33 — Blood That Prepares Food for Impurity",
+          "he": "חולין ל״ג — דם המכשיר לטומאה"
+        },
+        "parashah": {
+          "en": "Chullin 33",
+          "he": "חולין דף 33"
+        },
+        "target_shabbat": "2033-11-03",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-33/"
+      },
+      {
+        "id": "cycle-15-chullin-34",
+        "title": {
+          "en": "Chullin 34 — Does One Become What One Eats?",
+          "he": "חולין ל״ד — האם האוכל נעשה כמו מה שאכל?"
+        },
+        "parashah": {
+          "en": "Chullin 34",
+          "he": "חולין דף 34"
+        },
+        "target_shabbat": "2033-11-04",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-34/"
+      },
+      {
+        "id": "cycle-15-chullin-35",
+        "title": {
+          "en": "Chullin 35 — Degrees of Impurity and Blood That Prepares",
+          "he": "חולין ל״ה — דרגות טומאה ודם המכשיר"
+        },
+        "parashah": {
+          "en": "Chullin 35",
+          "he": "חולין דף 35"
+        },
+        "target_shabbat": "2033-11-05",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-35/"
+      },
+      {
+        "id": "cycle-15-chullin-36",
+        "title": {
+          "en": "Chullin 36 — Blood on a Gourd and the Regard for Sanctity",
+          "he": "חולין ל״ו — דם על דלעת וחיבת הקודש"
+        },
+        "parashah": {
+          "en": "Chullin 36",
+          "he": "חולין דף 36"
+        },
+        "target_shabbat": "2033-11-06",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-36/"
+      },
+      {
+        "id": "cycle-15-chullin-37",
+        "title": {
+          "en": "Chullin 37 — The Animal in Danger of Death",
+          "he": "חולין ל״ז — המסוכנת"
+        },
+        "parashah": {
+          "en": "Chullin 37",
+          "he": "חולין דף 37"
+        },
+        "target_shabbat": "2033-11-07",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-37/"
+      },
+      {
+        "id": "cycle-15-chullin-38",
+        "title": {
+          "en": "Chullin 38 — Signs of Life and the Gentile’s Intent",
+          "he": "חולין ל״ח — סימני חיים ומחשבת הנכרי"
+        },
+        "parashah": {
+          "en": "Chullin 38",
+          "he": "חולין דף 38"
+        },
+        "target_shabbat": "2033-11-08",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-38/"
+      },
+      {
+        "id": "cycle-15-chullin-39",
+        "title": {
+          "en": "Chullin 39 — Transferring Intent from One Rite to Another",
+          "he": "חולין ל״ט — מחשבין מעבודה לעבודה"
+        },
+        "parashah": {
+          "en": "Chullin 39",
+          "he": "חולין דף 39"
+        },
+        "target_shabbat": "2033-11-09",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-39/"
+      },
+      {
+        "id": "cycle-15-chullin-40",
+        "title": {
+          "en": "Chullin 40 — Slaughter for Mountains and Forbidding Another’s Animal",
+          "he": "חולין מ׳ — השוחט להרים ואסירת בהמת חבירו"
+        },
+        "parashah": {
+          "en": "Chullin 40",
+          "he": "חולין דף 40"
+        },
+        "target_shabbat": "2033-11-10",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-40/"
+      },
+      {
+        "id": "cycle-15-chullin-41",
+        "title": {
+          "en": "Chullin 41 — Appearances of Idolatry and Slaughter “for the Sake of” an Offering",
+          "he": "חולין מ״א — מראית עבודה זרה ושחיטה ״לשם״ קרבן"
+        },
+        "parashah": {
+          "en": "Chullin 41",
+          "he": "חולין דף 41"
+        },
+        "target_shabbat": "2033-11-11",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-41/"
+      },
+      {
+        "id": "cycle-15-chullin-42",
+        "title": {
+          "en": "Chullin 42 — “These Are the Tereifot”: Can a Tereifa Live?",
+          "he": "חולין מ״ב — ״אלו טרפות״: האם טרפה חיה?"
+        },
+        "parashah": {
+          "en": "Chullin 42",
+          "he": "חולין דף 42"
+        },
+        "target_shabbat": "2033-11-12",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-42/"
+      },
+      {
+        "id": "cycle-15-chullin-43",
+        "title": {
+          "en": "Chullin 43 — Categories of Tereifa and the Gullet’s Two Linings",
+          "he": "חולין מ״ג — מיני טרפות ושני עורות הוושט"
+        },
+        "parashah": {
+          "en": "Chullin 43",
+          "he": "חולין דף 43"
+        },
+        "target_shabbat": "2033-11-13",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-43/"
+      },
+      {
+        "id": "cycle-15-chullin-44",
+        "title": {
+          "en": "Chullin 44 — Divine Voice, Gullet Boundaries, and the Scholar Who Sees His Own Tereifa",
+          "he": "חולין מ״ד — בת קול, גבולות הוושט, ותלמיד חכם הרואה טרפה לעצמו"
+        },
+        "parashah": {
+          "en": "Chullin 44",
+          "he": "חולין דף 44"
+        },
+        "target_shabbat": "2033-11-14",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-44/"
+      },
+      {
+        "id": "cycle-15-chullin-45",
+        "title": {
+          "en": "Chullin 45 — Holes, Membranes, and the Spinal Cord",
+          "he": "חולין מ״ה — נקבים, קרומים וחוט השדרה"
+        },
+        "parashah": {
+          "en": "Chullin 45",
+          "he": "חולין דף 45"
+        },
+        "target_shabbat": "2033-11-15",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-45/"
+      },
+      {
+        "id": "cycle-15-chullin-46",
+        "title": {
+          "en": "Chullin 46 — Branches of the Spine, the Liver’s Remnant, and the Lung’s Membranes",
+          "he": "חולין מ״ו — פצולות השדרה, שיור הכבד וקרומי הריאה"
+        },
+        "parashah": {
+          "en": "Chullin 46",
+          "he": "חולין דף 46"
+        },
+        "target_shabbat": "2033-11-16",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-46/"
+      },
+      {
+        "id": "cycle-15-chullin-47",
+        "title": {
+          "en": "Chullin 47 — Lobes, Colors, and the Liquefied Lung",
+          "he": "חולין מ״ז — אונות, מראות וריאה שנימוקה"
+        },
+        "parashah": {
+          "en": "Chullin 47",
+          "he": "חולין דף 47"
+        },
+        "target_shabbat": "2033-11-17",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-47/"
+      },
+      {
+        "id": "cycle-15-chullin-48",
+        "title": {
+          "en": "Chullin 48 — The Lung Against the Chest Wall and the Needle Inside",
+          "he": "חולין מ״ח — ריאה הדבוקה לדופן ומחט בפנים"
+        },
+        "parashah": {
+          "en": "Chullin 48",
+          "he": "חולין דף 48"
+        },
+        "target_shabbat": "2033-11-18",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-48/"
+      },
+      {
+        "id": "cycle-15-chullin-49",
+        "title": {
+          "en": "Chullin 49 — Attributing a Perforation and Fat That Seals",
+          "he": "חולין מ״ט — תליית הנקב וחלב הסותם"
+        },
+        "parashah": {
+          "en": "Chullin 49",
+          "he": "חולין דף 49"
+        },
+        "target_shabbat": "2033-11-19",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-49/"
+      },
+      {
+        "id": "cycle-15-chullin-50",
+        "title": {
+          "en": "Chullin 50 — Seals, Comparisons, and the Rumen",
+          "he": "חולין נ׳ — סתימות, השוואות והכרס"
+        },
+        "parashah": {
+          "en": "Chullin 50",
+          "he": "חולין דף 50"
+        },
+        "target_shabbat": "2033-11-20",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-50/"
+      },
+      {
+        "id": "cycle-15-chullin-51",
+        "title": {
+          "en": "Chullin 51 — Blood on the Needle and the Animal That Fell",
+          "he": "חולין נ״א — דם על המחט והבהמה שנפלה"
+        },
+        "parashah": {
+          "en": "Chullin 51",
+          "he": "חולין דף 51"
+        },
+        "target_shabbat": "2033-11-21",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-51/"
+      },
+      {
+        "id": "cycle-15-chullin-52",
+        "title": {
+          "en": "Chullin 52 — Ribs, Vertebrae, and the Clawing Predator",
+          "he": "חולין נ״ב — צלעות, חוליות וטורף הדורס"
+        },
+        "parashah": {
+          "en": "Chullin 52",
+          "he": "חולין דף 52"
+        },
+        "target_shabbat": "2033-11-22",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-52/"
+      },
+      {
+        "id": "cycle-15-chullin-53",
+        "title": {
+          "en": "Chullin 53 — Doubtful Clawing and the Birds in the River",
+          "he": "חולין נ״ג — ספק דרוסה והעופות שבנהר"
+        },
+        "parashah": {
+          "en": "Chullin 53",
+          "he": "חולין דף 53"
+        },
+        "target_shabbat": "2033-11-23",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-53/"
+      },
+      {
+        "id": "cycle-15-chullin-54",
+        "title": {
+          "en": "Chullin 54 — Rav’s Stature, the Closed List, and the Kosher Injuries",
+          "he": "חולין נ״ד — גדולת רב, הרשימה הסגורה והפגיעות הכשרות"
+        },
+        "parashah": {
+          "en": "Chullin 54",
+          "he": "חולין דף 54"
+        },
+        "target_shabbat": "2033-11-24",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-54/"
+      },
+      {
+        "id": "cycle-15-chullin-55",
+        "title": {
+          "en": "Chullin 55 — Spleen, Kidneys, and the Flayed Animal",
+          "he": "חולין נ״ה — הטחול, הכליות והגלודה"
+        },
+        "parashah": {
+          "en": "Chullin 55",
+          "he": "חולין דף 55"
+        },
+        "target_shabbat": "2033-11-25",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-55/"
+      },
+      {
+        "id": "cycle-15-chullin-56",
+        "title": {
+          "en": "Chullin 56 — Tereifot of Birds and the Weasel’s Bite",
+          "he": "חולין נ״ו — טרפות העוף ונשיכת החולדה"
+        },
+        "parashah": {
+          "en": "Chullin 56",
+          "he": "חולין דף 56"
+        },
+        "target_shabbat": "2033-11-26",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-56/"
+      },
+      {
+        "id": "cycle-15-chullin-57",
+        "title": {
+          "en": "Chullin 57 — The Bird’s Femur, the Researcher, and Twelve Months",
+          "he": "חולין נ״ז — שמוטת ירך בעוף, בעל המעשים ושנים עשר חודש"
+        },
+        "parashah": {
+          "en": "Chullin 57",
+          "he": "חולין דף 57"
+        },
+        "target_shabbat": "2033-11-27",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-57/"
+      },
+      {
+        "id": "cycle-15-chullin-58",
+        "title": {
+          "en": "Chullin 58 — Eggs of a Tereifa, Short-Lived Creatures, and Extra Limbs",
+          "he": "חולין נ״ח — ביצי טרפה, ברואים קצרי ימים ואיברים יתרים"
+        },
+        "parashah": {
+          "en": "Chullin 58",
+          "he": "חולין דף 58"
+        },
+        "target_shabbat": "2033-11-28",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-58/"
+      },
+      {
+        "id": "cycle-15-chullin-59",
+        "title": {
+          "en": "Chullin 59 — Signs of Kosher Animals and the Lion of Bei Ila’ei",
+          "he": "חולין נ״ט — סימני טהרה וארי דבי עילאי"
+        },
+        "parashah": {
+          "en": "Chullin 59",
+          "he": "חולין דף 59"
+        },
+        "target_shabbat": "2033-11-29",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-59/"
+      },
+      {
+        "id": "cycle-15-chullin-60",
+        "title": {
+          "en": "Chullin 60 — The Emperor’s Questions, Creation, and Verses Fit to Be Burned",
+          "he": "חולין ס׳ — שאלות הקיסר, מעשה בראשית ומקראות הראויים להישרף"
+        },
+        "parashah": {
+          "en": "Chullin 60",
+          "he": "חולין דף 60"
+        },
+        "target_shabbat": "2033-11-30",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-60/"
+      },
+      {
+        "id": "cycle-15-chullin-61",
+        "title": {
+          "en": "Chullin 61 — The Nesher and the Signs of a Kosher Bird",
+          "he": "חולין ס״א — הנשר וסימני העוף הטהור"
+        },
+        "parashah": {
+          "en": "Chullin 61",
+          "he": "חולין דף 61"
+        },
+        "target_shabbat": "2033-12-01",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-61/"
+      },
+      {
+        "id": "cycle-15-chullin-62",
+        "title": {
+          "en": "Chullin 62 — Knowing the Birds: Swallows, Doves, and Mnemonics",
+          "he": "חולין ס״ב — הכרת העופות: סנוניות, יונים וסימנים"
+        },
+        "parashah": {
+          "en": "Chullin 62",
+          "he": "חולין דף 62"
+        },
+        "target_shabbat": "2033-12-02",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-62/"
+      },
+      {
+        "id": "cycle-15-chullin-63",
+        "title": {
+          "en": "Chullin 63 — The Raḥam, the Twenty-Four Birds, and the Hunter’s Tradition",
+          "he": "חולין ס״ג — הרחם, עשרים וארבעה העופות ומסורת הצייד"
+        },
+        "parashah": {
+          "en": "Chullin 63",
+          "he": "חולין דף 63"
+        },
+        "target_shabbat": "2033-12-03",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-63/"
+      },
+      {
+        "id": "cycle-15-chullin-64",
+        "title": {
+          "en": "Chullin 64 — The Signs of Eggs and the Daughter of the Ya’ana",
+          "he": "חולין ס״ד — סימני ביצים ובת היענה"
+        },
+        "parashah": {
+          "en": "Chullin 64",
+          "he": "חולין דף 64"
+        },
+        "target_shabbat": "2033-12-04",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-64/"
+      },
+      {
+        "id": "cycle-15-chullin-65",
+        "title": {
+          "en": "Chullin 65 — The String Test and the Kosher Grasshoppers",
+          "he": "חולין ס״ה — חוט המשיחה והחגבים הטהורים"
+        },
+        "parashah": {
+          "en": "Chullin 65",
+          "he": "חולין דף 65"
+        },
+        "target_shabbat": "2033-12-05",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-65/"
+      },
+      {
+        "id": "cycle-15-chullin-66",
+        "title": {
+          "en": "Chullin 66 — Generalization and Detail, Fins and Scales",
+          "he": "חולין ס״ו — כלל ופרט, סנפיר וקשקשת"
+        },
+        "parashah": {
+          "en": "Chullin 66",
+          "he": "חולין דף 66"
+        },
+        "target_shabbat": "2033-12-06",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-66/"
+      },
+      {
+        "id": "cycle-15-chullin-67",
+        "title": {
+          "en": "Chullin 67 — Waters, Worms, and the Leviathan",
+          "he": "חולין ס״ז — מים, תולעים והלויתן"
+        },
+        "parashah": {
+          "en": "Chullin 67",
+          "he": "חולין דף 67"
+        },
+        "target_shabbat": "2033-12-07",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-67/"
+      },
+      {
+        "id": "cycle-15-chullin-68",
+        "title": {
+          "en": "Chullin 68 — The Fetus’s Foreleg and Flesh That Left Its Boundary",
+          "he": "חולין ס״ח — יד העובר ובשר שיצא חוץ למחיצתו"
+        },
+        "parashah": {
+          "en": "Chullin 68",
+          "he": "חולין דף 68"
+        },
+        "target_shabbat": "2033-12-08",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-68/"
+      },
+      {
+        "id": "cycle-15-chullin-69",
+        "title": {
+          "en": "Chullin 69 — The Fetus’s Boundary, Its Offspring, and the Firstborn in Parts",
+          "he": "חולין ס״ט — מחיצת העובר, ולדותיו, והבכור שיצא לחלקים"
+        },
+        "parashah": {
+          "en": "Chullin 69",
+          "he": "חולין דף 69"
+        },
+        "target_shabbat": "2033-12-09",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-69/"
+      },
+      {
+        "id": "cycle-15-chullin-70",
+        "title": {
+          "en": "Chullin 70 — Opening the Womb and the Dead Fetus Inside",
+          "he": "חולין ע׳ — פטר רחם והעובר המת שבמעיה"
+        },
+        "parashah": {
+          "en": "Chullin 70",
+          "he": "חולין דף 70"
+        },
+        "target_shabbat": "2033-12-10",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-70/"
+      },
+      {
+        "id": "cycle-15-chullin-71",
+        "title": {
+          "en": "Chullin 71 — Behema and Ḥayya, and Impurity Swallowed Inside",
+          "he": "חולין ע״א — בהמה וחיה, וטומאה בלועה"
+        },
+        "parashah": {
+          "en": "Chullin 71",
+          "he": "חולין דף 71"
+        },
+        "target_shabbat": "2033-12-11",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-71/"
+      },
+      {
+        "id": "cycle-15-chullin-72",
+        "title": {
+          "en": "Chullin 72 — A Rabbinic Decree, a Dead Fetus, and Slaughter That Purifies",
+          "he": "חולין ע״ב — גזירת חכמים, עובר מת ושחיטה המטהרת"
+        },
+        "parashah": {
+          "en": "Chullin 72",
+          "he": "חולין דף 72"
+        },
+        "target_shabbat": "2033-12-12",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-72/"
+      },
+      {
+        "id": "cycle-15-chullin-73",
+        "title": {
+          "en": "Chullin 73 — What Stands to Be Cut, and the Hanging Limb",
+          "he": "חולין ע״ג — העומד לחתוך והאבר המדולדל"
+        },
+        "parashah": {
+          "en": "Chullin 73",
+          "he": "חולין דף 73"
+        },
+        "target_shabbat": "2033-12-13",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-73/"
+      },
+      {
+        "id": "cycle-15-chullin-74",
+        "title": {
+          "en": "Chullin 74 — The Ben Pekua: Fetus or Independent Animal",
+          "he": "חולין ע״ד — בן פקועה: עובר או בהמה בפני עצמה"
+        },
+        "parashah": {
+          "en": "Chullin 74",
+          "he": "חולין דף 74"
+        },
+        "target_shabbat": "2033-12-14",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-74/"
+      },
+      {
+        "id": "cycle-15-chullin-75",
+        "title": {
+          "en": "Chullin 75 — Living Food, a Fetus in a Tereifa, and Rabbi Shimon Shezuri",
+          "he": "חולין ע״ה — אוכל חי, עובר בטרפה ורבי שמעון שזורי"
+        },
+        "parashah": {
+          "en": "Chullin 75",
+          "he": "חולין דף 75"
+        },
+        "target_shabbat": "2033-12-15",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-75/"
+      },
+      {
+        "id": "cycle-15-chullin-76",
+        "title": {
+          "en": "Chullin 76 — The Leg Joint, the Convergence of Sinews, and the Broken Bone",
+          "he": "חולין ע״ו — הארכובה, צומת הגידים והעצם השבורה"
+        },
+        "parashah": {
+          "en": "Chullin 76",
+          "he": "חולין דף 76"
+        },
+        "target_shabbat": "2033-12-16",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-76/"
+      },
+      {
+        "id": "cycle-15-chullin-77",
+        "title": {
+          "en": "Chullin 77 — Covering the Broken Bone, the Placenta, and the Ways of the Amorite",
+          "he": "חולין ע״ז — כיסוי העצם השבורה, השליא ודרכי האמורי"
+        },
+        "parashah": {
+          "en": "Chullin 77",
+          "he": "חולין דף 77"
+        },
+        "target_shabbat": "2033-12-17",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-77/"
+      },
+      {
+        "id": "cycle-15-chullin-78",
+        "title": {
+          "en": "Chullin 78 — Calling Out for Mercy, and “It and Its Offspring”",
+          "he": "חולין ע״ח — לבקש רחמים, ו״אותו ואת בנו״"
+        },
+        "parashah": {
+          "en": "Chullin 78",
+          "he": "חולין דף 78"
+        },
+        "target_shabbat": "2033-12-18",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-78/"
+      },
+      {
+        "id": "cycle-15-chullin-79",
+        "title": {
+          "en": "Chullin 79 — Paternity, Mules, and the Koy",
+          "he": "חולין ע״ט — חוששין לזרע האב, פרדות והכוי"
+        },
+        "parashah": {
+          "en": "Chullin 79",
+          "he": "חולין דף 79"
+        },
+        "target_shabbat": "2033-12-19",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-79/"
+      },
+      {
+        "id": "cycle-15-chullin-80",
+        "title": {
+          "en": "Chullin 80 — Partly a Sheep, Forest Goats, and Slaughter That Is Not Slaughter",
+          "he": "חולין פ׳ — מקצת שה, עזי דבלא ושחיטה שאינה ראויה"
+        },
+        "parashah": {
+          "en": "Chullin 80",
+          "he": "חולין דף 80"
+        },
+        "target_shabbat": "2033-12-20",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-80/"
+      },
+      {
+        "id": "cycle-15-chullin-81",
+        "title": {
+          "en": "Chullin 81 — Uncertain Forewarning and Slaughter That Permits Nothing",
+          "he": "חולין פ״א — התראת ספק ושחיטה שאינה מתירה"
+        },
+        "parashah": {
+          "en": "Chullin 81",
+          "he": "חולין דף 81"
+        },
+        "target_shabbat": "2033-12-21",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-81/"
+      },
+      {
+        "id": "cycle-15-chullin-82",
+        "title": {
+          "en": "Chullin 82 — Heifers, Two Buyers, and Counting Lashes",
+          "he": "חולין פ״ב — פרה ועגלה, שני לקוחות ומניין המלקות"
+        },
+        "parashah": {
+          "en": "Chullin 82",
+          "he": "חולין דף 82"
+        },
+        "target_shabbat": "2033-12-22",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-82/"
+      },
+      {
+        "id": "cycle-15-chullin-83",
+        "title": {
+          "en": "Chullin 83 — Four Festive Days, “One Day,” and Covering the Blood",
+          "he": "חולין פ״ג — ארבעה פרקים, ״יום אחד״ וכיסוי הדם"
+        },
+        "parashah": {
+          "en": "Chullin 83",
+          "he": "חולין דף 83"
+        },
+        "target_shabbat": "2033-12-23",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-83/"
+      },
+      {
+        "id": "cycle-15-chullin-84",
+        "title": {
+          "en": "Chullin 84 — Covering the Blood, Living Within One’s Means, and Honoring One’s Family",
+          "he": "חולין פ״ד — כיסוי הדם, לחיות לפי היכולת וכבוד בני הבית"
+        },
+        "parashah": {
+          "en": "Chullin 84",
+          "he": "חולין דף 84"
+        },
+        "target_shabbat": "2033-12-24",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-84/"
+      },
+      {
+        "id": "cycle-15-chullin-85",
+        "title": {
+          "en": "Chullin 85 — Unfit Slaughter and the Blood for Rabbi Ḥiyya’s Flax",
+          "he": "חולין פ״ה — שחיטה שאינה ראויה והדם לפשתנו של רבי חייא"
+        },
+        "parashah": {
+          "en": "Chullin 85",
+          "he": "חולין דף 85"
+        },
+        "target_shabbat": "2033-12-25",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-85/"
+      },
+      {
+        "id": "cycle-15-chullin-86",
+        "title": {
+          "en": "Chullin 86 — A Kav of Carobs, Unsupervised Slaughter, and One Covering for Many",
+          "he": "חולין פ״ו — קב חרובין, שחיטה שלא בפני רואים וכיסוי אחד לרבים"
+        },
+        "parashah": {
+          "en": "Chullin 86",
+          "he": "חולין דף 86"
+        },
+        "target_shabbat": "2033-12-26",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-86/"
+      },
+      {
+        "id": "cycle-15-chullin-87",
+        "title": {
+          "en": "Chullin 87 — Stealing a Mitzva, the Heretic’s Challenge, and Mixed Blood",
+          "he": "חולין פ״ז — חוטף מצווה, טענת המין ודם שנתערב"
+        },
+        "parashah": {
+          "en": "Chullin 87",
+          "he": "חולין דף 87"
+        },
+        "target_shabbat": "2033-12-27",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-87/"
+      },
+      {
+        "id": "cycle-15-chullin-88",
+        "title": {
+          "en": "Chullin 88 — With What One Covers, and Abraham’s Dust and Ashes",
+          "he": "חולין פ״ח — במה מכסין, ועפר ואפר של אברהם"
+        },
+        "parashah": {
+          "en": "Chullin 88",
+          "he": "חולין דף 88"
+        },
+        "target_shabbat": "2033-12-28",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-88/"
+      },
+      {
+        "id": "cycle-15-chullin-89",
+        "title": {
+          "en": "Chullin 89 — A Thread and a Shoe Strap, Humility, and the Sciatic Nerve",
+          "he": "חולין פ״ט — חוט ושרוך נעל, ענווה וגיד הנשה"
+        },
+        "parashah": {
+          "en": "Chullin 89",
+          "he": "חולין דף 89"
+        },
+        "target_shabbat": "2033-12-29",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-89/"
+      },
+      {
+        "id": "cycle-15-chullin-90",
+        "title": {
+          "en": "Chullin 90 — The Sciatic Nerve on the Altar and the Language of Exaggeration",
+          "he": "חולין צ׳ — גיד הנשה על המזבח ולשון הבאי"
+        },
+        "parashah": {
+          "en": "Chullin 90",
+          "he": "חולין דף 90"
+        },
+        "target_shabbat": "2033-12-30",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-90/"
+      },
+      {
+        "id": "cycle-15-chullin-91",
+        "title": {
+          "en": "Chullin 91 — Jacob’s Struggle, the Ladder, and the Song of the Angels",
+          "he": "חולין צ״א — מאבק יעקב, הסולם ושירת המלאכים"
+        },
+        "parashah": {
+          "en": "Chullin 91",
+          "he": "חולין דף 91"
+        },
+        "target_shabbat": "2033-12-31",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-91/"
+      },
+      {
+        "id": "cycle-15-chullin-92",
+        "title": {
+          "en": "Chullin 92 — The Vine, the Righteous Who Sustain the World, and the Nerve’s Fibers",
+          "he": "חולין צ״ב — הגפן, הצדיקים שהעולם מתקיים בהם וקנוקנות הגיד"
+        },
+        "parashah": {
+          "en": "Chullin 92",
+          "he": "חולין דף 92"
+        },
+        "target_shabbat": "2034-01-01",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-92/"
+      },
+      {
+        "id": "cycle-15-chullin-93",
+        "title": {
+          "en": "Chullin 93 — Forbidden Fats, Membranes, and the Butcher’s Credibility",
+          "he": "חולין צ״ג — חלבים אסורים, קרומים ונאמנות הטבח"
+        },
+        "parashah": {
+          "en": "Chullin 93",
+          "he": "חולין דף 93"
+        },
+        "target_shabbat": "2034-01-02",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-93/"
+      },
+      {
+        "id": "cycle-15-chullin-94",
+        "title": {
+          "en": "Chullin 94 — Deceiving Others and Deceiving Oneself",
+          "he": "חולין צ״ד — גניבת דעת והטעיה עצמית"
+        },
+        "parashah": {
+          "en": "Chullin 94",
+          "he": "חולין דף 94"
+        },
+        "target_shabbat": "2034-01-03",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-94/"
+      },
+      {
+        "id": "cycle-15-chullin-95",
+        "title": {
+          "en": "Chullin 95 — Meat Out of Sight, Omens, and Distinguishing Marks",
+          "he": "חולין צ״ה — בשר שנתעלם מן העין, סימנים וניחוש"
+        },
+        "parashah": {
+          "en": "Chullin 95",
+          "he": "חולין דף 95"
+        },
+        "target_shabbat": "2034-01-04",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-95/"
+      },
+      {
+        "id": "cycle-15-chullin-96",
+        "title": {
+          "en": "Chullin 96 — Recognition, Removing the Nerve, and Its Flavor",
+          "he": "חולין צ״ו — טביעת עין, הסרת הגיד וטעמו"
+        },
+        "parashah": {
+          "en": "Chullin 96",
+          "he": "חולין דף 96"
+        },
+        "target_shabbat": "2034-01-05",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-96/"
+      },
+      {
+        "id": "cycle-15-chullin-97",
+        "title": {
+          "en": "Chullin 97 — Tasting and Measuring Sixty",
+          "he": "חולין צ״ז — טעימה ושיעור שישים"
+        },
+        "parashah": {
+          "en": "Chullin 97",
+          "he": "חולין דף 97"
+        },
+        "target_shabbat": "2034-01-06",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-97/"
+      },
+      {
+        "id": "cycle-15-chullin-98",
+        "title": {
+          "en": "Chullin 98 — Sixty, One Hundred, and the Nazirite's Foreleg",
+          "he": "חולין צ״ח — שישים, מאה וזרוע בשלה"
+        },
+        "parashah": {
+          "en": "Chullin 98",
+          "he": "חולין דף 98"
+        },
+        "target_shabbat": "2034-01-07",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-98/"
+      },
+      {
+        "id": "cycle-15-chullin-99",
+        "title": {
+          "en": "Chullin 99 — Rav Dimi, Abaye, and Nerves Without Flavor",
+          "he": "חולין צ״ט — רב דימי, אביי, וגידים שאין בהם טעם"
+        },
+        "parashah": {
+          "en": "Chullin 99",
+          "he": "חולין דף 99"
+        },
+        "target_shabbat": "2034-01-08",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-99/"
+      },
+      {
+        "id": "cycle-15-chullin-100",
+        "title": {
+          "en": "Chullin 100 — Significant Pieces and the Nerve of a Non-Kosher Animal",
+          "he": "חולין ק׳ — חתיכה הראויה להתכבד וגיד בבהמה טמאה"
+        },
+        "parashah": {
+          "en": "Chullin 100",
+          "he": "חולין דף 100"
+        },
+        "target_shabbat": "2034-01-09",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-100/"
+      },
+      {
+        "id": "cycle-15-chullin-101",
+        "title": {
+          "en": "Chullin 101 — Prohibition upon Prohibition, and the Children of Israel",
+          "he": "חולין ק״א — איסור חל על איסור, ובני ישראל"
+        },
+        "parashah": {
+          "en": "Chullin 101",
+          "he": "חולין דף 101"
+        },
+        "target_shabbat": "2034-01-10",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-101/"
+      },
+      {
+        "id": "cycle-15-chullin-102",
+        "title": {
+          "en": "Chullin 102 — A Limb from a Living Animal",
+          "he": "חולין ק״ב — אבר מן החי"
+        },
+        "parashah": {
+          "en": "Chullin 102",
+          "he": "חולין דף 102"
+        },
+        "target_shabbat": "2034-01-11",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-102/"
+      },
+      {
+        "id": "cycle-15-chullin-103",
+        "title": {
+          "en": "Chullin 103 — Overlapping Prohibitions and the Pleasure of the Throat",
+          "he": "חולין ק״ג — איסורים חופפים והנאת גרונו"
+        },
+        "parashah": {
+          "en": "Chullin 103",
+          "he": "חולין דף 103"
+        },
+        "target_shabbat": "2034-01-12",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-103/"
+      },
+      {
+        "id": "cycle-15-chullin-104",
+        "title": {
+          "en": "Chullin 104 — Bird Meat, Cheese, and the Shared Table",
+          "he": "חולין ק״ד — בשר עוף, גבינה ושולחן אחד"
+        },
+        "parashah": {
+          "en": "Chullin 104",
+          "he": "חולין דף 104"
+        },
+        "target_shabbat": "2034-01-13",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-104/"
+      },
+      {
+        "id": "cycle-15-chullin-105",
+        "title": {
+          "en": "Chullin 105 — Waiting after Meat, Guarding Property, and Table Customs",
+          "he": "חולין ק״ה — המתנה אחרי בשר, שמירת נכסים ומנהגי השולחן"
+        },
+        "parashah": {
+          "en": "Chullin 105",
+          "he": "חולין דף 105"
+        },
+        "target_shabbat": "2034-01-14",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-105/"
+      },
+      {
+        "id": "cycle-15-chullin-106",
+        "title": {
+          "en": "Chullin 106 — Why We Wash Our Hands",
+          "he": "חולין ק״ו — מדוע נוטלים ידיים"
+        },
+        "parashah": {
+          "en": "Chullin 106",
+          "he": "חולין דף 106"
+        },
+        "target_shabbat": "2034-01-15",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-106/"
+      },
+      {
+        "id": "cycle-15-chullin-107",
+        "title": {
+          "en": "Chullin 107 — The Vessel, the Cloth, and the One Who Feeds",
+          "he": "חולין ק״ז — הכלי, המפה והמאכיל"
+        },
+        "parashah": {
+          "en": "Chullin 107",
+          "he": "חולין דף 107"
+        },
+        "target_shabbat": "2034-01-16",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-107/"
+      },
+      {
+        "id": "cycle-15-chullin-108",
+        "title": {
+          "en": "Chullin 108 — A Drop of Milk on a Piece of Meat",
+          "he": "חולין ק״ח — טיפת חלב שנפלה על החתיכה"
+        },
+        "parashah": {
+          "en": "Chullin 108",
+          "he": "חולין דף 108"
+        },
+        "target_shabbat": "2034-01-17",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-108/"
+      },
+      {
+        "id": "cycle-15-chullin-109",
+        "title": {
+          "en": "Chullin 109 — The Udder, the Heart, and Yalta's Question",
+          "he": "חולין ק״ט — הכחל, הלב ושאלת ילתא"
+        },
+        "parashah": {
+          "en": "Chullin 109",
+          "he": "חולין דף 109"
+        },
+        "target_shabbat": "2034-01-18",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-109/"
+      },
+      {
+        "id": "cycle-15-chullin-110",
+        "title": {
+          "en": "Chullin 110 — Rav's Fence and Rami bar Tamrei in Sura",
+          "he": "חולין ק״י — גדר של רב ורמי בר תמרי בסורא"
+        },
+        "parashah": {
+          "en": "Chullin 110",
+          "he": "חולין דף 110"
+        },
+        "target_shabbat": "2034-01-19",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-110/"
+      },
+      {
+        "id": "cycle-15-chullin-111",
+        "title": {
+          "en": "Chullin 111 — Liver, Salted Bowls, and Flavor from Flavor",
+          "he": "חולין קי״א — כבד, פינכא מלוחה ונותן טעם בר נותן טעם"
+        },
+        "parashah": {
+          "en": "Chullin 111",
+          "he": "חולין דף 111"
+        },
+        "target_shabbat": "2034-01-20",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-111/"
+      },
+      {
+        "id": "cycle-15-chullin-112",
+        "title": {
+          "en": "Chullin 112 — Salt, Kutaḥ, and Meat Juices",
+          "he": "חולין קי״ב — מלח, כותח וציר הבשר"
+        },
+        "parashah": {
+          "en": "Chullin 112",
+          "he": "חולין דף 112"
+        },
+        "target_shabbat": "2034-01-21",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-112/"
+      },
+      {
+        "id": "cycle-15-chullin-113",
+        "title": {
+          "en": "Chullin 113 — Salting, Rinsing, and the Three Kids",
+          "he": "חולין קי״ג — מליחה, הדחה ושלושה \"גדי\""
+        },
+        "parashah": {
+          "en": "Chullin 113",
+          "he": "חולין דף 113"
+        },
+        "target_shabbat": "2034-01-22",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-113/"
+      },
+      {
+        "id": "cycle-15-chullin-114",
+        "title": {
+          "en": "Chullin 114 — Whose Milk, and Why Not Benefit",
+          "he": "חולין קי״ד — חלב של מי, ומדוע אסור בהנאה"
+        },
+        "parashah": {
+          "en": "Chullin 114",
+          "he": "חולין דף 114"
+        },
+        "target_shabbat": "2034-01-23",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-114/"
+      },
+      {
+        "id": "cycle-15-chullin-115",
+        "title": {
+          "en": "Chullin 115 — Products of Sin and the Sources for Meat and Milk",
+          "he": "חולין קט״ו — תוצרי עבירה ומקורות בשר בחלב"
+        },
+        "parashah": {
+          "en": "Chullin 115",
+          "he": "חולין דף 115"
+        },
+        "target_shabbat": "2034-01-24",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-115/"
+      },
+      {
+        "id": "cycle-15-chullin-116",
+        "title": {
+          "en": "Chullin 116 — Peacock in Milk and the Rennet of the Stomach",
+          "he": "חולין קט״ז — ראש טווס בחלב וקיבת הבהמה"
+        },
+        "parashah": {
+          "en": "Chullin 116",
+          "he": "חולין דף 116"
+        },
+        "target_shabbat": "2034-01-25",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-116/"
+      },
+      {
+        "id": "cycle-15-chullin-117",
+        "title": {
+          "en": "Chullin 117 — Fat and Blood, and What Joins to an Egg-Bulk",
+          "he": "חולין קי״ז — חלב ודם, ומה מצטרף לכביצה"
+        },
+        "parashah": {
+          "en": "Chullin 117",
+          "he": "חולין דף 117"
+        },
+        "target_shabbat": "2034-01-26",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-117/"
+      },
+      {
+        "id": "cycle-15-chullin-118",
+        "title": {
+          "en": "Chullin 118 — Handles and Protective Coverings",
+          "he": "חולין קי״ח — ידות ושומרים"
+        },
+        "parashah": {
+          "en": "Chullin 118",
+          "he": "חולין דף 118"
+        },
+        "target_shabbat": "2034-01-27",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-118/"
+      },
+      {
+        "id": "cycle-15-chullin-119",
+        "title": {
+          "en": "Chullin 119 — Bones, Pods, and a Single Hair",
+          "he": "חולין קי״ט — עצמות, תרמילים ושערה אחת"
+        },
+        "parashah": {
+          "en": "Chullin 119",
+          "he": "חולין דף 119"
+        },
+        "target_shabbat": "2034-01-28",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-119/"
+      },
+      {
+        "id": "cycle-15-chullin-120",
+        "title": {
+          "en": "Chullin 120 — Gravy, Spices, and Drinking What Is Forbidden to Eat",
+          "he": "חולין ק״כ — רוטב, קיפה ושתיית מה שאסור באכילה"
+        },
+        "parashah": {
+          "en": "Chullin 120",
+          "he": "חולין דף 120"
+        },
+        "target_shabbat": "2034-01-29",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-120/"
+      },
+      {
+        "id": "cycle-15-chullin-121",
+        "title": {
+          "en": "Chullin 121 — Meat Residue, Horns, and the Twitching Animal",
+          "he": "חולין קכ״א — אלל, קרניים והבהמה המפרכסת"
+        },
+        "parashah": {
+          "en": "Chullin 121",
+          "he": "חולין דף 121"
+        },
+        "target_shabbat": "2034-01-30",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-121/"
+      },
+      {
+        "id": "cycle-15-chullin-122",
+        "title": {
+          "en": "Chullin 122 — Skins That Count as Flesh",
+          "he": "חולין קכ״ב — עורות שעורן כבשרן"
+        },
+        "parashah": {
+          "en": "Chullin 122",
+          "he": "חולין דף 122"
+        },
+        "target_shabbat": "2034-01-31",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-122/"
+      },
+      {
+        "id": "cycle-15-chullin-123",
+        "title": {
+          "en": "Chullin 123 — Flaying the Hide and Tearing the Garment",
+          "he": "חולין קכ״ג — המפשיט והבגד שנקרע"
+        },
+        "parashah": {
+          "en": "Chullin 123",
+          "he": "חולין דף 123"
+        },
+        "target_shabbat": "2034-02-01",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-123/"
+      },
+      {
+        "id": "cycle-15-chullin-124",
+        "title": {
+          "en": "Chullin 124 — The Divided Oven and Half Olive-Bulks on a Hide",
+          "he": "חולין קכ״ד — התנור החלוק וחצאי זיתים על העור"
+        },
+        "parashah": {
+          "en": "Chullin 124",
+          "he": "חולין דף 124"
+        },
+        "target_shabbat": "2034-02-02",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-124/"
+      },
+      {
+        "id": "cycle-15-chullin-125",
+        "title": {
+          "en": "Chullin 125 — Thigh Bones and Touching as Overlying",
+          "he": "חולין קכ״ה — קוליות, ונגיעה כהאהלה"
+        },
+        "parashah": {
+          "en": "Chullin 125",
+          "he": "חולין דף 125"
+        },
+        "target_shabbat": "2034-02-03",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-125/"
+      },
+      {
+        "id": "cycle-15-chullin-126",
+        "title": {
+          "en": "Chullin 126 — The Dog on the Threshold and the Half-Earth Mouse",
+          "he": "חולין קכ״ו — הכלב שעל האסקופה והעכבר שחציו אדמה"
+        },
+        "parashah": {
+          "en": "Chullin 126",
+          "he": "חולין דף 126"
+        },
+        "target_shabbat": "2034-02-04",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-126/"
+      },
+      {
+        "id": "cycle-15-chullin-127",
+        "title": {
+          "en": "Chullin 127 — Creatures of Land and Sea, and the Hanging Limb",
+          "he": "חולין קכ״ז — בריות יבשה וים, והאבר המדולדל"
+        },
+        "parashah": {
+          "en": "Chullin 127",
+          "he": "חולין דף 127"
+        },
+        "target_shabbat": "2034-02-05",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-127/"
+      },
+      {
+        "id": "cycle-15-chullin-128",
+        "title": {
+          "en": "Chullin 128 — Handles, Designation, and a Limb from the Living",
+          "he": "חולין קכ״ח — יד, מחשבה ואבר מן החי"
+        },
+        "parashah": {
+          "en": "Chullin 128",
+          "he": "חולין דף 128"
+        },
+        "target_shabbat": "2034-02-06",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-128/"
+      },
+      {
+        "id": "cycle-15-chullin-129",
+        "title": {
+          "en": "Chullin 129 — Food That Is Not Food, and the Hanging Human Limb",
+          "he": "חולין קכ״ט — אוכל שאינו אוכל, ואבר האדם המדולדל"
+        },
+        "parashah": {
+          "en": "Chullin 129",
+          "he": "חולין דף 129"
+        },
+        "target_shabbat": "2034-02-07",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-129/"
+      },
+      {
+        "id": "cycle-15-chullin-130",
+        "title": {
+          "en": "Chullin 130 — The Gifts of the Priesthood",
+          "he": "חולין ק״ל — מתנות כהונה"
+        },
+        "parashah": {
+          "en": "Chullin 130",
+          "he": "חולין דף 130"
+        },
+        "target_shabbat": "2034-02-08",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-130/"
+      },
+      {
+        "id": "cycle-15-chullin-131",
+        "title": {
+          "en": "Chullin 131 — Levites, the Poor, and the Priest's Daughter",
+          "he": "חולין קל״א — לויים, עניים ובת כהן"
+        },
+        "parashah": {
+          "en": "Chullin 131",
+          "he": "חולין דף 131"
+        },
+        "target_shabbat": "2034-02-09",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-131/"
+      },
+      {
+        "id": "cycle-15-chullin-132",
+        "title": {
+          "en": "Chullin 132 — Who Gives, Who Receives, and How the Gifts Are Eaten",
+          "he": "חולין קל״ב — מי נותן, מי מקבל וכיצד אוכלים מתנות"
+        },
+        "parashah": {
+          "en": "Chullin 132",
+          "he": "חולין דף 132"
+        },
+        "target_shabbat": "2034-02-10",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-132/"
+      },
+      {
+        "id": "cycle-15-chullin-133",
+        "title": {
+          "en": "Chullin 133 — The Modest Priest and the Unworthy Student",
+          "he": "חולין קל״ג — הכהן הצנוע והתלמיד שאינו הגון"
+        },
+        "parashah": {
+          "en": "Chullin 133",
+          "he": "חולין דף 133"
+        },
+        "target_shabbat": "2034-02-11",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-133/"
+      },
+      {
+        "id": "cycle-15-chullin-134",
+        "title": {
+          "en": "Chullin 134 — The Convert's Cow and the Hand of Pinehas",
+          "he": "חולין קל״ד — פרתו של הגר וידו של פנחס"
+        },
+        "parashah": {
+          "en": "Chullin 134",
+          "he": "חולין דף 134"
+        },
+        "target_shabbat": "2034-02-12",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-134/"
+      },
+      {
+        "id": "cycle-15-chullin-135",
+        "title": {
+          "en": "Chullin 135 — The First Shearing",
+          "he": "חולין קל״ה — ראשית הגז"
+        },
+        "parashah": {
+          "en": "Chullin 135",
+          "he": "חולין דף 135"
+        },
+        "target_shabbat": "2034-02-13",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-135/"
+      },
+      {
+        "id": "cycle-15-chullin-136",
+        "title": {
+          "en": "Chullin 136 — Rabbi Ilai, the First Shearing, and Three Lenient Elders",
+          "he": "חולין קל״ו — רבי עילאי, ראשית הגז ושלושה זקנים"
+        },
+        "parashah": {
+          "en": "Chullin 136",
+          "he": "חולין דף 136"
+        },
+        "target_shabbat": "2034-02-14",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-136/"
+      },
+      {
+        "id": "cycle-15-chullin-137",
+        "title": {
+          "en": "Chullin 137 — Only Sheep, How Many, and Abba Arikha",
+          "he": "חולין קל״ז — רק רחלים, כמה, ואבא אריכא"
+        },
+        "parashah": {
+          "en": "Chullin 137",
+          "he": "חולין דף 137"
+        },
+        "target_shabbat": "2034-02-15",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-137/"
+      },
+      {
+        "id": "cycle-15-chullin-138",
+        "title": {
+          "en": "Chullin 138 — The Small Garment and the Sending of the Nest",
+          "he": "חולין קל״ח — בגד קטן ושילוח הקן"
+        },
+        "parashah": {
+          "en": "Chullin 138",
+          "he": "חולין דף 138"
+        },
+        "target_shabbat": "2034-02-16",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-138/"
+      },
+      {
+        "id": "cycle-15-chullin-139",
+        "title": {
+          "en": "Chullin 139 — The Fleeing Dove, the Pledge, and a Nest on a Man's Head",
+          "he": "חולין קל״ט — היונה שמרדה, הנדר, וקן בראשו של אדם"
+        },
+        "parashah": {
+          "en": "Chullin 139",
+          "he": "חולין דף 139"
+        },
+        "target_shabbat": "2034-02-17",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-139/"
+      },
+      {
+        "id": "cycle-15-chullin-140",
+        "title": {
+          "en": "Chullin 140 — Kosher Birds, Fit Fledglings, and a Hovering Mother",
+          "he": "חולין ק״מ — צפור טהורה, אפרוחים ראויים ואם מעופפת"
+        },
+        "parashah": {
+          "en": "Chullin 140",
+          "he": "חולין דף 140"
+        },
+        "target_shabbat": "2034-02-18",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-140/"
+      },
+      {
+        "id": "cycle-15-chullin-141",
+        "title": {
+          "en": "Chullin 141 — Sending Again and Again",
+          "he": "חולין קמ״א — שלח תשלח — אפילו מאה פעמים"
+        },
+        "parashah": {
+          "en": "Chullin 141",
+          "he": "חולין דף 141"
+        },
+        "target_shabbat": "2034-02-19",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-141/"
+      },
+      {
+        "id": "cycle-15-chullin-142",
+        "title": {
+          "en": "Chullin 142 — The Reward of the Light Mitzva",
+          "he": "חולין קמ״ב — שכר המצוה הקלה"
+        },
+        "parashah": {
+          "en": "Chullin 142",
+          "he": "חולין דף 142"
+        },
+        "target_shabbat": "2034-02-20",
+        "category": "talmud",
+        "url": "https://moriahise.github.io/Daf-Yomi/shiur/cycle-15-chullin-142/"
       }
     ],
     "calendar": {
@@ -53502,378 +55476,378 @@
     "total": 71035,
     "cards": [
       {
-        "id": "ye-75796",
-        "title": "Why do Kisidran years only occur when starting on a Tuesday or non-leap Thursday?",
+        "id": "ye-75748",
+        "title": "Can you fast for half a day?",
         "titles": {
-          "en": "Why do Kisidran years only occur when starting on a Tuesday or non-leap Thursday?",
+          "en": "Can you fast for half a day?",
           "he": ""
         },
         "language": "en",
-        "question": "A careful analysis of the Tur's calendar chart will reveal that the only time the months alternate throughout the entirety of the year (with the exception of Adar Aleph) is if Rosh HaShanah is a Tuesd",
-        "answer": "Modular arithmetic time: 385 mod 7 = 0 384 mod 7 = 6 383 mod 7 = 5 355 mod 7 = 5 354 mod 7 = 4 353 mod 7 = 3 That's how far Rosh Hashana moves from year to year. The Kisidran options are 4 and 6. So: if RH is on Monday, the next one would be on Frida",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-75796",
-        "source_url": "https://judaism.stackexchange.com/questions/75796/why-do-kisidran-years-only-occur-when-starting-on-a-tuesday-or-non-leap-thursday",
-        "author": "Double AA",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-9687df9a7a392f47041f752b"
-      },
-      {
-        "id": "ye-57570",
-        "title": "Moreh Nevuchim Online",
-        "titles": {
-          "en": "Moreh Nevuchim Online",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Is the Hebrew text of Maimonides' Moreh HaNevuchim available for free online? (In text form rather than Pdf).",
-        "answer": "Hebrew: Ibn Tibon, Schwartz, and Kapach: http://mobile.tora.ws/ Schwartz: http://press.tau.ac.il/perplexed/toc.asp Kapach: http://www.daat.ac.il/daat/mahshevt/more/shaar-2.htm English (Friedlander) http://www.sacred-texts.com/jud/gfp/ Ibn Tibon and F",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-57570",
-        "source_url": "https://judaism.stackexchange.com/questions/57570/moreh-nevuchim-online",
-        "author": "Popular Isn't Right",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-9687df9a7a392f47041f752b"
-      },
-      {
-        "id": "ye-37665",
-        "title": "Finished Kriat Shema after the deadline",
-        "titles": {
-          "en": "Finished Kriat Shema after the deadline",
-          "he": ""
-        },
-        "language": "en",
-        "question": "If I start the Shema before the zman but I finish the 1st 3 paragraphs after the alloted time, what is the halacha?",
-        "answer": "There is a machlokes haposkim what portion of Shma is min hatorah (Aruch hashulchan 58:16: 1. First pasuk 2. first parsha 3. First 2 parshios 4. All 3 parshios Thus, if the sof zman krias shma arrived during Shma, at least you fulfilled the mitzva mi",
+        "question": "Is there any story in the torah or talmud about, half a day fast? Like from morning until dinner?",
+        "answer": "Can you fast half a day? 10 Tevet on a Friday by Rabbi Ethan Tucker goes into detail on the subject. He first discusses a fast that occurred on Friday and whether one must fast to the end even though it is already Shabbos. He discusses this in terms ",
         "answer_count": 2,
         "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-37665",
-        "source_url": "https://judaism.stackexchange.com/questions/37665/finished-kriat-shema-after-the-deadline",
-        "author": "Yoni",
+        "category": "talmud",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-75748",
+        "source_url": "https://judaism.stackexchange.com/questions/75748/can-you-fast-for-half-a-day",
+        "author": "sabbahillel",
         "author_url": null,
         "license": "CC BY-SA 3.0",
         "snapshot": "v1-9687df9a7a392f47041f752b"
       },
       {
-        "id": "ye-21955",
-        "title": "Should we use a picture of the Western Wall as a “mizrach”?",
+        "id": "ye-57551",
+        "title": "Shelosha Ushloshim Ushlosh Meyot - mi yodeya?",
         "titles": {
-          "en": "Should we use a picture of the Western Wall as a “mizrach”?",
+          "en": "Shelosha Ushloshim Ushlosh Meyot - mi yodeya?",
           "he": ""
         },
         "language": "en",
-        "question": "Shulchan Oruch Horav 90 (22) advises against davenning in front of decorations on the wall of the shul. Is it, therefore, a good thing to use a picture of the Western Wall as a “mizrach” (\"mizrach\" re",
-        "answer": "The relevant quote from Shulchan Aruch Harav is as follows (my own translation): בגדים המצויירים שתולים בכותלי בית הכנסת לנוי אע\"פ שמן הדין אין בהם משום חציצה אין נכון להתפלל כנגדם כדי שלא יהא מביט בציורם ולא יכוין בתפלתו ואם יקרה לו להתפלל נגדם יעצי",
+        "question": "Who knows three hundred thirty three? שלשה ושלושים ושלוש מאות - מי יודע?‏ The traditional Passover song \"Echad - mi yodeya\" implies a possible presupposition that there is a Jewish significance to be ",
+        "answer": "333 is the Gematria of שלג (snow) as well as שכחה (forgetfulness). Rabbi Tzadok of Lublin notes the connection in that the coldness of Amalek which cools excitement for Torah and Mitzvos. Source .",
+        "answer_count": 3,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-57551",
+        "source_url": "https://judaism.stackexchange.com/questions/57551/shelosha-ushloshim-ushlosh-meyot-mi-yodeya",
+        "author": "Yishai",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-9687df9a7a392f47041f752b"
+      },
+      {
+        "id": "ye-37639",
+        "title": "Why is Chad Gadya a mix of Hebrew and Aramaic?",
+        "titles": {
+          "en": "Why is Chad Gadya a mix of Hebrew and Aramaic?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Chad Gadya (recited at the end of the Passover seder ) is written in a mix of Hebrew and Aramaic. Specifically, most of the verbs are in Hebrew, except for זבין (bought) and אתא (came), and most of th",
+        "answer": "The first attestation of Chad Gadya in print is in the Prague Haggadah of 1590 ( online source ). It is thought by some to have been modelled on a German folk song, and thus composed at such a time as Aramaic was no longer being spoken. This may acco",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-21955",
-        "source_url": "https://judaism.stackexchange.com/questions/21955/should-we-use-a-picture-of-the-western-wall-as-a-mizrach",
-        "author": "Michoel",
+        "url": "https://shekhina.org/qa.html?id=ye-37639",
+        "source_url": "https://judaism.stackexchange.com/questions/37639/why-is-chad-gadya-a-mix-of-hebrew-and-aramaic",
+        "author": "Shimon bM",
         "author_url": null,
         "license": "CC BY-SA 3.0",
         "snapshot": "v1-9687df9a7a392f47041f752b"
       },
       {
-        "id": "ye-6224",
-        "title": "Ideology of R' S. R. Hirsch",
+        "id": "ye-21942",
+        "title": "Moving Sefer Torah with Tallis (source?)",
         "titles": {
-          "en": "Ideology of R' S. R. Hirsch",
+          "en": "Moving Sefer Torah with Tallis (source?)",
           "he": ""
         },
         "language": "en",
-        "question": "Perhaps someone can summarize the idea of \"Torah im Derech Eretz\" as endorsed by R' Samson Raphael Hirsch.",
-        "answer": "http://www.stevens.edu/golem/llevine/rsrh/danziger_tide.pdf",
+        "question": "Often times, when someone will move a Sefer Torah from one place to another, on top of what the Sefer Torah is already normally covered with, he will put an additional covering of a Tallis-Gadol. Wher",
+        "answer": "Tzedaka U'Mishpot 16:2 note 3 indictaes that he has been unable to find a source for this Minhag. וראיתי נוהגים כשמוליכים ס״ת ביחיד עוטפין אותו בטלית ולא מצאתי עדיין מקור לזה.‏ I have seen people who wrap the Sefer Torah in a Tallis when they take it",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "tanach",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-6224",
-        "source_url": "https://judaism.stackexchange.com/questions/6224/ideology-of-r-s-r-hirsch",
-        "author": "SimchasTorah",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-21942",
+        "source_url": "https://judaism.stackexchange.com/questions/21942/moving-sefer-torah-with-tallis-source",
+        "author": "Gershon Gold",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-9687df9a7a392f47041f752b"
+      },
+      {
+        "id": "ye-6183",
+        "title": "Rambam in the Original Judeo Arabic",
+        "titles": {
+          "en": "Rambam in the Original Judeo Arabic",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Any one know where I can find any of Rambam's works in the original Judeo-Arabic (preferably online and not a manuscript but an easily readable text)?",
+        "answer": "Mekitzei Nirdamim published three volumes of the Rambam's responsa with facing columns of Judeo-Arabic and Hebrew (Jerusalem, 1958-1961). These are available on Hebrewbooks ( vol. 1 , vol. 2 , vol. 3 ).",
+        "answer_count": 5,
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-6183",
+        "source_url": "https://judaism.stackexchange.com/questions/6183/rambam-in-the-original-judeo-arabic",
+        "author": "Alex",
         "author_url": null,
         "license": "CC BY-SA 2.5",
         "snapshot": "v1-9687df9a7a392f47041f752b"
       },
       {
-        "id": "ye-144435",
-        "title": "Checking mezuzos – must they be replaced from the same place from which they were taken",
+        "id": "ye-144386",
+        "title": "Why isn’t ‘Zechor yemot olam…’ a mitzvah?",
         "titles": {
-          "en": "Checking mezuzos – must they be replaced from the same place from which they were taken",
+          "en": "Why isn’t ‘Zechor yemot olam…’ a mitzvah?",
           "he": ""
         },
         "language": "en",
-        "question": "I have seen that people when taking down mezuzos to check them, label them to put them back in the same place from which they were taken. I could understand doing this for an area where the requiremen",
-        "answer": "According to the website Mezuzah Maven , it's about preserving their obligatory status: One honors a mitzvah by taking care not to downgrade its status. Therefore, if a mezuzah is proudly fulfilling its mission on a doorway that is fully obligated, s",
+        "question": "In Parshas Haazinu ( 32:7 ) we are told: זְכֹר יְמוֹת עוֹלָם בִּינוּ שְׁנוֹת דּוֹר־וָדוֹר שְׁאַל אָבִיךָ וְיַגֵּדְךָ זְקֵנֶיךָ וְיֹאמְרוּ לָךְ׃ Remember the days of old consider the years of many gene",
+        "answer": "You are of course correct that the classical monei hamitzvot do not count zekhor yemot olam as one of the 613 mitzvot . However, it is worth noting the words of R. Tazdok HaKohen of Lublin in his Sefer HaZikhronot, mitzvah 3 (printed as an appendix t",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-144435",
-        "source_url": "https://judaism.stackexchange.com/questions/144435/checking-mezuzos-must-they-be-replaced-from-the-same-place-from-which-they-wer",
-        "author": "shmosel",
+        "url": "https://shekhina.org/qa.html?id=ye-144386",
+        "source_url": "https://judaism.stackexchange.com/questions/144386/why-isn-t-zechor-yemot-olam-a-mitzvah",
+        "author": "Joel K",
         "author_url": null,
         "license": "CC BY-SA 4.0",
         "snapshot": "v1-9687df9a7a392f47041f752b"
       },
       {
-        "id": "ye-128524",
-        "title": "Does hearing the megillah over the internet fulfill the mitzvah?",
+        "id": "ye-128494",
+        "title": "Question about Joseph the Righteous, Yoshke, and Capture and Enclothing by the Sitra Ahra",
         "titles": {
-          "en": "Does hearing the megillah over the internet fulfill the mitzvah?",
+          "en": "Question about Joseph the Righteous, Yoshke, and Capture and Enclothing by the Sitra Ahra",
           "he": ""
         },
         "language": "en",
-        "question": "Does hearing the megillah read over the internet fulfill the mitzvah? This is not the first year of Covid restrictions, surely it was considered in 2020 or 2021. I would imagine this is similar to the",
-        "answer": "During COVID, OU published the following ruling on the topic, allowing it only in the most extreme cases. Those who are ill or have had serious exposure and must remain in isolation must not come to shul. To fulfill the Mitzvah, they should have a ko",
+        "question": "Still aspects unanswered, please see edit at bottom of post if interested. The book Divine and Demonic in the Poetic Mythology of the Zohar (p. 247) discusses the concept of the \"Other side\" \"capturin",
+        "answer": "Okay, I'm not a master of Kabbalah, but I read the link you brought and I think I can explain what he says on my very basic level of understanding: 1. Why did MBJ's soul become enclothed in these arch-villains? Ramchal explains that Yerov'am (Jeroboa",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "kabbalah",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-128494",
+        "source_url": "https://judaism.stackexchange.com/questions/128494/question-about-joseph-the-righteous-yoshke-and-capture-and-enclothing-by-the-s",
+        "author": "Harel13",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-9687df9a7a392f47041f752b"
+      },
+      {
+        "id": "ye-108474",
+        "title": "What is the meaning of \"Cursed be...\"?",
+        "titles": {
+          "en": "What is the meaning of \"Cursed be...\"?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "For example: \" Cursed be he who perverts the judgment of the stranger, the orphan, or the widow. And all the people shall say, Amen! \" Do we have any idea what the curse consists of? There are many in",
+        "answer": "The word ariri in Hebrew means solitary, left alone, without posterity. The gemara in Shevuot 36a explains that arur (cursed) has an element of ostracism (being out of the community), one of a curse and one of oath. So the curse itself is to be outsi",
         "answer_count": 2,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-128524",
-        "source_url": "https://judaism.stackexchange.com/questions/128524/does-hearing-the-megillah-over-the-internet-fulfill-the-mitzvah",
+        "url": "https://shekhina.org/qa.html?id=ye-108474",
+        "source_url": "https://judaism.stackexchange.com/questions/108474/what-is-the-meaning-of-cursed-be",
         "author": "mbloch",
         "author_url": null,
         "license": "CC BY-SA 4.0",
         "snapshot": "v1-9687df9a7a392f47041f752b"
       },
       {
-        "id": "ye-108514",
-        "title": "Eilu V'Eilu from Heaven - who said it applies to every Rabbi?",
+        "id": "ye-91043",
+        "title": "Elijah coming on Shabbos or Yom Tov day",
         "titles": {
-          "en": "Eilu V'Eilu from Heaven - who said it applies to every Rabbi?",
+          "en": "Elijah coming on Shabbos or Yom Tov day",
           "he": ""
         },
         "language": "en",
-        "question": "IIRC, the only examples of Elu Ve'elu (אלו ואלו דברי אלקים חיים) appear in the Talmud in the name of the Heaven (see here ): Machlokes B\"H and B\"S (see for example Eruvin 13b ): ... a Divine Voice eme",
-        "answer": "THe closest I could find is Rashi on Kohelet 12.11 : דִּבְרֵי חֲכָמִים כַּדָּרְבֹנוֹת וּכְמַשְׂמְרוֹת נְטוּעִים בַּעֲלֵי אֲסֻפּוֹת נִתְּנוּ מֵרֹעֶה אֶחָד׃ The sayings of the wise are like goads, like nails fixed in prodding sticks. They were given by",
+        "question": "The Gemara says that Jewish people have already been assured that Elijah will come neither on a Friday nor on the eve of a Festival, due to the exertion. If that's the case, can Elijah come on Shabbos",
+        "answer": "The relevant source is Eruvin 43 . Essentially, the gemara there does not come to a conclusion as to whether Elijah can come on Shabbat or Yom Tov. It depends on whether there is a concept of techum shabbat in the air, which would prevent Elijah comi",
         "answer_count": 1,
         "provider": "miyodeya",
-        "category": "talmud",
+        "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-108514",
-        "source_url": "https://judaism.stackexchange.com/questions/108514/eilu-veilu-from-heaven-who-said-it-applies-to-every-rabbi",
-        "author": "Al Berko",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-9687df9a7a392f47041f752b"
-      },
-      {
-        "id": "ye-91103",
-        "title": "How do we exercise free will when influenced on so many levels?",
-        "titles": {
-          "en": "How do we exercise free will when influenced on so many levels?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "In Judaism, there is a concept of free will; but, from many sciences and probably our own experiences we know for a fact that many factors influence our decision-making process, and many of them affec",
-        "answer": "You said it yourself! \"many factors influence our decision making \" the concept of \"decision making\" is by definition free will. The fact that in any given situation, we can choose how to proceed, that is free will. You're right that in many situatio",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-91103",
-        "source_url": "https://judaism.stackexchange.com/questions/91103/how-do-we-exercise-free-will-when-influenced-on-so-many-levels",
-        "author": "aBochur",
+        "url": "https://shekhina.org/qa.html?id=ye-91043",
+        "source_url": "https://judaism.stackexchange.com/questions/91043/elijah-coming-on-shabbos-or-yom-tov-day",
+        "author": "Joel K",
         "author_url": null,
         "license": "CC BY-SA 3.0",
         "snapshot": "v1-9687df9a7a392f47041f752b"
       },
       {
-        "id": "ye-202309288193978",
-        "title": "הדס שנשר עלה אחד או שניים",
+        "id": "ye-2023092813139786",
+        "title": "חלה מתוקה בלילה ראשון בסוכה",
         "titles": {
           "en": "",
-          "he": "הדס שנשר עלה אחד או שניים"
+          "he": "חלה מתוקה בלילה ראשון בסוכה"
         },
         "language": "he",
-        "question": "הדס משולש, אבל עלה אחד או שניים לאורך ההדס נשרו [ורואים שבמקור היה משולש]. האם זה כשר לכתחילה. או שנחשב רק כמו רובו משולש? אם נשר עלה בתוך שיעור ההדס המחוייב הוא פחות מהודר. עי' שו\"ע סי' תרמו ס\"ה, שהה",
+        "question": "האם ניתן לברך המוציא על 216 גרם חלה חצי מתוקה / מתוקה בסוכה בלילה הראשון או שחייב פת המוציא ממש כיוון שזה דאורייתא? שלום וברכה איכשהוא מעורבבים כאן בשאלה שני נושאים. יש נושא שהוא מה הברכה על חלה מתוקה",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
-        "category": "halacha",
+        "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-202309288193978",
-        "source_url": "https://din.org.il/2023/09/28/%d7%94%d7%93%d7%a1-%d7%a9%d7%a0%d7%a9%d7%a8-%d7%a2%d7%9c%d7%94-%d7%90%d7%97%d7%93-%d7%90%d7%95-%d7%a9%d7%a0%d7%99%d7%99%d7%9d/",
+        "url": "https://shekhina.org/qa.html?id=ye-2023092813139786",
+        "source_url": "https://din.org.il/2023/09/28/%d7%97%d7%9c%d7%94-%d7%9e%d7%aa%d7%95%d7%a7%d7%94-%d7%91%d7%9c%d7%99%d7%9c%d7%94-%d7%a8%d7%90%d7%a9%d7%95%d7%9f-%d7%91%d7%a1%d7%95%d7%9b%d7%94/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
         "snapshot": "v1-9687df9a7a392f47041f752b"
       },
       {
-        "id": "ye-2022100312124214",
-        "title": "פתיחת הארון בתפילות ראש השנה ויום כיפור",
+        "id": "ye-2022100210313261",
+        "title": "דאורדורנט ביום כיפור",
         "titles": {
           "en": "",
-          "he": "פתיחת הארון בתפילות ראש השנה ויום כיפור"
+          "he": "דאורדורנט ביום כיפור"
         },
         "language": "he",
-        "question": "במהלך חזרת הש\"ץ בראש השנה, ישנם כמה פעמים שפותחיםסוגרים את ארון הקודש.רציתי להבין מדוע עושים זאת? מתי עושים זאת? והאם יש בזה כללים מסויימים או שזה פשוט מנהגים שונים? שלום וברכה פתיחת ארון הקודש זה אקט",
+        "question": "שלום לכבוד הרבניםאדם שחושש מריח רע ביום כיפור, האם יכול להתיז דאודורנט ספריי בבוקר קודם יציאתו לתפילת שחרית?תודה רבה שלום וברכה בס' פסקי תשובות סי' תריד סעי' א הביא מס' קיצור הל' מועדים שאסור לשים דאו",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-2022100312124214",
-        "source_url": "https://din.org.il/2022/10/03/%d7%a4%d7%aa%d7%99%d7%97%d7%aa-%d7%94%d7%90%d7%a8%d7%95%d7%9f-%d7%91%d7%aa%d7%a4%d7%99%d7%9c%d7%95%d7%aa-%d7%a8%d7%90%d7%a9-%d7%94%d7%a9%d7%a0%d7%94-%d7%95%d7%99%d7%95%d7%9d-%d7%9b%d7%99%d7%a4%d7%95/",
+        "url": "https://shekhina.org/qa.html?id=ye-2022100210313261",
+        "source_url": "https://din.org.il/2022/10/02/%d7%93%d7%90%d7%95%d7%a8%d7%93%d7%95%d7%a8%d7%a0%d7%98-%d7%91%d7%99%d7%95%d7%9d-%d7%9b%d7%99%d7%a4%d7%95%d7%a8-3/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
         "snapshot": "v1-9687df9a7a392f47041f752b"
       },
       {
-        "id": "ye-141213",
-        "title": "הרהור על תמונות של רגליים",
+        "id": "yeshiva-144725",
+        "title": "האם אפשר לכתוב בכתובה סכום של מעל מיליון?",
         "titles": {
           "en": "",
-          "he": "הרהור על תמונות של רגליים"
+          "he": ""
         },
         "language": "he",
-        "question": "שלום וברכה מדובר פה על אדם שמאוד מתאפק לא לא להסתכל על תמונות לא צנועות אך מרוב שהוא כבר מתאפק (זמן רב-מעל חודש וחצי) הדבר היחיד שעוד ירגיע אותו זה להסתכל על תמונות של רגליים מה הדין? שלום. תרגיל את ע",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "yeshiva",
-        "category": "halacha",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-141213",
-        "source_url": "https://www.yeshiva.org.il/ask/141213",
-        "author": "הרב אליקים לבנון",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-9687df9a7a392f47041f752b"
-      },
-      {
-        "id": "ye-150365",
-        "title": "שאלה בנושא זוגיות - האם לחכות לאחר פרידה מבחור?",
-        "titles": {
-          "en": "",
-          "he": "שאלה בנושא זוגיות - האם לחכות לאחר פרידה מבחור?"
-        },
-        "language": "he",
-        "question": "שלום כבוד הרב, אני בת 23 תכף, עד היום הייתי בזוגיות של שנתיים עם בחור טוב נפרדנו היום כי הוא היה מבולבל לגבי רגשותיו , אבל אהב אותי מאוד , משהו בקשר הזה מרגיש לי לא סתם ואני מפחדת לפתח תקוות וציפיות ל",
+        "question": "אם הבעל אומר שהוא רוצה יותר ממיליון ומביא את הכסף כהוכחה האם נותנים לו אז? או שהוא מביא חפץ בשווי של יותר ממיליון שקל/דולר או שהוא עשיר מאוד שגם הסכום הזה הוא לא בעיה בשבילו מה אז?",
         "answer": "",
         "answer_count": 1,
         "provider": "yeshiva",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-150365",
-        "source_url": "https://www.yeshiva.org.il/ask/150365",
-        "author": "הרב אליקים לבנון",
+        "url": "https://shekhina.org/qa.html?id=yeshiva-144725",
+        "source_url": "https://www.yeshiva.org.il/ask/144725",
+        "author": "הרב שמואל אריאל",
         "author_url": null,
         "license": "",
         "snapshot": "v1-9687df9a7a392f47041f752b"
       },
       {
-        "id": "din-url-abaa47b1d491615637e85b11",
-        "title": "הורדת שכבת פלאק מהשיניים עם היד – בשבת",
+        "id": "ye-150340",
+        "title": "שאלות על ה - אהבת ה’, תפילה, חזרה בתשובה ולהודות לה’",
         "titles": {
           "en": "",
-          "he": ""
+          "he": "שאלות על ה - אהבת ה’, תפילה, חזרה בתשובה ולהודות לה’"
         },
         "language": "he",
-        "question": "שלום הרב,האם מותר לגרד עם הציפורן את שכבת הפלאק שמצטברת בשבת על השיניים? בברכה",
+        "question": "שלום כבוד הרב, יש לי כמה שאלות שמאד מעסיקות אותי ביחס לקב\"ה, אודה מאד לרב אם יוכל להשיב לי על השאלות. 1) אהבת ה – רציתי לדעת כיצד יש לקיים את מצוות אהבת ה, ובכלל כיצד אפשר להרגיש קשור אליו? הרי בה אין",
         "answer": "",
         "answer_count": 1,
-        "provider": "din",
+        "provider": "yeshiva",
         "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=din-url-abaa47b1d491615637e85b11",
-        "source_url": "https://din.org.il/2020/05/31/%d7%94%d7%95%d7%a8%d7%93%d7%aa-%d7%a9%d7%9b%d7%91%d7%aa-%d7%a4%d7%9c%d7%90%d7%a7-%d7%9e%d7%94%d7%a9%d7%99%d7%a0%d7%99%d7%99%d7%9d-%d7%a2%d7%9d-%d7%94%d7%99%d7%93-%d7%91%d7%a9%d7%91%d7%aa/",
-        "author": "רבני בית הוראה",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-150340",
+        "source_url": "https://www.yeshiva.org.il/ask/150340",
+        "author": "רבנים שונים",
         "author_url": null,
         "license": "",
         "snapshot": "v1-9687df9a7a392f47041f752b"
       },
       {
-        "id": "up-din-64658",
-        "title": "מדוע אסור להרים כלב בשבת?",
+        "id": "din-url-aad483432660d80d258a6f2a",
+        "title": "שבות במקום מצווה בערב שבת בין השמשות",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "מדוע אסור להרים כלב בשבת?",
+        "question": "בס\"ד שלום, אני יגע ואיני מוצא תשובה מדוייקת …. לגבי שבות במקום מצווה לשבות דשבות במקום מצווה, אני מנסה להבין מה ההבדל בין שניהם? מה ההפרש בין גזירות אלו לאילו שחלקן מספיק שבות אחת וחלקן צריך שתי שבותי",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-64658",
-        "source_url": "https://din.org.il/2014/01/01/%d7%9e%d7%93%d7%95%d7%a2-%d7%90%d7%a1%d7%95%d7%a8-%d7%9c%d7%94%d7%a8%d7%99%d7%9d-%d7%9b%d7%9c%d7%91-%d7%91%d7%a9%d7%91%d7%aa/",
+        "url": "https://shekhina.org/qa.html?id=din-url-aad483432660d80d258a6f2a",
+        "source_url": "https://din.org.il/2013/12/11/%d7%a9%d7%91%d7%95%d7%aa-%d7%91%d7%9e%d7%a7%d7%95%d7%9d-%d7%9e%d7%a6%d7%95%d7%95%d7%94-%d7%91%d7%a2%d7%a8%d7%91-%d7%a9%d7%91%d7%aa-%d7%91%d7%99%d7%9f-%d7%94%d7%a9%d7%9e%d7%a9%d7%95%d7%aa/",
         "author": "רבני בית ההוראה",
         "author_url": null,
         "license": "",
         "snapshot": "v1-9687df9a7a392f47041f752b"
       },
       {
-        "id": "up-din-138496",
-        "title": "שברים תרועה בנשימה אחת",
+        "id": "up-din-62750",
+        "title": "טלטול כלי סעודה שלא לצורך כלל / תשלום על טבילה בשבת",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום הרב האם בתקיעת השופר חייב בכל תקיעות התשר\"ת בנשימה אחת? והאם כל סדר תש\"ת תר\"ת גם צריך בנשימה אחת? או שאפשר לקחת אוויר בינהם?",
+        "question": "שלום לכבוד הרב, האם מזלגות וסכינים וכו הם כלי שמלאכתו להיתר בזמן שלא משתמשים בהם, או שמא יש להם דין שונה מכיון שהם צורכי סעודה? האם יש חובה לשלם למקווה בשבת כשאני מתארח ואומנות שזה שכר שבת?",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-138496",
-        "source_url": "https://din.org.il/2016/09/12/%d7%a9%d7%91%d7%a8%d7%99%d7%9d-%d7%aa%d7%a8%d7%95%d7%a2%d7%94-%d7%91%d7%a0%d7%a9%d7%99%d7%9e%d7%94-%d7%90%d7%97%d7%aa/",
+        "url": "https://shekhina.org/qa.html?id=up-din-62750",
+        "source_url": "https://din.org.il/2013/12/01/%d7%98%d7%9c%d7%98%d7%95%d7%9c-%d7%9b%d7%9c%d7%99-%d7%a1%d7%a2%d7%95%d7%93%d7%94-%d7%a9%d7%9c%d7%90-%d7%9c%d7%a6%d7%95%d7%a8%d7%9a-%d7%9b%d7%9c%d7%9c-%d7%aa%d7%a9%d7%9c%d7%95%d7%9d-%d7%a2%d7%9c/",
+        "author": "רבני בית ההוראה",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-9687df9a7a392f47041f752b"
+      },
+      {
+        "id": "up-din-136750",
+        "title": "מוקצה בשבת וביו\"ט לדעת רבי שמעון",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "מה משמעות דעת רבי שמעון שסובר שאין מוקצה בשבת וביו\"ט. שהרי אף דקיי\"ל כוותיה (בשבת לכל הראשונים ודעת כמה מהם גם ביו\"ט), מ\"מ יש סימנים שלמים בשו\"ע בהלכות מוקצה ?",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-din-136750",
+        "source_url": "https://din.org.il/2016/08/21/%d7%9e%d7%95%d7%a7%d7%a6%d7%94-%d7%91%d7%a9%d7%91%d7%aa-%d7%95%d7%91%d7%99%d7%95%d7%98-%d7%9c%d7%93%d7%a2%d7%aa-%d7%a8%d7%91%d7%99-%d7%a9%d7%9e%d7%a2%d7%95%d7%9f/",
         "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
         "snapshot": "v1-9687df9a7a392f47041f752b"
       },
       {
-        "id": "up-din-2018071713000108",
-        "title": "תשמיש המיטה בשבת תשעה באב",
+        "id": "up-din-2018071612121824",
+        "title": "חליצת נעלים בליל תשעה באב שחל במוצאי שבת",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום רב ידוע שתשמיש אסור בט׳ באב. מה הדין בערב שבת הבאה שהוא ערב ט׳ באב (אבל נידחה) לענין תשמיש? מה הדין לחתן באותו ענין? תודה. מימון.",
+        "question": "שלום – מוצאי שבת חולצים נעליים בצאת הכוכבים או אחרי תוספת שבת?",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-2018071713000108",
-        "source_url": "https://din.org.il/2018/07/17/%d7%aa%d7%a9%d7%9e%d7%99%d7%a9-%d7%94%d7%9e%d7%99%d7%98%d7%94-%d7%91%d7%a9%d7%91%d7%aa-%d7%aa%d7%a9%d7%a2%d7%94-%d7%91%d7%90%d7%91/",
+        "url": "https://shekhina.org/qa.html?id=up-din-2018071612121824",
+        "source_url": "https://din.org.il/2018/07/16/%d7%97%d7%9c%d7%99%d7%a6%d7%aa-%d7%a0%d7%a2%d7%9c%d7%99%d7%9d-%d7%91%d7%9c%d7%99%d7%9c-%d7%aa%d7%a9%d7%a2%d7%94-%d7%91%d7%90%d7%91-%d7%a9%d7%97%d7%9c-%d7%91%d7%9e%d7%95%d7%a6%d7%90%d7%99-%d7%a9%d7%91/",
         "author": "Din Online",
         "author_url": null,
         "license": "",
         "snapshot": "v1-9687df9a7a392f47041f752b"
       },
       {
-        "id": "up-din-2018030610285476",
-        "title": "בדיקת חמץ מחתיכות קטנות שאינן מאוסות – ספרים",
+        "id": "up-din-201708284602794",
+        "title": "תענית בכורות",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום וברכה, רציתי לשאול בעניין \"בל יראה ובל ימצא\" – האם דינו של שקד מרק הוא כמו פירור מלוכלך שאין חובה לבערו, או שדינו כגלוסקא מכיוון שהוא דבר שלם, ואז יש צורך בזהירות מיוחדת למצוא כל שקד מרק שבבית. ת",
+        "question": "אסור להיכנס ליו\"ט כשהוא מעונה אז כיצד מתענים תענית בכורות בערב פסח?",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-2018030610285476",
-        "source_url": "https://din.org.il/2018/03/06/%d7%91%d7%93%d7%99%d7%a7%d7%aa-%d7%97%d7%9e%d7%a5-%d7%9e%d7%97%d7%aa%d7%99%d7%9b%d7%95%d7%aa-%d7%a7%d7%98%d7%a0%d7%95%d7%aa-%d7%a9%d7%90%d7%99%d7%a0%d7%9f-%d7%9e%d7%90%d7%95%d7%a1%d7%95%d7%aa-%d7%a1/",
+        "url": "https://shekhina.org/qa.html?id=up-din-201708284602794",
+        "source_url": "https://din.org.il/2017/08/28/%d7%aa%d7%a2%d7%a0%d7%99%d7%aa-%d7%91%d7%9b%d7%95%d7%a8%d7%95%d7%aa-5/",
         "author": "Din Online",
         "author_url": null,
         "license": "",
