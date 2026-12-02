@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-01T16:00:42Z",
+  "checked_at": "2026-12-02T13:51:22Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -15,23 +15,23 @@
   "status": {
     "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-01T16:00:42Z"
-    },
-    "daf": {
-      "state": "ok",
-      "checked_at": "2026-12-01T16:00:42Z"
-    },
-    "music": {
-      "state": "ok",
-      "checked_at": "2026-12-01T16:00:42Z"
+      "checked_at": "2026-12-02T13:51:22Z"
     },
     "shiurim": {
       "state": "ok",
-      "checked_at": "2026-12-01T16:00:42Z"
+      "checked_at": "2026-12-02T13:51:22Z"
+    },
+    "daf": {
+      "state": "ok",
+      "checked_at": "2026-12-02T13:51:22Z"
+    },
+    "music": {
+      "state": "ok",
+      "checked_at": "2026-12-02T13:51:22Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-01T16:00:42Z"
+      "checked_at": "2026-12-02T13:51:22Z"
     }
   },
   "music": [
@@ -9974,6 +9974,20 @@
         "target_shabbat": "2026-11-28",
         "category": "zohar",
         "url": "https://moriahise.github.io/Zohar/shiur/5787-2026-11-28/"
+      },
+      {
+        "id": "5787-2026-12-05",
+        "title": {
+          "en": "The righteous within a troubled family story",
+          "he": "הצדיק בתוך סיפור משפחתי סוער"
+        },
+        "parashah": {
+          "en": "Vayeishev",
+          "he": "וישב"
+        },
+        "target_shabbat": "2026-12-05",
+        "category": "zohar",
+        "url": "https://moriahise.github.io/Zohar/shiur/5787-2026-12-05/"
       }
     ],
     "weeks": [
@@ -55472,386 +55486,386 @@
     ]
   },
   "qa": {
-    "release": "v1-9687df9a7a392f47041f752b",
-    "total": 71035,
+    "release": "v1-72359d9101d562f7cb56eef6",
+    "total": 71041,
     "cards": [
       {
-        "id": "ye-75748",
-        "title": "Can you fast for half a day?",
+        "id": "ye-78766",
+        "title": "Kamatz Katan in the Talmud",
         "titles": {
-          "en": "Can you fast for half a day?",
+          "en": "Kamatz Katan in the Talmud",
           "he": ""
         },
         "language": "en",
-        "question": "Is there any story in the torah or talmud about, half a day fast? Like from morning until dinner?",
-        "answer": "Can you fast half a day? 10 Tevet on a Friday by Rabbi Ethan Tucker goes into detail on the subject. He first discusses a fast that occurred on Friday and whether one must fast to the end even though it is already Shabbos. He discusses this in terms ",
-        "answer_count": 2,
+        "question": "Can anyone give me examples in the Talmud of Aramaic words that have a kamatz Katan under them that are clearly pronounced like \"oh\"?",
+        "answer": "It is worthwhile noting that there is no uniform vocalization tradition for the Talmud. The original forms have been substantially corrupted over the centuries. It is well known that only the Yemenites have a claim to authenticity in their tradition,",
+        "answer_count": 1,
         "provider": "miyodeya",
         "category": "talmud",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-75748",
-        "source_url": "https://judaism.stackexchange.com/questions/75748/can-you-fast-for-half-a-day",
-        "author": "sabbahillel",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-9687df9a7a392f47041f752b"
-      },
-      {
-        "id": "ye-57551",
-        "title": "Shelosha Ushloshim Ushlosh Meyot - mi yodeya?",
-        "titles": {
-          "en": "Shelosha Ushloshim Ushlosh Meyot - mi yodeya?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Who knows three hundred thirty three? שלשה ושלושים ושלוש מאות - מי יודע?‏ The traditional Passover song \"Echad - mi yodeya\" implies a possible presupposition that there is a Jewish significance to be ",
-        "answer": "333 is the Gematria of שלג (snow) as well as שכחה (forgetfulness). Rabbi Tzadok of Lublin notes the connection in that the coldness of Amalek which cools excitement for Torah and Mitzvos. Source .",
-        "answer_count": 3,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-57551",
-        "source_url": "https://judaism.stackexchange.com/questions/57551/shelosha-ushloshim-ushlosh-meyot-mi-yodeya",
-        "author": "Yishai",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-9687df9a7a392f47041f752b"
-      },
-      {
-        "id": "ye-37639",
-        "title": "Why is Chad Gadya a mix of Hebrew and Aramaic?",
-        "titles": {
-          "en": "Why is Chad Gadya a mix of Hebrew and Aramaic?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Chad Gadya (recited at the end of the Passover seder ) is written in a mix of Hebrew and Aramaic. Specifically, most of the verbs are in Hebrew, except for זבין (bought) and אתא (came), and most of th",
-        "answer": "The first attestation of Chad Gadya in print is in the Prague Haggadah of 1590 ( online source ). It is thought by some to have been modelled on a German folk song, and thus composed at such a time as Aramaic was no longer being spoken. This may acco",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-37639",
-        "source_url": "https://judaism.stackexchange.com/questions/37639/why-is-chad-gadya-a-mix-of-hebrew-and-aramaic",
-        "author": "Shimon bM",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-9687df9a7a392f47041f752b"
-      },
-      {
-        "id": "ye-21942",
-        "title": "Moving Sefer Torah with Tallis (source?)",
-        "titles": {
-          "en": "Moving Sefer Torah with Tallis (source?)",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Often times, when someone will move a Sefer Torah from one place to another, on top of what the Sefer Torah is already normally covered with, he will put an additional covering of a Tallis-Gadol. Wher",
-        "answer": "Tzedaka U'Mishpot 16:2 note 3 indictaes that he has been unable to find a source for this Minhag. וראיתי נוהגים כשמוליכים ס״ת ביחיד עוטפין אותו בטלית ולא מצאתי עדיין מקור לזה.‏ I have seen people who wrap the Sefer Torah in a Tallis when they take it",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "tanach",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-21942",
-        "source_url": "https://judaism.stackexchange.com/questions/21942/moving-sefer-torah-with-tallis-source",
-        "author": "Gershon Gold",
+        "url": "https://shekhina.org/qa.html?id=ye-78766",
+        "source_url": "https://judaism.stackexchange.com/questions/78766/kamatz-katan-in-the-talmud",
+        "author": "Argon",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-9687df9a7a392f47041f752b"
+        "snapshot": "v1-72359d9101d562f7cb56eef6"
       },
       {
-        "id": "ye-6183",
-        "title": "Rambam in the Original Judeo Arabic",
+        "id": "ye-61373",
+        "title": "Prior to placing the meat on the altar in the Temple, was it \"kashered\"?",
         "titles": {
-          "en": "Rambam in the Original Judeo Arabic",
+          "en": "Prior to placing the meat on the altar in the Temple, was it \"kashered\"?",
           "he": ""
         },
         "language": "en",
-        "question": "Any one know where I can find any of Rambam's works in the original Judeo-Arabic (preferably online and not a manuscript but an easily readable text)?",
-        "answer": "Mekitzei Nirdamim published three volumes of the Rambam's responsa with facing columns of Judeo-Arabic and Hebrew (Jerusalem, 1958-1961). These are available on Hebrewbooks ( vol. 1 , vol. 2 , vol. 3 ).",
-        "answer_count": 5,
+        "question": "Perhaps, I may be overlooking something trivial, here. Store-bought meat is salted and soaked to drain the blood, prior to it being packaged and sold to the consumer. Was something like this done in t",
+        "answer": "Any meat that was burned on the altar was dipped in salt and then put straight on the fire. It was unrelated to the laws of kashering, as we also put straight blood on the altar! For instance Rambam Laws of Korban Procedures 6:4 כשמנתח אברי העולה, מו",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "history",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-61373",
+        "source_url": "https://judaism.stackexchange.com/questions/61373/prior-to-placing-the-meat-on-the-altar-in-the-temple-was-it-kashered",
+        "author": "Shalom",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-72359d9101d562f7cb56eef6"
+      },
+      {
+        "id": "ye-43567",
+        "title": "Visiting sites previously used for idol worship",
+        "titles": {
+          "en": "Visiting sites previously used for idol worship",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Given the prohibition on entering a place of idol worship (Rambam, Peirush ha-Mishnayos, Avodah Zarah 1:3), when, if ever, is one permitted to visit a historical site that has been used as a place of ",
+        "answer": "I heard quoted from Rabbi Moshe Stav (a rebbe in Eretz Yisrael) that you can go in if they don't treat it as a place of reverence anymore. He gave the advice to wear a baseball cap, and if they ask you to remove it, then you can't go in, but if they ",
+        "answer_count": 3,
         "provider": "miyodeya",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-6183",
-        "source_url": "https://judaism.stackexchange.com/questions/6183/rambam-in-the-original-judeo-arabic",
-        "author": "Alex",
+        "url": "https://shekhina.org/qa.html?id=ye-43567",
+        "source_url": "https://judaism.stackexchange.com/questions/43567/visiting-sites-previously-used-for-idol-worship",
+        "author": "jim",
         "author_url": null,
-        "license": "CC BY-SA 2.5",
-        "snapshot": "v1-9687df9a7a392f47041f752b"
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-72359d9101d562f7cb56eef6"
       },
       {
-        "id": "ye-144386",
-        "title": "Why isn’t ‘Zechor yemot olam…’ a mitzvah?",
+        "id": "ye-26573",
+        "title": "Whence \"Purim\"?",
         "titles": {
-          "en": "Why isn’t ‘Zechor yemot olam…’ a mitzvah?",
+          "en": "Whence \"Purim\"?",
           "he": ""
         },
         "language": "en",
-        "question": "In Parshas Haazinu ( 32:7 ) we are told: זְכֹר יְמוֹת עוֹלָם בִּינוּ שְׁנוֹת דּוֹר־וָדוֹר שְׁאַל אָבִיךָ וְיַגֵּדְךָ זְקֵנֶיךָ וְיֹאמְרוּ לָךְ׃ Remember the days of old consider the years of many gene",
-        "answer": "You are of course correct that the classical monei hamitzvot do not count zekhor yemot olam as one of the 613 mitzvot . However, it is worth noting the words of R. Tazdok HaKohen of Lublin in his Sefer HaZikhronot, mitzvah 3 (printed as an appendix t",
+        "question": "M'gilas Ester is very clear about the name of the holiday ( 9:26 ): עַל כֵּן קָרְאוּ לַיָּמִים הָאֵלֶּה פוּרִים So they called these days F urim Where does the current name of Purim come from? Is it, ",
+        "answer": "Rabbi Moshe Dikdoops vehemently disagrees with your approach: He criticizes those who pronounce it \"Furim,\" because, he says, when the פ\"א is רפה, it signifies language of הפרה (anullment), and yet \"these days of Purim will not be annulled\" (see Este",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-26573",
+        "source_url": "https://judaism.stackexchange.com/questions/26573/whence-purim",
+        "author": "b a",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-72359d9101d562f7cb56eef6"
+      },
+      {
+        "id": "ye-9487",
+        "title": "What happens at bedeken?",
+        "titles": {
+          "en": "What happens at bedeken?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Wikipedia says both that the groom puts on the veil, and in a separate paragraph says he uncovers it. Which is it? Does he put it on, lift it, and then drop it again? Can he just lift it and then drop",
+        "answer": "I think customs vary from place to place. At my wedding, and at least 3 others that I have been too, the veil was already inserted into the bride's hair by the hair and makeup person, but flipped back so that it does not cover the face. At the Bedeke",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-9487",
+        "source_url": "https://judaism.stackexchange.com/questions/9487/what-happens-at-bedeken",
+        "author": "avi",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-72359d9101d562f7cb56eef6"
+      },
+      {
+        "id": "ye-151436",
+        "title": "Who were the members of Beit Hillel",
+        "titles": {
+          "en": "Who were the members of Beit Hillel",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Similar to this question Who were members of Beth Shammai? - who were the members of Beit Hillel?",
+        "answer": "As previously noted here , a certain version of Seder Tannaim ve'Amoraim contains lists of sages who belonged to Beit Hillel and Beit Shammai. Here are the names of sages stated to belong to Beit Hillel (MS British Library Add. 11639, fols. 680r-v ; ",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-144386",
-        "source_url": "https://judaism.stackexchange.com/questions/144386/why-isn-t-zechor-yemot-olam-a-mitzvah",
-        "author": "Joel K",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-9687df9a7a392f47041f752b"
-      },
-      {
-        "id": "ye-128494",
-        "title": "Question about Joseph the Righteous, Yoshke, and Capture and Enclothing by the Sitra Ahra",
-        "titles": {
-          "en": "Question about Joseph the Righteous, Yoshke, and Capture and Enclothing by the Sitra Ahra",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Still aspects unanswered, please see edit at bottom of post if interested. The book Divine and Demonic in the Poetic Mythology of the Zohar (p. 247) discusses the concept of the \"Other side\" \"capturin",
-        "answer": "Okay, I'm not a master of Kabbalah, but I read the link you brought and I think I can explain what he says on my very basic level of understanding: 1. Why did MBJ's soul become enclothed in these arch-villains? Ramchal explains that Yerov'am (Jeroboa",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "kabbalah",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-128494",
-        "source_url": "https://judaism.stackexchange.com/questions/128494/question-about-joseph-the-righteous-yoshke-and-capture-and-enclothing-by-the-s",
+        "url": "https://shekhina.org/qa.html?id=ye-151436",
+        "source_url": "https://judaism.stackexchange.com/questions/151436/who-were-the-members-of-beit-hillel",
         "author": "Harel13",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-9687df9a7a392f47041f752b"
+        "snapshot": "v1-72359d9101d562f7cb56eef6"
       },
       {
-        "id": "ye-108474",
-        "title": "What is the meaning of \"Cursed be...\"?",
+        "id": "ye-131731",
+        "title": "Why is channukah not mentioned in Medrash chazal?",
         "titles": {
-          "en": "What is the meaning of \"Cursed be...\"?",
+          "en": "Why is channukah not mentioned in Medrash chazal?",
           "he": ""
         },
         "language": "en",
-        "question": "For example: \" Cursed be he who perverts the judgment of the stranger, the orphan, or the widow. And all the people shall say, Amen! \" Do we have any idea what the curse consists of? There are many in",
-        "answer": "The word ariri in Hebrew means solitary, left alone, without posterity. The gemara in Shevuot 36a explains that arur (cursed) has an element of ostracism (being out of the community), one of a curse and one of oath. So the curse itself is to be outsi",
+        "question": "In Medrash chazal, (including medrash raba, tanchuma, toras kohanim etc…) there is no mention of the Yom Tov of channukah. This took place 100-200 years before Medrash was written. Although it is hint",
+        "answer": "Welcome to Mi Yodeya! The truth is there is also very little about Chanukah in Mishnayos and Talmud. Some suggest that this is because Chanukah is specifically connected to Torah Shebaal Peh, so even though nowadays we are allowed to write it down, C",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "talmud",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-131731",
+        "source_url": "https://judaism.stackexchange.com/questions/131731/why-is-channukah-not-mentioned-in-medrash-chazal",
+        "author": "N.T.",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-72359d9101d562f7cb56eef6"
+      },
+      {
+        "id": "ye-111805",
+        "title": "Nidda learning Torah",
+        "titles": {
+          "en": "Nidda learning Torah",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Aside from the fact that Poskim debate whether women should/shouldn't learn Torah. Can a niddah Learn torah Via (Shuir, Reading, Looking In)?",
+        "answer": "The Tosefta (Berachot 2:12) explictily states that they can: הזבין והזבות והנדות והיולדות מותרין לקרות בתורה בנביאים ובכתובים ולשנות במשנה במדרש בהלכות ובאגדות In the version of the Tosefta recorded in the Babylonian Talmud ( Berachot 23a ) the femal",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-111805",
+        "source_url": "https://judaism.stackexchange.com/questions/111805/nidda-learning-torah",
+        "author": "Alex",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-72359d9101d562f7cb56eef6"
+      },
+      {
+        "id": "ye-94332",
+        "title": "Does the story of R. Bena'a in the Cave of Macpelah imply that G-d has a physical form?",
+        "titles": {
+          "en": "Does the story of R. Bena'a in the Cave of Macpelah imply that G-d has a physical form?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "On Bava Basra 58a it says (from Sefaria ): כי מטא למערתא דאדם הראשון יצתה בת קול ואמרה נסתכלת בדמות דיוקני בדיוקני עצמה אל תסתכל הא בעינא לציוני מערתא כמדת החיצונה כך מדת הפנימית ולמ\"ד שני בתים זו למע",
+        "answer": "Depending on what you mean by \"imply\", yes, the Talmudic passage does imply that God has a physical form/image. The simple reading of the passage is that God has an image/form. If not for the fact that there is a philosophical/theological issue with ",
         "answer_count": 2,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-108474",
-        "source_url": "https://judaism.stackexchange.com/questions/108474/what-is-the-meaning-of-cursed-be",
-        "author": "mbloch",
+        "url": "https://shekhina.org/qa.html?id=ye-94332",
+        "source_url": "https://judaism.stackexchange.com/questions/94332/does-the-story-of-r-benaa-in-the-cave-of-macpelah-imply-that-g-d-has-a-physica",
+        "author": "Alex",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-9687df9a7a392f47041f752b"
+        "snapshot": "v1-72359d9101d562f7cb56eef6"
       },
       {
-        "id": "ye-91043",
-        "title": "Elijah coming on Shabbos or Yom Tov day",
-        "titles": {
-          "en": "Elijah coming on Shabbos or Yom Tov day",
-          "he": ""
-        },
-        "language": "en",
-        "question": "The Gemara says that Jewish people have already been assured that Elijah will come neither on a Friday nor on the eve of a Festival, due to the exertion. If that's the case, can Elijah come on Shabbos",
-        "answer": "The relevant source is Eruvin 43 . Essentially, the gemara there does not come to a conclusion as to whether Elijah can come on Shabbat or Yom Tov. It depends on whether there is a concept of techum shabbat in the air, which would prevent Elijah comi",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-91043",
-        "source_url": "https://judaism.stackexchange.com/questions/91043/elijah-coming-on-shabbos-or-yom-tov-day",
-        "author": "Joel K",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-9687df9a7a392f47041f752b"
-      },
-      {
-        "id": "ye-2023092813139786",
-        "title": "חלה מתוקה בלילה ראשון בסוכה",
+        "id": "ye-202309274541696",
+        "title": "קורת בטון מעל לסוכה ברוחב ארבעה טפחים – לחלקה בצורת הפתח",
         "titles": {
           "en": "",
-          "he": "חלה מתוקה בלילה ראשון בסוכה"
+          "he": "קורת בטון מעל לסוכה ברוחב ארבעה טפחים – לחלקה בצורת הפתח"
         },
         "language": "he",
-        "question": "האם ניתן לברך המוציא על 216 גרם חלה חצי מתוקה / מתוקה בסוכה בלילה הראשון או שחייב פת המוציא ממש כיוון שזה דאורייתא? שלום וברכה איכשהוא מעורבבים כאן בשאלה שני נושאים. יש נושא שהוא מה הברכה על חלה מתוקה",
+        "question": "שלום הרב , בביתינו יש פרגולת בטון מעל המרפסת כך שהיא מחלקת אותה ל4 חליקים (לא שווים).כעת סוכות ואנחנו רוצים לבנות סוכה תחתיהם (שמים לכתחילה קרשים ואז סכך לחשוש למעמיד ) וכ\"כ חמתה מרובה מצילתה רק עם קו",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-2023092813139786",
-        "source_url": "https://din.org.il/2023/09/28/%d7%97%d7%9c%d7%94-%d7%9e%d7%aa%d7%95%d7%a7%d7%94-%d7%91%d7%9c%d7%99%d7%9c%d7%94-%d7%a8%d7%90%d7%a9%d7%95%d7%9f-%d7%91%d7%a1%d7%95%d7%9b%d7%94/",
-        "author": "רבני בית הוראה",
+        "url": "https://shekhina.org/qa.html?id=ye-202309274541696",
+        "source_url": "https://din.org.il/2023/09/27/%d7%a7%d7%95%d7%a8%d7%aa-%d7%91%d7%98%d7%95%d7%9f-%d7%9e%d7%a2%d7%9c-%d7%9c%d7%a1%d7%95%d7%9b%d7%94-%d7%91%d7%a8%d7%95%d7%97%d7%91-%d7%90%d7%a8%d7%91%d7%a2%d7%94-%d7%98%d7%a4%d7%97%d7%99%d7%9d/",
+        "author": "הרב ירוחם ארלנגר‎",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-9687df9a7a392f47041f752b"
+        "snapshot": "v1-72359d9101d562f7cb56eef6"
       },
       {
-        "id": "ye-2022100210313261",
-        "title": "דאורדורנט ביום כיפור",
+        "id": "ye-202209282325520",
+        "title": "פה יבש בתפילות יום כיפור",
         "titles": {
           "en": "",
-          "he": "דאורדורנט ביום כיפור"
+          "he": "פה יבש בתפילות יום כיפור"
         },
         "language": "he",
-        "question": "שלום לכבוד הרבניםאדם שחושש מריח רע ביום כיפור, האם יכול להתיז דאודורנט ספריי בבוקר קודם יציאתו לתפילת שחרית?תודה רבה שלום וברכה בס' פסקי תשובות סי' תריד סעי' א הביא מס' קיצור הל' מועדים שאסור לשים דאו",
+        "question": "כבעל תפילה ביום כיפור הפה שלי מתייבש באופן קיצוני עד שממש אין רוק בפה ולפעמים לא יכול לדבר, מה ניתן לעשות ? שלום וברכה אין עצה ואין תבונה נגד ה', ביום כיפור אסור לטעום כלום ולא ללחלח את הפה בכלום, תתי",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-2022100210313261",
-        "source_url": "https://din.org.il/2022/10/02/%d7%93%d7%90%d7%95%d7%a8%d7%93%d7%95%d7%a8%d7%a0%d7%98-%d7%91%d7%99%d7%95%d7%9d-%d7%9b%d7%99%d7%a4%d7%95%d7%a8-3/",
+        "url": "https://shekhina.org/qa.html?id=ye-202209282325520",
+        "source_url": "https://din.org.il/2022/09/28/%d7%a4%d7%94-%d7%99%d7%91%d7%a9-%d7%91%d7%aa%d7%a4%d7%99%d7%9c%d7%95%d7%aa-%d7%99%d7%95%d7%9d-%d7%9b%d7%99%d7%a4%d7%95%d7%a8/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-9687df9a7a392f47041f752b"
+        "snapshot": "v1-72359d9101d562f7cb56eef6"
       },
       {
-        "id": "yeshiva-144725",
-        "title": "האם אפשר לכתוב בכתובה סכום של מעל מיליון?",
+        "id": "yeshiva-144515",
+        "title": "מניפסטינג (שליטה דרך התת מודע)",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "אם הבעל אומר שהוא רוצה יותר ממיליון ומביא את הכסף כהוכחה האם נותנים לו אז? או שהוא מביא חפץ בשווי של יותר ממיליון שקל/דולר או שהוא עשיר מאוד שגם הסכום הזה הוא לא בעיה בשבילו מה אז?",
+        "question": "האם מותר לעשות מניפסטינג? זה כאילו לשכנע את התת מודע שמה שאתה מבקש כבר יש לך. כותבים על דף את כל מה שרוצים שיקרה כאילו זה כבר קורה בלשון הווה, וזה מזמן לך את הדברים האלה לדוגמא- במקום לבקש עבודה טובה,",
         "answer": "",
         "answer_count": 1,
         "provider": "yeshiva",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=yeshiva-144725",
-        "source_url": "https://www.yeshiva.org.il/ask/144725",
-        "author": "הרב שמואל אריאל",
+        "url": "https://shekhina.org/qa.html?id=yeshiva-144515",
+        "source_url": "https://www.yeshiva.org.il/ask/144515",
+        "author": "הרב דוד חי הכהן",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-9687df9a7a392f47041f752b"
+        "snapshot": "v1-72359d9101d562f7cb56eef6"
       },
       {
-        "id": "ye-150340",
-        "title": "שאלות על ה - אהבת ה’, תפילה, חזרה בתשובה ולהודות לה’",
+        "id": "ye-150308",
+        "title": "שמירת נגיעה במשחק כדורסל עם בנים",
         "titles": {
           "en": "",
-          "he": "שאלות על ה - אהבת ה’, תפילה, חזרה בתשובה ולהודות לה’"
+          "he": "שמירת נגיעה במשחק כדורסל עם בנים"
         },
         "language": "he",
-        "question": "שלום כבוד הרב, יש לי כמה שאלות שמאד מעסיקות אותי ביחס לקב\"ה, אודה מאד לרב אם יוכל להשיב לי על השאלות. 1) אהבת ה – רציתי לדעת כיצד יש לקיים את מצוות אהבת ה, ובכלל כיצד אפשר להרגיש קשור אליו? הרי בה אין",
+        "question": "שלום כבוד הרב בזמן האחרון אני נורא מתחזקת ומאמינה, אני בכיתה ט משחקת כדורסל. ביישוב שלי אין בנות שמשחקות כדורסל כך שאני מוצאת את עצמי כל שבוע מחדש משחקת לבד, עכשיו זה כבר ניהיה משעמם מאוד. אשמח שתסביר",
         "answer": "",
         "answer_count": 1,
         "provider": "yeshiva",
         "category": "halacha",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-150340",
-        "source_url": "https://www.yeshiva.org.il/ask/150340",
-        "author": "רבנים שונים",
+        "url": "https://shekhina.org/qa.html?id=ye-150308",
+        "source_url": "https://www.yeshiva.org.il/ask/150308",
+        "author": "הרב חגי לרר",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-9687df9a7a392f47041f752b"
+        "snapshot": "v1-72359d9101d562f7cb56eef6"
       },
       {
-        "id": "din-url-aad483432660d80d258a6f2a",
-        "title": "שבות במקום מצווה בערב שבת בין השמשות",
+        "id": "din-url-aa516d0a17410cb30751871c",
+        "title": "שעון מים בשבת",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "בס\"ד שלום, אני יגע ואיני מוצא תשובה מדוייקת …. לגבי שבות במקום מצווה לשבות דשבות במקום מצווה, אני מנסה להבין מה ההבדל בין שניהם? מה ההפרש בין גזירות אלו לאילו שחלקן מספיק שבות אחת וחלקן צריך שתי שבותי",
+        "question": "האם מותר להשתמש בשעון מים בשבת",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=din-url-aad483432660d80d258a6f2a",
-        "source_url": "https://din.org.il/2013/12/11/%d7%a9%d7%91%d7%95%d7%aa-%d7%91%d7%9e%d7%a7%d7%95%d7%9d-%d7%9e%d7%a6%d7%95%d7%95%d7%94-%d7%91%d7%a2%d7%a8%d7%91-%d7%a9%d7%91%d7%aa-%d7%91%d7%99%d7%9f-%d7%94%d7%a9%d7%9e%d7%a9%d7%95%d7%aa/",
+        "url": "https://shekhina.org/qa.html?id=din-url-aa516d0a17410cb30751871c",
+        "source_url": "https://din.org.il/2025/02/20/%d7%a9%d7%a2%d7%95%d7%9f-%d7%9e%d7%99%d7%9d-%d7%91%d7%a9%d7%91%d7%aa/",
+        "author": "רבני בית הוראה",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-72359d9101d562f7cb56eef6"
+      },
+      {
+        "id": "up-din-60999",
+        "title": "בסיס לדבר האסור באמצע שבת",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "שלום רב. מדוע התירו חזל לנער את הטבלא שבה מונחים קליפות מוקצה גמור. הרי הטבלא נעשת בסיס לדבר האסור. כמו מעות שעל הכר שאם הניח במתכוון אסור לנער את הכר ורק בשינוי מותר להזיז המעות. ישר כח על ההשקעה והת",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-din-60999",
+        "source_url": "https://din.org.il/2013/10/31/%d7%91%d7%a1%d7%99%d7%a1-%d7%9c%d7%93%d7%91%d7%a8-%d7%94%d7%90%d7%a1%d7%95%d7%a8-%d7%91%d7%90%d7%9e%d7%a6%d7%a2-%d7%a9%d7%91%d7%aa/",
         "author": "רבני בית ההוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-9687df9a7a392f47041f752b"
+        "snapshot": "v1-72359d9101d562f7cb56eef6"
       },
       {
-        "id": "up-din-62750",
-        "title": "טלטול כלי סעודה שלא לצורך כלל / תשלום על טבילה בשבת",
+        "id": "up-din-133644",
+        "title": "למה יש איסור להרים בעלי חיים ביום שבת?",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום לכבוד הרב, האם מזלגות וסכינים וכו הם כלי שמלאכתו להיתר בזמן שלא משתמשים בהם, או שמא יש להם דין שונה מכיון שהם צורכי סעודה? האם יש חובה לשלם למקווה בשבת כשאני מתארח ואומנות שזה שכר שבת?",
+        "question": "שלום כבוד הרב יש לי שאלה שמעתי שיש הלכה לא להרים ביום בעלי חיים ביום שבת ממה נובעת ההלכה הזאת ולמה אסור להרים אותם?",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-62750",
-        "source_url": "https://din.org.il/2013/12/01/%d7%98%d7%9c%d7%98%d7%95%d7%9c-%d7%9b%d7%9c%d7%99-%d7%a1%d7%a2%d7%95%d7%93%d7%94-%d7%a9%d7%9c%d7%90-%d7%9c%d7%a6%d7%95%d7%a8%d7%9a-%d7%9b%d7%9c%d7%9c-%d7%aa%d7%a9%d7%9c%d7%95%d7%9d-%d7%a2%d7%9c/",
-        "author": "רבני בית ההוראה",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-9687df9a7a392f47041f752b"
-      },
-      {
-        "id": "up-din-136750",
-        "title": "מוקצה בשבת וביו\"ט לדעת רבי שמעון",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "מה משמעות דעת רבי שמעון שסובר שאין מוקצה בשבת וביו\"ט. שהרי אף דקיי\"ל כוותיה (בשבת לכל הראשונים ודעת כמה מהם גם ביו\"ט), מ\"מ יש סימנים שלמים בשו\"ע בהלכות מוקצה ?",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-136750",
-        "source_url": "https://din.org.il/2016/08/21/%d7%9e%d7%95%d7%a7%d7%a6%d7%94-%d7%91%d7%a9%d7%91%d7%aa-%d7%95%d7%91%d7%99%d7%95%d7%98-%d7%9c%d7%93%d7%a2%d7%aa-%d7%a8%d7%91%d7%99-%d7%a9%d7%9e%d7%a2%d7%95%d7%9f/",
+        "url": "https://shekhina.org/qa.html?id=up-din-133644",
+        "source_url": "https://din.org.il/2016/07/23/%d7%9c%d7%9e%d7%94-%d7%99%d7%a9-%d7%90%d7%99%d7%a1%d7%95%d7%a8-%d7%9c%d7%94%d7%a8%d7%99%d7%9d-%d7%91%d7%a2%d7%9c%d7%99-%d7%97%d7%99%d7%99%d7%9d-%d7%91%d7%99%d7%95%d7%9d-%d7%a9%d7%91%d7%aa/",
         "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-9687df9a7a392f47041f752b"
+        "snapshot": "v1-72359d9101d562f7cb56eef6"
       },
       {
-        "id": "up-din-2018071612121824",
-        "title": "חליצת נעלים בליל תשעה באב שחל במוצאי שבת",
+        "id": "up-din-201807153210871",
+        "title": "תספורת בתשעת הימים",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום – מוצאי שבת חולצים נעליים בצאת הכוכבים או אחרי תוספת שבת?",
+        "question": "האם חל איסור להסתפר בתשעה הימים שלפני תשעה באב?",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-2018071612121824",
-        "source_url": "https://din.org.il/2018/07/16/%d7%97%d7%9c%d7%99%d7%a6%d7%aa-%d7%a0%d7%a2%d7%9c%d7%99%d7%9d-%d7%91%d7%9c%d7%99%d7%9c-%d7%aa%d7%a9%d7%a2%d7%94-%d7%91%d7%90%d7%91-%d7%a9%d7%97%d7%9c-%d7%91%d7%9e%d7%95%d7%a6%d7%90%d7%99-%d7%a9%d7%91/",
+        "url": "https://shekhina.org/qa.html?id=up-din-201807153210871",
+        "source_url": "https://din.org.il/2018/07/15/%d7%aa%d7%a1%d7%a4%d7%95%d7%a8%d7%aa-%d7%91%d7%aa%d7%a9%d7%a2%d7%aa-%d7%94%d7%99%d7%9e%d7%99%d7%9d/",
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-9687df9a7a392f47041f752b"
+        "snapshot": "v1-72359d9101d562f7cb56eef6"
       },
       {
-        "id": "up-din-201708284602794",
-        "title": "תענית בכורות",
+        "id": "up-din-201704304453346",
+        "title": "חמץ שעבר עליו הפסח – נתינתו לגוי",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "אסור להיכנס ליו\"ט כשהוא מעונה אז כיצד מתענים תענית בכורות בערב פסח?",
+        "question": "שלום רב, רציתי לשאול האם מותר לי להעביר במתנה לגוי (לא ליהודי) שוקולדים שהם על תקן חמץ שעבר עליו הפסח (לא נעשתה עליהם מכירת חמץ לצערי ואיני יכולה ליהנות מהם).",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-201708284602794",
-        "source_url": "https://din.org.il/2017/08/28/%d7%aa%d7%a2%d7%a0%d7%99%d7%aa-%d7%91%d7%9b%d7%95%d7%a8%d7%95%d7%aa-5/",
+        "url": "https://shekhina.org/qa.html?id=up-din-201704304453346",
+        "source_url": "https://din.org.il/2017/04/30/%d7%97%d7%9e%d7%a5-%d7%a9%d7%a2%d7%91%d7%a8-%d7%a2%d7%9c%d7%99%d7%95-%d7%94%d7%a4%d7%a1%d7%97-%d7%a0%d7%aa%d7%99%d7%a0%d7%aa%d7%95-%d7%9c%d7%92%d7%95%d7%99/",
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-9687df9a7a392f47041f752b"
+        "snapshot": "v1-72359d9101d562f7cb56eef6"
       }
     ]
   }
