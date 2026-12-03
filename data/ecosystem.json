@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-02T13:51:22Z",
+  "checked_at": "2026-12-03T18:09:16Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -13,25 +13,25 @@
     "qa_per_language": 9
   },
   "status": {
-    "zohar": {
+    "music": {
       "state": "ok",
-      "checked_at": "2026-12-02T13:51:22Z"
-    },
-    "shiurim": {
-      "state": "ok",
-      "checked_at": "2026-12-02T13:51:22Z"
+      "checked_at": "2026-12-03T18:09:16Z"
     },
     "daf": {
       "state": "ok",
-      "checked_at": "2026-12-02T13:51:22Z"
+      "checked_at": "2026-12-03T18:09:16Z"
     },
-    "music": {
+    "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-02T13:51:22Z"
+      "checked_at": "2026-12-03T18:09:16Z"
+    },
+    "shiurim": {
+      "state": "ok",
+      "checked_at": "2026-12-03T18:09:16Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-02T13:51:22Z"
+      "checked_at": "2026-12-03T18:09:16Z"
     }
   },
   "music": [
@@ -52264,6 +52264,20 @@
         "url": "https://moriahise.github.io/Shiurim/shiur/5787-2026-11-28/"
       },
       {
+        "id": "5787-2026-12-05",
+        "title": {
+          "en": "Vayeishev: What Careful Listening Might Change",
+          "he": "וישב: מה עשויה לשנות הקשבה קשובה"
+        },
+        "parashah": {
+          "en": "Vayeishev",
+          "he": "וישב"
+        },
+        "target_shabbat": "2026-12-05",
+        "category": "tanach",
+        "url": "https://moriahise.github.io/Shiurim/shiur/5787-2026-12-05/"
+      },
+      {
         "id": "5785-01-bereshit",
         "title": {
           "en": "The first threshold",
@@ -55486,386 +55500,386 @@
     ]
   },
   "qa": {
-    "release": "v1-72359d9101d562f7cb56eef6",
-    "total": 71041,
+    "release": "v1-4154cb8f3f2fe97715538b7f",
+    "total": 71047,
     "cards": [
       {
-        "id": "ye-78766",
-        "title": "Kamatz Katan in the Talmud",
+        "id": "ye-81227",
+        "title": "Using archaeological findings for determining weights and measurements",
         "titles": {
-          "en": "Kamatz Katan in the Talmud",
+          "en": "Using archaeological findings for determining weights and measurements",
           "he": ""
         },
         "language": "en",
-        "question": "Can anyone give me examples in the Talmud of Aramaic words that have a kamatz Katan under them that are clearly pronounced like \"oh\"?",
-        "answer": "It is worthwhile noting that there is no uniform vocalization tradition for the Talmud. The original forms have been substantially corrupted over the centuries. It is well known that only the Yemenites have a claim to authenticity in their tradition,",
+        "question": "Halacha uses many units of length (amot/cubits), volume (k'zayit/olive), etc. There are multiple opinions regarding how to translate these into modern equivalent units. For instance, the Chazon Ish sa",
+        "answer": "Dr. Yehoshua Brand has an essay where he explores the original length(s) of the ' amah ' measurement based on critical analyses of Rabbinic texts and archaeological findings (Klei Zchuchit BeSifrut HaTalmud 221ff.).",
         "answer_count": 1,
         "provider": "miyodeya",
-        "category": "talmud",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-78766",
-        "source_url": "https://judaism.stackexchange.com/questions/78766/kamatz-katan-in-the-talmud",
-        "author": "Argon",
+        "category": "halacha",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-81227",
+        "source_url": "https://judaism.stackexchange.com/questions/81227/using-archaeological-findings-for-determining-weights-and-measurements",
+        "author": "Oliver",
         "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-72359d9101d562f7cb56eef6"
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-4154cb8f3f2fe97715538b7f"
       },
       {
-        "id": "ye-61373",
-        "title": "Prior to placing the meat on the altar in the Temple, was it \"kashered\"?",
+        "id": "ye-64345",
+        "title": "Any books dealing with minhaggim of Lita?",
         "titles": {
-          "en": "Prior to placing the meat on the altar in the Temple, was it \"kashered\"?",
+          "en": "Any books dealing with minhaggim of Lita?",
           "he": ""
         },
         "language": "en",
-        "question": "Perhaps, I may be overlooking something trivial, here. Store-bought meat is salted and soaked to drain the blood, prior to it being packaged and sold to the consumer. Was something like this done in t",
-        "answer": "Any meat that was burned on the altar was dipped in salt and then put straight on the fire. It was unrelated to the laws of kashering, as we also put straight blood on the altar! For instance Rambam Laws of Korban Procedures 6:4 כשמנתח אברי העולה, מו",
-        "answer_count": 2,
+        "question": "Are there any books that discuss the varying Litvish (Lithuanian) minhaggim (customs)—or, if not, maybe just the most prevalent ones?",
+        "answer": "Minhagei Lita (Customs of Lithuanian Jewry) by Rabbi Menachem Mendel Poliakoff . It should be noted that this work has been critiqued as reflecting the author's personal experiences, not historic Lithuania as a whole. See http://seforim.blogspot.com/",
+        "answer_count": 1,
         "provider": "miyodeya",
-        "category": "history",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-61373",
-        "source_url": "https://judaism.stackexchange.com/questions/61373/prior-to-placing-the-meat-on-the-altar-in-the-temple-was-it-kashered",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-64345",
+        "source_url": "https://judaism.stackexchange.com/questions/64345/any-books-dealing-with-minhaggim-of-lita",
+        "author": "mevaqesh",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-4154cb8f3f2fe97715538b7f"
+      },
+      {
+        "id": "ye-45543",
+        "title": "Request document Identification (Ancient Scroll?)",
+        "titles": {
+          "en": "Request document Identification (Ancient Scroll?)",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Hi I have a document from Tunsia that I can't identify. Can anyone help me with this?",
+        "answer": "I'm not certain but it appears to be some kind of blank agreement with the year not written in on the first line. The first line reads something like this, \"With great blessing, sealed on the XXth of Shevat,(blank for year)\". It is definitely Jewish ",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-45543",
+        "source_url": "https://judaism.stackexchange.com/questions/45543/request-document-identification-ancient-scroll",
+        "author": "Yaacov Deane",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-4154cb8f3f2fe97715538b7f"
+      },
+      {
+        "id": "ye-28447",
+        "title": "What actually happened to Jacob's and Laban's sheeps and goats?",
+        "titles": {
+          "en": "What actually happened to Jacob's and Laban's sheeps and goats?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Genesis 30 (JPS): 34 And Laban said: 'Behold, would it might be according to thy word.' 35 And he removed that day the he-goats that were streaked and spotted, and all the she-goats that were speckled",
+        "answer": "\"Flock\" in Hebrew means both sheep and goats; there are both sheep and goats here. The deal was that Jacob was handed a bunch of white sheep and goats, and told that he'd get to keep any colored/patterned offspring. (Most likely this was some sort of",
+        "answer_count": 4,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-28447",
+        "source_url": "https://judaism.stackexchange.com/questions/28447/what-actually-happened-to-jacobs-and-labans-sheeps-and-goats",
         "author": "Shalom",
         "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-72359d9101d562f7cb56eef6"
-      },
-      {
-        "id": "ye-43567",
-        "title": "Visiting sites previously used for idol worship",
-        "titles": {
-          "en": "Visiting sites previously used for idol worship",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Given the prohibition on entering a place of idol worship (Rambam, Peirush ha-Mishnayos, Avodah Zarah 1:3), when, if ever, is one permitted to visit a historical site that has been used as a place of ",
-        "answer": "I heard quoted from Rabbi Moshe Stav (a rebbe in Eretz Yisrael) that you can go in if they don't treat it as a place of reverence anymore. He gave the advice to wear a baseball cap, and if they ask you to remove it, then you can't go in, but if they ",
-        "answer_count": 3,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-43567",
-        "source_url": "https://judaism.stackexchange.com/questions/43567/visiting-sites-previously-used-for-idol-worship",
-        "author": "jim",
-        "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-72359d9101d562f7cb56eef6"
+        "snapshot": "v1-4154cb8f3f2fe97715538b7f"
       },
       {
-        "id": "ye-26573",
-        "title": "Whence \"Purim\"?",
+        "id": "ye-11490",
+        "title": "Nothing new under the sun, except for women chasing men?",
         "titles": {
-          "en": "Whence \"Purim\"?",
+          "en": "Nothing new under the sun, except for women chasing men?",
           "he": ""
         },
         "language": "en",
-        "question": "M'gilas Ester is very clear about the name of the holiday ( 9:26 ): עַל כֵּן קָרְאוּ לַיָּמִים הָאֵלֶּה פוּרִים So they called these days F urim Where does the current name of Purim come from? Is it, ",
-        "answer": "Rabbi Moshe Dikdoops vehemently disagrees with your approach: He criticizes those who pronounce it \"Furim,\" because, he says, when the פ\"א is רפה, it signifies language of הפרה (anullment), and yet \"these days of Purim will not be annulled\" (see Este",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-26573",
-        "source_url": "https://judaism.stackexchange.com/questions/26573/whence-purim",
-        "author": "b a",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-72359d9101d562f7cb56eef6"
-      },
-      {
-        "id": "ye-9487",
-        "title": "What happens at bedeken?",
-        "titles": {
-          "en": "What happens at bedeken?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Wikipedia says both that the groom puts on the veil, and in a separate paragraph says he uncovers it. Which is it? Does he put it on, lift it, and then drop it again? Can he just lift it and then drop",
-        "answer": "I think customs vary from place to place. At my wedding, and at least 3 others that I have been too, the veil was already inserted into the bride's hair by the hair and makeup person, but flipped back so that it does not cover the face. At the Bedeke",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-9487",
-        "source_url": "https://judaism.stackexchange.com/questions/9487/what-happens-at-bedeken",
-        "author": "avi",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-72359d9101d562f7cb56eef6"
-      },
-      {
-        "id": "ye-151436",
-        "title": "Who were the members of Beit Hillel",
-        "titles": {
-          "en": "Who were the members of Beit Hillel",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Similar to this question Who were members of Beth Shammai? - who were the members of Beit Hillel?",
-        "answer": "As previously noted here , a certain version of Seder Tannaim ve'Amoraim contains lists of sages who belonged to Beit Hillel and Beit Shammai. Here are the names of sages stated to belong to Beit Hillel (MS British Library Add. 11639, fols. 680r-v ; ",
+        "question": "I noticed that in Yermiyahu 31:21 , it says . עַד-מָתַי תִּתְחַמָּקִין, הַבַּת הַשּׁוֹבֵבָה: כִּי-בָרָא יְהוָה חֲדָשָׁה בָּאָרֶץ, נְקֵבָה תְּסוֹבֵב גָּבֶר. \"...and Gd will create a new thing in the la",
+        "answer": "The key phrase there in Koheles is \"under the sun.\" The Gemara ( Shabbos 30b ) explains that this means the natural world, as opposed to Torah which was created \"before the sun.\" ( Rashi to Eccles. 1:3 explains a little differently: תחת can also mean",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-151436",
-        "source_url": "https://judaism.stackexchange.com/questions/151436/who-were-the-members-of-beit-hillel",
-        "author": "Harel13",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-72359d9101d562f7cb56eef6"
-      },
-      {
-        "id": "ye-131731",
-        "title": "Why is channukah not mentioned in Medrash chazal?",
-        "titles": {
-          "en": "Why is channukah not mentioned in Medrash chazal?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "In Medrash chazal, (including medrash raba, tanchuma, toras kohanim etc…) there is no mention of the Yom Tov of channukah. This took place 100-200 years before Medrash was written. Although it is hint",
-        "answer": "Welcome to Mi Yodeya! The truth is there is also very little about Chanukah in Mishnayos and Talmud. Some suggest that this is because Chanukah is specifically connected to Torah Shebaal Peh, so even though nowadays we are allowed to write it down, C",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "talmud",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-131731",
-        "source_url": "https://judaism.stackexchange.com/questions/131731/why-is-channukah-not-mentioned-in-medrash-chazal",
-        "author": "N.T.",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-72359d9101d562f7cb56eef6"
-      },
-      {
-        "id": "ye-111805",
-        "title": "Nidda learning Torah",
-        "titles": {
-          "en": "Nidda learning Torah",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Aside from the fact that Poskim debate whether women should/shouldn't learn Torah. Can a niddah Learn torah Via (Shuir, Reading, Looking In)?",
-        "answer": "The Tosefta (Berachot 2:12) explictily states that they can: הזבין והזבות והנדות והיולדות מותרין לקרות בתורה בנביאים ובכתובים ולשנות במשנה במדרש בהלכות ובאגדות In the version of the Tosefta recorded in the Babylonian Talmud ( Berachot 23a ) the femal",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-111805",
-        "source_url": "https://judaism.stackexchange.com/questions/111805/nidda-learning-torah",
+        "url": "https://shekhina.org/qa.html?id=ye-11490",
+        "source_url": "https://judaism.stackexchange.com/questions/11490/nothing-new-under-the-sun-except-for-women-chasing-men",
         "author": "Alex",
         "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-72359d9101d562f7cb56eef6"
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-4154cb8f3f2fe97715538b7f"
       },
       {
-        "id": "ye-94332",
-        "title": "Does the story of R. Bena'a in the Cave of Macpelah imply that G-d has a physical form?",
-        "titles": {
-          "en": "Does the story of R. Bena'a in the Cave of Macpelah imply that G-d has a physical form?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "On Bava Basra 58a it says (from Sefaria ): כי מטא למערתא דאדם הראשון יצתה בת קול ואמרה נסתכלת בדמות דיוקני בדיוקני עצמה אל תסתכל הא בעינא לציוני מערתא כמדת החיצונה כך מדת הפנימית ולמ\"ד שני בתים זו למע",
-        "answer": "Depending on what you mean by \"imply\", yes, the Talmudic passage does imply that God has a physical form/image. The simple reading of the passage is that God has an image/form. If not for the fact that there is a philosophical/theological issue with ",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-94332",
-        "source_url": "https://judaism.stackexchange.com/questions/94332/does-the-story-of-r-benaa-in-the-cave-of-macpelah-imply-that-g-d-has-a-physica",
-        "author": "Alex",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-72359d9101d562f7cb56eef6"
-      },
-      {
-        "id": "ye-202309274541696",
-        "title": "קורת בטון מעל לסוכה ברוחב ארבעה טפחים – לחלקה בצורת הפתח",
+        "id": "up-chabad-280329",
+        "title": "How and When Was the Torah Written?",
         "titles": {
           "en": "",
-          "he": "קורת בטון מעל לסוכה ברוחב ארבעה טפחים – לחלקה בצורת הפתח"
+          "he": ""
+        },
+        "language": "en",
+        "question": "Question: Give me the handle on this Sinai thing. As I got it from Hebrew school, Moses went up the mountain, sat down at his desk and took dictation for forty days and forty nights. G‑d said, \"In the",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "chabad",
+        "category": "tanach",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-chabad-280329",
+        "source_url": "https://www.chabad.org/library/article_cdo/aid/280329/jewish/How-and-When-Was-the-Torah-Written.htm",
+        "author": "Tzvi Freeman",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-4154cb8f3f2fe97715538b7f"
+      },
+      {
+        "id": "ye-134416",
+        "title": "Rav Moshe's pesak on milk",
+        "titles": {
+          "en": "Rav Moshe's pesak on milk",
+          "he": ""
+        },
+        "language": "en",
+        "question": "I want to learn his ruling and the logic behind it. Does anybody know where I can find it inside?",
+        "answer": "See this article discussing Rav Moshe's teshuvos about milk in America: In his famous teshuva about regular (not specially-supervised) milk – what we call “cholov stam”, Reb Moshe Feinstein zt“l rules that such milk is permissible, as governmental in",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-134416",
+        "source_url": "https://judaism.stackexchange.com/questions/134416/rav-moshes-pesak-on-milk",
+        "author": "NJM",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-4154cb8f3f2fe97715538b7f"
+      },
+      {
+        "id": "ye-115191",
+        "title": "What is the point of Moshe asking for a successor?",
+        "titles": {
+          "en": "What is the point of Moshe asking for a successor?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Bamidbor 27, 15 &16 יִפְקֹ֣ד יְהוָ֔ה אֱלֹהֵ֥י הָרוּחֹ֖ת לְכָל־בָּשָׂ֑ר אִ֖ישׁ עַל־הָעֵדָֽה׃ “Let the LORD, Source of the breath of all flesh, appoint someone over the community\" Moshe understands that",
+        "answer": "Because he planned to ask God that one of his sons should succeed him. The Midrash says: Why did [Moses] make this request [to appoint a successor] [right] after ordering [that the women should inherit]? Simply this. When he saw that the daughters of",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-115191",
+        "source_url": "https://judaism.stackexchange.com/questions/115191/what-is-the-point-of-moshe-asking-for-a-successor",
+        "author": "Maurice Mizrahi",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-4154cb8f3f2fe97715538b7f"
+      },
+      {
+        "id": "ye-96643",
+        "title": "Chazal Heimlich Maneuver",
+        "titles": {
+          "en": "Chazal Heimlich Maneuver",
+          "he": ""
+        },
+        "language": "en",
+        "question": "The Gemara Shabbos (67a) records תני תנא בפרק אמוראי קמיה דרבי חייא בר אבין אמר ליה כולהו אית בהו משום דרכי האמורי לבר מהני מי שיש לו עצם בגרונו מביא מאותו המין ומניח ליה על קדקדו ולימא הכי חד חד נחית",
+        "answer": "Yes, the incantation will work today, but only if you are precise in your pronunciation of the Hebrew letters, in the manner that Chazal historically pronounced them. This is the only incantation which is not superstition, because it makes total rati",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "talmud",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-96643",
+        "source_url": "https://judaism.stackexchange.com/questions/96643/chazal-heimlich-maneuver",
+        "author": "josh waxman",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-4154cb8f3f2fe97715538b7f"
+      },
+      {
+        "id": "ye-202309264007423",
+        "title": "קשירת סכך לעצמו ולסוכה באזיקונים",
+        "titles": {
+          "en": "",
+          "he": "קשירת סכך לעצמו ולסוכה באזיקונים"
         },
         "language": "he",
-        "question": "שלום הרב , בביתינו יש פרגולת בטון מעל המרפסת כך שהיא מחלקת אותה ל4 חליקים (לא שווים).כעת סוכות ואנחנו רוצים לבנות סוכה תחתיהם (שמים לכתחילה קרשים ואז סכך לחשוש למעמיד ) וכ\"כ חמתה מרובה מצילתה רק עם קו",
+        "question": "שלום…חלק מהסכך שלי קצת מפורק ואני רוצה לקשור אותו לעצמו בעזרת אזיקונים/חבל.ובנוסף לקשור לסוכה האם יש עם איזה בעיה הלכתית כלשהי עם אחת מהקשירות הנ\"ל?תודה! שלום וברכה כל קשירה שגורמת לסכך להיות על הסוכה",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
+        "category": "halacha",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-202309264007423",
+        "source_url": "https://din.org.il/2023/09/26/%d7%a7%d7%a9%d7%99%d7%a8%d7%aa-%d7%a1%d7%9b%d7%9a-%d7%9c%d7%a2%d7%a6%d7%9e%d7%95-%d7%95%d7%9c%d7%a1%d7%95%d7%9b%d7%94-%d7%91%d7%90%d7%96%d7%99%d7%a7%d7%95%d7%a0%d7%99%d7%9d/",
+        "author": "רבני בית הוראה",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-4154cb8f3f2fe97715538b7f"
+      },
+      {
+        "id": "ye-2022090813890476",
+        "title": "נעלי בית אורטופדיות עם רצועות עור ביום כיפור",
+        "titles": {
+          "en": "",
+          "he": "נעלי בית אורטופדיות עם רצועות עור ביום כיפור"
+        },
+        "language": "he",
+        "question": "שלום כבוד הרבישנה חברת נעלים \"ליידי קומפורט\" אשר יש להם נעלי בית אורטופדיות נוחות עם סוליה קשה משעם (כמו של יין) והסוליה בתחתית מגומי אבל למעלה יש רצועות מעור ויש גם מרצועות סיליקון איך אוכל באמת לדעת",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-2022090813890476",
+        "source_url": "https://din.org.il/2022/09/08/%d7%a0%d7%a2%d7%9c%d7%99-%d7%91%d7%99%d7%aa-%d7%90%d7%95%d7%a8%d7%98%d7%95%d7%a4%d7%93%d7%99%d7%95%d7%aa-%d7%a2%d7%9d-%d7%a8%d7%a6%d7%95%d7%a2%d7%95%d7%aa-%d7%a2%d7%95%d7%a8-%d7%91%d7%99%d7%95%d7%9d/",
+        "author": "רבני בית הוראה",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-4154cb8f3f2fe97715538b7f"
+      },
+      {
+        "id": "yeshiva-144353",
+        "title": "השרית כפות רגלים בגיגית עם חומץ בשבת",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "האם מותר בשבת להשרות את כפות הרגלים בגיגית עם מים ומעט חומץ כדי למנוע פטריות ולטפל בהן?",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "yeshiva",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-202309274541696",
-        "source_url": "https://din.org.il/2023/09/27/%d7%a7%d7%95%d7%a8%d7%aa-%d7%91%d7%98%d7%95%d7%9f-%d7%9e%d7%a2%d7%9c-%d7%9c%d7%a1%d7%95%d7%9b%d7%94-%d7%91%d7%a8%d7%95%d7%97%d7%91-%d7%90%d7%a8%d7%91%d7%a2%d7%94-%d7%98%d7%a4%d7%97%d7%99%d7%9d/",
+        "url": "https://shekhina.org/qa.html?id=yeshiva-144353",
+        "source_url": "https://www.yeshiva.org.il/ask/144353",
+        "author": "הרב יצחק בן יוסף",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-4154cb8f3f2fe97715538b7f"
+      },
+      {
+        "id": "ye-150283",
+        "title": "שלום בית.",
+        "titles": {
+          "en": "",
+          "he": "שלום בית."
+        },
+        "language": "he",
+        "question": "שלום וברכה כבוד הרב, אני בת 20, 1 מתוך 9 אחים, אני הבת הכי קטנה. אין שלום בית בביתי, הוריי רבים כל יום (אמא שלי לא ממש בריאה אז בגלל זה) והאחים שלי מרבים לריב, עכשיו כל ריב שלהם מגיע לרמה של מכות, עד ",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "yeshiva",
+        "category": "tanach",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-150283",
+        "source_url": "https://www.yeshiva.org.il/ask/150283",
+        "author": "הרב אליקים לבנון",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-4154cb8f3f2fe97715538b7f"
+      },
+      {
+        "id": "din-url-a97714115ef665e5b8c29d37",
+        "title": "שהיה מערב שבת בתנור אפייה",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "האם מותר מע\"ש להניח תבשיל שלא נתבשל כלל או נתבשל כ\"צ ומצטמק ויפה לו בתנור כדי לאוכלו ביום שבת",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=din-url-a97714115ef665e5b8c29d37",
+        "source_url": "https://din.org.il/2020/05/10/%d7%a9%d7%94%d7%99%d7%94-%d7%9e%d7%a2%d7%a8%d7%91-%d7%a9%d7%91%d7%aa-%d7%91%d7%aa%d7%a0%d7%95%d7%a8-%d7%90%d7%a4%d7%99%d7%99%d7%94/",
         "author": "הרב ירוחם ארלנגר‎",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-72359d9101d562f7cb56eef6"
+        "snapshot": "v1-4154cb8f3f2fe97715538b7f"
       },
       {
-        "id": "ye-202209282325520",
-        "title": "פה יבש בתפילות יום כיפור",
-        "titles": {
-          "en": "",
-          "he": "פה יבש בתפילות יום כיפור"
-        },
-        "language": "he",
-        "question": "כבעל תפילה ביום כיפור הפה שלי מתייבש באופן קיצוני עד שממש אין רוק בפה ולפעמים לא יכול לדבר, מה ניתן לעשות ? שלום וברכה אין עצה ואין תבונה נגד ה', ביום כיפור אסור לטעום כלום ולא ללחלח את הפה בכלום, תתי",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-202209282325520",
-        "source_url": "https://din.org.il/2022/09/28/%d7%a4%d7%94-%d7%99%d7%91%d7%a9-%d7%91%d7%aa%d7%a4%d7%99%d7%9c%d7%95%d7%aa-%d7%99%d7%95%d7%9d-%d7%9b%d7%99%d7%a4%d7%95%d7%a8/",
-        "author": "רבני בית הוראה",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-72359d9101d562f7cb56eef6"
-      },
-      {
-        "id": "yeshiva-144515",
-        "title": "מניפסטינג (שליטה דרך התת מודע)",
+        "id": "up-din-59362",
+        "title": "מילוי מיחם בשבת על ידי גוי במקום ציבורי",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "האם מותר לעשות מניפסטינג? זה כאילו לשכנע את התת מודע שמה שאתה מבקש כבר יש לך. כותבים על דף את כל מה שרוצים שיקרה כאילו זה כבר קורה בלשון הווה, וזה מזמן לך את הדברים האלה לדוגמא- במקום לבקש עבודה טובה,",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "yeshiva",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=yeshiva-144515",
-        "source_url": "https://www.yeshiva.org.il/ask/144515",
-        "author": "הרב דוד חי הכהן",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-72359d9101d562f7cb56eef6"
-      },
-      {
-        "id": "ye-150308",
-        "title": "שמירת נגיעה במשחק כדורסל עם בנים",
-        "titles": {
-          "en": "",
-          "he": "שמירת נגיעה במשחק כדורסל עם בנים"
-        },
-        "language": "he",
-        "question": "שלום כבוד הרב בזמן האחרון אני נורא מתחזקת ומאמינה, אני בכיתה ט משחקת כדורסל. ביישוב שלי אין בנות שמשחקות כדורסל כך שאני מוצאת את עצמי כל שבוע מחדש משחקת לבד, עכשיו זה כבר ניהיה משעמם מאוד. אשמח שתסביר",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "yeshiva",
-        "category": "halacha",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-150308",
-        "source_url": "https://www.yeshiva.org.il/ask/150308",
-        "author": "הרב חגי לרר",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-72359d9101d562f7cb56eef6"
-      },
-      {
-        "id": "din-url-aa516d0a17410cb30751871c",
-        "title": "שעון מים בשבת",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "האם מותר להשתמש בשעון מים בשבת",
+        "question": "בס\"ד שלום רב. נשאלה שאלה האם מותר לומר לגוי להוסיף מים למיחם בשבת על ידי גוי במוסד ציבורי בגלל שאיני יודע את התשובה אשמח לדעת ואם אין היתר אשמח לדעת. בכבוד רב",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=din-url-aa516d0a17410cb30751871c",
-        "source_url": "https://din.org.il/2025/02/20/%d7%a9%d7%a2%d7%95%d7%9f-%d7%9e%d7%99%d7%9d-%d7%91%d7%a9%d7%91%d7%aa/",
-        "author": "רבני בית הוראה",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-72359d9101d562f7cb56eef6"
-      },
-      {
-        "id": "up-din-60999",
-        "title": "בסיס לדבר האסור באמצע שבת",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "שלום רב. מדוע התירו חזל לנער את הטבלא שבה מונחים קליפות מוקצה גמור. הרי הטבלא נעשת בסיס לדבר האסור. כמו מעות שעל הכר שאם הניח במתכוון אסור לנער את הכר ורק בשינוי מותר להזיז המעות. ישר כח על ההשקעה והת",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-60999",
-        "source_url": "https://din.org.il/2013/10/31/%d7%91%d7%a1%d7%99%d7%a1-%d7%9c%d7%93%d7%91%d7%a8-%d7%94%d7%90%d7%a1%d7%95%d7%a8-%d7%91%d7%90%d7%9e%d7%a6%d7%a2-%d7%a9%d7%91%d7%aa/",
+        "url": "https://shekhina.org/qa.html?id=up-din-59362",
+        "source_url": "https://din.org.il/2013/10/01/%d7%9e%d7%99%d7%9c%d7%95%d7%99-%d7%9e%d7%99%d7%97%d7%9d-%d7%91%d7%a9%d7%91%d7%aa-%d7%a2%d7%9c-%d7%99%d7%93%d7%99-%d7%92%d7%95%d7%99-%d7%91%d7%9e%d7%a7%d7%95%d7%9d-%d7%a6%d7%99%d7%91%d7%95%d7%a8%d7%99/",
         "author": "רבני בית ההוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-72359d9101d562f7cb56eef6"
+        "snapshot": "v1-4154cb8f3f2fe97715538b7f"
       },
       {
-        "id": "up-din-133644",
-        "title": "למה יש איסור להרים בעלי חיים ביום שבת?",
+        "id": "up-din-132378",
+        "title": "הנאה ממעשה שבת של גוי",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום כבוד הרב יש לי שאלה שמעתי שיש הלכה לא להרים ביום בעלי חיים ביום שבת ממה נובעת ההלכה הזאת ולמה אסור להרים אותם?",
+        "question": "שלום לכבוד הרב מעשה שאירע ששמו מיחם חשמלי של מים חמים בערב שבת בצורה קצת מסוכנת (קצת יותר מקצת) והשאלה היא האם מותר לומר לגוי להעביר את המיחם, השאלה היא בעיקר האם יהיה מותר לגוי לחבר את המיחם לחשמל במ",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-133644",
-        "source_url": "https://din.org.il/2016/07/23/%d7%9c%d7%9e%d7%94-%d7%99%d7%a9-%d7%90%d7%99%d7%a1%d7%95%d7%a8-%d7%9c%d7%94%d7%a8%d7%99%d7%9d-%d7%91%d7%a2%d7%9c%d7%99-%d7%97%d7%99%d7%99%d7%9d-%d7%91%d7%99%d7%95%d7%9d-%d7%a9%d7%91%d7%aa/",
+        "url": "https://shekhina.org/qa.html?id=up-din-132378",
+        "source_url": "https://din.org.il/2016/07/11/%d7%94%d7%a0%d7%90%d7%94-%d7%9e%d7%9e%d7%a2%d7%a9%d7%94-%d7%a9%d7%91%d7%aa-%d7%a9%d7%9c-%d7%92%d7%95%d7%99-4/",
         "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-72359d9101d562f7cb56eef6"
+        "snapshot": "v1-4154cb8f3f2fe97715538b7f"
       },
       {
-        "id": "up-din-201807153210871",
-        "title": "תספורת בתשעת הימים",
+        "id": "up-din-2018071514098343",
+        "title": "מי שאין לו בגד נקי לשבת – תשעת הימים",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "האם חל איסור להסתפר בתשעה הימים שלפני תשעה באב?",
+        "question": "שלום וברכה. האם הבנתי נכון מהמשנה ברורה בסי׳ תקנ״א ס״ק ל״ב שמי שאין לו בגדים מכובסים לשבת מותר לכבסם ביום חמישי ושישי? תודה",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-201807153210871",
-        "source_url": "https://din.org.il/2018/07/15/%d7%aa%d7%a1%d7%a4%d7%95%d7%a8%d7%aa-%d7%91%d7%aa%d7%a9%d7%a2%d7%aa-%d7%94%d7%99%d7%9e%d7%99%d7%9d/",
+        "url": "https://shekhina.org/qa.html?id=up-din-2018071514098343",
+        "source_url": "https://din.org.il/2018/07/15/%d7%9e%d7%99-%d7%a9%d7%90%d7%99%d7%9f-%d7%9c%d7%95-%d7%91%d7%92%d7%93-%d7%a0%d7%a7%d7%99-%d7%9c%d7%a9%d7%91%d7%aa-%d7%aa%d7%a9%d7%a2%d7%aa-%d7%94%d7%99%d7%9e%d7%99%d7%9d/",
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-72359d9101d562f7cb56eef6"
+        "snapshot": "v1-4154cb8f3f2fe97715538b7f"
       },
       {
-        "id": "up-din-201704304453346",
-        "title": "חמץ שעבר עליו הפסח – נתינתו לגוי",
+        "id": "up-din-2017041713423316",
+        "title": "מכירת חמץ ומגורים בחדר שאינו בדוק מחמץ",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום רב, רציתי לשאול האם מותר לי להעביר במתנה לגוי (לא ליהודי) שוקולדים שהם על תקן חמץ שעבר עליו הפסח (לא נעשתה עליהם מכירת חמץ לצערי ואיני יכולה ליהנות מהם).",
+        "question": "אם אני משכיר חדר במעונות. לא בדקתי בדיקת חמץ, אך הקפדתי לסגור את החמץ הסגור בתוך ארון ומכרתי חמץ, אך השולחן היה מלוכלך קצת באוכל. סגרתי את החדר והתכוונתי במכירה למכור את כל החמץ שבחדר כולל מה שלא נקי ",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-201704304453346",
-        "source_url": "https://din.org.il/2017/04/30/%d7%97%d7%9e%d7%a5-%d7%a9%d7%a2%d7%91%d7%a8-%d7%a2%d7%9c%d7%99%d7%95-%d7%94%d7%a4%d7%a1%d7%97-%d7%a0%d7%aa%d7%99%d7%a0%d7%aa%d7%95-%d7%9c%d7%92%d7%95%d7%99/",
+        "url": "https://shekhina.org/qa.html?id=up-din-2017041713423316",
+        "source_url": "https://din.org.il/2017/04/17/%d7%9e%d7%9b%d7%99%d7%a8%d7%aa-%d7%97%d7%9e%d7%a5-%d7%95%d7%9e%d7%92%d7%95%d7%a8%d7%99%d7%9d-%d7%91%d7%97%d7%93%d7%a8-%d7%a9%d7%90%d7%99%d7%a0%d7%95-%d7%91%d7%93%d7%95%d7%a7-%d7%9e%d7%97%d7%9e%d7%a5/",
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-72359d9101d562f7cb56eef6"
+        "snapshot": "v1-4154cb8f3f2fe97715538b7f"
       }
     ]
   }
