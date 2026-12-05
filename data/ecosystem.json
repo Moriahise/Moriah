@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-04T20:46:03Z",
+  "checked_at": "2026-12-05T07:39:22Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -13,25 +13,25 @@
     "qa_per_language": 9
   },
   "status": {
-    "zohar": {
+    "music": {
       "state": "ok",
-      "checked_at": "2026-12-04T20:46:03Z"
+      "checked_at": "2026-12-05T07:39:22Z"
     },
     "daf": {
       "state": "ok",
-      "checked_at": "2026-12-04T20:46:03Z"
+      "checked_at": "2026-12-05T07:39:22Z"
     },
-    "music": {
+    "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-04T20:46:03Z"
+      "checked_at": "2026-12-05T07:39:22Z"
     },
     "shiurim": {
       "state": "ok",
-      "checked_at": "2026-12-04T20:46:03Z"
+      "checked_at": "2026-12-05T07:39:22Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-04T20:46:03Z"
+      "checked_at": "2026-12-05T07:39:22Z"
     }
   },
   "music": [
@@ -12585,12 +12585,12 @@
       }
     ],
     "preview": {
-      "id": "5787-2026-11-28",
+      "id": "5787-2026-12-05",
       "text": {
         "en": "Four anchored studies across the complete Zohar parashah, with a continuous original-text reading route",
         "he": "ארבעה עיונים מעוגנים במקור מחברים את הפתיחה, שני אזורי אמצע והסיום. קראו כסדרן את כל פסקאות המקור שביניהם; המקור המלא מובא בהמשך."
       },
-      "url": "https://moriahise.github.io/Zohar/shiur/5787-2026-11-28/"
+      "url": "https://moriahise.github.io/Zohar/shiur/5787-2026-12-05/"
     }
   },
   "daf": {
@@ -55504,378 +55504,378 @@
     "total": 71054,
     "cards": [
       {
-        "id": "ye-83633",
-        "title": "How can I become a Shabbos Goy?",
+        "id": "ye-83606",
+        "title": "Ring With Part of Pasuk Engraved on it",
         "titles": {
-          "en": "How can I become a Shabbos Goy?",
+          "en": "Ring With Part of Pasuk Engraved on it",
           "he": ""
         },
         "language": "en",
-        "question": "I am a Catholic who lives near Philly. However, I am interested in seeing how others' practice their faiths. I learned about the concept of the Shabbos Goy. That sounds like exactly what I am looking ",
-        "answer": "You must first understand that there are laws concerning a non-Jew performing work for a Jew on the Sabbath. Generally, it cannot be done. See this quotation from Aish.com : My husband and I are Christians and our neighbors are Orthodox Jewish. Somet",
+        "question": "I have a silver ring with the words \"Gam Ki Elech Lo Ira Ra Ki Ata Imadi\" engraved into it. It is the same font as words in a torah. The words are meant to be written as a play on words from psalm 23 ",
+        "answer": "As always, CYLOR especially as this doesn't seem to be an open-and-shut question. See this thorough article where they discuss your question. The Shulchan Aruch (Yoreh Deah 283:4) codifies the Rambam as well, ruling that it is indeed forbidden to emb",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-83633",
-        "source_url": "https://judaism.stackexchange.com/questions/83633/how-can-i-become-a-shabbos-goy",
-        "author": "ezra",
+        "url": "https://shekhina.org/qa.html?id=ye-83606",
+        "source_url": "https://judaism.stackexchange.com/questions/83606/ring-with-part-of-pasuk-engraved-on-it",
+        "author": "NJM",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-a833e0e31291126bd73f640e"
+      },
+      {
+        "id": "ye-66528",
+        "title": "Is reciting Shema a mitzva d'oraisa?",
+        "titles": {
+          "en": "Is reciting Shema a mitzva d'oraisa?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "The first paragraph of the Shema (itself from the Torah) includes the instruction to say the Shema twice daily \"when we lie down and when we arise.\" This would seem to indicate that the recitation of ",
+        "answer": "Shulchan Aruch Harav ( OC 58:1 ) brings three opinions as to which parts of shema are d'oraisoh (all the opinions he brings agree that at least some part is d'oraisoh ): R' Eliezer ( Berachos 21a ) is of the opinion that just the first paragraph of s",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "tanach",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-66528",
+        "source_url": "https://judaism.stackexchange.com/questions/66528/is-reciting-shema-a-mitzva-doraisa",
+        "author": "user9643",
         "author_url": null,
         "license": "CC BY-SA 4.0",
         "snapshot": "v1-a833e0e31291126bd73f640e"
       },
       {
-        "id": "ye-66559",
-        "title": "Source that prohibits raising hands during davening",
+        "id": "ye-48611",
+        "title": "Why is the second batch better quality from the first harvest not fit for the Menorah, but the lesser quality first batch from the third is fit?",
         "titles": {
-          "en": "Source that prohibits raising hands during davening",
+          "en": "Why is the second batch better quality from the first harvest not fit for the Menorah, but the lesser quality first batch from the third is fit?",
           "he": ""
         },
         "language": "en",
-        "question": "I recall once reading somewhere that perhaps the Zohar, or Ari\"zl state that one should not raise one's hands (or wave them around) whilst praying (as it is darchei emori , or some such prohibition). ",
-        "answer": "Rabbi Akive Eiger writes this in his commentary to the Shulchan Aruch (Orach Chaim 89: 1) in the name of the B'er Sheva (74): מה שאין אנו מתפללים בפרישת כפים כמו שמצינו במקרא כמה פעמים ובזוה\"ק ובפרקי דר\"א היינו כיון דעכשיו האומות עושים כן. וכמו שאמרו",
+        "question": "In the Mishna (Menachot 8:4), it says that there are three olive harvest for oils, and three qualities for each batch. The first quality from each batch is suitable for the Menorah, and the others cou",
+        "answer": "Even though as Mishnah 5 says the second of the first is better quality than the first of the third, nevertheless, the reason why only the first of each batch is suitable for the menorah is because only oil which seeps out by itself from crushed oliv",
         "answer_count": 1,
         "provider": "miyodeya",
-        "category": "halacha",
+        "category": "talmud",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-66559",
-        "source_url": "https://judaism.stackexchange.com/questions/66559/source-that-prohibits-raising-hands-during-davening",
-        "author": "mevaqesh",
+        "url": "https://shekhina.org/qa.html?id=ye-48611",
+        "source_url": "https://judaism.stackexchange.com/questions/48611/why-is-the-second-batch-better-quality-from-the-first-harvest-not-fit-for-the-me",
+        "author": "user4523",
         "author_url": null,
         "license": "CC BY-SA 3.0",
         "snapshot": "v1-a833e0e31291126bd73f640e"
       },
       {
-        "id": "ye-48640",
-        "title": "Torah and Non-Believers, a/k/a, Scientists and Atheists",
+        "id": "ye-30236",
+        "title": "\"Oseh HaShalom\" during 10 days of Teshuva",
         "titles": {
-          "en": "Torah and Non-Believers, a/k/a, Scientists and Atheists",
+          "en": "\"Oseh HaShalom\" during 10 days of Teshuva",
           "he": ""
         },
         "language": "en",
-        "question": "Is there evidence in the Torah of people who did not believe in Hashem or any other god(s)? I am specifically inquiring of those who believed in what today would be called science or atheism/secularis",
-        "answer": "On the whole, even the wicked people (or idolators) of the Bible do believe in some form of theism, even if not monotheism or the God of Israel, יקוה. To quote the Encyclopedia of the Bible and Its Reception on \"Atheism\": The theoretical objection to",
-        "answer_count": 2,
+        "question": "There is a minhag to say at the end of Shemoneh Esrei and Kaddish during the 10 days of teshuva, \"oseh hashalom\" instead of \"oseh shalom\". This is mentioned in the Mateh Ephraim in Siman 582 as well a",
+        "answer": "The Sefer Ishei Yisroel brings the Mateh Epharaim(like you sourced) and brought the Likutei Maharich chelek 3 hilchos Rosh Hashanah 65 who brings a reason ,and also the Eretz Yehudah is another source brought.",
+        "answer_count": 1,
         "provider": "miyodeya",
-        "category": "tanach",
+        "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-48640",
-        "source_url": "https://judaism.stackexchange.com/questions/48640/torah-and-non-believers-a-k-a-scientists-and-atheists",
-        "author": "הנער הזה",
+        "url": "https://shekhina.org/qa.html?id=ye-30236",
+        "source_url": "https://judaism.stackexchange.com/questions/30236/oseh-hashalom-during-10-days-of-teshuva",
+        "author": "sam",
         "author_url": null,
         "license": "CC BY-SA 3.0",
         "snapshot": "v1-a833e0e31291126bd73f640e"
       },
       {
-        "id": "ye-30278",
-        "title": "Does a halachically circumcised non-Jew need Hatafat Dam when converting?",
+        "id": "ye-13891",
+        "title": "Why strong wind when splitting the sea?",
         "titles": {
-          "en": "Does a halachically circumcised non-Jew need Hatafat Dam when converting?",
+          "en": "Why strong wind when splitting the sea?",
           "he": ""
         },
         "language": "en",
-        "question": "Rambam, Hilchot Milah 1:7 says that a convert must be circumcised before his conversion is complete. If he was already circumcised when he was not Jewish, a Hatafat Dam Brit (taking a drop of blood) m",
-        "answer": "There's a Rabbi Frand tape concerning such a question. The fellow was given a Jewish circumcision on day 8 (or maybe the Sunday thereafter), then grew up, attended yeshiva for many years, then suddenly realized he was not halachically Jewish -- he th",
-        "answer_count": 1,
+        "question": "The verses describing the splitting of the Yam Suf (Reed Sea) say a strong wind blew overnight before the sea split. To me, this implies a gradual process of moving a great deal of water. On the other",
+        "answer": "R. Schneur Zalman of Liadi (in Shaar HaYichud VehaEmunah, ch. 2 ) says: שהוליך ה׳ את הים ברוח קדים עזה כל הלילה ויבקעו המים, ונצבו כמו נד וכחומה. ואילו הפסיק ה׳ את הרוח, כרגע היו המים חוזרים ונגרים במורד כדרכם וטבעם, ולא קמו כחומה, בלי ספק \"For then,",
+        "answer_count": 5,
         "provider": "miyodeya",
-        "category": "halacha",
+        "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-30278",
-        "source_url": "https://judaism.stackexchange.com/questions/30278/does-a-halachically-circumcised-non-jew-need-hatafat-dam-when-converting",
-        "author": "Shalom",
+        "url": "https://shekhina.org/qa.html?id=ye-13891",
+        "source_url": "https://judaism.stackexchange.com/questions/13891/why-strong-wind-when-splitting-the-sea",
+        "author": "Alex",
         "author_url": null,
-        "license": "CC BY-SA 3.0",
+        "license": "CC BY-SA 4.0",
         "snapshot": "v1-a833e0e31291126bd73f640e"
       },
       {
-        "id": "ye-13922",
-        "title": "Bootstrapping problem: havdalah ends shabbat (for one who didn't daven ma'ariv) but lighting the candle is melacha?",
-        "titles": {
-          "en": "Bootstrapping problem: havdalah ends shabbat (for one who didn't daven ma'ariv) but lighting the candle is melacha?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "This answer (originally elsewhere, later merged here) to a question about melacha before havdalah notes that in that situation one should say \"baruch hamavdil bein kodesh l'chol\" first. Does that appl",
-        "answer": "Yes. Women should formally end shabbat before lighting a havdala candle after shabbat has ended, i.e. after nightfall on Saturday. First of all, women certainly can daven maariv and say attah chonantanu. Second, the Rama in OC 299:10 quotes an opinio",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-13922",
-        "source_url": "https://judaism.stackexchange.com/questions/13922/bootstrapping-problem-havdalah-ends-shabbat-for-one-who-didnt-daven-maariv",
-        "author": "Double AA",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-a833e0e31291126bd73f640e"
-      },
-      {
-        "id": "up-chabad-855594",
-        "title": "Children and Passover Cleaning",
+        "id": "up-chabad-838386",
+        "title": "Is Human Blood Kosher?",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "en",
-        "question": "Dear Bracha, I am trying to prepare my home for the holiday of Passover but find time to be so scarce! I have three very young children who constantly need and want my attention and begin to act up wh",
+        "question": "Question: I know that the Torah prohibits the consumption of blood. Does this apply to my own blood as well?",
         "answer": "",
         "answer_count": 1,
         "provider": "chabad",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-chabad-855594",
-        "source_url": "https://www.chabad.org/library/article_cdo/aid/855594/jewish/Children-and-Passover-Cleaning.htm",
-        "author": "Bracha Mirsky",
+        "url": "https://shekhina.org/qa.html?id=up-chabad-838386",
+        "source_url": "https://www.chabad.org/library/article_cdo/aid/838386/jewish/Is-Human-Blood-Kosher.htm",
+        "author": "Eliezer Posner",
         "author_url": null,
         "license": "",
         "snapshot": "v1-a833e0e31291126bd73f640e"
       },
       {
-        "id": "ye-136851",
-        "title": "Is mezonot jealous of kiddush?",
+        "id": "ye-136818",
+        "title": "Are non-Jews rewarded for following the Torah?",
         "titles": {
-          "en": "Is mezonot jealous of kiddush?",
+          "en": "Are non-Jews rewarded for following the Torah?",
           "he": ""
         },
         "language": "en",
-        "question": "Should we cover plates of crackers and rogelach in a shul kiddush?",
-        "answer": "A good overview is provided here : The starting point to understanding this concept is with Challah - i.e. we ensure the challos are covered whilst kiddush is said because of three reasons: Honour of Shabbos - i.e. once Kiddush is made, the food is u",
-        "answer_count": 1,
+        "question": "Obviously a non-Jew cannot keep Shabbos but what if, for example, they wanted to keep kosher and say brachos on food? Are they rewarded?",
+        "answer": "It would appear they are, although not to the same extent. In the Kuzari (1:27) it is written: \"...non-Jews who wish to adhere to the Torah will share in the rewards like us, though not to the same degree.\" The Gemarah in Kiddushin 31a says: וְאָמַר ",
+        "answer_count": 3,
         "provider": "miyodeya",
-        "category": "halacha",
+        "category": "tanach",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-136851",
-        "source_url": "https://judaism.stackexchange.com/questions/136851/is-mezonot-jealous-of-kiddush",
-        "author": "Dov",
+        "url": "https://shekhina.org/qa.html?id=ye-136818",
+        "source_url": "https://judaism.stackexchange.com/questions/136818/are-non-jews-rewarded-for-following-the-torah",
+        "author": "Seeker",
         "author_url": null,
         "license": "CC BY-SA 4.0",
         "snapshot": "v1-a833e0e31291126bd73f640e"
       },
       {
-        "id": "ye-118635",
-        "title": "Amount of Aggadeta in Talmud Bavli",
+        "id": "ye-118591",
+        "title": "Was there ever a Talmudic tractate on Avot?",
         "titles": {
-          "en": "Amount of Aggadeta in Talmud Bavli",
+          "en": "Was there ever a Talmudic tractate on Avot?",
           "he": ""
         },
         "language": "en",
-        "question": "Was wondering whether anyone has seen a write-up of/knows off-hand the amount of daf of aggadeta in the Talmud Bavli (for argument's sake, let's take the Daf Yomi count of 2711.) Thanks!",
-        "answer": "Ein Yaakov (Hebrew: עין יעקב‎) is a 16th Century compilation of all the Aggadic material in the Talmud together with commentaries. Its introduction contains an account of the history of Talmudic censorship and the term Gemara. It was compiled by Jaco",
+        "question": "Are there sources that we ever had such a tractate in either JT or BT? Were there debates and discussions over its propositions?",
+        "answer": "According to the Mevo to Oz VeHadar's Maseches Avos Otzar Midrashei Chazal , p. 5, since Avos wasn't written on any specific mitzvah , Chazal never had their usual debates or discussions which are found in the gemarra . Therefore, there was never a t",
         "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-118591",
+        "source_url": "https://judaism.stackexchange.com/questions/118591/was-there-ever-a-talmudic-tractate-on-avot",
+        "author": "robev",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-a833e0e31291126bd73f640e"
+      },
+      {
+        "id": "ye-99133",
+        "title": "Does one have to feed his dog, parrot, or goldfish before eating according to this Gemara?",
+        "titles": {
+          "en": "Does one have to feed his dog, parrot, or goldfish before eating according to this Gemara?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "The Gemara (Berachos 40a) expounds from Devarim 11:15 that one may not eat before feeding his animals: אמר רב יהודה אמר רב אסור לאדם שיאכל קודם שיתן מאכל לבהמתו שנאמר ונתתי עשב בשדך לבהמתך והדר ואכלת ",
+        "answer": "Rav Yaakov Emden -Shilas Yaavetz 1:17 writes that a pet needs to be fed first and fish are included. It is important to note that if the animal has a feeding schedule and your pet wouldn't be hungry you would be allowed to it first, see teshuva insid",
+        "answer_count": 2,
         "provider": "miyodeya",
         "category": "talmud",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-118635",
-        "source_url": "https://judaism.stackexchange.com/questions/118635/amount-of-aggadeta-in-talmud-bavli",
-        "author": "Yaakov David",
+        "url": "https://shekhina.org/qa.html?id=ye-99133",
+        "source_url": "https://judaism.stackexchange.com/questions/99133/does-one-have-to-feed-his-dog-parrot-or-goldfish-before-eating-according-to-th",
+        "author": "sam",
         "author_url": null,
         "license": "CC BY-SA 4.0",
         "snapshot": "v1-a833e0e31291126bd73f640e"
       },
       {
-        "id": "ye-99165",
-        "title": "bracha on unflavoured seltzer if one's not thirsty",
-        "titles": {
-          "en": "bracha on unflavoured seltzer if one's not thirsty",
-          "he": ""
-        },
-        "language": "en",
-        "question": "It's well known that a bracha isn't made on plain, unflavoured water if one isn't [that] thirsty, the question is: what about plain seltzer (e.g. refreshe from Vons)? Is the addition of the bubbley te",
-        "answer": "You don't make one. If there is no actual taste, then the extra bubbles aren't enough to require an actual brocho; according to the shulchan aruch explicitly \"for water there is no brocho.. unless one is thirsty, or unless there is a taste\" -- plain ",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-99165",
-        "source_url": "https://judaism.stackexchange.com/questions/99165/bracha-on-unflavoured-seltzer-if-ones-not-thirsty",
-        "author": "Jimmy Johnson",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-a833e0e31291126bd73f640e"
-      },
-      {
-        "id": "ye-202309206167276",
-        "title": "אתרוג",
+        "id": "ye-202308306970452",
+        "title": "כלי עץ",
         "titles": {
           "en": "",
-          "he": "אתרוג"
+          "he": "כלי עץ"
         },
         "language": "he",
-        "question": "שלום וברכה!אני גר בעיר חרדיתוהיתה היום מכירה של ארבעת המינים וקניתי אתרוג מהודר א אשפירא, זן חזון איש.וכשהגעתי לבית שמתי לב לשתי דברים.א. ידוע שזן חזון איש זה לפקוביץ או הלפרין, שפירא בחיים לא שמעתי א",
+        "question": "האם כלי עץ שיש לו בית קיבול או חור יכול לקבל טומאה , לדעת סוכת החזון איש כללי קבלת טומאה אינם נוגעים לנושא של החזון איש, כלי עץ שיש בו בית קיבול מקבל טומאה כמבואר בשו\"ע תרכט, ג, אולי תפרט יותר את כוונ",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
-        "category": "tanach",
+        "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-202309206167276",
-        "source_url": "https://din.org.il/2023/09/20/%d7%90%d7%aa%d7%a8%d7%95%d7%92-4/",
+        "url": "https://shekhina.org/qa.html?id=ye-202308306970452",
+        "source_url": "https://din.org.il/2023/08/30/%d7%9b%d7%9c%d7%99-%d7%a2%d7%a5/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
         "snapshot": "v1-a833e0e31291126bd73f640e"
       },
       {
-        "id": "ye-202109165595233",
-        "title": "שבירת הצום במלחמת יום כיפור",
+        "id": "ye-2021091515249411",
+        "title": "שאלות על יום כיפור",
         "titles": {
           "en": "",
-          "he": "שבירת הצום במלחמת יום כיפור"
+          "he": "שאלות על יום כיפור"
         },
         "language": "he",
-        "question": "גמר חתימה טובה לכל הרבנים החשובים שמסייעים לנו כל השנה !רציתי בבקשה לשאול , לגבי מלחמת יום כיפור, שלא נדע עוד מלחמות,אבל בזמן ההוא , האם כל מי שנקרא למילואים היה פטור מידית מהצום?אני מניח שכן, כי גם א",
+        "question": "1. הבנתי שאפשר לעשות עדיין ״תשליך״, אפשר עם כל גיגית מים? או שצריך דווקא עם דג.2. האם מותר לתת כפרות מכספי מעשרות?3. בערב יו״כ, האם יש ענין לטבול במקוה דווקא אחרי חצות? (אם כן איזה שעה זה יוצא?)4. האם",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-202109165595233",
-        "source_url": "https://din.org.il/2021/09/16/%d7%a9%d7%91%d7%99%d7%a8%d7%aa-%d7%94%d7%a6%d7%95%d7%9d-%d7%91%d7%9e%d7%9c%d7%97%d7%9e%d7%aa-%d7%99%d7%95%d7%9d-%d7%9b%d7%99%d7%a4%d7%95%d7%a8/",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-2021091515249411",
+        "source_url": "https://din.org.il/2021/09/15/%d7%a9%d7%90%d7%9c%d7%95%d7%aa-%d7%a2%d7%9c-%d7%99%d7%95%d7%9d-%d7%9b%d7%99%d7%a4%d7%95%d7%a8-2/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
         "snapshot": "v1-a833e0e31291126bd73f640e"
       },
       {
-        "id": "yeshiva-144253",
-        "title": "שימוש בכרטיס נטען המקנה הטבות של שוטרת כשאני כבר לא שוטרת",
+        "id": "yeshiva-144154",
+        "title": "קריאת נשים",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "יש לי כרטיס הטבות נטען של שוטר כי בעברי עבדתי במשטרה ושילמתי לקרנות השוטרים כל חודש סכום כסף. כשעזבתי היה לי כסף בכרטיס והוא נשאר אצלי. הכרטיס עובד בצורה הבאה: אני מטעינה לו סכום כסף ומשלמת איתו בחנות",
+        "question": "שלום הרב, יש אצלנו ביישוב בת מצווה והוריה החליטו איתה שהיא תקרא בתורה אצלם בבית. בתור בן חייב במצוות אני מתלבט אם ללכת. אשמח לתשובה לפני שבת",
         "answer": "",
         "answer_count": 1,
         "provider": "yeshiva",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=yeshiva-144253",
-        "source_url": "https://www.yeshiva.org.il/ask/144253",
-        "author": "הרב משה מאיר אבינר",
+        "url": "https://shekhina.org/qa.html?id=yeshiva-144154",
+        "source_url": "https://www.yeshiva.org.il/ask/144154",
+        "author": "הרב אליקים לבנון",
         "author_url": null,
         "license": "",
         "snapshot": "v1-a833e0e31291126bd73f640e"
       },
       {
-        "id": "ye-150253",
-        "title": "חלוקת הלחם בהמוציא - מי קודם?",
+        "id": "ye-150201",
+        "title": "שאל רב לגבי התרת הנדר",
         "titles": {
           "en": "",
-          "he": "חלוקת הלחם בהמוציא - מי קודם?"
+          "he": "שאל רב לגבי התרת הנדר"
         },
         "language": "he",
-        "question": "אמא שלו אחים שלו ואישתו יושבים איתו בשולחן. למי יתן קודם מהלחם שבוצע לצורך ברכת המוציא? לשואלים, שלום וברכה! ראשית, הדבר החשוב ביותר הוא לא לפגוע ולא להיפגע. וכאן יש חלוקת תפקידים: הבוצע אחראי להשתדל ",
+        "question": "תודה רבה הרב ובהתרה אמרתי לא מכונה קטנה בנדר או השבועה יכול להיות שאמרתי שלא יעשו לי עם מספר מסוים במכונה הקטנה הנדר עדיין הופר נכון ? כפי שהרב השיב, הנדר הופר. צוות אתר ישיבה",
         "answer": "",
         "answer_count": 1,
         "provider": "yeshiva",
-        "category": "tanach",
+        "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-150253",
-        "source_url": "https://www.yeshiva.org.il/ask/150253",
-        "author": "הרב עזריה אריאל",
+        "url": "https://shekhina.org/qa.html?id=ye-150201",
+        "source_url": "https://www.yeshiva.org.il/ask/150201",
+        "author": "רבנים שונים",
         "author_url": null,
         "license": "",
         "snapshot": "v1-a833e0e31291126bd73f640e"
       },
       {
-        "id": "din-url-a86cb4106b46f290f97dc0f4",
-        "title": "אוהל משחק בשבת",
+        "id": "din-url-a6e1774c43fd3352f76fd866",
+        "title": "בישול מים בכלי שני בשבת",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "יש משחק של אוהל שמגיע בתיק נשיאה מקופל ברגע שמוציאים את האוהל הוא קופץ לבד ונפתח- אין פה הרכבה, לא צירים ולא יתדות,הוא קופץ ונפתח לאוהל גם בסגירה שלו מספיק שמקפלים אותו כמו מגבת לשתיים וכל האוהל נסגר ",
+        "question": "שלום רבאני שותה קפה בלי חלב ובמקום חלב אני מוסיף מים קרים מה הדרך המותרת להוסיף מים קרים בשבת? תודה רבה על השירות הנפלא.",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=din-url-a86cb4106b46f290f97dc0f4",
-        "source_url": "https://din.org.il/2025/01/11/%d7%90%d7%95%d7%94%d7%9c-%d7%9e%d7%a9%d7%97%d7%a7-%d7%91%d7%a9%d7%91%d7%aa-2/",
-        "author": "הרב ירוחם ארלנגר‎",
+        "url": "https://shekhina.org/qa.html?id=din-url-a6e1774c43fd3352f76fd866",
+        "source_url": "https://din.org.il/2021/02/06/%d7%91%d7%99%d7%a9%d7%95%d7%9c-%d7%9e%d7%99%d7%9d-%d7%91%d7%9b%d7%9c%d7%99-%d7%a9%d7%a0%d7%99-%d7%91%d7%a9%d7%91%d7%aa-2/",
+        "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
         "snapshot": "v1-a833e0e31291126bd73f640e"
       },
       {
-        "id": "up-din-57921",
-        "title": "להכין מיום טוב ראשון של ראש השנה ליום טוב השני",
+        "id": "up-din-57708",
+        "title": "האם מותר להתקלח בראש השנה",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "לכבוד הרב שלום וברכה, ברצוני לשאול 2 שאלות: א, האם מותר לבשל ולהכין אוכל ביום טוב ראשון של ראש השנה ליום השני של ראש השנה ב, האם מותר להוציא אוכל מהקפיא להפשרה ביום ראשון של רה\"ש ליום השני של רה\"ש? תו",
+        "question": "האם מותר להתקלח בראש השנה?",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-57921",
-        "source_url": "https://din.org.il/2013/09/03/%d7%9c%d7%94%d7%9b%d7%99%d7%9f-%d7%9e%d7%99%d7%95%d7%9d-%d7%98%d7%95%d7%91-%d7%a8%d7%90%d7%a9%d7%95%d7%9f-%d7%a9%d7%9c-%d7%a8%d7%90%d7%a9-%d7%94%d7%a9%d7%a0%d7%94-%d7%9c%d7%99%d7%95%d7%9d-%d7%98%d7%95/",
-        "author": "רבני בית ההוראה",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-a833e0e31291126bd73f640e"
-      },
-      {
-        "id": "up-din-131051",
-        "title": "הסרת פסולת מהשולחן בשבת",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "האם מותר לקחת ביד טישו מלוכלך, שערות שנשרו ולזרוק לפח בשבת, מדין גרף של רעי? שמעתי פעם רב שאמר שאם בצלחת (אני חושבת חד פעמית) יש גלעיני זיתים, יש לשים חתיכת זית טובה. מה הסיבה? הרי זה גרף של רעי, לא?",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-131051",
-        "source_url": "https://din.org.il/2016/06/24/%d7%94%d7%a1%d7%a8%d7%aa-%d7%a4%d7%a1%d7%95%d7%9c%d7%aa-%d7%9e%d7%94%d7%a9%d7%95%d7%9c%d7%97%d7%9f-%d7%91%d7%a9%d7%91%d7%aa/",
+        "url": "https://shekhina.org/qa.html?id=up-din-57708",
+        "source_url": "https://din.org.il/2013/08/29/%d7%94%d7%90%d7%9d-%d7%9e%d7%95%d7%aa%d7%a8-%d7%9c%d7%94%d7%aa%d7%a7%d7%9c%d7%97-%d7%91%d7%a8%d7%90%d7%a9-%d7%94%d7%a9%d7%a0%d7%94/",
         "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
         "snapshot": "v1-a833e0e31291126bd73f640e"
       },
       {
-        "id": "up-din-201807148202360",
-        "title": "גילוח בתשעת הימים",
+        "id": "up-din-129530",
+        "title": "מי מזגן הנכנסים בשבת לניאגרה בשירותים",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום וברכה לכבוד הרב, האם מותר להסתפר ולהתגלח בתשעת הימים?",
+        "question": "צינור היוצא מהמזגן האם ? מותר להתקין אותה שיהיה המים נשפך לתוך אינג'רה בשירותים ולא יהיה בזבוז המים . השאלה לגבי שבת אם מותר להשתמש עם המים משום נולד .",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-201807148202360",
-        "source_url": "https://din.org.il/2018/07/14/%d7%92%d7%99%d7%9c%d7%95%d7%97-%d7%91%d7%aa%d7%a9%d7%a2%d7%aa-%d7%94%d7%99%d7%9e%d7%99%d7%9d/",
+        "url": "https://shekhina.org/qa.html?id=up-din-129530",
+        "source_url": "https://din.org.il/2016/06/06/%d7%9e%d7%99-%d7%9e%d7%96%d7%92%d7%9f-%d7%94%d7%a0%d7%9b%d7%a0%d7%a1%d7%99%d7%9d-%d7%91%d7%a9%d7%91%d7%aa-%d7%9c%d7%a0%d7%99%d7%90%d7%92%d7%a8%d7%94-%d7%91%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99%d7%9d/",
+        "author": "רבני בית הדין",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-a833e0e31291126bd73f640e"
+      },
+      {
+        "id": "up-din-201807131783554",
+        "title": "קניות בתשעת הימים",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "1.האם מותר לקנות בגדים/נעליים בתשעת הימים? 2.האם מותר להכין תיק לצורך נופש?(הנופש בדיוק אחרי תשעת הימים)",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-din-201807131783554",
+        "source_url": "https://din.org.il/2018/07/13/%d7%a7%d7%a0%d7%99%d7%95%d7%aa-%d7%91%d7%aa%d7%a9%d7%a2%d7%aa-%d7%94%d7%99%d7%9e%d7%99%d7%9d-3/",
         "author": "Din Online",
         "author_url": null,
         "license": "",
         "snapshot": "v1-a833e0e31291126bd73f640e"
       },
       {
-        "id": "up-din-201704138501615",
-        "title": "להכנס למקום \"מכור לגוי\"",
+        "id": "up-din-2017041310318021",
+        "title": "הלכות בישול בפסח",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "ב\"ה שלום וברכה, וחג שמח! א. מכרנו את המרפסת\\גג לגוי (לפסח) ויש שם ספרי קודש והרוח חזקה והעיפה חלק מהספרים. האם מותר להכנס ולהרים אותם ולשים אותם בגג במקום בטוח? ב. מכרנו ארון לגוי ובתוכו היו דברים לפס",
+        "question": "כבוד הרב לקחתי שולחן לפח הזבל בפסח ומתברר שהיה עליו כל מיני שאריות של אוכל ואחרי שחזרתי מהפח נגעתי בתערובת מצות האם תערובת זו היא חמץ ?",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-201704138501615",
-        "source_url": "https://din.org.il/2017/04/13/%d7%9c%d7%94%d7%9b%d7%a0%d7%a1-%d7%9c%d7%9e%d7%a7%d7%95%d7%9d-%d7%9e%d7%9b%d7%95%d7%a8-%d7%9c%d7%92%d7%95%d7%99/",
+        "url": "https://shekhina.org/qa.html?id=up-din-2017041310318021",
+        "source_url": "https://din.org.il/2017/04/13/%d7%94%d7%9c%d7%9b%d7%95%d7%aa-%d7%91%d7%99%d7%a9%d7%95%d7%9c-%d7%91%d7%a4%d7%a1%d7%97/",
         "author": "Din Online",
         "author_url": null,
         "license": "",
