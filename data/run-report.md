@@ -2,7 +2,7 @@
 
 Collected: 360 recent news links and 72 videos.
 
-Working feeds: 23/41. Fully bilingual headlines: 351/360.
+Working feeds: 22/41. Fully bilingual headlines: 352/360.
 
 Automated compilation; no human or rabbinic review claimed.
 
@@ -19,6 +19,8 @@ Automated compilation; no human or rabbinic review claimed.
 - arutz7: HTTPError: HTTP Error 403: Forbidden
 
 - makorrishon: HTTPError: HTTP Error 403: Forbidden
+
+- kan: HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden
 
 - now14: HTTPError: HTTP Error 403: Forbidden
 

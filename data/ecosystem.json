@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-05T07:39:22Z",
+  "checked_at": "2026-12-05T17:11:00Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -13,25 +13,25 @@
     "qa_per_language": 9
   },
   "status": {
-    "music": {
-      "state": "ok",
-      "checked_at": "2026-12-05T07:39:22Z"
-    },
-    "daf": {
-      "state": "ok",
-      "checked_at": "2026-12-05T07:39:22Z"
-    },
     "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-05T07:39:22Z"
+      "checked_at": "2026-12-05T17:11:00Z"
+    },
+    "music": {
+      "state": "ok",
+      "checked_at": "2026-12-05T17:11:00Z"
     },
     "shiurim": {
       "state": "ok",
-      "checked_at": "2026-12-05T07:39:22Z"
+      "checked_at": "2026-12-05T17:11:00Z"
+    },
+    "daf": {
+      "state": "ok",
+      "checked_at": "2026-12-05T17:11:00Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-05T07:39:22Z"
+      "checked_at": "2026-12-05T17:11:00Z"
     }
   },
   "music": [
@@ -55500,197 +55500,197 @@
     ]
   },
   "qa": {
-    "release": "v1-a833e0e31291126bd73f640e",
+    "release": "v1-e107a50f3dc6376c7e919b85",
     "total": 71054,
     "cards": [
       {
-        "id": "ye-83606",
-        "title": "Ring With Part of Pasuk Engraved on it",
+        "id": "ye-84361",
+        "title": "Why does Moses give `Tochecha` to people who did not sin",
         "titles": {
-          "en": "Ring With Part of Pasuk Engraved on it",
+          "en": "Why does Moses give `Tochecha` to people who did not sin",
           "he": ""
         },
         "language": "en",
-        "question": "I have a silver ring with the words \"Gam Ki Elech Lo Ira Ra Ki Ata Imadi\" engraved into it. It is the same font as words in a torah. The words are meant to be written as a play on words from psalm 23 ",
-        "answer": "As always, CYLOR especially as this doesn't seem to be an open-and-shut question. See this thorough article where they discuss your question. The Shulchan Aruch (Yoreh Deah 283:4) codifies the Rambam as well, ruling that it is indeed forbidden to emb",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-83606",
-        "source_url": "https://judaism.stackexchange.com/questions/83606/ring-with-part-of-pasuk-engraved-on-it",
-        "author": "NJM",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-a833e0e31291126bd73f640e"
-      },
-      {
-        "id": "ye-66528",
-        "title": "Is reciting Shema a mitzva d'oraisa?",
-        "titles": {
-          "en": "Is reciting Shema a mitzva d'oraisa?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "The first paragraph of the Shema (itself from the Torah) includes the instruction to say the Shema twice daily \"when we lie down and when we arise.\" This would seem to indicate that the recitation of ",
-        "answer": "Shulchan Aruch Harav ( OC 58:1 ) brings three opinions as to which parts of shema are d'oraisoh (all the opinions he brings agree that at least some part is d'oraisoh ): R' Eliezer ( Berachos 21a ) is of the opinion that just the first paragraph of s",
-        "answer_count": 2,
+        "question": "Acording to Rashi (and the sifrei , onklos and probably much more mefarshim), the first few psukim(1-4) do not describe a place as the Pshat suggests: אֵ֣לֶּה הַדְּבָרִ֗ים אֲשֶׁ֨ר דִּבֶּ֤ר מֹשֶׁה֙ אֶל",
+        "answer": "I think parts of this this M.Y. answer by user6591 should explain things: The Darash Moshe answers your question. He says the generation that did these sins had already died out. The people he was talking to were their children. He was warning them t",
+        "answer_count": 3,
         "provider": "miyodeya",
         "category": "tanach",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-66528",
-        "source_url": "https://judaism.stackexchange.com/questions/66528/is-reciting-shema-a-mitzva-doraisa",
-        "author": "user9643",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-a833e0e31291126bd73f640e"
-      },
-      {
-        "id": "ye-48611",
-        "title": "Why is the second batch better quality from the first harvest not fit for the Menorah, but the lesser quality first batch from the third is fit?",
-        "titles": {
-          "en": "Why is the second batch better quality from the first harvest not fit for the Menorah, but the lesser quality first batch from the third is fit?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "In the Mishna (Menachot 8:4), it says that there are three olive harvest for oils, and three qualities for each batch. The first quality from each batch is suitable for the Menorah, and the others cou",
-        "answer": "Even though as Mishnah 5 says the second of the first is better quality than the first of the third, nevertheless, the reason why only the first of each batch is suitable for the menorah is because only oil which seeps out by itself from crushed oliv",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "talmud",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-48611",
-        "source_url": "https://judaism.stackexchange.com/questions/48611/why-is-the-second-batch-better-quality-from-the-first-harvest-not-fit-for-the-me",
-        "author": "user4523",
+        "url": "https://shekhina.org/qa.html?id=ye-84361",
+        "source_url": "https://judaism.stackexchange.com/questions/84361/why-does-moses-give-tochecha-to-people-who-did-not-sin",
+        "author": "DanF",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-a833e0e31291126bd73f640e"
+        "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
-        "id": "ye-30236",
-        "title": "\"Oseh HaShalom\" during 10 days of Teshuva",
+        "id": "ye-67293",
+        "title": "What should I think about when reciting this blessing?",
         "titles": {
-          "en": "\"Oseh HaShalom\" during 10 days of Teshuva",
+          "en": "What should I think about when reciting this blessing?",
           "he": ""
         },
         "language": "en",
-        "question": "There is a minhag to say at the end of Shemoneh Esrei and Kaddish during the 10 days of teshuva, \"oseh hashalom\" instead of \"oseh shalom\". This is mentioned in the Mateh Ephraim in Siman 582 as well a",
-        "answer": "The Sefer Ishei Yisroel brings the Mateh Epharaim(like you sourced) and brought the Likutei Maharich chelek 3 hilchos Rosh Hashanah 65 who brings a reason ,and also the Eretz Yehudah is another source brought.",
+        "question": "In the birchot hashachar we say every day, we recite a number of blessings to thank G-d for different things. I like to think about how grateful I am to G-d for every specific thing each blessing ment",
+        "answer": "The word sechvi can mean a rooster or the heart. Just as God gave the rooster an understanding of the difference between day and night, we thank Him that He gave our heart the understanding that it is time to wake up and serve Him (based on Artscroll",
+        "answer_count": 3,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-67293",
+        "source_url": "https://judaism.stackexchange.com/questions/67293/what-should-i-think-about-when-reciting-this-blessing",
+        "author": "mbloch",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-e107a50f3dc6376c7e919b85"
+      },
+      {
+        "id": "ye-50314",
+        "title": "Did Achashverosh (or his court) know that Mordechai was Esther's relative?",
+        "titles": {
+          "en": "Did Achashverosh (or his court) know that Mordechai was Esther's relative?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "When Esther was chosen by the Persian king her uncle Mordechai told her to keep her identity a secret, which she did: Esther had not yet made known her kindred nor her people; as Mordecai had charged ",
+        "answer": "See Rashi on Esther 8:1 . In short, Achashverush did not know the relationship until Esther told him at that point. As for the officers - very interesting question. After Mordechai tells Esther about the decree, Esther uses Hasach, who, apparently wa",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-50314",
+        "source_url": "https://judaism.stackexchange.com/questions/50314/did-achashverosh-or-his-court-know-that-mordechai-was-esthers-relative",
+        "author": "DanF",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-e107a50f3dc6376c7e919b85"
+      },
+      {
+        "id": "ye-30919",
+        "title": "Tweeting close to Shabbos",
+        "titles": {
+          "en": "Tweeting close to Shabbos",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Is there any problem with tweeting at a time when it is Shabbos somewhere in the world? Jewish followers may reply or re tweet etc.",
+        "answer": "I'd seen the question asked years ago about someone in Israel, after shabbos had ended, doing online transactions (including making an ATM withdrawal) that will affect a US computer while it's still shabbos there. The response was that if everything'",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-30236",
-        "source_url": "https://judaism.stackexchange.com/questions/30236/oseh-hashalom-during-10-days-of-teshuva",
-        "author": "sam",
+        "url": "https://shekhina.org/qa.html?id=ye-30919",
+        "source_url": "https://judaism.stackexchange.com/questions/30919/tweeting-close-to-shabbos",
+        "author": "Shalom",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-a833e0e31291126bd73f640e"
+        "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
-        "id": "ye-13891",
-        "title": "Why strong wind when splitting the sea?",
+        "id": "ye-14643",
+        "title": "The 500 men killed in Shushan, and the 500 Jews who killed Amaleki",
         "titles": {
-          "en": "Why strong wind when splitting the sea?",
+          "en": "The 500 men killed in Shushan, and the 500 Jews who killed Amaleki",
           "he": ""
         },
         "language": "en",
-        "question": "The verses describing the splitting of the Yam Suf (Reed Sea) say a strong wind blew overnight before the sea split. To me, this implies a gradual process of moving a great deal of water. On the other",
-        "answer": "R. Schneur Zalman of Liadi (in Shaar HaYichud VehaEmunah, ch. 2 ) says: שהוליך ה׳ את הים ברוח קדים עזה כל הלילה ויבקעו המים, ונצבו כמו נד וכחומה. ואילו הפסיק ה׳ את הרוח, כרגע היו המים חוזרים ונגרים במורד כדרכם וטבעם, ולא קמו כחומה, בלי ספק \"For then,",
-        "answer_count": 5,
+        "question": "Is there a source to connect (mystically, or otherwise) those enemies of the Jews (presumably Amaleki) killed in Megillas Esther 9:12 with the 500 men from the tribe of Shimon who killed out the remai",
+        "answer": "The shiur that was referenced states that the reishish chochma says that Mordechia donned sak (sackcloth) which is gematria 400 to counteract Eisav (who attacks the Jews with 400 men). The sak leads to tzayis (listening) which is gematria 500. The ma",
+        "answer_count": 2,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-13891",
-        "source_url": "https://judaism.stackexchange.com/questions/13891/why-strong-wind-when-splitting-the-sea",
-        "author": "Alex",
+        "url": "https://shekhina.org/qa.html?id=ye-14643",
+        "source_url": "https://judaism.stackexchange.com/questions/14643/the-500-men-killed-in-shushan-and-the-500-jews-who-killed-amaleki",
+        "author": "not-allowed to change my name",
         "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-a833e0e31291126bd73f640e"
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
-        "id": "up-chabad-838386",
-        "title": "Is Human Blood Kosher?",
+        "id": "up-aish-90778",
+        "title": "The Right One",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "en",
-        "question": "Question: I know that the Torah prohibits the consumption of blood. Does this apply to my own blood as well?",
+        "question": "I’d like to settle down and get married, but I see so many of my friends getting married and then divorced after a few years. I don’t want this to happen to me. What advice do you have?",
         "answer": "",
         "answer_count": 1,
-        "provider": "chabad",
-        "category": "halacha",
+        "provider": "aish",
+        "category": "general",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-chabad-838386",
-        "source_url": "https://www.chabad.org/library/article_cdo/aid/838386/jewish/Is-Human-Blood-Kosher.htm",
-        "author": "Eliezer Posner",
+        "url": "https://shekhina.org/qa.html?id=up-aish-90778",
+        "source_url": "https://aish.com/the-right-one/",
+        "author": "Aish.com Staff",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-a833e0e31291126bd73f640e"
+        "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
-        "id": "ye-136818",
-        "title": "Are non-Jews rewarded for following the Torah?",
+        "id": "ye-137590",
+        "title": "Hot chocolate on Shabbat",
         "titles": {
-          "en": "Are non-Jews rewarded for following the Torah?",
+          "en": "Hot chocolate on Shabbat",
           "he": ""
         },
         "language": "en",
-        "question": "Obviously a non-Jew cannot keep Shabbos but what if, for example, they wanted to keep kosher and say brachos on food? Are they rewarded?",
-        "answer": "It would appear they are, although not to the same extent. In the Kuzari (1:27) it is written: \"...non-Jews who wish to adhere to the Torah will share in the rewards like us, though not to the same degree.\" The Gemarah in Kiddushin 31a says: וְאָמַר ",
-        "answer_count": 3,
-        "provider": "miyodeya",
-        "category": "tanach",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-136818",
-        "source_url": "https://judaism.stackexchange.com/questions/136818/are-non-jews-rewarded-for-following-the-torah",
-        "author": "Seeker",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-a833e0e31291126bd73f640e"
-      },
-      {
-        "id": "ye-118591",
-        "title": "Was there ever a Talmudic tractate on Avot?",
-        "titles": {
-          "en": "Was there ever a Talmudic tractate on Avot?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Are there sources that we ever had such a tractate in either JT or BT? Were there debates and discussions over its propositions?",
-        "answer": "According to the Mevo to Oz VeHadar's Maseches Avos Otzar Midrashei Chazal , p. 5, since Avos wasn't written on any specific mitzvah , Chazal never had their usual debates or discussions which are found in the gemarra . Therefore, there was never a t",
+        "question": "If one has a glass of hot water (that was heated before Shabbat) are they allowed to put hot cocoa powder in it on Shabbat? In this case, it’s a solid being absorbed by the liquid, but would it still ",
+        "answer": "Although the original psak deals with soup-powder, I think it would be no different with cocoa-powder. Refer to the answer here on Dinonline.org: it would be permitted to put instant soup mix into a kli shelishi. Even if some of the ingredients (i.e.",
         "answer_count": 1,
         "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-118591",
-        "source_url": "https://judaism.stackexchange.com/questions/118591/was-there-ever-a-talmudic-tractate-on-avot",
-        "author": "robev",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-137590",
+        "source_url": "https://judaism.stackexchange.com/questions/137590/hot-chocolate-on-shabbat",
+        "author": "Shmuel",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-a833e0e31291126bd73f640e"
+        "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
-        "id": "ye-99133",
-        "title": "Does one have to feed his dog, parrot, or goldfish before eating according to this Gemara?",
+        "id": "ye-119451",
+        "title": "Halachic status of Beefalo",
         "titles": {
-          "en": "Does one have to feed his dog, parrot, or goldfish before eating according to this Gemara?",
+          "en": "Halachic status of Beefalo",
           "he": ""
         },
         "language": "en",
-        "question": "The Gemara (Berachos 40a) expounds from Devarim 11:15 that one may not eat before feeding his animals: אמר רב יהודה אמר רב אסור לאדם שיאכל קודם שיתן מאכל לבהמתו שנאמר ונתתי עשב בשדך לבהמתך והדר ואכלת ",
-        "answer": "Rav Yaakov Emden -Shilas Yaavetz 1:17 writes that a pet needs to be fed first and fish are included. It is important to note that if the animal has a feeding schedule and your pet wouldn't be hungry you would be allowed to it first, see teshuva insid",
+        "question": "I just learned of the existence of the beefalo : I was wondering: a. Is it considered Kil'ayim (a forbidden hybrid)? b. Is it kosher, that is, can it be slaughtered and eaten (I think this would mostl",
+        "answer": "I came across this here where after defining the mechanics of crossbreeding etc., and from which types of people a Jew can or cannot benefit from, he writes: The Beefalo Relatively recently, a new hybrid was developed, which is a cross between the or",
         "answer_count": 2,
         "provider": "miyodeya",
-        "category": "talmud",
+        "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-99133",
-        "source_url": "https://judaism.stackexchange.com/questions/99133/does-one-have-to-feed-his-dog-parrot-or-goldfish-before-eating-according-to-th",
-        "author": "sam",
+        "url": "https://shekhina.org/qa.html?id=ye-119451",
+        "source_url": "https://judaism.stackexchange.com/questions/119451/halachic-status-of-beefalo",
+        "author": "Dov",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-a833e0e31291126bd73f640e"
+        "snapshot": "v1-e107a50f3dc6376c7e919b85"
+      },
+      {
+        "id": "ye-99899",
+        "title": "Law regarding mixing harsh and mild wines?",
+        "titles": {
+          "en": "Law regarding mixing harsh and mild wines?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "In the Rambam's Introduction to the Mishnah , he mentions a Halacha L'Moshe Mesinai regarding mixing different sorts of wine. The quoted text is ביין התירו לערב קשה ברך הלכה למשה מסיני. Does anybody k",
+        "answer": "The source is Mishnah Bava Metzi’a 4:11 . בֶּאֱמֶת, בְּיַיִן הִתִּירוּ לְעָרֵב קָשֶׁה בְרַךְ, מִפְּנֵי שֶׁהוּא מַשְׁבִּיחוֹ.‏ In truth they permitted one to mix hard wine into soft, as it improves it. As explained there by Bartenura, if one agrees to",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-99899",
+        "source_url": "https://judaism.stackexchange.com/questions/99899/law-regarding-mixing-harsh-and-mild-wines",
+        "author": "Joel K",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
         "id": "ye-202308306970452",
@@ -55711,7 +55711,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-a833e0e31291126bd73f640e"
+        "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
         "id": "ye-2021091515249411",
@@ -55732,7 +55732,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-a833e0e31291126bd73f640e"
+        "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
         "id": "yeshiva-144154",
@@ -55753,7 +55753,7 @@
         "author": "הרב אליקים לבנון",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-a833e0e31291126bd73f640e"
+        "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
         "id": "ye-150201",
@@ -55774,7 +55774,7 @@
         "author": "רבנים שונים",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-a833e0e31291126bd73f640e"
+        "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
         "id": "din-url-a6e1774c43fd3352f76fd866",
@@ -55795,7 +55795,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-a833e0e31291126bd73f640e"
+        "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
         "id": "up-din-57708",
@@ -55816,7 +55816,7 @@
         "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-a833e0e31291126bd73f640e"
+        "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
         "id": "up-din-129530",
@@ -55837,7 +55837,7 @@
         "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-a833e0e31291126bd73f640e"
+        "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
         "id": "up-din-201807131783554",
@@ -55858,7 +55858,7 @@
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-a833e0e31291126bd73f640e"
+        "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
         "id": "up-din-2017041310318021",
@@ -55879,7 +55879,7 @@
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-a833e0e31291126bd73f640e"
+        "snapshot": "v1-e107a50f3dc6376c7e919b85"
       }
     ]
   }
