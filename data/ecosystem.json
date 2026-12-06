@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T01:40:39Z",
+  "checked_at": "2026-12-06T13:24:25Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -15,23 +15,23 @@
   "status": {
     "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-06T01:40:39Z"
+      "checked_at": "2026-12-06T13:24:25Z"
     },
     "daf": {
       "state": "ok",
-      "checked_at": "2026-12-06T01:40:39Z"
+      "checked_at": "2026-12-06T13:24:25Z"
     },
     "shiurim": {
       "state": "ok",
-      "checked_at": "2026-12-06T01:40:39Z"
+      "checked_at": "2026-12-06T13:24:25Z"
     },
     "music": {
       "state": "ok",
-      "checked_at": "2026-12-06T01:40:39Z"
+      "checked_at": "2026-12-06T13:24:25Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-06T01:40:39Z"
+      "checked_at": "2026-12-06T13:24:25Z"
     }
   },
   "music": [
@@ -54702,6 +54702,22 @@
         "festival": null,
         "festival_he": null,
         "has_weekly_parashah": true
+      },
+      {
+        "target_shabbat": "2027-12-04",
+        "hebrew_date": "ד׳ כסלו תשפ״ח",
+        "israel": {
+          "en": "Toldos",
+          "he": "תולדות"
+        },
+        "diaspora": {
+          "en": "Toldos",
+          "he": "תולדות"
+        },
+        "different_readings": false,
+        "festival": null,
+        "festival_he": null,
+        "has_weekly_parashah": true
       }
     ],
     "haftarot": [
@@ -55516,197 +55532,197 @@
     ]
   },
   "qa": {
-    "release": "v1-e107a50f3dc6376c7e919b85",
-    "total": 71054,
+    "release": "v1-dd4cdb1c4d2274b0cf2f5927",
+    "total": 71056,
     "cards": [
       {
-        "id": "ye-84337",
-        "title": "Source for the \"gra's\" calculation of pi",
+        "id": "ye-85987",
+        "title": "What is the difference between a takana and a gezera?",
         "titles": {
-          "en": "Source for the \"gra's\" calculation of pi",
+          "en": "What is the difference between a takana and a gezera?",
           "he": ""
         },
         "language": "en",
-        "question": "I am looking for a textual source for this famous GRA which corrects the מקרא calculation of Pi from 3 to 3.1415 based on the kri and ksiv of קו vs קוה. Based on my research there may not be a written",
-        "answer": "According to this (p. 9) the Gra never said this, it was actually proposed by Max Munk and was wrongly attributed to the former, This solution is attributed to Eliyahu the Gaon of Vilna (18th century), known as the Gra. The Gra was not only a Gadol i",
+        "question": "What is the difference between a takana and a gezera in both definition and application?",
+        "answer": "The following taxonomy of kinds of halachic ruling was culled from the Rambam, Hilkhos Mamrim ch. 2, and includes thoughts learned at a shi’ur given by R’ Yonasan Sachs (who was then of RIETS, now of Lander's College and is still rabbi at the Agudath",
+        "answer_count": 4,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-85987",
+        "source_url": "https://judaism.stackexchange.com/questions/85987/what-is-the-difference-between-a-takana-and-a-gezera",
+        "author": "Micha Berger",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
+      },
+      {
+        "id": "ye-68906",
+        "title": "Eat a chicken food with milk is allowed?",
+        "titles": {
+          "en": "Eat a chicken food with milk is allowed?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "I wonder if eating a chicken food in which its ingredients take milk or cheese is allowed. (For example: Eat a Chicken Stroganoff; Or a chicken stew with sour cream ...)",
+        "answer": "Well there is no way to find in the Halacha an approval to eat chicken with dairy. Here is a fast and short answer I found in google randomly (in Hebrew and with a translation). שלום רב נאמר בתורה 3 פעמים \"לא תבשל גדי בחלב אמו\" ולמדו מכך חכמים: א. אי",
         "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-68906",
+        "source_url": "https://judaism.stackexchange.com/questions/68906/eat-a-chicken-food-with-milk-is-allowed",
+        "author": "Tomer",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
+      },
+      {
+        "id": "ye-52554",
+        "title": "Moshe killing the Egyptian",
+        "titles": {
+          "en": "Moshe killing the Egyptian",
+          "he": ""
+        },
+        "language": "en",
+        "question": "The Torah says “And it was in those days that Moshe grew up and went out to his brothers and saw their burdens. He saw an Egyptian man strike a Hebrew man, (one) of his brethren. (Moshe) turned this w",
+        "answer": "There is argument among the commentaries about exactly what happened. Some say (like Rashi on verse 14) that Moshe killed the Egyptian by saying the sacred name of God. Others (like the Ibn Ezra on verse 12) say that this is patently wrong and Moshe ",
+        "answer_count": 5,
         "provider": "miyodeya",
         "category": "tanach",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-84337",
-        "source_url": "https://judaism.stackexchange.com/questions/84337/source-for-the-gras-calculation-of-pi",
-        "author": "Bach",
+        "url": "https://shekhina.org/qa.html?id=ye-52554",
+        "source_url": "https://judaism.stackexchange.com/questions/52554/moshe-killing-the-egyptian",
+        "author": "rosends",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-e107a50f3dc6376c7e919b85"
+        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
       },
       {
-        "id": "ye-67270",
-        "title": "Sephardic communities that stand to put on hand-t'filin",
+        "id": "ye-32177",
+        "title": "Can a teen threaten or attack one parent, who is beating or is about to beat the other?",
         "titles": {
-          "en": "Sephardic communities that stand to put on hand-t'filin",
+          "en": "Can a teen threaten or attack one parent, who is beating or is about to beat the other?",
           "he": ""
         },
         "language": "en",
-        "question": "Rabbi Shimon Eider 's book, Student Edition of Halachos of Tefillin , dates to 1985. In it (section Ⅲ D 7), he writes: Some Poskim hold that one should sit while putting on the Shel Yad and stand whil",
-        "answer": "Unfortunately I do not have the time to check each source specifically, but here are a few pointers: Rabbi Shalom Jerby from Nofit in Israel says that Sephardic communities in many places stand, including Tunisia, Morocco, Algeria, and more. Rabbi Ov",
+        "question": "This is relevant in many dysfunctional Jewish homes. Suppose one parent is beating or about to beat the other, and the child has an opportunity to intervene by threatening violence to the abusive pare",
+        "answer": "Unfortunately, this issue isn't treated with as much thoroughness as it should be in halakha . However, there is the concept that an abusive parent is violating lo titen miqshol lifnei iver and thus baiting the child into violence. I know, and I apol",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "halacha",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-67270",
-        "source_url": "https://judaism.stackexchange.com/questions/67270/sephardic-communities-that-stand-to-put-on-hand-tfilin",
-        "author": "Cauthon",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-32177",
+        "source_url": "https://judaism.stackexchange.com/questions/32177/can-a-teen-threaten-or-attack-one-parent-who-is-beating-or-is-about-to-beat-the",
+        "author": "izmargad",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-e107a50f3dc6376c7e919b85"
+        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
       },
       {
-        "id": "ye-49285",
-        "title": "The Tabernacle/day of Atonment",
+        "id": "ye-16041",
+        "title": "Does kosher mean healthy?",
         "titles": {
-          "en": "The Tabernacle/day of Atonment",
+          "en": "Does kosher mean healthy?",
           "he": ""
         },
         "language": "en",
-        "question": "On the day of atonement, the high priest would go into the holiest place... How did he know when it was time to go past the veil? Was there a sign given by God, or did he just say a specific prayer an",
-        "answer": "All the Temple offerings (\"Avoda\") had to be performed during the day and could be perfomed any time during the day (Mishna Megillah 2:5). That said the Temple services for the Day of Attonement had to be performed in a very specific order (detailed ",
-        "answer_count": 1,
+        "question": "What is the relation between kosher and healthiness? G-d wants us to eat properly but also to be healthy. For example, it is better to try not to eat too much meat (even if it's kosher), and more vege",
+        "answer": "Not necessarily. There is a misconception that Kosher food is more healthy than non-kosher. However, poisons can be kosher, while perfectly healthy salads with some dead bugs are not. The laws of Kosher ensure one's spiritual health rather than his p",
+        "answer_count": 3,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-49285",
-        "source_url": "https://judaism.stackexchange.com/questions/49285/the-tabernacle-day-of-atonment",
-        "author": "Double AA",
+        "url": "https://shekhina.org/qa.html?id=ye-16041",
+        "source_url": "https://judaism.stackexchange.com/questions/16041/does-kosher-mean-healthy",
+        "author": "ertert3terte",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-e107a50f3dc6376c7e919b85"
+        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
       },
       {
-        "id": "ye-30900",
-        "title": "Do you have to judge dead people favorably?",
-        "titles": {
-          "en": "Do you have to judge dead people favorably?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "In Avot we learn that one should judge all people favorably (\"והוי דן את כל האדם לכף זכות\"). I would like to know if that includes the deceased. Meaning, can I look back on the life of a person who is",
-        "answer": "Well, there's a חֵרֶם קַדְמוֹנִים to talk badly about the deceased. As the Chafetz Chaim writes in הלכות אסורי לשון הרע - כלל ח דְּיֵשׁ תַּקָּנָה וְחֵרֶם קַדְמוֹנִים, שֶׁלֹּא לְהוֹצִיא לַעַז וְשֵׁם רָע עַל הַמֵּתִים. So if you wrongly accuse the dece",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-30900",
-        "source_url": "https://judaism.stackexchange.com/questions/30900/do-you-have-to-judge-dead-people-favorably",
-        "author": "Danny Schoemann",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-e107a50f3dc6376c7e919b85"
-      },
-      {
-        "id": "ye-14621",
-        "title": "Must a woman cover her hair in bed when she is a niddah?",
-        "titles": {
-          "en": "Must a woman cover her hair in bed when she is a niddah?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Must a woman cover her hair in bed when she is a niddah? I assume it is standard for a married woman who is a niddah to carry the rules of tzniut into the bedroom; that is, to wear modest sleepwear, e",
-        "answer": "The opinion of Rabbi Moshe Feinstein ( YD Vol. II: 75 ) -- which I've heard quoted by several prominent American Ashkenazi authorities on Laws of Nida -- is that the \"modesty\" required of a woman in her own home, when she's a nida, is not the full se",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-14621",
-        "source_url": "https://judaism.stackexchange.com/questions/14621/must-a-woman-cover-her-hair-in-bed-when-she-is-a-niddah",
-        "author": "Shalom",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-e107a50f3dc6376c7e919b85"
-      },
-      {
-        "id": "up-aish-90683",
-        "title": "Defining the Moment of Death",
+        "id": "up-aish-90950",
+        "title": "Natural Disasters",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "en",
-        "question": "It is my understanding that in order for someone to be a candidate to donate their organs, they need to be declared \"brain dead\" by two to three physicians, one of whom, I believe, must be a neurologi",
+        "question": "I have watched the horror of hurricanes, tornadoes and earthquakes, plus hundreds of thousands of people wiped out in a tsunami. What is the spiritual reason behind all this?",
         "answer": "",
         "answer_count": 1,
         "provider": "aish",
-        "category": "halacha",
+        "category": "general",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-aish-90683",
-        "source_url": "https://aish.com/defining-the-moment-of-death/",
+        "url": "https://shekhina.org/qa.html?id=up-aish-90950",
+        "source_url": "https://aish.com/natural-disasters/",
         "author": "Aish.com Staff",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-e107a50f3dc6376c7e919b85"
+        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
       },
       {
-        "id": "ye-137562",
-        "title": "The Steipler's Gaon idea behind voting in Eretz Yisrael",
+        "id": "ye-139251",
+        "title": "Why was Noach born after Adam's death?",
         "titles": {
-          "en": "The Steipler's Gaon idea behind voting in Eretz Yisrael",
+          "en": "Why was Noach born after Adam's death?",
           "he": ""
         },
         "language": "en",
-        "question": "In sefer B'ein Chazon by Rabbi Shmuel David Munk, there is a letter in response to what the Steipler Gaon is supposed to have said on voting in the Israeli elections. The Steipler Gaon held that showi",
-        "answer": "The Steipler spends a good part of the first section on the third volume discussing voting. Refer to the third volume here which addresses the notion of voting in Knesset elections in general. There he mentions that by voting for the chareidi parties",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "tanach",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-137562",
-        "source_url": "https://judaism.stackexchange.com/questions/137562/the-steiplers-gaon-idea-behind-voting-in-eretz-yisrael",
-        "author": "Dov",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-e107a50f3dc6376c7e919b85"
-      },
-      {
-        "id": "ye-119395",
-        "title": "Why is there room to allow for riding a bike on Shabbat, but not playing a musical instrument?",
-        "titles": {
-          "en": "Why is there room to allow for riding a bike on Shabbat, but not playing a musical instrument?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "As I understand prohibition of both is under the basis that it could lead to them being repaired. However there are poskim that consider riding a bike permissible. Why would it be okay to ride a bike ",
-        "answer": "There is a fundamental difference between the concern of repairing an instrument and the concern of repairing a bicycle. The former is mentioned in the Talmud: Beitza 36b ולא מטפחין ולא מספקין ולא מרקדין: גזרה שמא יתקן כלי שיר NOR CLAP THE HANDS, NOR",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-119395",
-        "source_url": "https://judaism.stackexchange.com/questions/119395/why-is-there-room-to-allow-for-riding-a-bike-on-shabbat-but-not-playing-a-music",
-        "author": "Alex",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-e107a50f3dc6376c7e919b85"
-      },
-      {
-        "id": "ye-99857",
-        "title": "Gravesite Kaddish",
-        "titles": {
-          "en": "Gravesite Kaddish",
-          "he": ""
-        },
-        "language": "en",
-        "question": "I have noticed at funerals that some people face the grave while saying Kaddish and at others face a different direction. Is there a reason for it for both ways?",
-        "answer": "It is widely accepted to turn towards the Temple Mount when saying Kaddish (and many other tefilot), but there are other minhagim. For this reason many jewish cemeteries are laid out in a fashion that mourners standing in front of the grave will actu",
+        "question": "Noach was the tenth generation after Adam. The previous nine generations had been born while Adam was still alive. Are there any mefarshim that mention why specifically Noach was the first to be born ",
+        "answer": "I came across this Chizkuni that seems to explain why specifically Noach was the first to be born after the death of Adam. Chizkuni, Genesis 3:17 ארורה האדמה, “the soil has become cursed;” the earth had been guilty on its own account, as G-d had comm",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-99857",
-        "source_url": "https://judaism.stackexchange.com/questions/99857/gravesite-kaddish",
-        "author": "Benjamin Ari ben Arie",
+        "url": "https://shekhina.org/qa.html?id=ye-139251",
+        "source_url": "https://judaism.stackexchange.com/questions/139251/why-was-noach-born-after-adams-death",
+        "author": "Dov Levene",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-e107a50f3dc6376c7e919b85"
+        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
+      },
+      {
+        "id": "ye-121344",
+        "title": "Selection of pupils under R' Gamliel in Berakhot 28a",
+        "titles": {
+          "en": "Selection of pupils under R' Gamliel in Berakhot 28a",
+          "he": ""
+        },
+        "language": "en",
+        "question": "\"תָּנָא אוֹתוֹ הַיּוֹם, סִלְּקוּהוּ לְשׁוֹמֵר הַפֶּתַח וְנִתְּנָה לָהֶם רְשׁוּת לַתַּלְמִידִים לִיכָּנֵס. שֶׁהָיָה רַבָּן גַּמְלִיאֵל מַכְרִיז וְאוֹמֵר: כׇּל תַּלְמִיד שֶׁאֵין תּוֹכוֹ כְּבָרוֹ, לֹא יִ",
+        "answer": "According to Yalkhut Meam Loez on Pirkei Avot 1:1, Rabban Gamliel did not want to teach students whose motives for learning Torah were not entirely Le Shem Shamayim. In his own words, he stated (David N. Barocas, Ladino _English translator for this v",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-121344",
+        "source_url": "https://judaism.stackexchange.com/questions/121344/selection-of-pupils-under-r-gamliel-in-berakhot-28a",
+        "author": "יהושע ק",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
+      },
+      {
+        "id": "ye-101569",
+        "title": "How can we say \"it would have been enough\" when Bnei Yisrael were demanding it?",
+        "titles": {
+          "en": "How can we say \"it would have been enough\" when Bnei Yisrael were demanding it?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "There are a couple of stichs in Dayeinu which seem to be patently false. We say that it \"would have been enough\" without them, yet we find Bnei Yisrael demanding that they receive them. How could it h",
+        "answer": "(Pseudo-)Malbim in Midrash Haggadah explains that Dayenu means, 'It would have been enough for us to be obligated in thanking Hashem '. Although he doesn't address your specific question here, I think we can apply his approach. Even if Hashem had onl",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-101569",
+        "source_url": "https://judaism.stackexchange.com/questions/101569/how-can-we-say-it-would-have-been-enough-when-bnei-yisrael-were-demanding-it",
+        "author": "Joel K",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
       },
       {
         "id": "ye-202306277678680",
@@ -55727,7 +55743,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-e107a50f3dc6376c7e919b85"
+        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
       },
       {
         "id": "ye-2021091510061762",
@@ -55748,7 +55764,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-e107a50f3dc6376c7e919b85"
+        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
       },
       {
         "id": "yeshiva-143918",
@@ -55769,7 +55785,7 @@
         "author": "מכון התורה והארץ",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-e107a50f3dc6376c7e919b85"
+        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
       },
       {
         "id": "ye-150164",
@@ -55790,7 +55806,7 @@
         "author": "הרב יצחק בן יוסף",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-e107a50f3dc6376c7e919b85"
+        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
       },
       {
         "id": "din-url-a63045276d2d7cc8f6d8a442",
@@ -55811,7 +55827,7 @@
         "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-e107a50f3dc6376c7e919b85"
+        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
       },
       {
         "id": "up-din-57546",
@@ -55832,7 +55848,7 @@
         "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-e107a50f3dc6376c7e919b85"
+        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
       },
       {
         "id": "up-din-126271",
@@ -55853,7 +55869,7 @@
         "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-e107a50f3dc6376c7e919b85"
+        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
       },
       {
         "id": "up-din-201807123411607",
@@ -55874,7 +55890,7 @@
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-e107a50f3dc6376c7e919b85"
+        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
       },
       {
         "id": "up-din-201704115051794",
@@ -55895,7 +55911,7 @@
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-e107a50f3dc6376c7e919b85"
+        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
       }
     ]
   }
