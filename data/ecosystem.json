@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-05T17:11:00Z",
+  "checked_at": "2026-12-06T01:40:39Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -15,23 +15,23 @@
   "status": {
     "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-05T17:11:00Z"
-    },
-    "music": {
-      "state": "ok",
-      "checked_at": "2026-12-05T17:11:00Z"
-    },
-    "shiurim": {
-      "state": "ok",
-      "checked_at": "2026-12-05T17:11:00Z"
+      "checked_at": "2026-12-06T01:40:39Z"
     },
     "daf": {
       "state": "ok",
-      "checked_at": "2026-12-05T17:11:00Z"
+      "checked_at": "2026-12-06T01:40:39Z"
+    },
+    "shiurim": {
+      "state": "ok",
+      "checked_at": "2026-12-06T01:40:39Z"
+    },
+    "music": {
+      "state": "ok",
+      "checked_at": "2026-12-06T01:40:39Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-05T17:11:00Z"
+      "checked_at": "2026-12-06T01:40:39Z"
     }
   },
   "music": [
@@ -12577,6 +12577,22 @@
         "diaspora": {
           "en": "Vayishlach",
           "he": "וישלח"
+        },
+        "different_readings": false,
+        "festival": null,
+        "festival_he": null,
+        "has_weekly_parashah": true
+      },
+      {
+        "target_shabbat": "2029-12-01",
+        "hebrew_date": "כ״ד כסלו תש״צ",
+        "israel": {
+          "en": "Vayeishev",
+          "he": "וישב"
+        },
+        "diaspora": {
+          "en": "Vayeishev",
+          "he": "וישב"
         },
         "different_readings": false,
         "festival": null,
@@ -55504,378 +55520,378 @@
     "total": 71054,
     "cards": [
       {
-        "id": "ye-84361",
-        "title": "Why does Moses give `Tochecha` to people who did not sin",
+        "id": "ye-84337",
+        "title": "Source for the \"gra's\" calculation of pi",
         "titles": {
-          "en": "Why does Moses give `Tochecha` to people who did not sin",
+          "en": "Source for the \"gra's\" calculation of pi",
           "he": ""
         },
         "language": "en",
-        "question": "Acording to Rashi (and the sifrei , onklos and probably much more mefarshim), the first few psukim(1-4) do not describe a place as the Pshat suggests: אֵ֣לֶּה הַדְּבָרִ֗ים אֲשֶׁ֨ר דִּבֶּ֤ר מֹשֶׁה֙ אֶל",
-        "answer": "I think parts of this this M.Y. answer by user6591 should explain things: The Darash Moshe answers your question. He says the generation that did these sins had already died out. The people he was talking to were their children. He was warning them t",
-        "answer_count": 3,
+        "question": "I am looking for a textual source for this famous GRA which corrects the מקרא calculation of Pi from 3 to 3.1415 based on the kri and ksiv of קו vs קוה. Based on my research there may not be a written",
+        "answer": "According to this (p. 9) the Gra never said this, it was actually proposed by Max Munk and was wrongly attributed to the former, This solution is attributed to Eliyahu the Gaon of Vilna (18th century), known as the Gra. The Gra was not only a Gadol i",
+        "answer_count": 1,
         "provider": "miyodeya",
         "category": "tanach",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-84361",
-        "source_url": "https://judaism.stackexchange.com/questions/84361/why-does-moses-give-tochecha-to-people-who-did-not-sin",
-        "author": "DanF",
+        "url": "https://shekhina.org/qa.html?id=ye-84337",
+        "source_url": "https://judaism.stackexchange.com/questions/84337/source-for-the-gras-calculation-of-pi",
+        "author": "Bach",
         "author_url": null,
         "license": "CC BY-SA 3.0",
         "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
-        "id": "ye-67293",
-        "title": "What should I think about when reciting this blessing?",
+        "id": "ye-67270",
+        "title": "Sephardic communities that stand to put on hand-t'filin",
         "titles": {
-          "en": "What should I think about when reciting this blessing?",
+          "en": "Sephardic communities that stand to put on hand-t'filin",
           "he": ""
         },
         "language": "en",
-        "question": "In the birchot hashachar we say every day, we recite a number of blessings to thank G-d for different things. I like to think about how grateful I am to G-d for every specific thing each blessing ment",
-        "answer": "The word sechvi can mean a rooster or the heart. Just as God gave the rooster an understanding of the difference between day and night, we thank Him that He gave our heart the understanding that it is time to wake up and serve Him (based on Artscroll",
-        "answer_count": 3,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-67293",
-        "source_url": "https://judaism.stackexchange.com/questions/67293/what-should-i-think-about-when-reciting-this-blessing",
-        "author": "mbloch",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-e107a50f3dc6376c7e919b85"
-      },
-      {
-        "id": "ye-50314",
-        "title": "Did Achashverosh (or his court) know that Mordechai was Esther's relative?",
-        "titles": {
-          "en": "Did Achashverosh (or his court) know that Mordechai was Esther's relative?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "When Esther was chosen by the Persian king her uncle Mordechai told her to keep her identity a secret, which she did: Esther had not yet made known her kindred nor her people; as Mordecai had charged ",
-        "answer": "See Rashi on Esther 8:1 . In short, Achashverush did not know the relationship until Esther told him at that point. As for the officers - very interesting question. After Mordechai tells Esther about the decree, Esther uses Hasach, who, apparently wa",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-50314",
-        "source_url": "https://judaism.stackexchange.com/questions/50314/did-achashverosh-or-his-court-know-that-mordechai-was-esthers-relative",
-        "author": "DanF",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-e107a50f3dc6376c7e919b85"
-      },
-      {
-        "id": "ye-30919",
-        "title": "Tweeting close to Shabbos",
-        "titles": {
-          "en": "Tweeting close to Shabbos",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Is there any problem with tweeting at a time when it is Shabbos somewhere in the world? Jewish followers may reply or re tweet etc.",
-        "answer": "I'd seen the question asked years ago about someone in Israel, after shabbos had ended, doing online transactions (including making an ATM withdrawal) that will affect a US computer while it's still shabbos there. The response was that if everything'",
+        "question": "Rabbi Shimon Eider 's book, Student Edition of Halachos of Tefillin , dates to 1985. In it (section Ⅲ D 7), he writes: Some Poskim hold that one should sit while putting on the Shel Yad and stand whil",
+        "answer": "Unfortunately I do not have the time to check each source specifically, but here are a few pointers: Rabbi Shalom Jerby from Nofit in Israel says that Sephardic communities in many places stand, including Tunisia, Morocco, Algeria, and more. Rabbi Ov",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-30919",
-        "source_url": "https://judaism.stackexchange.com/questions/30919/tweeting-close-to-shabbos",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-67270",
+        "source_url": "https://judaism.stackexchange.com/questions/67270/sephardic-communities-that-stand-to-put-on-hand-tfilin",
+        "author": "Cauthon",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-e107a50f3dc6376c7e919b85"
+      },
+      {
+        "id": "ye-49285",
+        "title": "The Tabernacle/day of Atonment",
+        "titles": {
+          "en": "The Tabernacle/day of Atonment",
+          "he": ""
+        },
+        "language": "en",
+        "question": "On the day of atonement, the high priest would go into the holiest place... How did he know when it was time to go past the veil? Was there a sign given by God, or did he just say a specific prayer an",
+        "answer": "All the Temple offerings (\"Avoda\") had to be performed during the day and could be perfomed any time during the day (Mishna Megillah 2:5). That said the Temple services for the Day of Attonement had to be performed in a very specific order (detailed ",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-49285",
+        "source_url": "https://judaism.stackexchange.com/questions/49285/the-tabernacle-day-of-atonment",
+        "author": "Double AA",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-e107a50f3dc6376c7e919b85"
+      },
+      {
+        "id": "ye-30900",
+        "title": "Do you have to judge dead people favorably?",
+        "titles": {
+          "en": "Do you have to judge dead people favorably?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "In Avot we learn that one should judge all people favorably (\"והוי דן את כל האדם לכף זכות\"). I would like to know if that includes the deceased. Meaning, can I look back on the life of a person who is",
+        "answer": "Well, there's a חֵרֶם קַדְמוֹנִים to talk badly about the deceased. As the Chafetz Chaim writes in הלכות אסורי לשון הרע - כלל ח דְּיֵשׁ תַּקָּנָה וְחֵרֶם קַדְמוֹנִים, שֶׁלֹּא לְהוֹצִיא לַעַז וְשֵׁם רָע עַל הַמֵּתִים. So if you wrongly accuse the dece",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-30900",
+        "source_url": "https://judaism.stackexchange.com/questions/30900/do-you-have-to-judge-dead-people-favorably",
+        "author": "Danny Schoemann",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-e107a50f3dc6376c7e919b85"
+      },
+      {
+        "id": "ye-14621",
+        "title": "Must a woman cover her hair in bed when she is a niddah?",
+        "titles": {
+          "en": "Must a woman cover her hair in bed when she is a niddah?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Must a woman cover her hair in bed when she is a niddah? I assume it is standard for a married woman who is a niddah to carry the rules of tzniut into the bedroom; that is, to wear modest sleepwear, e",
+        "answer": "The opinion of Rabbi Moshe Feinstein ( YD Vol. II: 75 ) -- which I've heard quoted by several prominent American Ashkenazi authorities on Laws of Nida -- is that the \"modesty\" required of a woman in her own home, when she's a nida, is not the full se",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-14621",
+        "source_url": "https://judaism.stackexchange.com/questions/14621/must-a-woman-cover-her-hair-in-bed-when-she-is-a-niddah",
         "author": "Shalom",
         "author_url": null,
         "license": "CC BY-SA 3.0",
         "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
-        "id": "ye-14643",
-        "title": "The 500 men killed in Shushan, and the 500 Jews who killed Amaleki",
-        "titles": {
-          "en": "The 500 men killed in Shushan, and the 500 Jews who killed Amaleki",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Is there a source to connect (mystically, or otherwise) those enemies of the Jews (presumably Amaleki) killed in Megillas Esther 9:12 with the 500 men from the tribe of Shimon who killed out the remai",
-        "answer": "The shiur that was referenced states that the reishish chochma says that Mordechia donned sak (sackcloth) which is gematria 400 to counteract Eisav (who attacks the Jews with 400 men). The sak leads to tzayis (listening) which is gematria 500. The ma",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-14643",
-        "source_url": "https://judaism.stackexchange.com/questions/14643/the-500-men-killed-in-shushan-and-the-500-jews-who-killed-amaleki",
-        "author": "not-allowed to change my name",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-e107a50f3dc6376c7e919b85"
-      },
-      {
-        "id": "up-aish-90778",
-        "title": "The Right One",
+        "id": "up-aish-90683",
+        "title": "Defining the Moment of Death",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "en",
-        "question": "I’d like to settle down and get married, but I see so many of my friends getting married and then divorced after a few years. I don’t want this to happen to me. What advice do you have?",
+        "question": "It is my understanding that in order for someone to be a candidate to donate their organs, they need to be declared \"brain dead\" by two to three physicians, one of whom, I believe, must be a neurologi",
         "answer": "",
         "answer_count": 1,
         "provider": "aish",
-        "category": "general",
+        "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-aish-90778",
-        "source_url": "https://aish.com/the-right-one/",
+        "url": "https://shekhina.org/qa.html?id=up-aish-90683",
+        "source_url": "https://aish.com/defining-the-moment-of-death/",
         "author": "Aish.com Staff",
         "author_url": null,
         "license": "",
         "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
-        "id": "ye-137590",
-        "title": "Hot chocolate on Shabbat",
+        "id": "ye-137562",
+        "title": "The Steipler's Gaon idea behind voting in Eretz Yisrael",
         "titles": {
-          "en": "Hot chocolate on Shabbat",
+          "en": "The Steipler's Gaon idea behind voting in Eretz Yisrael",
           "he": ""
         },
         "language": "en",
-        "question": "If one has a glass of hot water (that was heated before Shabbat) are they allowed to put hot cocoa powder in it on Shabbat? In this case, it’s a solid being absorbed by the liquid, but would it still ",
-        "answer": "Although the original psak deals with soup-powder, I think it would be no different with cocoa-powder. Refer to the answer here on Dinonline.org: it would be permitted to put instant soup mix into a kli shelishi. Even if some of the ingredients (i.e.",
+        "question": "In sefer B'ein Chazon by Rabbi Shmuel David Munk, there is a letter in response to what the Steipler Gaon is supposed to have said on voting in the Israeli elections. The Steipler Gaon held that showi",
+        "answer": "The Steipler spends a good part of the first section on the third volume discussing voting. Refer to the third volume here which addresses the notion of voting in Knesset elections in general. There he mentions that by voting for the chareidi parties",
         "answer_count": 1,
         "provider": "miyodeya",
-        "category": "halacha",
+        "category": "tanach",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-137590",
-        "source_url": "https://judaism.stackexchange.com/questions/137590/hot-chocolate-on-shabbat",
-        "author": "Shmuel",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-e107a50f3dc6376c7e919b85"
-      },
-      {
-        "id": "ye-119451",
-        "title": "Halachic status of Beefalo",
-        "titles": {
-          "en": "Halachic status of Beefalo",
-          "he": ""
-        },
-        "language": "en",
-        "question": "I just learned of the existence of the beefalo : I was wondering: a. Is it considered Kil'ayim (a forbidden hybrid)? b. Is it kosher, that is, can it be slaughtered and eaten (I think this would mostl",
-        "answer": "I came across this here where after defining the mechanics of crossbreeding etc., and from which types of people a Jew can or cannot benefit from, he writes: The Beefalo Relatively recently, a new hybrid was developed, which is a cross between the or",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-119451",
-        "source_url": "https://judaism.stackexchange.com/questions/119451/halachic-status-of-beefalo",
+        "url": "https://shekhina.org/qa.html?id=ye-137562",
+        "source_url": "https://judaism.stackexchange.com/questions/137562/the-steiplers-gaon-idea-behind-voting-in-eretz-yisrael",
         "author": "Dov",
         "author_url": null,
         "license": "CC BY-SA 4.0",
         "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
-        "id": "ye-99899",
-        "title": "Law regarding mixing harsh and mild wines?",
+        "id": "ye-119395",
+        "title": "Why is there room to allow for riding a bike on Shabbat, but not playing a musical instrument?",
         "titles": {
-          "en": "Law regarding mixing harsh and mild wines?",
+          "en": "Why is there room to allow for riding a bike on Shabbat, but not playing a musical instrument?",
           "he": ""
         },
         "language": "en",
-        "question": "In the Rambam's Introduction to the Mishnah , he mentions a Halacha L'Moshe Mesinai regarding mixing different sorts of wine. The quoted text is ביין התירו לערב קשה ברך הלכה למשה מסיני. Does anybody k",
-        "answer": "The source is Mishnah Bava Metzi’a 4:11 . בֶּאֱמֶת, בְּיַיִן הִתִּירוּ לְעָרֵב קָשֶׁה בְרַךְ, מִפְּנֵי שֶׁהוּא מַשְׁבִּיחוֹ.‏ In truth they permitted one to mix hard wine into soft, as it improves it. As explained there by Bartenura, if one agrees to",
+        "question": "As I understand prohibition of both is under the basis that it could lead to them being repaired. However there are poskim that consider riding a bike permissible. Why would it be okay to ride a bike ",
+        "answer": "There is a fundamental difference between the concern of repairing an instrument and the concern of repairing a bicycle. The former is mentioned in the Talmud: Beitza 36b ולא מטפחין ולא מספקין ולא מרקדין: גזרה שמא יתקן כלי שיר NOR CLAP THE HANDS, NOR",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-99899",
-        "source_url": "https://judaism.stackexchange.com/questions/99899/law-regarding-mixing-harsh-and-mild-wines",
-        "author": "Joel K",
+        "url": "https://shekhina.org/qa.html?id=ye-119395",
+        "source_url": "https://judaism.stackexchange.com/questions/119395/why-is-there-room-to-allow-for-riding-a-bike-on-shabbat-but-not-playing-a-music",
+        "author": "Alex",
         "author_url": null,
         "license": "CC BY-SA 4.0",
         "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
-        "id": "ye-202308306970452",
-        "title": "כלי עץ",
+        "id": "ye-99857",
+        "title": "Gravesite Kaddish",
         "titles": {
-          "en": "",
-          "he": "כלי עץ"
+          "en": "Gravesite Kaddish",
+          "he": ""
         },
-        "language": "he",
-        "question": "האם כלי עץ שיש לו בית קיבול או חור יכול לקבל טומאה , לדעת סוכת החזון איש כללי קבלת טומאה אינם נוגעים לנושא של החזון איש, כלי עץ שיש בו בית קיבול מקבל טומאה כמבואר בשו\"ע תרכט, ג, אולי תפרט יותר את כוונ",
-        "answer": "",
+        "language": "en",
+        "question": "I have noticed at funerals that some people face the grave while saying Kaddish and at others face a different direction. Is there a reason for it for both ways?",
+        "answer": "It is widely accepted to turn towards the Temple Mount when saying Kaddish (and many other tefilot), but there are other minhagim. For this reason many jewish cemeteries are laid out in a fashion that mourners standing in front of the grave will actu",
         "answer_count": 1,
-        "provider": "din",
+        "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-202308306970452",
-        "source_url": "https://din.org.il/2023/08/30/%d7%9b%d7%9c%d7%99-%d7%a2%d7%a5/",
-        "author": "רבני בית הוראה",
+        "url": "https://shekhina.org/qa.html?id=ye-99857",
+        "source_url": "https://judaism.stackexchange.com/questions/99857/gravesite-kaddish",
+        "author": "Benjamin Ari ben Arie",
         "author_url": null,
-        "license": "",
+        "license": "CC BY-SA 4.0",
         "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
-        "id": "ye-2021091515249411",
-        "title": "שאלות על יום כיפור",
+        "id": "ye-202306277678680",
+        "title": "סוכת חזון איש",
         "titles": {
           "en": "",
-          "he": "שאלות על יום כיפור"
+          "he": "סוכת חזון איש"
         },
         "language": "he",
-        "question": "1. הבנתי שאפשר לעשות עדיין ״תשליך״, אפשר עם כל גיגית מים? או שצריך דווקא עם דג.2. האם מותר לתת כפרות מכספי מעשרות?3. בערב יו״כ, האם יש ענין לטבול במקוה דווקא אחרי חצות? (אם כן איזה שעה זה יוצא?)4. האם",
+        "question": "האם לפי החזון איש צריך שגם הדופן תהיה רק מעץ וגם המסמרים והאם מותר לעשות חורים בעץ חומרת החזון איש היא שלא רק מעמידי הסכך צריכים להיות מדבר שאינו מקבל טומאה, אלא גם מעמיד דמעמיד, כלומר, שאם הסכך עומד ",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-2021091515249411",
-        "source_url": "https://din.org.il/2021/09/15/%d7%a9%d7%90%d7%9c%d7%95%d7%aa-%d7%a2%d7%9c-%d7%99%d7%95%d7%9d-%d7%9b%d7%99%d7%a4%d7%95%d7%a8-2/",
+        "url": "https://shekhina.org/qa.html?id=ye-202306277678680",
+        "source_url": "https://din.org.il/2023/06/27/%d7%a1%d7%95%d7%9b%d7%aa-%d7%97%d7%96%d7%95%d7%9f-%d7%90%d7%99%d7%a9-2/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
         "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
-        "id": "yeshiva-144154",
-        "title": "קריאת נשים",
+        "id": "ye-2021091510061762",
+        "title": "מקווה בערב יום הכיפורים",
         "titles": {
           "en": "",
-          "he": ""
+          "he": "מקווה בערב יום הכיפורים"
         },
         "language": "he",
-        "question": "שלום הרב, יש אצלנו ביישוב בת מצווה והוריה החליטו איתה שהיא תקרא בתורה אצלם בבית. בתור בן חייב במצוות אני מתלבט אם ללכת. אשמח לתשובה לפני שבת",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "yeshiva",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=yeshiva-144154",
-        "source_url": "https://www.yeshiva.org.il/ask/144154",
-        "author": "הרב אליקים לבנון",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-e107a50f3dc6376c7e919b85"
-      },
-      {
-        "id": "ye-150201",
-        "title": "שאל רב לגבי התרת הנדר",
-        "titles": {
-          "en": "",
-          "he": "שאל רב לגבי התרת הנדר"
-        },
-        "language": "he",
-        "question": "תודה רבה הרב ובהתרה אמרתי לא מכונה קטנה בנדר או השבועה יכול להיות שאמרתי שלא יעשו לי עם מספר מסוים במכונה הקטנה הנדר עדיין הופר נכון ? כפי שהרב השיב, הנדר הופר. צוות אתר ישיבה",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "yeshiva",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-150201",
-        "source_url": "https://www.yeshiva.org.il/ask/150201",
-        "author": "רבנים שונים",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-e107a50f3dc6376c7e919b85"
-      },
-      {
-        "id": "din-url-a6e1774c43fd3352f76fd866",
-        "title": "בישול מים בכלי שני בשבת",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "שלום רבאני שותה קפה בלי חלב ובמקום חלב אני מוסיף מים קרים מה הדרך המותרת להוסיף מים קרים בשבת? תודה רבה על השירות הנפלא.",
+        "question": "שלום כבוד הרב, האם 4-7 דק' מקלחת בזרם רציף יכולים להחליף את הטבילה במקווה שנהוגה לקראת כיפורים? או שהנהגה זו תקפה רק לימי חול? אני פשוט מודאג מכך שיהיה עומס תנועה במקווה העירוני שלנו הבוקר עד אחה\"צ..ז",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=din-url-a6e1774c43fd3352f76fd866",
-        "source_url": "https://din.org.il/2021/02/06/%d7%91%d7%99%d7%a9%d7%95%d7%9c-%d7%9e%d7%99%d7%9d-%d7%91%d7%9b%d7%9c%d7%99-%d7%a9%d7%a0%d7%99-%d7%91%d7%a9%d7%91%d7%aa-2/",
+        "url": "https://shekhina.org/qa.html?id=ye-2021091510061762",
+        "source_url": "https://din.org.il/2021/09/15/%d7%9e%d7%a7%d7%95%d7%95%d7%94-%d7%91%d7%a2%d7%a8%d7%91-%d7%99%d7%95%d7%9d-%d7%94%d7%9b%d7%99%d7%a4%d7%95%d7%a8%d7%99%d7%9d/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
         "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
-        "id": "up-din-57708",
-        "title": "האם מותר להתקלח בראש השנה",
+        "id": "yeshiva-143918",
+        "title": "שאלות לגבי עורלה בעציץ אוכמניות",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "האם מותר להתקלח בראש השנה?",
+        "question": "שלום הרב קניתי עציץ אוכמניות ממשתלה ע\"פ המוכר העציץ הוא בן 4.5 שנים העברתי את העציץ לחצר שלי והנחתי אותו על מרצפת גדולה שנמצאת על דשא סינטטי , השאלה האם יש משמעות אם מדובר במצע מנותק לעניין עורלה בנוס",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "yeshiva",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=yeshiva-143918",
+        "source_url": "https://www.yeshiva.org.il/ask/143918",
+        "author": "מכון התורה והארץ",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-e107a50f3dc6376c7e919b85"
+      },
+      {
+        "id": "ye-150164",
+        "title": "האם מראה בתוך התפילין זה חובה?",
+        "titles": {
+          "en": "",
+          "he": "האם מראה בתוך התפילין זה חובה?"
+        },
+        "language": "he",
+        "question": "שלום הרב, האם חובה לשים מראה קטנה בתוך התפילין או שזה לא באמת הכרחי? לא חייבים, אבל זה רעיון טוב.",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "yeshiva",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-150164",
+        "source_url": "https://www.yeshiva.org.il/ask/150164",
+        "author": "הרב יצחק בן יוסף",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-e107a50f3dc6376c7e919b85"
+      },
+      {
+        "id": "din-url-a63045276d2d7cc8f6d8a442",
+        "title": "חשש השקייה בשבת",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "א- כתב הרמ\"א (סי' של\"ו סעיף ג') וז\"ל, ולכן טוב להחמיר שלא לאכול בגינות אם ישתמש שם עם מים, דבקושי יש ליזהר שלא יפלו שם מים, עכ\"ל. האם זה דוקא בגינה שלו, או גם בגינת חבירו [דאפשר לדייק מדברי המ\"ב (סק\"ל",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-57708",
-        "source_url": "https://din.org.il/2013/08/29/%d7%94%d7%90%d7%9d-%d7%9e%d7%95%d7%aa%d7%a8-%d7%9c%d7%94%d7%aa%d7%a7%d7%9c%d7%97-%d7%91%d7%a8%d7%90%d7%a9-%d7%94%d7%a9%d7%a0%d7%94/",
+        "url": "https://shekhina.org/qa.html?id=din-url-a63045276d2d7cc8f6d8a442",
+        "source_url": "https://din.org.il/2017/12/18/%d7%97%d7%a9%d7%a9-%d7%94%d7%a9%d7%a7%d7%99%d7%99%d7%94-%d7%91%d7%a9%d7%91%d7%aa/",
         "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
         "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
-        "id": "up-din-129530",
-        "title": "מי מזגן הנכנסים בשבת לניאגרה בשירותים",
+        "id": "up-din-57546",
+        "title": "האם מותר לקרוא תהילים בראש השנה",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "צינור היוצא מהמזגן האם ? מותר להתקין אותה שיהיה המים נשפך לתוך אינג'רה בשירותים ולא יהיה בזבוז המים . השאלה לגבי שבת אם מותר להשתמש עם המים משום נולד .",
+        "question": "שלום כבוד הרב. רציתי לשאול לגבי קריאת תהילים. האם מותר לקרוא תהילים בראש השנה או שקיים איזהשהו איסור לגבי העניין?",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-129530",
-        "source_url": "https://din.org.il/2016/06/06/%d7%9e%d7%99-%d7%9e%d7%96%d7%92%d7%9f-%d7%94%d7%a0%d7%9b%d7%a0%d7%a1%d7%99%d7%9d-%d7%91%d7%a9%d7%91%d7%aa-%d7%9c%d7%a0%d7%99%d7%90%d7%92%d7%a8%d7%94-%d7%91%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99%d7%9d/",
+        "url": "https://shekhina.org/qa.html?id=up-din-57546",
+        "source_url": "https://din.org.il/2013/08/27/%d7%94%d7%90%d7%9d-%d7%9e%d7%95%d7%aa%d7%a8-%d7%9c%d7%a7%d7%a8%d7%95%d7%90-%d7%aa%d7%94%d7%99%d7%9c%d7%99%d7%9d-%d7%91%d7%a8%d7%90%d7%a9-%d7%94%d7%a9%d7%a0%d7%94/",
         "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
         "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
-        "id": "up-din-201807131783554",
-        "title": "קניות בתשעת הימים",
+        "id": "up-din-126271",
+        "title": "מוקצה בכיס בשבת",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "1.האם מותר לקנות בגדים/נעליים בתשעת הימים? 2.האם מותר להכין תיק לצורך נופש?(הנופש בדיוק אחרי תשעת הימים)",
+        "question": "בס\"ד שלום רב, ביו\"ט אחרון של פסח שכחתי בכיס החליפה מטבעות כסף. גיליתי זאת כשהייתי בדרך מביה\"כ לבית. האם הייתי יכול להמשיך עם המטבעות בכיס עד הגיעי הביתה או שהייתי צריך להשליכם במקום בו התגלו?! אבקש לק",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-201807131783554",
-        "source_url": "https://din.org.il/2018/07/13/%d7%a7%d7%a0%d7%99%d7%95%d7%aa-%d7%91%d7%aa%d7%a9%d7%a2%d7%aa-%d7%94%d7%99%d7%9e%d7%99%d7%9d-3/",
+        "url": "https://shekhina.org/qa.html?id=up-din-126271",
+        "source_url": "https://din.org.il/2016/05/02/%d7%9e%d7%95%d7%a7%d7%a6%d7%94-%d7%91%d7%9b%d7%99%d7%a1-%d7%91%d7%a9%d7%91%d7%aa/",
+        "author": "רבני בית הדין",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-e107a50f3dc6376c7e919b85"
+      },
+      {
+        "id": "up-din-201807123411607",
+        "title": "מלווה מלכה בליל תשעה באב לחולה",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "שלום כבוד הרב האם ביום ראשון אחרי התענית יש עניין שלפני האכילה לכוון לשם מצוות סעודת רביעית? כך שמעתי מאיזה רב… תודה",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-din-201807123411607",
+        "source_url": "https://din.org.il/2018/07/12/%d7%9e%d7%9c%d7%95%d7%95%d7%94-%d7%9e%d7%9c%d7%9b%d7%94-%d7%91%d7%9c%d7%99%d7%9c-%d7%aa%d7%a9%d7%a2%d7%94-%d7%91%d7%90%d7%91-%d7%9c%d7%97%d7%95%d7%9c%d7%94/",
         "author": "Din Online",
         "author_url": null,
         "license": "",
         "snapshot": "v1-e107a50f3dc6376c7e919b85"
       },
       {
-        "id": "up-din-2017041310318021",
-        "title": "הלכות בישול בפסח",
+        "id": "up-din-201704115051794",
+        "title": "קטניות בפסח לחולת אנורקסיה",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "כבוד הרב לקחתי שולחן לפח הזבל בפסח ומתברר שהיה עליו כל מיני שאריות של אוכל ואחרי שחזרתי מהפח נגעתי בתערובת מצות האם תערובת זו היא חמץ ?",
+        "question": "שלום וברכה קרובת משפחתי , בת 19 אובחנה לפני כשלוש שנים כחולה באנורקסיה, ואף אושפזה למספר חודשים. ב״ה בשנים האחרונות היא לא במצב המצריך אשפוז אבל לדברי הרופאים והדיאטנית היא חייבת להיות במעקב כי הפרעת ",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-2017041310318021",
-        "source_url": "https://din.org.il/2017/04/13/%d7%94%d7%9c%d7%9b%d7%95%d7%aa-%d7%91%d7%99%d7%a9%d7%95%d7%9c-%d7%91%d7%a4%d7%a1%d7%97/",
+        "url": "https://shekhina.org/qa.html?id=up-din-201704115051794",
+        "source_url": "https://din.org.il/2017/04/11/%d7%a7%d7%98%d7%a0%d7%99%d7%95%d7%aa-%d7%91%d7%a4%d7%a1%d7%97-%d7%9c%d7%97%d7%95%d7%9c%d7%aa-%d7%90%d7%a0%d7%95%d7%a8%d7%a7%d7%a1%d7%99%d7%94/",
         "author": "Din Online",
         "author_url": null,
         "license": "",
