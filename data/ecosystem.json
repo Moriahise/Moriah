@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-07T08:00:43Z",
+  "checked_at": "2026-12-07T21:50:55Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -15,23 +15,23 @@
   "status": {
     "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-07T08:00:43Z"
-    },
-    "shiurim": {
-      "state": "ok",
-      "checked_at": "2026-12-07T08:00:43Z"
+      "checked_at": "2026-12-07T21:50:55Z"
     },
     "daf": {
       "state": "ok",
-      "checked_at": "2026-12-07T08:00:43Z"
+      "checked_at": "2026-12-07T21:50:55Z"
     },
     "music": {
       "state": "ok",
-      "checked_at": "2026-12-07T08:00:43Z"
+      "checked_at": "2026-12-07T21:50:55Z"
+    },
+    "shiurim": {
+      "state": "ok",
+      "checked_at": "2026-12-07T21:50:55Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-07T08:00:43Z"
+      "checked_at": "2026-12-07T21:50:55Z"
     }
   },
   "music": [
@@ -55532,197 +55532,197 @@
     ]
   },
   "qa": {
-    "release": "v1-dd4cdb1c4d2274b0cf2f5927",
-    "total": 71056,
+    "release": "v1-457c7654b159cfcc8ba7e2df",
+    "total": 71063,
     "cards": [
       {
-        "id": "ye-85952",
-        "title": "Atzeret: Shavuot v.s. Simchat Torah",
+        "id": "ye-88328",
+        "title": "How to study Chol or Kodesh?",
         "titles": {
-          "en": "Atzeret: Shavuot v.s. Simchat Torah",
+          "en": "How to study Chol or Kodesh?",
           "he": ""
         },
         "language": "en",
-        "question": "Both Shemini Atzeret/Simchat Torah as Shavuot are called 'Atzeret', both are about Matan Torah. In what way are they comparable, and in which way are they different if both celebrate Matan Torah?",
-        "answer": "The Dubner Maggid was asked this question. This is a link to his moshol . The bottom line is The Maggid of Dubno explained that when the Torah was offered to the world, the nations raised many questions about its contents. The Jewish people, however,",
+        "question": "I remember that Harav Kook (הראי״ה) had in Orot Hakodesh a 10 steps for how to study something new, though I couldn't find it. What are the acceptable/recommended ways to study either Torah or science",
+        "answer": "R Noach Weinberg (in his 48 ways to wisdom , based on Pirkei Avot 6:6 ) writes there are five elements to learning Torah well constant : use all available \"dead time\" to study consistent : set a goal, commit to carry out the daily activities to reach",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "tanach",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-88328",
+        "source_url": "https://judaism.stackexchange.com/questions/88328/how-to-study-chol-or-kodesh",
+        "author": "mbloch",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
+      },
+      {
+        "id": "ye-71277",
+        "title": "Where did the incense-altar sweeper get his broom from?",
+        "titles": {
+          "en": "Where did the incense-altar sweeper get his broom from?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Mishna , Tamid chapter 3:9 , in a loose translation: Those who merited removing the ashes from the inner altar and the candelabrum would precede. They had four tools in their hands: the basket, the pi",
+        "answer": "This question is asked in a few sources, though most leave it as a tzarich iyun . 1 One source, however, the recently published Pum Aryevata al Masechet Tamid (פום אריותא על מסכת תמיד), Daf 25b-30b by R' Yisrael Aryeh Weissman (can be found on Otzar ",
+        "answer_count": 3,
+        "provider": "miyodeya",
+        "category": "history",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-71277",
+        "source_url": "https://judaism.stackexchange.com/questions/71277/where-did-the-incense-altar-sweeper-get-his-broom-from",
+        "author": "Harel13",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
+      },
+      {
+        "id": "ye-55723",
+        "title": "Olive oil compared to Torah",
+        "titles": {
+          "en": "Olive oil compared to Torah",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Is there any source that makes a reference or compares olive oil to torah ?",
+        "answer": "הרואה שמן זית בחלום יצפה למאור תורה שנאמר (שמות כז, כ) ויקחו אליך שמן זית זך ברכות נז א Slightly less explicitly, since olive oil was directly associated with light back then: e.g. אמר רב יהודה אורה זו תורה וכן הוא אומר (משלי ו, כג) כי נר מצוה ותורה ",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "tanach",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-85952",
-        "source_url": "https://judaism.stackexchange.com/questions/85952/atzeret-shavuot-v-s-simchat-torah",
-        "author": "Avrohom Yitzchok",
+        "url": "https://shekhina.org/qa.html?id=ye-55723",
+        "source_url": "https://judaism.stackexchange.com/questions/55723/olive-oil-compared-to-torah",
+        "author": "Loewian",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
+        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
       },
       {
-        "id": "ye-68876",
-        "title": "Need for Certification of Sake",
+        "id": "ye-35403",
+        "title": "Is beer a davar charif?",
         "titles": {
-          "en": "Need for Certification of Sake",
+          "en": "Is beer a davar charif?",
           "he": ""
         },
         "language": "en",
-        "question": "Does anyone know why all the kashrut organizations (that I know of), require all sake (the Japanese alcohol) to have a hechscher? I would think that since junmai sake is required by law to contain onl",
-        "answer": "In \"Is Sake Kosher?\" , a 2009 article 1 , the OU , referring to (but unfortunately, not clearly citing) a responsum by R' Hershel Schachter , explains that one should not assume that uncertified sake is kosher for the following reasons: Early in the ",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-68876",
-        "source_url": "https://judaism.stackexchange.com/questions/68876/need-for-certification-of-sake",
-        "author": "Isaac Moses",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
-      },
-      {
-        "id": "ye-52518",
-        "title": "Linking Vatimalei ha'aretz",
-        "titles": {
-          "en": "Linking Vatimalei ha'aretz",
-          "he": ""
-        },
-        "language": "en",
-        "question": "In the beginning of Sefer Shemot ( 1:7 ), the text describes the population of Beni Yisrael as growing at such a rate that \"vatimalei ha'aretz otam\" the land was full of them. This construction appear",
-        "answer": "The Baal HaTurim writes in Genesis (5: 11): ותמלא הארץ. ב' דסמיכי הכא ואידך ותמלא הארץ אותם. שהארץ עצמה היתה מלאה מהם שהיו יולדות ששה בכרס אחד והיו נבלעים תחת הקרקע ואח''כ מבצבצים ועולים והכי נמי הארץ עצמה היתה מלאה חמס שהיה מפקיד כיסו אצל חברו ואפרס",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "tanach",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-52518",
-        "source_url": "https://judaism.stackexchange.com/questions/52518/linking-vatimalei-haaretz",
-        "author": "mevaqesh",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
-      },
-      {
-        "id": "ye-32154",
-        "title": "Why don't we have a \"shulchan aruch of forbidden beliefs\"?",
-        "titles": {
-          "en": "Why don't we have a \"shulchan aruch of forbidden beliefs\"?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "When discussing which beliefs are heretical to orthodox Judaism the phrase \"there is no shulchan aruch on deos-beliefs\" comes up often. I would like to know why this is the case. Why can there not be ",
-        "answer": "I think the premise of this question is mistaken, for a few reasons: If the question is why the Shulchan Aruch itself does not codify a list of beliefs, the answer is that the Shulchan Aruch is not comprehensive (it does not have many important areas",
-        "answer_count": 4,
+        "question": "I recently brewed beer in a meat non-Ben-Yomo pot. Is beer considered a davar charif rendering my beer impermissible to be consumed with dairy? Would it depend on how much hops were used? Are only sha",
+        "answer": "No, beer is not a \"davar charif.\" Hops are somewhat bitter, I suppose you could potentially argue if they're called charif, but the overall product, beer, is not that pungent. (Similarly, some out there treat mayonnaise as davar charif because one of",
+        "answer_count": 1,
         "provider": "miyodeya",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-32154",
-        "source_url": "https://judaism.stackexchange.com/questions/32154/why-dont-we-have-a-shulchan-aruch-of-forbidden-beliefs",
-        "author": "wfb",
+        "url": "https://shekhina.org/qa.html?id=ye-35403",
+        "source_url": "https://judaism.stackexchange.com/questions/35403/is-beer-a-davar-charif",
+        "author": "Shalom",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
+        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
       },
       {
-        "id": "ye-16017",
-        "title": "Merit and Ein Mazal L'Yisrael",
+        "id": "ye-18023",
+        "title": "Purchasing meat during the 9 days",
         "titles": {
-          "en": "Merit and Ein Mazal L'Yisrael",
+          "en": "Purchasing meat during the 9 days",
           "he": ""
         },
         "language": "en",
-        "question": "The Gemara ( Shabbos 156b ) tells a story with Shmuel and a non-Jewish astrologer named Avlait. They observed people entering a swamp. Avlait said that a certain man would not emerge from the swamp be",
-        "answer": "Rif (to Ein Yaakov ibid.) discusses this. He says that Shmuel meant to say that either one or the other merit might help this person, if he's a Jew: either at one time he's performed an act of tzedakah (he had no way of knowing, of course, that he'd ",
+        "question": "I understand the prohibition on eating meat during the nine days, but is one allowed to still purchase meat for later consumption outside of the 9 days.",
+        "answer": "Certainly. At least one shabbos will occur during the Nine Days, and meat is permitted for consumption then. Until refrigeration was invented, eating meat on Shabbos meant -- well yes they had other preservation methods, but most likely people would ",
         "answer_count": 1,
         "provider": "miyodeya",
-        "category": "talmud",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-16017",
-        "source_url": "https://judaism.stackexchange.com/questions/16017/merit-and-ein-mazal-lyisrael",
-        "author": "Alex",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-18023",
+        "source_url": "https://judaism.stackexchange.com/questions/18023/purchasing-meat-during-the-9-days",
+        "author": "Shalom",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
+        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
       },
       {
-        "id": "up-aish-90934",
-        "title": "Suffering of Children",
+        "id": "my-156342",
+        "title": "Was Shlomo smarter than Elon Musk?",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "en",
-        "question": "I believe that God is just, yet I cannot reconcile this with the countless innocent children lost in the Holocaust. Did these children do terrible misdeeds? How can we justify God allowing this terrib",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "aish",
-        "category": "history",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-aish-90934",
-        "source_url": "https://aish.com/suffering-of-children/",
-        "author": "Aish.com Staff",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
-      },
-      {
-        "id": "ye-139224",
-        "title": "Does every bullet have a name on it (during war)?",
-        "titles": {
-          "en": "Does every bullet have a name on it (during war)?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "R Avraham ibn Ezra writes (Devarim 20:7) that folks (can) die in wars even if it isn't yet their time to go: ולא לקחה – בנשואין. והנה זה הכתוב לאות על כי יש מי שימות בבוא יומו, רק המת במלחמה מת בלא יו",
-        "answer": "The Rambam states: . וְכָל הַנִּלְחָם בְּכָל לִבּוֹ בְּלֹא פַּחַד וְתִהְיֶה כַּוָּנָתוֹ לְקַדֵּשׁ אֶת הַשֵּׁם בִּלְבַד. מֻבְטָח לוֹ שֶׁלֹּא יִמְצָא נֵזֶק וְלֹא תַּגִּיעֵהוּ רָעָה. Anyone who fights with his entire heart, without fear, with the intent",
+        "question": "In 1 Kings ch. 3 Shlomo is blessed with wisdom לֵב חָכָם וְנָבוֹן אֲשֶׁר כָּמוֹךָ לֹא־הָיָה לְפָנֶיךָ וְאַחֲרֶיךָ לֹא־יָקוּם כָּמוֹךָ׃ a wise and discerning mind; there has never been anyone like you ",
+        "answer": "It is hard to quantify the knowledge that Shlomo had, but it wasn't only emotional intelligence. (As mentioned in the OP) Rashi and the Radak Melochim 1 3:14 say in the name of the Medrash that he also understood what the birds chirping were saying. ",
         "answer_count": 3,
         "provider": "miyodeya",
-        "category": "tanach",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-139224",
-        "source_url": "https://judaism.stackexchange.com/questions/139224/does-every-bullet-have-a-name-on-it-during-war",
-        "author": "Shababnik",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=my-156342",
+        "source_url": "https://judaism.stackexchange.com/questions/156342/was-shlomo-smarter-than-elon-musk",
+        "author": "Schmerel",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
+        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
       },
       {
-        "id": "ye-121299",
-        "title": "How much beer/whisky would one have to consume to be chayav m’doaraisa?",
+        "id": "ye-141668",
+        "title": "Why isn’t Hagar counted as a prophetess?",
         "titles": {
-          "en": "How much beer/whisky would one have to consume to be chayav m’doaraisa?",
+          "en": "Why isn’t Hagar counted as a prophetess?",
           "he": ""
         },
         "language": "en",
-        "question": "How much beer/whisky would one have to consume to be chayav m’doaraisa? Also why biblically is there a prohibition on liquid chometz if it’s in the form of a liquid and not leavened bread? We know by ",
-        "answer": "The Rambam writes ( MT Chametz u Matza 1:1 ) Anyone who intentionally eats an olive's size of chametz on Pesach [...] is liable for kareit [...] [The above applies ] equally to one who eats chametz and one who converts it into a liquid and drinks it.",
+        "question": "G-d appears and speaks to her through malochim in Genesis 16 & 21. Has G-d ever interacted with a woman in two separate episodes except her? Notably too she is the first in the written Torah who has a",
+        "answer": "There are different approaches to this. The Rambam takes the following (MN 2:42): וממה שהקדמנוהו מצורך ההזמנה לנבואה, וממה שזכרנו בשתוף שם ׳מלאך׳ תדע ש׳הגר המצרית׳ אינה נביאה, ולא ׳מנוח ואשתו׳ נביאים – כי זה הדיבור אשר שמעוהו או שעלה בדעתם, הוא כדמות",
         "answer_count": 1,
         "provider": "miyodeya",
-        "category": "halacha",
+        "category": "tanach",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-121299",
-        "source_url": "https://judaism.stackexchange.com/questions/121299/how-much-beer-whisky-would-one-have-to-consume-to-be-chayav-m-doaraisa",
-        "author": "mbloch",
+        "url": "https://shekhina.org/qa.html?id=ye-141668",
+        "source_url": "https://judaism.stackexchange.com/questions/141668/why-isn-t-hagar-counted-as-a-prophetess",
+        "author": "Deuteronomy",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
+        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
       },
       {
-        "id": "ye-101542",
-        "title": "How painful is tzara'at",
+        "id": "ye-125877",
+        "title": "What's the point of visiting one's parents gravesite",
         "titles": {
-          "en": "How painful is tzara'at",
+          "en": "What's the point of visiting one's parents gravesite",
           "he": ""
         },
         "language": "en",
-        "question": "The Torah in many places speaks about tzara'at. Is there any midrash that speaks about the details of the pain of someone infected with tzara'at?",
-        "answer": "I can't tell you how much pain a metzora would suffer, but a couple of Mefarshim indicate that they did experience some amount of pain. Abarbanel to Vayikra 13:1 explains why Tzara'as is called a Nega (\"plague\"): ונקראו אלו החליים נגע מפני שהיה העור ",
-        "answer_count": 2,
+        "question": "I am looking for Torah sources on the benefits of visiting parents' gravesite for the deceased or for the visitors.",
+        "answer": "One reason is that it greatly benefits the souls of the deceased. In the sefer Pnei Baruch, siman 37, os alef it writes: ויש הנאה למתים שבניהם ואוהביהם ילכו על קבריהם להתפלל עליהם ולבקש טובה לנשמתם And there is a benefit for the dead that their child",
+        "answer_count": 1,
         "provider": "miyodeya",
-        "category": "history",
+        "category": "tanach",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-101542",
-        "source_url": "https://judaism.stackexchange.com/questions/101542/how-painful-is-tzaraat",
-        "author": "DonielF",
+        "url": "https://shekhina.org/qa.html?id=ye-125877",
+        "source_url": "https://judaism.stackexchange.com/questions/125877/whats-the-point-of-visiting-ones-parents-gravesite",
+        "author": "Dov",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
+        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
+      },
+      {
+        "id": "ye-105088",
+        "title": "Where in the Temple does the Shechina sit?",
+        "titles": {
+          "en": "Where in the Temple does the Shechina sit?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "The Temple is G-d's \"דירה בתחתונים\" (see תנחומא נשא טז: \" נתאוה הקב\"ה להיות לו דירה בתחתונים \" G-d sits on a chair ( כיסא כבוד ) in Heaven The Temple includes a Menorah, a table, a private chamber (K\"",
+        "answer": "A number of Rishonim believe that the Aron / Kaporet represent G-d's Throne. Ibn Ezra Shemot 25:22 : על כן הארון דמות כסא .‏ Thus the Aron is the form of a throne . Ramban Shemot 25:21 : כי בעבור שיצוה בכרובים להיותם פורשי כנפים למעלה, ולא אמר למה יע",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "history",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-105088",
+        "source_url": "https://judaism.stackexchange.com/questions/105088/where-in-the-temple-does-the-shechina-sit",
+        "author": "Joel K",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
       },
       {
         "id": "ye-2022101915514195",
@@ -55743,7 +55743,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
+        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
       },
       {
         "id": "ye-202109146131156",
@@ -55764,7 +55764,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
+        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
       },
       {
         "id": "yeshiva-143819",
@@ -55785,7 +55785,7 @@
         "author": "הרב אליקים לבנון",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
+        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
       },
       {
         "id": "ye-150121",
@@ -55806,7 +55806,7 @@
         "author": "הרב אליקים לבנון",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
+        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
       },
       {
         "id": "din-url-a5771ad71e2802e8c0c42116",
@@ -55827,7 +55827,7 @@
         "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
+        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
       },
       {
         "id": "up-din-57064",
@@ -55848,7 +55848,7 @@
         "author": "רבני בית ההוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
+        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
       },
       {
         "id": "up-din-122364",
@@ -55869,7 +55869,7 @@
         "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
+        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
       },
       {
         "id": "up-din-2018071210458856",
@@ -55890,7 +55890,7 @@
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
+        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
       },
       {
         "id": "up-din-20170410423418",
@@ -55911,7 +55911,7 @@
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-dd4cdb1c4d2274b0cf2f5927"
+        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
       }
     ]
   }
