@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-08T10:54:00Z",
+  "checked_at": "2026-12-08T23:30:48Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -13,25 +13,25 @@
     "qa_per_language": 9
   },
   "status": {
-    "zohar": {
-      "state": "ok",
-      "checked_at": "2026-12-08T10:54:00Z"
-    },
     "daf": {
       "state": "ok",
-      "checked_at": "2026-12-08T10:54:00Z"
+      "checked_at": "2026-12-08T23:30:48Z"
     },
     "shiurim": {
       "state": "ok",
-      "checked_at": "2026-12-08T10:54:00Z"
+      "checked_at": "2026-12-08T23:30:48Z"
+    },
+    "zohar": {
+      "state": "ok",
+      "checked_at": "2026-12-08T23:30:48Z"
     },
     "music": {
       "state": "ok",
-      "checked_at": "2026-12-08T10:54:00Z"
+      "checked_at": "2026-12-08T23:30:48Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-08T10:54:00Z"
+      "checked_at": "2026-12-08T23:30:48Z"
     }
   },
   "music": [
@@ -55532,386 +55532,386 @@
     ]
   },
   "qa": {
-    "release": "v1-457c7654b159cfcc8ba7e2df",
-    "total": 71063,
+    "release": "v1-f0a5f68079a3c26bb660bfa8",
+    "total": 71066,
     "cards": [
       {
-        "id": "ye-88296",
-        "title": "Why didn't Adam name the fish and the insects?",
+        "id": "ye-91858",
+        "title": "What is the source for Hillel’s having included an expiration date in the calendar?",
         "titles": {
-          "en": "Why didn't Adam name the fish and the insects?",
+          "en": "What is the source for Hillel’s having included an expiration date in the calendar?",
           "he": ""
         },
         "language": "en",
-        "question": "In Genesis 2:19: And the Lord God formed from the earth every beast of the field and every fowl of the heavens, and He brought [it] to man to see what he would call it, and whatever the man called eac",
-        "answer": "Regarding whether or not he named the fish, Rav Saadya Gaon to the verse (viewable here ) writes that Adam named the fish along with all the other animals. This is also stated by the Midrash Hasserot V'yiterot (printed in Battei Midrashot Vol. II: 14",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-88296",
-        "source_url": "https://judaism.stackexchange.com/questions/88296/why-didnt-adam-name-the-fish-and-the-insects",
-        "author": "mevaqesh",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
-      },
-      {
-        "id": "ye-71256",
-        "title": "What are the best resources online for learning the Zohar?",
-        "titles": {
-          "en": "What are the best resources online for learning the Zohar?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "I ask about online since I travel often so something I can read on my computer would greatly accelerate my learning. I won't complain about recommendations for physical books though! I also want to be",
-        "answer": "Chabad.org has a good online resource for Kabbalah . This repository offers hundreds of advanced essays, translations, and deep linear explanations of the Zohar. It bases much of its textual analysis on commentaries like the Metok MiDevash.",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "kabbalah",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-71256",
-        "source_url": "https://judaism.stackexchange.com/questions/71256/what-are-the-best-resources-online-for-learning-the-zohar",
-        "author": "Dov Levene",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
-      },
-      {
-        "id": "ye-55696",
-        "title": "Israel-centric map projection",
-        "titles": {
-          "en": "Israel-centric map projection",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Does anyone know how to get a hold of an azimuthal equidistant projection of the globe with Israel/Jerusalem at the center. (See: http://www.progonos.com/furuti/MapProj/Normal/CartDef/MapDef/mapDef.ht",
-        "answer": "http://ns6t.net/azimuth/ creates Azimuthal Equidistant Projections for any point. Set Location as Jerusalem, and Distance as about 20,000.",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-55696",
-        "source_url": "https://judaism.stackexchange.com/questions/55696/israel-centric-map-projection",
-        "author": "Ypnypn",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
-      },
-      {
-        "id": "ye-35332",
-        "title": "Talmudic Censorship",
-        "titles": {
-          "en": "Talmudic Censorship",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Unfortunately, the Talmud and other writings have been subject to censorship since their completion. These alterations seem still to be present in many modern editions of the Talmud. Why aren't these ",
-        "answer": "The Moznayim, i.e. Vagshal prints have all the censored pieces put back, also of interest is Dikdukei Sofrim which has at least 4 ancient manuscripts predating the printing press standardised shaas. The reason not to put them back is because the Jews",
-        "answer_count": 3,
-        "provider": "miyodeya",
-        "category": "history",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-35332",
-        "source_url": "https://judaism.stackexchange.com/questions/35332/talmudic-censorship",
-        "author": "user6591",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
-      },
-      {
-        "id": "ye-18001",
-        "title": "What are the halachot of Chanukat Habayit?",
-        "titles": {
-          "en": "What are the halachot of Chanukat Habayit?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "What are the laws and customs appertaining to chanukat habayit? At what point, if at all, should you make a shehechiyanu; upon closing? Moving in? Should you make a chanukat habayit on a home that is ",
-        "answer": "(I found all these sources in Nit'ei Gavriel on Aveilus ch. 32 footnote 1.) A \"Chanukas HaBayis\" is an old custom first mentioned (though not by name) in the midrash ( Tanchuma Bereishis 2 et. al.). The Radak ( Shorashim, חנך ) writes that \"it is a m",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-18001",
-        "source_url": "https://judaism.stackexchange.com/questions/18001/what-are-the-halachot-of-chanukat-habayit",
-        "author": "b a",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
-      },
-      {
-        "id": "my-157441",
-        "title": "How did Hevel know to bring the Cheilev as his korban?",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Bereishis (4:4) describes Hevel's sacrifice: והבל הביא גם הוא מבכורות צאנו ומחלביהן And Hevel brought as well, of his firstborn sheep and their Cheilev-fats This question discusses how Hevel knew to b",
-        "answer": "Artscroll Stone Chumash translates ומחלביהן as from their choicest. Their source might be from Rashi (4:3) who says Kayin brought מן הגרוע. It seems to me the Mizrachi says it can be deduced because it doesnt praise Kayins offering like it does my He",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=my-157441",
-        "source_url": "https://judaism.stackexchange.com/questions/157441/how-did-hevel-know-to-bring-the-cheilev-as-his-korban",
-        "author": "Judah-Yeshiva and Skepticism",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
-      },
-      {
-        "id": "ye-141644",
-        "title": "Why compare a groom to a king?",
-        "titles": {
-          "en": "Why compare a groom to a king?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "According to Pirkei D'Rabbi Eliezer ( Ch. 16 ), a groom is similar to a king (Chosson domeh lmelech). The Pirkei D'Rabbi Eliezer lists a few points where we see similarities: We praise a groom during ",
-        "answer": "Perhaps we could say: Just as a king has authority and is responsible for his kingdom and the people in it, so too a groom is for the first time taking responsibility over other human beings. A king is on a large scale, and a groom is on the smallest",
-        "answer_count": 4,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-141644",
-        "source_url": "https://judaism.stackexchange.com/questions/141644/why-compare-a-groom-to-a-king",
-        "author": "MichoelR",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
-      },
-      {
-        "id": "ye-125846",
-        "title": "The origins of Rabbi Akiva",
-        "titles": {
-          "en": "The origins of Rabbi Akiva",
-          "he": ""
-        },
-        "language": "en",
-        "question": "In this lecture , historian Gershon Bar-Kochva recounts the story of how Rabbi Akiva's parents met. In short, his mother, Sarah, was an orphan living in Lod. Her neighbor was a non-Jew who was impress",
-        "answer": "One part of the story that could be corroborated, is the fact that R' Akiva came from a convert (although it may not of been his father, possibly a grandfather). In Sanhedrin 96b it says that the grandchildren of Sisra learned Torah in Yerushalaim. R",
+        "question": "It’s often said that when Hillel instituted the current calendar, he set an “expiration date” of 6000 AM; at that point the calendar would be invalid. Since Mashiach presumably will come by then (as p",
+        "answer": "You write that: It’s often said that when Hillel instituted the current calendar, he set an “expiration date” of 6000 AM; at that point the calendar would be invalid. Since Mashiach presumably will come by then (as per Sanhedrin 97a et. al.) the cale",
         "answer_count": 3,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-125846",
-        "source_url": "https://judaism.stackexchange.com/questions/125846/the-origins-of-rabbi-akiva",
-        "author": "Chatzkel",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
-      },
-      {
-        "id": "ye-105052",
-        "title": "Why do we need the second reason?",
-        "titles": {
-          "en": "Why do we need the second reason?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Chagigah 3:8: כָּל הַכֵּלִים שֶׁהָיוּ בַמִּקְדָּשׁ, טְעוּנִין טְבִילָה, חוּץ מִמִּזְבַּח הַזָּהָב וּמִזְבַּח הַנְּחֹשֶׁת, מִפְּנֵי שֶׁהֵן כַּקַּרְקַע, דִּבְרֵי רַבִּי אֱלִיעֶזֶר. וַחֲכָמִים אוֹמְרִים,",
-        "answer": "Chagigah 27a gives two explanations of the Sages' opinion: They are actually arguing against R. Eliezer. They believe that the altars are susceptible to impurity, and are not viewed like the ground, because they are coated with metal. They are saying",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-105052",
-        "source_url": "https://judaism.stackexchange.com/questions/105052/why-do-we-need-the-second-reason",
+        "url": "https://shekhina.org/qa.html?id=ye-91858",
+        "source_url": "https://judaism.stackexchange.com/questions/91858/what-is-the-source-for-hillel-s-having-included-an-expiration-date-in-the-calend",
         "author": "Joel K",
         "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-f0a5f68079a3c26bb660bfa8"
       },
       {
-        "id": "ye-202210147352751",
-        "title": "סוכה ללא דפנות בין חומות",
+        "id": "ye-76572",
+        "title": "Assisted suicide and Sabbath desecration",
         "titles": {
-          "en": "",
-          "he": "סוכה ללא דפנות בין חומות"
+          "en": "Assisted suicide and Sabbath desecration",
+          "he": ""
         },
-        "language": "he",
-        "question": "שלום לרבנים סוכה ע\"ג עמודים ויש חומה מסביב האם הסוכה כשרה והאם משנה כמה מרחק בין החומה לעמודים שמחזיקים את הסכך? תודה רבה כדי שהחומה תתייחס לסוכה היא צריכה להיות בתוך שלושה טפחים לסכך. חג שמח.",
-        "answer": "",
+        "language": "en",
+        "question": "Someone with a chronic illness wants his Orthodox caretaker to remove him from life support. The sick man invites a pair of witnesses and a bet din of 23 into his hospital room where the witnesses war",
+        "answer": "You should be aware that removing someone from life support is not one of the four valid methods of execution. Note the story of the mekoshes aitzim who had to be stoned. Secondly, only an official Sanhedrin can issue the death penalty and (Sanh. 41a",
         "answer_count": 1,
-        "provider": "din",
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-76572",
+        "source_url": "https://judaism.stackexchange.com/questions/76572/assisted-suicide-and-sabbath-desecration",
+        "author": "sabbahillel",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-f0a5f68079a3c26bb660bfa8"
+      },
+      {
+        "id": "ye-59169",
+        "title": "Bishul Akum and Scrambled Eggs",
+        "titles": {
+          "en": "Bishul Akum and Scrambled Eggs",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Does bishul akum apply to scrambled eggs? Maybe it's not oleh al shulkhan melekh. Looking for sources, preferably Sephardic.",
+        "answer": "“Daily Halachah” by Rabbi Eli Mansour states: The Ben Ish Hai lists a number of common foods that are subject to this prohibition, including rice, truffles and eggs. Even though one could drink an egg yolk without cooking it, nevertheless, since peop",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-59169",
+        "source_url": "https://judaism.stackexchange.com/questions/59169/bishul-akum-and-scrambled-eggs",
+        "author": "Avrohom Yitzchok",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-f0a5f68079a3c26bb660bfa8"
+      },
+      {
+        "id": "ye-38291",
+        "title": "Can someone say Bircat Hagomel after an outpatient procedure?",
+        "titles": {
+          "en": "Can someone say Bircat Hagomel after an outpatient procedure?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "I am aware that someone would say Bircat Hagomel after recovering from surgery or another major illness. Can someone say the bracha after outpatient procedures such as a colonoscopy, where they have r",
+        "answer": "R Eliezer Melamed ( here ) writes In practice, all Sephardim and Ashkenazim should recite “HaGomel” only after an illness that is in danger of justifying desecration of the Sabbath in order to heal the patient. which would mean your non-urgent situat",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-38291",
+        "source_url": "https://judaism.stackexchange.com/questions/38291/can-someone-say-bircat-hagomel-after-an-outpatient-procedure",
+        "author": "mbloch",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-f0a5f68079a3c26bb660bfa8"
+      },
+      {
+        "id": "ye-22480",
+        "title": "Is Boaz allowed to show Rus favoritism?",
+        "titles": {
+          "en": "Is Boaz allowed to show Rus favoritism?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "In megillas Rus ( 2:15-16 ) we read וַיְצַו בֹּעַז אֶת-נְעָרָיו לֵאמֹר, גַּם בֵּין הָעֳמָרִים תְּלַקֵּט--וְלֹא תַכְלִימוּהָ.‏ וְגַם שֹׁל-תָּשֹׁלּוּ לָהּ, מִן-הַצְּבָתִים; וַעֲזַבְתֶּם וְלִקְּטָה, וְלֹ",
+        "answer": "Favortism is not allowed to be shown regarding collecting from Peah. However as the Posuk indicates Boaz was allowing her to collect even from his own personal stuff גַּם בֵּין הָעֳמָרִים תְּלַקֵּט which there it belonged to Boaz and he is allowed to",
+        "answer_count": 1,
+        "provider": "miyodeya",
         "category": "talmud",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-202210147352751",
-        "source_url": "https://din.org.il/2022/10/14/%d7%a1%d7%95%d7%9b%d7%94-%d7%9c%d7%9c%d7%90-%d7%93%d7%a4%d7%a0%d7%95%d7%aa-%d7%91%d7%99%d7%9f-%d7%97%d7%95%d7%9e%d7%95%d7%aa/",
-        "author": "רבני בית הוראה",
+        "url": "https://shekhina.org/qa.html?id=ye-22480",
+        "source_url": "https://judaism.stackexchange.com/questions/22480/is-boaz-allowed-to-show-rus-favoritism",
+        "author": "Gershon Gold",
         "author_url": null,
-        "license": "",
-        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-f0a5f68079a3c26bb660bfa8"
       },
       {
-        "id": "ye-2021091410506183",
-        "title": "כדור שינה ביום כיפור",
+        "id": "ye-6715",
+        "title": "Timing of Birchas Illonos",
+        "titles": {
+          "en": "Timing of Birchas Illonos",
+          "he": ""
+        },
+        "language": "en",
+        "question": "From when until when are you allowed to make the bracha,and what is optimum?",
+        "answer": "The bracha can be made from the time the tree starts to bloom, regardless of the month ( Mishna Berura quoting \"Acharonim\"). Lechatechita it should be said before the fruit grows. The Mishna Berurah sides that, bediavad, if you did not see the blosso",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-6715",
+        "source_url": "https://judaism.stackexchange.com/questions/6715/timing-of-birchas-illonos",
+        "author": "YDK",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-f0a5f68079a3c26bb660bfa8"
+      },
+      {
+        "id": "my-145268",
+        "title": "Are you liable for damages while protecting someone else from damage?",
+        "titles": {
+          "en": "Are you liable for damages while protecting someone else from damage?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Let's say Reuven is attempting (or has already begun) to damage Shimon (or Shimon's belongings) and Levi shows up to defend Shimon from Reuven. In successfully warding off Reuven, Levi also ends up da",
+        "answer": "The relevant halachah is in Shulchan Aruch, Choshen Mishpat 380:3 (ultimately from the Gemara, Bava Kamma 117b): ואחד שרדף אחר הרודף להציל את הנרדף ושבר כלים בין של רודף בין של כל אדם פטור כדי שלא יבואו מלימנע מלהציל את הנרדף If one [Levi, in your ex",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=my-145268",
+        "source_url": "https://judaism.stackexchange.com/questions/145268/are-you-liable-for-damages-while-protecting-someone-else-from-damage",
+        "author": "Meir",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-f0a5f68079a3c26bb660bfa8"
+      },
+      {
+        "id": "ye-129207",
+        "title": "Guarantors and Moshiach",
+        "titles": {
+          "en": "Guarantors and Moshiach",
+          "he": ""
+        },
+        "language": "en",
+        "question": "In Be-Ikvei HaKetuvim ( בעקבי הכתובים ) by Rav Yaakov Edelstein, Rav Edelstein quotes Yeshayahu 53:4 where it says: But in truth he has borne our sicknesses and endured our pains; yet we did esteem hi",
+        "answer": "Rb Edelstein does not say that afflictions come on the tzaddik because of arvus (the notion of being a guarantor). He says that the affliction that was fitting to befall the generation may befall the tzaddik since he is strong enough to bear the affl",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "tanach",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-129207",
+        "source_url": "https://judaism.stackexchange.com/questions/129207/guarantors-and-moshiach",
+        "author": "pcoz",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-f0a5f68079a3c26bb660bfa8"
+      },
+      {
+        "id": "ye-109189",
+        "title": "Why no Torah or wisdom or knowledge is mentioned presented by G-d to Adam?",
+        "titles": {
+          "en": "Why no Torah or wisdom or knowledge is mentioned presented by G-d to Adam?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "IIRC, the passing of the Tora/wisdom/divine knowledge in our tradition didn't start with Moses or even Abraham. Allegedly, the 19 generations of Tzadikim from Adam to Abraham studied/dealt with it pas",
+        "answer": "Genesis 26:5 states that G-d said that Abraham \"listened to my voice, and kept my charge, my commandments, my statutes, and my laws\", the Talmud and Midrash Genesis Rabba says that Abraham observed all the biblical and rabbinical commands. The rabbis",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "tanach",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-109189",
+        "source_url": "https://judaism.stackexchange.com/questions/109189/why-no-torah-or-wisdom-or-knowledge-is-mentioned-presented-by-g-d-to-adam",
+        "author": "Jonathan",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-f0a5f68079a3c26bb660bfa8"
+      },
+      {
+        "id": "ye-202210131750015",
+        "title": "לשחק ולקרוא דוקא בסוכה",
         "titles": {
           "en": "",
-          "he": "כדור שינה ביום כיפור"
+          "he": "לשחק ולקרוא דוקא בסוכה"
         },
         "language": "he",
-        "question": "מי שמתקשה להרדם ביחוד בימים כמו יו\"כ, מותר לו לקחת כדור שינה בתוך קפסולה בלי טעם. ומה הדין במידה ומטבע הדברים צובר רוק כדי לבלוע את הכדור.במידה ומותר האם זה לכתחילה או כדאי מאד לנסות להשכב להרדם בלי ז",
+        "question": "שאלה:שלום כבוד הרב.ידוע הכלל :שמצווה שידור אדם בסוכה בשבעת ימי החג כדרך שהוא דר בביתו במשך השנה. ומבלי להיכנס לפרטים והגדרות ,גם ידוע שכשאדם רוצה לאכול, במקרים מסוימים חייב בסוכה, וכן לישון אפילו עראי",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
-        "category": "halacha",
+        "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-2021091410506183",
-        "source_url": "https://din.org.il/2021/09/14/%d7%9b%d7%93%d7%95%d7%a8-%d7%a9%d7%99%d7%a0%d7%94-%d7%91%d7%99%d7%95%d7%9d-%d7%9b%d7%99%d7%a4%d7%95%d7%a8-3/",
+        "url": "https://shekhina.org/qa.html?id=ye-202210131750015",
+        "source_url": "https://din.org.il/2022/10/13/%d7%9c%d7%a9%d7%97%d7%a7-%d7%95%d7%9c%d7%a7%d7%a8%d7%95%d7%90-%d7%93%d7%95%d7%a7%d7%90-%d7%91%d7%a1%d7%95%d7%9b%d7%94/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
+        "snapshot": "v1-f0a5f68079a3c26bb660bfa8"
       },
       {
-        "id": "yeshiva-143618",
-        "title": "מגדיל או מגדול בברכת המזון ביום העצמאות",
+        "id": "ye-202109128197707",
+        "title": "נר החיים בערב יום כיפור",
+        "titles": {
+          "en": "",
+          "he": "נר החיים בערב יום כיפור"
+        },
+        "language": "he",
+        "question": "ביחס למנהג שהובא ברמ\"א ועוד שכל גבר נשוי עושה לו נר, ויש שהיו מניחים בבחכ\"נ.בבית הורי ובביכ\"נ ובישיבות בהם למדתי לא ראיתי שנוהגים בזה. וכעת מצאתי שגם הרב נבנצל כתב שלא נוהגים כיום.ומאידך נתקלתי בביכ\"נ",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "tanach",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-202109128197707",
+        "source_url": "https://din.org.il/2021/09/12/%d7%a0%d7%a8-%d7%94%d7%97%d7%99%d7%99%d7%9d-%d7%91%d7%a2%d7%a8%d7%91-%d7%99%d7%95%d7%9d-%d7%9b%d7%99%d7%a4%d7%95%d7%a8/",
+        "author": "רבני בית הוראה",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-f0a5f68079a3c26bb660bfa8"
+      },
+      {
+        "id": "yeshiva-143527",
+        "title": "טקס יום השואה",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "האם ביום העצמאות אומרים מגדיל או מגדול כמו בחגים ובראש חודש?",
+        "question": "מותר לארגן או להשתתף בטקס יום השואה, למרות שהרבנות הראשית קבעה שיום השואה לא יהיה בחודש ניסן משום ש...?",
         "answer": "",
         "answer_count": 1,
         "provider": "yeshiva",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=yeshiva-143618",
-        "source_url": "https://www.yeshiva.org.il/ask/143618",
-        "author": "הרב יצחק בן יוסף",
+        "url": "https://shekhina.org/qa.html?id=yeshiva-143527",
+        "source_url": "https://www.yeshiva.org.il/ask/143527",
+        "author": "הרבנות הראשית לישראל",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
+        "snapshot": "v1-f0a5f68079a3c26bb660bfa8"
       },
       {
-        "id": "ye-150079",
-        "title": "תליית כביסה של נשים",
+        "id": "ye-150052",
+        "title": "טבילת כלים גקוזי שירד בו גשם",
         "titles": {
           "en": "",
-          "he": "תליית כביסה של נשים"
+          "he": "טבילת כלים גקוזי שירד בו גשם"
         },
         "language": "he",
-        "question": "שלום הרב, האם מותר לתלות כביסה של אחותי ואימי מצד הרהור? יש בעיה בזה גם אם אני לא מהרהר? בתוך המשפחה הגרעינית אין חשש",
+        "question": "אני כרגע בחו\"ל קניתי פה כלי וטבלתי את זה בגקוזי גדול שיש בחצר המלון שהתחילו למלאות את זה היום ותוך כדי המילוי ירד קצת גשם האם זה כשר? ב\"ה שלום וברכה אם בתחילה ירד גשם בשיעור של מקוה 40 סאה= לחצי מטר ע",
         "answer": "",
         "answer_count": 1,
         "provider": "yeshiva",
-        "category": "halacha",
+        "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-150079",
-        "source_url": "https://www.yeshiva.org.il/ask/150079",
-        "author": "הרה\"ג יעקב אריאל",
+        "url": "https://shekhina.org/qa.html?id=ye-150052",
+        "source_url": "https://www.yeshiva.org.il/ask/150052",
+        "author": "הרבנות הראשית לישראל",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
+        "snapshot": "v1-f0a5f68079a3c26bb660bfa8"
       },
       {
-        "id": "din-url-a484524fee200ba1b695da89",
-        "title": "נייר טישו שנדבק לנעל בשבת",
+        "id": "din-url-a3ef8469476124ad1f63cd51",
+        "title": "בורר או טוחן לאלתר – מדוע מותר?",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום וברכההלכתי ברחוב בשבת ונדבק טישו לנעל שלי באופן שאם אמשוך אותו לכאו' הוא יקרע ולא ישתחרר כולו, שאלתי היא אם מותר לתלוש אותו מהנעל, וגם האם יש בזה איסור מוקצה.תודה רבה",
+        "question": "שלום לרבנים רציתי לדעת למה בגלל שאני חותך את הסלט ואוכל מיד מותר? והאם זה בכול המלאכות כגון לישה ועם לא אז למה תודה רבה",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=din-url-a484524fee200ba1b695da89",
-        "source_url": "https://din.org.il/2020/11/01/%d7%a0%d7%99%d7%99%d7%a8-%d7%98%d7%99%d7%a9%d7%95-%d7%a9%d7%a0%d7%93%d7%91%d7%a7-%d7%9c%d7%a0%d7%a2%d7%9c-%d7%91%d7%a9%d7%91%d7%aa/",
+        "url": "https://shekhina.org/qa.html?id=din-url-a3ef8469476124ad1f63cd51",
+        "source_url": "https://din.org.il/2022/09/12/%d7%91%d7%95%d7%a8%d7%a8-%d7%90%d7%95-%d7%98%d7%95%d7%97%d7%9f-%d7%9c%d7%90%d7%9c%d7%aa%d7%a8-%d7%9e%d7%93%d7%95%d7%a2-%d7%9e%d7%95%d7%aa%d7%a8/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
+        "snapshot": "v1-f0a5f68079a3c26bb660bfa8"
       },
       {
-        "id": "up-din-56437",
-        "title": "אמירת סליחות לפני חצות",
+        "id": "up-din-54876",
+        "title": "הזזת מנורה בשבת",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "האם מותר לקרוא סליחות לפני חצות?",
+        "question": "רציתי לשאול גבי מנורה שעומדת על עמוד ברצפה האם מותר בשבת להוזיז אותה כיוון אחר וממש הרים אותה קצת ממקומה או לסובב אותה מבלי להרים אותה",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-56437",
-        "source_url": "https://din.org.il/2013/08/06/%d7%90%d7%9e%d7%99%d7%a8%d7%aa-%d7%a1%d7%9c%d7%99%d7%97%d7%95%d7%aa-%d7%9c%d7%a4%d7%a0%d7%99-%d7%97%d7%a6%d7%95%d7%aa/",
+        "url": "https://shekhina.org/qa.html?id=up-din-54876",
+        "source_url": "https://din.org.il/2013/07/09/%d7%94%d7%96%d7%96%d7%aa-%d7%9e%d7%a0%d7%95%d7%a8%d7%94-%d7%91%d7%a9%d7%91%d7%aa/",
         "author": "רבני בית ההוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
+        "snapshot": "v1-f0a5f68079a3c26bb660bfa8"
       },
       {
-        "id": "up-din-120020",
-        "title": "מפתח של רכב – מוקצה?",
+        "id": "up-din-118325",
+        "title": "בגד שהיה רטוב בכניסת השבת – מיגו דאיתקצאי",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "מפתח של רכב – מוקצה?",
+        "question": "שלום וברכה, בגד שהיה בכניסת שבת קצת רטוב ואין לו בגד אחר ללבוש או שהבגד שנמצא עליו קצת קטן עליו האם יכול ללבוש בשבת את הבגד שכיבס?",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-120020",
-        "source_url": "https://din.org.il/2016/02/22/%d7%9e%d7%a4%d7%aa%d7%97-%d7%a9%d7%9c-%d7%a8%d7%9b%d7%91-%d7%9e%d7%95%d7%a7%d7%a6%d7%94/",
+        "url": "https://shekhina.org/qa.html?id=up-din-118325",
+        "source_url": "https://din.org.il/2016/01/30/%d7%91%d7%92%d7%93-%d7%a9%d7%94%d7%99%d7%94-%d7%a8%d7%98%d7%95%d7%91-%d7%91%d7%9b%d7%a0%d7%99%d7%a1%d7%aa-%d7%94%d7%a9%d7%91%d7%aa-%d7%9e%d7%99%d7%92%d7%95-%d7%93%d7%90%d7%99%d7%aa%d7%a7%d7%a6%d7%90/",
         "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
+        "snapshot": "v1-f0a5f68079a3c26bb660bfa8"
       },
       {
-        "id": "up-din-201807093146455",
-        "title": "ברית מילה בתשעת הימים – בגדי שבת",
+        "id": "up-din-201807015918169",
+        "title": "מנוחה בבית מלון בתשעת הימים",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "האם מותר לגיס של האב ללבוש בגדי שבת לברית בראש חודש אב? (לאשכנזים).",
+        "question": "אני ואשתי עובדים בכל ימות השנה החופש היחיד שיש לנו הוא בתשעת הימים. האם מותר לצאת לבית מלון למנוחה בימים אלו?",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-201807093146455",
-        "source_url": "https://din.org.il/2018/07/09/%d7%91%d7%a8%d7%99%d7%aa-%d7%9e%d7%99%d7%9c%d7%94-%d7%91%d7%aa%d7%a9%d7%a2%d7%aa-%d7%94%d7%99%d7%9e%d7%99%d7%9d-%d7%91%d7%92%d7%93%d7%99-%d7%a9%d7%91%d7%aa/",
+        "url": "https://shekhina.org/qa.html?id=up-din-201807015918169",
+        "source_url": "https://din.org.il/2018/07/01/%d7%9e%d7%a0%d7%95%d7%97%d7%94-%d7%91%d7%91%d7%99%d7%aa-%d7%9e%d7%9c%d7%95%d7%9f-%d7%91%d7%aa%d7%a9%d7%a2%d7%aa-%d7%94%d7%99%d7%9e%d7%99%d7%9d/",
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
+        "snapshot": "v1-f0a5f68079a3c26bb660bfa8"
       },
       {
-        "id": "up-din-20170409295745",
-        "title": "בכור שנולד בניתוח אם צריך תענית בכורים",
+        "id": "up-din-2017040912540590",
+        "title": "שימוש במכשיר תמי 4 בפסח",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "האם בכור שנולד בניתוח קיסרי חייב לשמוע סיום מסכת בערב פסח",
+        "question": "בתשובה כאן כתבתם שמותר להשתמש עם תמי 4 בפסח (אחרי שמנקים את המכשיר היטב) וכאן כתבתם שאסור להשתמש במים חמים בפסח. והוא מטעם \"ניצוק\". וכאן ראית שהרב אברהם יוסף כתב שלהחמיר בזה משום \"ניצוק\" זו היא \"המצאה",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-20170409295745",
-        "source_url": "https://din.org.il/2017/04/09/%d7%91%d7%9b%d7%95%d7%a8-%d7%a9%d7%a0%d7%95%d7%9c%d7%93-%d7%91%d7%a0%d7%99%d7%aa%d7%95%d7%97-%d7%90%d7%9d-%d7%a6%d7%a8%d7%99%d7%9a-%d7%aa%d7%a2%d7%a0%d7%99%d7%aa-%d7%91%d7%9b%d7%95%d7%a8%d7%99%d7%9d/",
+        "url": "https://shekhina.org/qa.html?id=up-din-2017040912540590",
+        "source_url": "https://din.org.il/2017/04/09/%d7%a9%d7%99%d7%9e%d7%95%d7%a9-%d7%9e%d7%9b%d7%a9%d7%99%d7%a8-%d7%aa%d7%9e%d7%99-4-%d7%91%d7%a4%d7%a1%d7%97/",
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-457c7654b159cfcc8ba7e2df"
+        "snapshot": "v1-f0a5f68079a3c26bb660bfa8"
       }
     ]
   }
