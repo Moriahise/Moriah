@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-08T23:30:48Z",
+  "checked_at": "2026-12-09T11:13:32Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -13,25 +13,25 @@
     "qa_per_language": 9
   },
   "status": {
-    "daf": {
+    "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-08T23:30:48Z"
+      "checked_at": "2026-12-09T11:13:32Z"
     },
     "shiurim": {
       "state": "ok",
-      "checked_at": "2026-12-08T23:30:48Z"
-    },
-    "zohar": {
-      "state": "ok",
-      "checked_at": "2026-12-08T23:30:48Z"
+      "checked_at": "2026-12-09T11:13:32Z"
     },
     "music": {
       "state": "ok",
-      "checked_at": "2026-12-08T23:30:48Z"
+      "checked_at": "2026-12-09T11:13:32Z"
+    },
+    "daf": {
+      "state": "ok",
+      "checked_at": "2026-12-09T11:13:32Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-08T23:30:48Z"
+      "checked_at": "2026-12-09T11:13:32Z"
     }
   },
   "music": [
@@ -9988,6 +9988,20 @@
         "target_shabbat": "2026-12-05",
         "category": "zohar",
         "url": "https://moriahise.github.io/Zohar/shiur/5787-2026-12-05/"
+      },
+      {
+        "id": "5787-2026-12-12",
+        "title": {
+          "en": "From the edge of darkness to a clearer encounter",
+          "he": "מקצה החושך אל מפגש מתבהר"
+        },
+        "parashah": {
+          "en": "Mikeitz",
+          "he": "מקץ"
+        },
+        "target_shabbat": "2026-12-12",
+        "category": "zohar",
+        "url": "https://moriahise.github.io/Zohar/shiur/5787-2026-12-12/"
       }
     ],
     "weeks": [
@@ -52292,6 +52306,20 @@
         "target_shabbat": "2026-12-05",
         "category": "tanach",
         "url": "https://moriahise.github.io/Shiurim/shiur/5787-2026-12-05/"
+      },
+      {
+        "id": "5787-2026-12-12",
+        "title": {
+          "en": "Mikeitz: Foresight and the Common Good",
+          "he": "מקץ: מבט קדימה וטובת הכלל"
+        },
+        "parashah": {
+          "en": "Mikeitz",
+          "he": "מקץ"
+        },
+        "target_shabbat": "2026-12-12",
+        "category": "tanach",
+        "url": "https://moriahise.github.io/Shiurim/shiur/5787-2026-12-12/"
       },
       {
         "id": "5785-01-bereshit",
