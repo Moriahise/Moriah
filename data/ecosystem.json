@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-10T02:57:43Z",
+  "checked_at": "2026-12-10T19:37:54Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -13,25 +13,25 @@
     "qa_per_language": 9
   },
   "status": {
-    "zohar": {
-      "state": "ok",
-      "checked_at": "2026-12-10T02:57:43Z"
-    },
-    "shiurim": {
-      "state": "ok",
-      "checked_at": "2026-12-10T02:57:43Z"
-    },
     "music": {
       "state": "ok",
-      "checked_at": "2026-12-10T02:57:43Z"
+      "checked_at": "2026-12-10T19:37:54Z"
     },
     "daf": {
       "state": "ok",
-      "checked_at": "2026-12-10T02:57:43Z"
+      "checked_at": "2026-12-10T19:37:54Z"
+    },
+    "zohar": {
+      "state": "ok",
+      "checked_at": "2026-12-10T19:37:54Z"
+    },
+    "shiurim": {
+      "state": "ok",
+      "checked_at": "2026-12-10T19:37:54Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-10T02:57:43Z"
+      "checked_at": "2026-12-10T19:37:54Z"
     }
   },
   "music": [
@@ -55560,197 +55560,197 @@
     ]
   },
   "qa": {
-    "release": "v1-4e367c6479c1c09866bbbac0",
-    "total": 71071,
+    "release": "v1-609da7d798ff4cdaa9726f8f",
+    "total": 71077,
     "cards": [
       {
-        "id": "ye-93533",
-        "title": "Ibn Ezra: Moshe = Monius?",
+        "id": "ye-94253",
+        "title": "Patur B'Dinei Adam VChayav B'Dinei Shamayim",
         "titles": {
-          "en": "Ibn Ezra: Moshe = Monius?",
+          "en": "Patur B'Dinei Adam VChayav B'Dinei Shamayim",
           "he": ""
         },
         "language": "en",
-        "question": "Ibn Ezra in his commentary to Shemos 2:10 says that the name Moshe was a translation of the Egyptian \"Monius\". I have, then, two questions: 1) Where does he get that his name was that? And 2) how is t",
-        "answer": "Immediately after stating that that was Moshe's name he tells us where he got it from: ככה כתוב בספר עבודת האדמה הנעתק מלשון מצרים אל לשון קדרים גם ככה בספרי חכמי יוון That is, he got it from earlier Egyptian and Greek books.",
+        "question": "Often times, the Gemarah will say that one is פטור בדיני אדם וחייב בדיני שמים. One such example is 91a in Bava Kamma. In such a case, although Beis Din can't administer punishment, the criminal must s",
+        "answer": "Even one who is punished by Beis Din must do Teshuvah. This is borne out by two Mishnayos; the translations that follow are from Sefaria. Sanhedrin 6:2: הָיָה רָחוֹק מִבֵּית הַסְּקִילָה כְּעֶשֶׂר אַמּוֹת, אוֹמְרִים לוֹ הִתְוַדֵּה, שֶׁכֵּן דֶּרֶךְ הַמ",
         "answer_count": 1,
         "provider": "miyodeya",
-        "category": "general",
+        "category": "halacha",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-93533",
-        "source_url": "https://judaism.stackexchange.com/questions/93533/ibn-ezra-moshe-monius",
-        "author": "Alex",
+        "url": "https://shekhina.org/qa.html?id=ye-94253",
+        "source_url": "https://judaism.stackexchange.com/questions/94253/patur-bdinei-adam-vchayav-bdinei-shamayim",
+        "author": "DonielF",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-4e367c6479c1c09866bbbac0"
+        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
       },
       {
-        "id": "ye-78012",
-        "title": "Why do Tosafot sometimes say the same thing Rashi said?",
+        "id": "ye-78715",
+        "title": "Sukkos and Chanukah Connection",
         "titles": {
-          "en": "Why do Tosafot sometimes say the same thing Rashi said?",
+          "en": "Sukkos and Chanukah Connection",
           "he": ""
         },
         "language": "en",
-        "question": "At the time that the Baalei haTosafot were writing, Rashi’s commentary on the gemara was a stand-alone text. It seems likely that some people learning gemara may not have had access to it. As such, wh",
-        "answer": "This is one of the considerations that led R. Tzvi Hirsch Chajes to question the attribution of Rashi on Maseches Taanis. He writes in the beginning of the Masechta: וברוב פעמים פירושים של בעלי התוס' דומים לדברי רש\"י ולפעמים הם אות באות דומים לפירש\"י",
+        "question": "There are many parallels between Sukkos and Chanuka: The Gemara in Shabbos 21b gives an explanation for Beis Shammai's opinion that one should count down candles throughout Chanukah that it's just lik",
+        "answer": "According to Macabees 2 chapter 1 verse 21 it looks like that year they did not celebrate Sukkot on time until Kislev כא) ועתה כי יש את נפשנו לחוג את יום חנוכת המזבח בעשרים וחמש לחודש כסלו. לא חדלנו מהודיע אתכם לחוג אותו עמנו כב) וחגותם אותו כימי חג ",
         "answer_count": 3,
         "provider": "miyodeya",
         "category": "talmud",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-78012",
-        "source_url": "https://judaism.stackexchange.com/questions/78012/why-do-tosafot-sometimes-say-the-same-thing-rashi-said",
-        "author": "Alex",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-4e367c6479c1c09866bbbac0"
-      },
-      {
-        "id": "ye-60510",
-        "title": "are there certain criteria for the utensil we use for washing hands?",
-        "titles": {
-          "en": "are there certain criteria for the utensil we use for washing hands?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "i remember hearing that there cannot be a spout but must be an equally rounded edge. is this true? if yes please provide source. THANK you!",
-        "answer": "See Shulchan Aruch (Orach Chaim 159: 1,5): א. אין נוטלים לידים אלא בכלי וכל הכלים כשרים אפילו כלי גללים (פירוש כלים עשויים מרפש בקר ועפר) וכלי אבנים וכלי אדמה וצריך שיהא מחזיק רביעית ואם ניקב בכונס משקה דהיינו שאם ישימו אותו על משקים יכנסו בתוכו דרך ",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-60510",
-        "source_url": "https://judaism.stackexchange.com/questions/60510/are-there-certain-criteria-for-the-utensil-we-use-for-washing-hands",
-        "author": "Shoel U'Meishiv",
+        "url": "https://shekhina.org/qa.html?id=ye-78715",
+        "source_url": "https://judaism.stackexchange.com/questions/78715/sukkos-and-chanukah-connection",
+        "author": "eliavs",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-4e367c6479c1c09866bbbac0"
+        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
       },
       {
-        "id": "ye-40805",
-        "title": "Grill used for neveilot",
+        "id": "ye-61295",
+        "title": "Teaching children to daven",
         "titles": {
-          "en": "Grill used for neveilot",
+          "en": "Teaching children to daven",
           "he": ""
         },
         "language": "en",
-        "question": "Assuming I have a grill and someone I know uses it, without my permission, to cook meat from a neveilah (or perhaps not, but kosher species without certification). What is the status of the grill and ",
-        "answer": "The Shulchan Arukh rules (OC 451:4) that a vessels used on a fire like a skewer or grill need to be heated up until sparks come off of them in order to kasher them. My understanding is that this is about 1000 degrees Fahrenheit or when it glows red .",
+        "question": "Where does it say in Chazal that one doesn't have to teach their children how to daven until they are old enough to understand what they are saying? My basis that this is found in Chazal is because of",
+        "answer": "maybe he was referring to this Sukkah 42a ... A MINOR WHO KNOWS HOW TO SHAKE THE [LULAB]. Our Rabbis taught, A minor who knows how to shake [the lulab] is subject to the obligation of the lulab; [if he knows how] to wrap himself [with the tallith] he",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-61295",
+        "source_url": "https://judaism.stackexchange.com/questions/61295/teaching-children-to-daven",
+        "author": "hazoriz",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
+      },
+      {
+        "id": "ye-43499",
+        "title": "Does a tiny white spot on tefillin batim need to be repainted?",
+        "titles": {
+          "en": "Does a tiny white spot on tefillin batim need to be repainted?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "If one's tefillin have tiny white spots on the corners or edges of the batim, do these need to be painted black? Or must the spots be a certain size before anything must be done about them?",
+        "answer": "Tiny spots, or even larger ones, on the batim do not invalidate the tefillin. ( MB 32:184 However, white spots on the straps, especially on the first loop which fastens the bayit to your arm do and must be fixed. These are very common and most people",
         "answer_count": 2,
         "provider": "miyodeya",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-40805",
-        "source_url": "https://judaism.stackexchange.com/questions/40805/grill-used-for-neveilot",
-        "author": "Double AA",
+        "url": "https://shekhina.org/qa.html?id=ye-43499",
+        "source_url": "https://judaism.stackexchange.com/questions/43499/does-a-tiny-white-spot-on-tefillin-batim-need-to-be-repainted",
+        "author": "Yitzchak",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-4e367c6479c1c09866bbbac0"
+        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
       },
       {
-        "id": "ye-25816",
-        "title": "What is a good bilingual (English-Hebrew) concordance of the Tanakh and Talmud?",
+        "id": "ye-26494",
+        "title": "How do I make my Adars the same?",
         "titles": {
-          "en": "What is a good bilingual (English-Hebrew) concordance of the Tanakh and Talmud?",
+          "en": "How do I make my Adars the same?",
           "he": ""
         },
         "language": "en",
-        "question": "Are there free online concordances of the Tanakh and the Talmud with hyperlinked text in English and Hebrew? I find such resources extremely helpful in the study of a language. Here is an example: For",
-        "answer": "If you are using an iPhone, there is an exceptionally good app called HebrewBible , by Bill Clementson. It has the BDB lexicon in it, but unlike BDB it also contains a full concordance. You can search by the first two root letters, and when you have ",
+        "question": "The mishnah (Megillah 1:4) tells us: אֵין בֵּין אַדָּר הָרִאשׁוֹן לַאֲדָר הַשֵּׁנִי אֶלָּא קְרִיאַת הַמְּגִלָּה וּמַתָּנוֹת לָאֶבְיוֹנִים There is no difference between the Adar I and Adar II except f",
+        "answer": "You're translating it wrong. M'gilas Omanus gives the correct translation: There's nothing in between Ⅰ Adar and Ⅱ Adar except the reading of the m'gila and gifts to the needy. This Mishna is referring to the time between the last day of Ⅰ Adar and t",
         "answer_count": 2,
         "provider": "miyodeya",
         "category": "talmud",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-25816",
-        "source_url": "https://judaism.stackexchange.com/questions/25816/what-is-a-good-bilingual-english-hebrew-concordance-of-the-tanakh-and-talmud",
-        "author": "Shimon bM",
+        "url": "https://shekhina.org/qa.html?id=ye-26494",
+        "source_url": "https://judaism.stackexchange.com/questions/26494/how-do-i-make-my-adars-the-same",
+        "author": "msh210",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-4e367c6479c1c09866bbbac0"
+        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
       },
       {
-        "id": "ye-8590",
-        "title": "Dovid and the Foreskins of the Plishtim ( Philistines)",
+        "id": "ye-9389",
+        "title": "Why are the kinos about Jeremiah's appeal to the avos out of order?",
         "titles": {
-          "en": "Dovid and the Foreskins of the Plishtim ( Philistines)",
+          "en": "Why are the kinos about Jeremiah's appeal to the avos out of order?",
           "he": ""
         },
         "language": "en",
-        "question": "After Shaul promised his daugther to Dovid,he required him to pay the dowry for his daugther this was paid with the foreskins of the Plishtim(Philistines). The question that remains is that there is a",
-        "answer": "The law prohibiting any benefit from the deceased is learned from a long series of gezeirot shavot (a hermeneutical principle involving use of similar words) in Avoda Zarah 29b beginning with the death of Miriam. Because Miriam was Jewish, some only ",
-        "answer_count": 1,
+        "question": "The kina (elegy, said on the ninth of Av ) about Jeremiah's going to ask the avos to pray ( kina 21 in at least some versions, 26 in the Artscroll edition) is said before the one about his being told ",
+        "answer": "My Kinos Hameforash notes that indeed this one belongs after the following one. Since Az Bahaloch has the phrase שואג היה ירמיהו הנביא. על מכפלה נוהם כלביא. תנו קול בבכי אבות הצבי. תעו בניכם והרי הם בשבי. Yirmiyahu Hanavi yelled/ Like a lion he roare",
+        "answer_count": 3,
         "provider": "miyodeya",
-        "category": "halacha",
+        "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-8590",
-        "source_url": "https://judaism.stackexchange.com/questions/8590/dovid-and-the-foreskins-of-the-plishtim-philistines",
-        "author": "Ze'ev",
+        "url": "https://shekhina.org/qa.html?id=ye-9389",
+        "source_url": "https://judaism.stackexchange.com/questions/9389/why-are-the-kinos-about-jeremiahs-appeal-to-the-avos-out-of-order",
+        "author": "HaLeiVi",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-4e367c6479c1c09866bbbac0"
+        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
       },
       {
-        "id": "ye-150399",
-        "title": "Minhagim of Western Poland (Posen, Breslau, West Preußen)?",
+        "id": "ye-151372",
+        "title": "Minhagim that seem to go against Halacha that are justified by the halachic authorities",
         "titles": {
-          "en": "Minhagim of Western Poland (Posen, Breslau, West Preußen)?",
+          "en": "Minhagim that seem to go against Halacha that are justified by the halachic authorities",
           "he": ""
         },
         "language": "en",
-        "question": "Do old eastern Germans Jews (ethnically German or Polish) in Western Poland (Silesia, Posen, W.Preussen) tend to be Hasidic, Non-Hasidic, most probably Minhag Polin (like Berlin, Hamburg) How does it ",
-        "answer": "The border between Minhag Ashkenaz and Minhag Polin was not completely stable over time. In Thesaurus of Hebrew Oriental Melodies, vol. 7, Songs of the South German Jews (1932), A. Z. Idelsohn writes: The Rhineland and Eastern France is considered to",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-150399",
-        "source_url": "https://judaism.stackexchange.com/questions/150399/minhagim-of-western-poland-posen-breslau-west-preu%c3%9fen",
-        "author": "Mike",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-4e367c6479c1c09866bbbac0"
-      },
-      {
-        "id": "ye-130828",
-        "title": "Is there a list of all laws/requirements/etc. of how to act and do things in Judaism?",
-        "titles": {
-          "en": "Is there a list of all laws/requirements/etc. of how to act and do things in Judaism?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Searching for \"list of jewish laws\" leads to the 613 Mitzvot , which are not what I am looking for. I am looking for specific behaviors (physical actions, or mental actions), which a Male Orthodox Jew",
-        "answer": "The classic work on this topic used by Ashkenazim is the Kitzur Shulchan Aruch . It is usually the first halachic work boys are taught to learn in school. It was written in pre-electricity days, so you would need more up-to-date guide for modern appl",
+        "question": "I'm looking for minhagim that are apparently not in conformity with the halacha that klal yisroel hasn't been able to shake yet (some of which have developed over the generations due to historical exi",
+        "answer": "I'll start off with a few that come to mind: -not sleeping in the sukkah all Sukkot -not eating in the sukkah outside Israel on the 8th day -eating chadash -not doing birchas kohanim daily -eating prior to shofar -lighting the menorah indoors -not we",
         "answer_count": 2,
         "provider": "miyodeya",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-130828",
-        "source_url": "https://judaism.stackexchange.com/questions/130828/is-there-a-list-of-all-laws-requirements-etc-of-how-to-act-and-do-things-in-jud",
-        "author": "N.T.",
+        "url": "https://shekhina.org/qa.html?id=ye-151372",
+        "source_url": "https://judaism.stackexchange.com/questions/151372/minhagim-that-seem-to-go-against-halacha-that-are-justified-by-the-halachic-auth",
+        "author": "Nahum",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-4e367c6479c1c09866bbbac0"
+        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
       },
       {
-        "id": "ye-110781",
-        "title": "Berachot 4b - What's so special about an alphabetical acrostic?",
+        "id": "ye-131692",
+        "title": "Interpretation of the term \"Gate to Heaven\"",
         "titles": {
-          "en": "Berachot 4b - What's so special about an alphabetical acrostic?",
+          "en": "Interpretation of the term \"Gate to Heaven\"",
           "he": ""
         },
         "language": "en",
-        "question": "The Talmud in Berachot 4b states: אמר רבי אלעזר א\"ר אבינא כל האומר תהלה לדוד בכל יום שלש פעמים מובטח לו שהוא בן העולם הבא מאי טעמא אילימא משום דאתיא באל\"ף בי\"ת נימא אשרי תמימי דרך דאתיא בתמניא אפין אל",
-        "answer": "In general, when anything is said to guarantee the world to come, this is not understood literally. It is obvious that someone cannot be a mass murderer and then recite Ashrei and be absolved. Rather, this statement should be understood as a proxy of",
+        "question": "In Genesis 28:17 it says: וַיִּירָא֙ וַיֹּאמַ֔ר מַה־נּוֹרָ֖א הַמָּק֣וֹם הַזֶּ֑ה אֵ֣ין זֶ֗ה כִּ֚י אִם־בֵּ֣ית אֱלֹהִ֔ים וְזֶ֖ה שַׁ֥עַר הַשָּׁמָֽיִם ׃ The last 2 words' simple translation is \"Gate to Hea",
+        "answer": "There are several sources: Rashi - a place, that due to its location, acts as a direct channel of prayer. Since the location marked the place of the Temple, it mirrored the location of the Heavenly Temple: AND THIS IS THE GATE OF HEAVEN — a place of ",
         "answer_count": 1,
         "provider": "miyodeya",
-        "category": "talmud",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-110781",
-        "source_url": "https://judaism.stackexchange.com/questions/110781/berachot-4b-whats-so-special-about-an-alphabetical-acrostic",
-        "author": "chessprogrammer",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-131692",
+        "source_url": "https://judaism.stackexchange.com/questions/131692/interpretation-of-the-term-gate-to-heaven",
+        "author": "Dov",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-4e367c6479c1c09866bbbac0"
+        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
+      },
+      {
+        "id": "ye-111745",
+        "title": "Crackers - Why wouldn't that require an Hamotzi?",
+        "titles": {
+          "en": "Crackers - Why wouldn't that require an Hamotzi?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "As we know there are 3 different guidelines that would make a baked good a 'Pas Habah B'kisnin'. The third guideline is: if the bread is hard and dry, for example, pretzels. With this Shit\"a, the comp",
+        "answer": "Pas haba bkisnin becomes hamotzi when you eat 8 k'zeisim of it, and if the crackers are eaten with tuna, the tuna counts toward the shiur (Igros Moshe OC 3:32). But I presume your question is whether crackers today are elevated to the status of bread",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-111745",
+        "source_url": "https://judaism.stackexchange.com/questions/111745/crackers-why-wouldnt-that-require-an-hamotzi",
+        "author": "Yirmiyahu",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
       },
       {
         "id": "ye-202210119187985",
@@ -55771,7 +55771,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-4e367c6479c1c09866bbbac0"
+        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
       },
       {
         "id": "ye-2021091013962774",
@@ -55792,7 +55792,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-4e367c6479c1c09866bbbac0"
+        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
       },
       {
         "id": "yeshiva-143440",
@@ -55813,7 +55813,7 @@
         "author": "הרב יוסף אפריון",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-4e367c6479c1c09866bbbac0"
+        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
       },
       {
         "id": "ye-150018",
@@ -55834,7 +55834,7 @@
         "author": "הרה\"ג יעקב אריאל",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-4e367c6479c1c09866bbbac0"
+        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
       },
       {
         "id": "din-url-a33252c069463c4c4c874b61",
@@ -55855,7 +55855,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-4e367c6479c1c09866bbbac0"
+        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
       },
       {
         "id": "up-din-523914",
@@ -55876,7 +55876,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-4e367c6479c1c09866bbbac0"
+        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
       },
       {
         "id": "up-din-117030",
@@ -55897,7 +55897,7 @@
         "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-4e367c6479c1c09866bbbac0"
+        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
       },
       {
         "id": "up-din-2018042912681835",
@@ -55918,7 +55918,7 @@
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-4e367c6479c1c09866bbbac0"
+        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
       },
       {
         "id": "up-din-201704083817813",
@@ -55939,7 +55939,7 @@
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-4e367c6479c1c09866bbbac0"
+        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
       }
     ]
   }
