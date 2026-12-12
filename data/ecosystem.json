@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-11T10:13:18Z",
+  "checked_at": "2026-12-12T05:50:52Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -13,25 +13,25 @@
     "qa_per_language": 9
   },
   "status": {
-    "zohar": {
-      "state": "ok",
-      "checked_at": "2026-12-11T10:13:18Z"
-    },
     "daf": {
       "state": "ok",
-      "checked_at": "2026-12-11T10:13:18Z"
+      "checked_at": "2026-12-12T05:50:52Z"
     },
-    "shiurim": {
+    "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-11T10:13:18Z"
+      "checked_at": "2026-12-12T05:50:52Z"
     },
     "music": {
       "state": "ok",
-      "checked_at": "2026-12-11T10:13:18Z"
+      "checked_at": "2026-12-12T05:50:52Z"
+    },
+    "shiurim": {
+      "state": "ok",
+      "checked_at": "2026-12-12T05:50:52Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-11T10:13:18Z"
+      "checked_at": "2026-12-12T05:50:52Z"
     }
   },
   "music": [
@@ -12615,12 +12615,12 @@
       }
     ],
     "preview": {
-      "id": "5787-2026-12-05",
+      "id": "5787-2026-12-12",
       "text": {
         "en": "Four anchored studies across the complete Zohar parashah, with a continuous original-text reading route",
         "he": "ארבעה עיונים מעוגנים במקור מחברים את הפתיחה, שני אזורי אמצע והסיום. קראו כסדרן את כל פסקאות המקור שביניהם; המקור המלא מובא בהמשך."
       },
-      "url": "https://moriahise.github.io/Zohar/shiur/5787-2026-12-05/"
+      "url": "https://moriahise.github.io/Zohar/shiur/5787-2026-12-12/"
     }
   },
   "daf": {
@@ -55560,386 +55560,386 @@
     ]
   },
   "qa": {
-    "release": "v1-609da7d798ff4cdaa9726f8f",
-    "total": 71077,
+    "release": "v1-959e1cb8d2348d91dfd8e447",
+    "total": 71078,
     "cards": [
       {
-        "id": "ye-94208",
-        "title": "When do ashkenazim follow the shulchan aruch and not the Rama?",
+        "id": "ye-95800",
+        "title": "Why do we recite korbanos for Shabbos and Rosh Chodesh but not festivals before psukei dzimra in shacharis?",
         "titles": {
-          "en": "When do ashkenazim follow the shulchan aruch and not the Rama?",
+          "en": "Why do we recite korbanos for Shabbos and Rosh Chodesh but not festivals before psukei dzimra in shacharis?",
           "he": ""
         },
         "language": "en",
-        "question": "When in halacha do Ashkenazim follow the shulchan aruch and not the Rama and in which aspects ?",
-        "answer": "There are a few. One which I remember in Hilchos Kiddush Orach Chaim 271,12: אחר שקידש על כוס נוטל ידיו ומברך על נטילת ידים ואם נטל ידיו קודם קידוש גלי דעתיה דריפתא חביבא ליה לא יקדש על היין אלא על הפת: הגה: ויש אומרים דלכתחלה יש ליטול ידיו קודם הקיד",
+        "question": "During our recitation of korbanos in shacharis we add pesukim from Torah pertaining to the Shabbos korbanos on Shabbos and the Rosh Chodesh korbanos on Rosh Chodesh. Why do we not also recite korbanos",
+        "answer": "The verses for shabbat are recited as they will not be read later as part of the Torah reading. The verses for Rosh Chodesh are read to publicize that today is Rosh Chodesh. Neither of these reasons apply to the festivals, so their verses are not rea",
         "answer_count": 1,
         "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-94208",
-        "source_url": "https://judaism.stackexchange.com/questions/94208/when-do-ashkenazim-follow-the-shulchan-aruch-and-not-the-rama",
-        "author": "yosefkorn",
+        "category": "tanach",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-95800",
+        "source_url": "https://judaism.stackexchange.com/questions/95800/why-do-we-recite-korbanos-for-shabbos-and-rosh-chodesh-but-not-festivals-before",
+        "author": "Joel K",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
+        "snapshot": "v1-959e1cb8d2348d91dfd8e447"
       },
       {
-        "id": "ye-78686",
-        "title": "Why not send a substitute for Benyamin (sources)?",
+        "id": "ye-80329",
+        "title": "What are we supposed to do about losing an hour of Purim this year?",
         "titles": {
-          "en": "Why not send a substitute for Benyamin (sources)?",
+          "en": "What are we supposed to do about losing an hour of Purim this year?",
           "he": ""
         },
         "language": "en",
-        "question": "Why did the brothers, or Yaakov, not send a substitute for Benyamin when Pharaoh demanded that the family produce him? Surely there were young men about his age who were quite familiar with the family",
-        "answer": "Chizkuni 44:2 says that actually Yosef was unconvinced it was Binyamin and felt that perhaps it was a stranger from the street. Therefore he hid the goblet by Binyamin to see if the brothers will come to his aid. That way he will know it is truly Bin",
-        "answer_count": 2,
+        "question": "With the help of the One Who Makes Times Change , we have merited to discuss, in previous years, various aspects of Jewish Law and Custom related to the changing of clocks for Daylight Saving Time :) ",
+        "answer": "No modifications are needed. Chazal already were aware of this issue and accounting for it was even incorporated in the original enactment of Purim, as it says in the Talmud ( Megillah 2a ): בזמניהם\" זמנים הרבה תקנו להם\" \"In their times\" ( Esther 9:3",
+        "answer_count": 5,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-78686",
-        "source_url": "https://judaism.stackexchange.com/questions/78686/why-not-send-a-substitute-for-benyamin-sources",
-        "author": "Gershon Gold",
+        "url": "https://shekhina.org/qa.html?id=ye-80329",
+        "source_url": "https://judaism.stackexchange.com/questions/80329/what-are-we-supposed-to-do-about-losing-an-hour-of-purim-this-year",
+        "author": "Double AA",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
+        "snapshot": "v1-959e1cb8d2348d91dfd8e447"
       },
       {
-        "id": "ye-61275",
-        "title": "Is taking disposable utensils considered stealing?",
+        "id": "ye-62592",
+        "title": "Rosh HaShanna glossary: What do hain, hesed, and rachamim mean?",
         "titles": {
-          "en": "Is taking disposable utensils considered stealing?",
+          "en": "Rosh HaShanna glossary: What do hain, hesed, and rachamim mean?",
           "he": ""
         },
         "language": "en",
-        "question": "My friends and I are debating whether or not stockpiling disposable utensils from our university dining hall would be considered גזלה (eg taking 10 spoons at once to use for cereal in your own room). ",
-        "answer": "It presumably depends on the policy of the institution. E.g. my yeshiva expressly prohibited it. If you ask the person in charge and they say it is ok, then you have permission",
+        "question": "There are many words in the siddur and in the machzor for Rosh HaShanna that seem central to the prayers for the season including hain, hesed, and rachamim, and also words translated as: help, save, p",
+        "answer": "This is an excellent question while at the same time being perhaps too large to really answer in just a few paragraphs. What you are really asking about is one of the main mitzvot that we practice, namely davening with intention (בכוונה או בעיון), me",
         "answer_count": 3,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-61275",
-        "source_url": "https://judaism.stackexchange.com/questions/61275/is-taking-disposable-utensils-considered-stealing",
-        "author": "N.T.",
+        "url": "https://shekhina.org/qa.html?id=ye-62592",
+        "source_url": "https://judaism.stackexchange.com/questions/62592/rosh-hashanna-glossary-what-do-hain-hesed-and-rachamim-mean",
+        "author": "Yaacov Deane",
         "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-959e1cb8d2348d91dfd8e447"
       },
       {
-        "id": "ye-43468",
-        "title": "Etymology of the word \"trope\"",
+        "id": "ye-44746",
+        "title": "Recordings of Baer and Lewandowski",
         "titles": {
-          "en": "Etymology of the word \"trope\"",
+          "en": "Recordings of Baer and Lewandowski",
           "he": ""
         },
         "language": "en",
-        "question": "The word Trope seems to me to be a Yiddish word. What is the source of this word? How do you say this word in Hebrew? Taamei Hanegina?",
-        "answer": "From Webster Dictionary Latin tropus, from Greek tropos turn, way, manner, style, trope, from trepein to turn First Known Use: 1533 The most common Hebrew term I have heard for this is טעמי המקרא. Interesting to note that both terms seem to focus on ",
+        "question": "Chazzanim Avraham Baer z\"l and Louis Lewandowski a\"h created some of the most important books of chazzanut of the 19th century. בעל תפלה oder Der Praktische Vorbeter and Kol Rinnah U'Tefillah recorded",
+        "answer": "Wow! A Lewandowski fan, like me! I thought I'd never find one! I learned and sang some of his compositions when I was part of the Yeshiva Univ. cantorial choir, years ago. I recommend that you contact the Belz School of Jewish Music , as I'm quite ce",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-43468",
-        "source_url": "https://judaism.stackexchange.com/questions/43468/etymology-of-the-word-trope",
+        "url": "https://shekhina.org/qa.html?id=ye-44746",
+        "source_url": "https://judaism.stackexchange.com/questions/44746/recordings-of-baer-and-lewandowski",
         "author": "DanF",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
+        "snapshot": "v1-959e1cb8d2348d91dfd8e447"
       },
       {
-        "id": "ye-26455",
-        "title": "Modern Hebrew/Yiddish Names",
+        "id": "ye-27722",
+        "title": "When and why did women change to ritually bathing in the Evening?",
         "titles": {
-          "en": "Modern Hebrew/Yiddish Names",
+          "en": "When and why did women change to ritually bathing in the Evening?",
           "he": ""
         },
         "language": "en",
-        "question": "I heard recently that Rabbi Chaim Kanievsky ZTZ\"L said that one should not name their children with modern hebrew names such as Shira and one should only give names from Tanach. I was also told that t",
-        "answer": "My local shul happens to have the Sefer referred to in the question (V'korey Shmoi B'yisroel). I borrowed it and scanned in the relevant pages dealing with R' Chaim Kanievsky's opinion on modern names. Here are the relevant pages from the book (page ",
+        "question": "Do you happen to have any ideas, or any sources, detailing why women first became required to bathe in the evening as in current practise, as opposed to the recorded biblical requirement to wash garme",
+        "answer": "Rambam seems to provide an answer הלכות אסורי ביאה ד,ו : כָּל חַיָּבֵי טְבִילוֹת, טְבִילָתָן בַּיּוֹם: חוּץ מִנִּדָּה וְיוֹלֶדֶת--שֶׁהֲרֵי הוּא אוֹמֵר בַּנִּדָּה \"שִׁבְעַת יָמִים תִּהְיֶה בְנִדָּתָהּ\" ( ויקרא טו,יט ), הַשִּׁבְעָה כֻּלָּן בְּנִדָּה וְ",
         "answer_count": 2,
         "provider": "miyodeya",
-        "category": "halacha",
+        "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-26455",
-        "source_url": "https://judaism.stackexchange.com/questions/26455/modern-hebrew-yiddish-names",
-        "author": "Michoel",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
-      },
-      {
-        "id": "ye-9355",
-        "title": "The Tur's word counts for Shemoneh Esreh",
-        "titles": {
-          "en": "The Tur's word counts for Shemoneh Esreh",
-          "he": ""
-        },
-        "language": "en",
-        "question": "I have often seen the Tur cited as giving exact word counts for each blessing of the Shemoneh Esreh. The arguments I have seen for being careful to adhere to the word counts include that this would pr",
-        "answer": "In the Aruch Hashulchan ( Siman 112 ) there is a discussion of the word counts (see s'if 4). The following simanim, about the different b'rachot, mention the word counts of the individual b'rachot. Note that he gives the counts from the Tur, when he ",
-        "answer_count": 3,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-9355",
-        "source_url": "https://judaism.stackexchange.com/questions/9355/the-turs-word-counts-for-shemoneh-esreh",
-        "author": "JXG",
+        "url": "https://shekhina.org/qa.html?id=ye-27722",
+        "source_url": "https://judaism.stackexchange.com/questions/27722/when-and-why-did-women-change-to-ritually-bathing-in-the-evening",
+        "author": "Robert S. Barnes",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
+        "snapshot": "v1-959e1cb8d2348d91dfd8e447"
       },
       {
-        "id": "ye-151331",
-        "title": "The practice of Jews keeping dogs",
+        "id": "ye-10679",
+        "title": "Drying hands after leaving cemetery",
         "titles": {
-          "en": "The practice of Jews keeping dogs",
+          "en": "Drying hands after leaving cemetery",
           "he": ""
         },
         "language": "en",
-        "question": "Do the verses ( Ex 11.7 ) \" But not a dog shall snarl at any of the Israelites, at human or beast... \" and ( Ex 22.30 ) \" you must not eat flesh torn by beasts in the field; you shall cast it to the d",
-        "answer": "There are many laws about dogs, such as feeding them the meat of dead animals. Dogs eating human fecal matter on the Sabbath. How and when dangerous dogs must be chained, how to deal with guard dogs and much more. So it seems fairly common as an almo",
-        "answer_count": 2,
+        "question": "I understand that we are supposed to let our hands air-dry after washing them (when leaving a cemetery). Can we blow dry them?",
+        "answer": "https://www.jewishpress.com/printArticle.cfm?contentid=41065 Per this link, the whole idea of not drying hands when leaving a cemetery is a \"Minhag Taus\" and there would not be any problem with air drying them.",
+        "answer_count": 1,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-151331",
-        "source_url": "https://judaism.stackexchange.com/questions/151331/the-practice-of-jews-keeping-dogs",
-        "author": "M G",
+        "url": "https://shekhina.org/qa.html?id=ye-10679",
+        "source_url": "https://judaism.stackexchange.com/questions/10679/drying-hands-after-leaving-cemetery",
+        "author": "Gershon Gold",
         "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-959e1cb8d2348d91dfd8e447"
       },
       {
-        "id": "ye-131631",
-        "title": "Shorashim Identifier for Rashi on Tanach",
-        "titles": {
-          "en": "Shorashim Identifier for Rashi on Tanach",
-          "he": ""
-        },
-        "language": "en",
-        "question": "I am trying to identify Shorashim from Pesukim and Rashi. Finding the ones from the Pesukim is easy - I use the concordance from alhatorah. But finding the root of words used in Rashi is not always so",
-        "answer": "This is an old set, but may provide you with what you are looking for. It contains indices verb tables, etc. https://www.ebay.com/itm/374183394229?mkcid=16&mkevt=1&mkrid=711-127632-2357-0&ssspo=gcO1BBVlT8a&sssrc=2349624&ssuid=mz7vpjlmqb6&var=&widget_",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "tanach",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-131631",
-        "source_url": "https://judaism.stackexchange.com/questions/131631/shorashim-identifier-for-rashi-on-tanach",
-        "author": "Yaacov Deane",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
-      },
-      {
-        "id": "ye-111595",
-        "title": "PTIJ: Electoral College in the Torah?",
-        "titles": {
-          "en": "PTIJ: Electoral College in the Torah?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "In these turbulent times where our American brethren fight among themselves on whether or not to keep using the Electoral College, I have a question: It says in the Tur ( Choshen Mishpat 1:1 ): \"...li",
-        "answer": "It's hinted to here, in Yichezkel 30:5: וּבְנֵ֖י אֶ֣רֶץ הַבְּרִ֑ית׃ We know that the US is called ארצות הברית, so each state is one ארץ הברת. But each state is addressed by the term בני, so it has multiple representatives. Those are the electoral col",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "tanach",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-111595",
-        "source_url": "https://judaism.stackexchange.com/questions/111595/ptij-electoral-college-in-the-torah",
-        "author": "Mordechai",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
-      },
-      {
-        "id": "ye-2022101115277603",
-        "title": "אכל אצל חברו אם מברך שהחיינו שוב על סוכתו שבביתו",
+        "id": "up-chabad-1525152",
+        "title": "Why Do Jews Start Counting the Omer Early?",
         "titles": {
           "en": "",
-          "he": "אכל אצל חברו אם מברך שהחיינו שוב על סוכתו שבביתו"
+          "he": ""
         },
-        "language": "he",
-        "question": "מועדים לשמחה.אדם המתארח בסוכת חבירו בערב יום טוב ושמע בקידוש של חבירו את ברכת שהחיינו.האם שיחזור לביתו רשאי לברך שהחיינו על סוכתו מהעולה מסימן תרמ\"א.תודה רבה ובשורות טובות. שלום וברכה למעשה על סוכה חד",
+        "language": "en",
+        "question": "Question: I have been doing a lot of research on when to begin counting the Omer. I have noticed there are two schools of thought here: 1) According to the Jewish tradition, the counting of the Omer s",
         "answer": "",
         "answer_count": 1,
-        "provider": "din",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-2022101115277603",
-        "source_url": "https://din.org.il/2022/10/11/%d7%90%d7%9b%d7%9c-%d7%90%d7%a6%d7%9c-%d7%97%d7%91%d7%a8%d7%95-%d7%90%d7%9d-%d7%9e%d7%91%d7%a8%d7%9a-%d7%a9%d7%94%d7%97%d7%99%d7%99%d7%a0%d7%95-%d7%a9%d7%95%d7%91-%d7%a2%d7%9c-%d7%a1%d7%95%d7%9b%d7%aa/",
-        "author": "הרב ירוחם ארלנגר‎",
+        "provider": "chabad",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-chabad-1525152",
+        "source_url": "https://www.chabad.org/library/article_cdo/aid/1525152/jewish/Why-Do-Jews-Start-Counting-the-Omer-Early.htm",
+        "author": "Yehuda Shurpin",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
+        "snapshot": "v1-959e1cb8d2348d91dfd8e447"
       },
       {
-        "id": "ye-202108318280719",
-        "title": "ריטלין ביום כיפור",
+        "id": "ye-133440",
+        "title": "History of Creation Ex Nihilo",
+        "titles": {
+          "en": "History of Creation Ex Nihilo",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Is it known whether creation from nothing has always been the mainstream jewish belief (as far back as is possible to tell)? Were there notable groups within Judaism that, instead of going with the ex",
+        "answer": "Is it mainstream? Well, the Rambam discussed it many times, including multiple times in his work The Guide for the Perplexed. Besides that, many meforshim (commentator) also discuss this topic in their commentaries on the Torah. I do not know if this",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "history",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-133440",
+        "source_url": "https://judaism.stackexchange.com/questions/133440/history-of-creation-ex-nihilo",
+        "author": "Shmuel",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-959e1cb8d2348d91dfd8e447"
+      },
+      {
+        "id": "ye-114319",
+        "title": "Were the Essenes considered Apikorisim?",
+        "titles": {
+          "en": "Were the Essenes considered Apikorisim?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "The ancient Essenes are known as being an highly ascetic sect, with many mystical and monastical practices. In fact, Rav Aryeh Kaplan seems to imply that some of our Kabbalah actually originated from ",
+        "answer": "While it is possible that there may be allusions to the sect, traditional rabbinic sources do not explicitly discuss the Essenes. Accordingly this is a case of contemporaneously interpreting data from non-canonical sources (Josephus, Philo, Dead Sea ",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "kabbalah",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-114319",
+        "source_url": "https://judaism.stackexchange.com/questions/114319/were-the-essenes-considered-apikorisim",
+        "author": "Deuteronomy",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-959e1cb8d2348d91dfd8e447"
+      },
+      {
+        "id": "ye-202210081489082",
+        "title": "סוכה תחת עץ דקל",
         "titles": {
           "en": "",
-          "he": "ריטלין ביום כיפור"
+          "he": "סוכה תחת עץ דקל"
         },
         "language": "he",
-        "question": "האם מותר לבלוע ריטלין ללא שתיית מים ביום כיפור לאדם הסובל מהפרעת קשב כדי שיוכל להתפלל יותר טוב בענין זה [בכל שבת, ולא רק ביום כיפור] זה מאוד תלוי במצב. אדם שמרגיש ממש אי שקט והדבר טורד אותו, רשאי לקחת",
+        "question": "שלוםשמתי לב במהלך בנית הסוכה שישנם ענפים של עצי הדקל מעל הסכך, אע\"פ שהם מועטים וגם אינם ממש מצלים מ\"מ נסתפקתי מה הדין.לחתוך את אותם ענפים זה בעיה כי העץ מאוד גבוה שבת שלום שלום וברכה אם זה ממש מעל הסו",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-202108318280719",
-        "source_url": "https://din.org.il/2021/08/31/%d7%a8%d7%99%d7%98%d7%9c%d7%99%d7%9f-%d7%91%d7%99%d7%95%d7%9d-%d7%9b%d7%99%d7%a4%d7%95%d7%a8-3/",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-202210081489082",
+        "source_url": "https://din.org.il/2022/10/08/%d7%a1%d7%95%d7%9b%d7%94-%d7%aa%d7%97%d7%aa-%d7%a2%d7%a5-%d7%93%d7%a7%d7%9c/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
+        "snapshot": "v1-959e1cb8d2348d91dfd8e447"
       },
       {
-        "id": "yeshiva-143329",
-        "title": "דבורים",
+        "id": "ye-202106281070614",
+        "title": "צום כיפור ליולדת תשעה חודשים אחרי לידה",
+        "titles": {
+          "en": "",
+          "he": "צום כיפור ליולדת תשעה חודשים אחרי לידה"
+        },
+        "language": "he",
+        "question": "שלום.בכיפור אני אהיה 9 חודשים אחריי לידה, אני לא מניקה.האם יש לי פטור מצום?או הקלה כלשהי? שלום וברכה אין כל הקלה, ברוך ה' תוכלי לזכות לקיים את המצוה היקרה הזו בשלימות, ובעזרת ה' יהיו לכם הרבה נחת ושמח",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-202106281070614",
+        "source_url": "https://din.org.il/2021/06/28/%d7%a6%d7%95%d7%9d-%d7%9b%d7%99%d7%a4%d7%95%d7%a8-%d7%9c%d7%99%d7%95%d7%9c%d7%93%d7%aa-%d7%aa%d7%a9%d7%a2%d7%94-%d7%97%d7%95%d7%93%d7%a9%d7%99%d7%9d-%d7%90%d7%97%d7%a8%d7%99-%d7%9c%d7%99%d7%93%d7%94/",
+        "author": "רבני בית הוראה",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-959e1cb8d2348d91dfd8e447"
+      },
+      {
+        "id": "yeshiva-143249",
+        "title": "ברכה על מצה מטוגנת במעט שמן",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "אמרתי לחבר שלי משהו ששמעתי שרב אחד אמר על רב אחר ושאלתי אותו אם זה דבר נכון לדעתו (אותו חבר) מה שאמר אותו רב האם זה נחשב לשון הרע?",
+        "question": "שלום כבוד הרב אריאל שליט\"א בעקבות תשובתךהמפורטת על הברכה על מצה מטוגנת בפסח. לא התייחסת בנוגע לכמות השמן ותפקידו. האם אם כל מטרת השמן היא כדי למנוע הדבקות למחבת, ולא לצורך הטעמת המצה או בישולה, התשובה",
         "answer": "",
         "answer_count": 1,
         "provider": "yeshiva",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=yeshiva-143329",
-        "source_url": "https://www.yeshiva.org.il/ask/143329",
-        "author": "הרב חגי לרר",
+        "url": "https://shekhina.org/qa.html?id=yeshiva-143249",
+        "source_url": "https://www.yeshiva.org.il/ask/143249",
+        "author": "הרב עזריה אריאל",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
+        "snapshot": "v1-959e1cb8d2348d91dfd8e447"
       },
       {
-        "id": "ye-146798",
-        "title": "פירוש חלום על מטוס שמתרסק",
+        "id": "ye-154370",
+        "title": "What is the correct pronunciation of the name רפאל?",
         "titles": {
           "en": "",
-          "he": "פירוש חלום על מטוס שמתרסק"
+          "he": "What is the correct pronunciation of the name רפאל?"
         },
         "language": "he",
-        "question": "שלום כבוד הרב, אתמול בלילה גללתי בפייסבוק לפני השינה ונתקלתי בפוסט של מי לה אלי, בפוסט היה כתוב תשימו לב למה אתם חולמים אומר הזוהר שבחלום מוצאי יום הדין רומזים לנו מה נגזר בשמיים. הפוסט הזה משך את עינ",
-        "answer": "",
+        "question": "What is the proper pronunciation of the name רפאל? Is it pronounced RAfael or REfael? Does it differ between Ashkenazim and Sephardim?",
+        "answer": "In Tanakh (specifically דברי הימים א כ״ו:ז׳), the word is vocalized רְפָאֵל. The diacritic under the first letter is called “Shva”, and is pronounced “e” syllable-initially; ergo, “R e fael” is more correct. This has been the case for around a thousa",
         "answer_count": 1,
-        "provider": "yeshiva",
-        "category": "halacha",
+        "provider": "miyodeya",
+        "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-146798",
-        "source_url": "https://www.yeshiva.org.il/ask/146798",
-        "author": "הרב יצחק בן יוסף",
+        "url": "https://shekhina.org/qa.html?id=ye-154370",
+        "source_url": "https://judaism.stackexchange.com/questions/154370/what-is-the-correct-pronunciation-of-the-name-%d7%a8%d7%a4%d7%90%d7%9c",
+        "author": "Qwertrl",
         "author_url": null,
-        "license": "",
-        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-959e1cb8d2348d91dfd8e447"
       },
       {
-        "id": "din-url-a2529ef7b8dd07354c13cd0e",
-        "title": "קאטן ומונופול בשבת",
+        "id": "din-url-a1ba822de1ff9d153cbf8939",
+        "title": "איסור בורר בשבת במסנני מים אוסמוזה הפוכה",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום הרב, האם מותר לשחק קאטן בשבת,והאם מותר לשחק מונופול בשבת? בתודה מראש, אביב",
+        "question": "יש לנו מתקן סינון מים של אוסמוזה הפוכה שיוצא ממנו ברז מהשיש שממנו אנו שותים. קראתי בספר הלכות של פוסק ספרדי (הרב אופיר מלכה) שיש בזה איסור בורר. האם זוהי דעה רווחת לגבי סוגיית מסנני המים? האם יש חילוק",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=din-url-a2529ef7b8dd07354c13cd0e",
-        "source_url": "https://din.org.il/2022/07/31/%d7%a7%d7%90%d7%98%d7%9f-%d7%95%d7%9e%d7%95%d7%a0%d7%95%d7%a4%d7%95%d7%9c-%d7%91%d7%a9%d7%91%d7%aa/",
+        "url": "https://shekhina.org/qa.html?id=din-url-a1ba822de1ff9d153cbf8939",
+        "source_url": "https://din.org.il/2021/07/30/%d7%90%d7%99%d7%a1%d7%95%d7%a8-%d7%91%d7%95%d7%a8%d7%a8-%d7%91%d7%a9%d7%91%d7%aa-%d7%91%d7%9e%d7%a1%d7%a0%d7%a0%d7%99-%d7%9e%d7%99%d7%9d-%d7%90%d7%95%d7%a1%d7%9e%d7%95%d7%96%d7%94-%d7%94%d7%a4%d7%95/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
+        "snapshot": "v1-959e1cb8d2348d91dfd8e447"
       },
       {
-        "id": "up-din-523246",
-        "title": "צום יז בתמוז עם אנטיביוטיקה",
+        "id": "up-din-5224",
+        "title": "רמז לגוי שיחבר תקע של פלטת שבת",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום וברכהיש לי דלקת סינוסים ובאמצא לקחת אנטיביוטיקה (בפעם השלילשית כי הדלקת לא עוברת) צריך לקחת 4 פעמים ביום האם צריך לצום את הצום יז בתמוז תודה רבה",
+        "question": "שבוע טוב רבותי, פלטה חשמלית שהתקע שלה נפל מהקיר בשבת והחמין היה מבושל כל צורכו לפני שבת האם מותר להגיד ברמז לאינו יהודי שיחבר את התקע בחזרה בשבת?. (לדעת הספרדים, תודה.)",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-523246",
-        "source_url": "https://din.org.il/2026/07/01/%d7%a6%d7%95%d7%9d-%d7%99%d7%96-%d7%91%d7%aa%d7%9e%d7%95%d7%96-%d7%a2%d7%9d-%d7%90%d7%a0%d7%98%d7%99%d7%91%d7%99%d7%95%d7%98%d7%99%d7%a7%d7%94/",
-        "author": "רבני בית הוראה",
+        "url": "https://shekhina.org/qa.html?id=up-din-5224",
+        "source_url": "https://din.org.il/2010/12/13/%d7%a8%d7%9e%d7%96-%d7%9c%d7%92%d7%95%d7%99-%d7%a9%d7%99%d7%97%d7%91%d7%a8-%d7%aa%d7%a7%d7%a2-%d7%a9%d7%9c-%d7%a4%d7%9c%d7%98%d7%aa-%d7%a9%d7%91%d7%aa/",
+        "author": "רבני בית ההוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
+        "snapshot": "v1-959e1cb8d2348d91dfd8e447"
       },
       {
-        "id": "up-din-114748",
-        "title": "עוגת יום הולדת עם נרות דולקים בשבת",
+        "id": "up-din-111340",
+        "title": "מוקצה בכרטיסי הגרלה לילדים בשבת",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "עוגת יום הולדת עם נרות דולקים בשבת",
+        "question": "שלום וברכה! בבית ספרינו מחלקים כרטיסי הגרלה לילדים שלומדים יפה תורה,. הכרטיסים מודפסים בצורה של כסף אמיתי עם מספרים וניתן לקנות מהם פרסים לפי הערך של המספרים. שאלתי האם הם מוקצה? [האם ניתן לדמות למה ש",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-114748",
-        "source_url": "https://din.org.il/2015/12/16/%d7%a2%d7%95%d7%92%d7%aa-%d7%99%d7%95%d7%9d-%d7%94%d7%95%d7%9c%d7%93%d7%aa-%d7%a2%d7%9d-%d7%a0%d7%a8%d7%95%d7%aa-%d7%93%d7%95%d7%9c%d7%a7%d7%99%d7%9d-%d7%91%d7%a9%d7%91%d7%aa/",
+        "url": "https://shekhina.org/qa.html?id=up-din-111340",
+        "source_url": "https://din.org.il/2015/11/03/%d7%9e%d7%95%d7%a7%d7%a6%d7%94-%d7%91%d7%9b%d7%a8%d7%98%d7%99%d7%a1%d7%99-%d7%94%d7%92%d7%a8%d7%9c%d7%94-%d7%9c%d7%99%d7%9c%d7%93%d7%99%d7%9d-%d7%91%d7%a9%d7%91%d7%aa/",
         "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
+        "snapshot": "v1-959e1cb8d2348d91dfd8e447"
       },
       {
-        "id": "up-din-201708022786712",
-        "title": "שירים במוצאי צום תשעה באב",
+        "id": "up-din-201708017409853",
+        "title": "חידוש חוזה השכרת דירה",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום רב, האם מותר לשמוע שירים היום בצאת תשעה באב ? איזה היתר והקלה ?",
+        "question": "האם רצוי לדחות חתימה על המשך חוזה השכרת דירה לאחר ט' באב?",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-201708022786712",
-        "source_url": "https://din.org.il/2017/08/02/%d7%a9%d7%99%d7%a8%d7%99%d7%9d-%d7%91%d7%9e%d7%95%d7%a6%d7%90%d7%99-%d7%a6%d7%95%d7%9d-%d7%aa%d7%a9%d7%a2%d7%94-%d7%91%d7%90%d7%91/",
+        "url": "https://shekhina.org/qa.html?id=up-din-201708017409853",
+        "source_url": "https://din.org.il/2017/08/01/%d7%97%d7%99%d7%93%d7%95%d7%a9-%d7%97%d7%95%d7%96%d7%94-%d7%94%d7%a9%d7%9b%d7%a8%d7%aa-%d7%93%d7%99%d7%a8%d7%94/",
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
+        "snapshot": "v1-959e1cb8d2348d91dfd8e447"
       },
       {
-        "id": "up-din-2017040711607628",
-        "title": "בדיקת חמץ במבנה ציבור",
+        "id": "up-din-201704066619570",
+        "title": "מכירת חמץ אצל שוכרים שאין להם קרקע בבעלותם",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "האם אשתי צריכה לעשות בדיקת חמץ בגן של העירייה שהיא עובדת בו, היא הגננת הראשית בו, כאשר אין המקום נחשב בית של מישהו ואף אחד לא ישן שם ולא יהיה שם במהלך הפסח?",
+        "question": "מה דין אנשים ששוכרים דירה, ובדרך כלל בחוזה השכירות כתוב שאסור להם להשכיר את המקום לאחרים. האם הם יכולים למכור חמץ כמו שמציע הרב וכמו שעושים בפועל באתר, שמשכירים לגוי את המקום? מה דין אנשים שנוסעים לכל",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-2017040711607628",
-        "source_url": "https://din.org.il/2017/04/07/%d7%91%d7%93%d7%99%d7%a7%d7%aa-%d7%97%d7%9e%d7%a5-%d7%91%d7%9e%d7%91%d7%a0%d7%94-%d7%a6%d7%99%d7%91%d7%95%d7%a8/",
+        "url": "https://shekhina.org/qa.html?id=up-din-201704066619570",
+        "source_url": "https://din.org.il/2017/04/06/%d7%9e%d7%9b%d7%99%d7%a8%d7%aa-%d7%97%d7%9e%d7%a5-%d7%90%d7%a6%d7%9c-%d7%a9%d7%95%d7%9b%d7%a8%d7%99%d7%9d-%d7%a9%d7%90%d7%99%d7%9f-%d7%9c%d7%94%d7%9d-%d7%a7%d7%a8%d7%a7%d7%a2-%d7%91%d7%91%d7%a2%d7%9c/",
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-609da7d798ff4cdaa9726f8f"
+        "snapshot": "v1-959e1cb8d2348d91dfd8e447"
       }
     ]
   }
