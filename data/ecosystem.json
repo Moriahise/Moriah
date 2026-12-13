@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-13T00:02:42Z",
+  "checked_at": "2026-12-13T13:21:45Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -15,23 +15,23 @@
   "status": {
     "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-13T00:02:42Z"
+      "checked_at": "2026-12-13T13:21:45Z"
     },
     "daf": {
       "state": "ok",
-      "checked_at": "2026-12-13T00:02:42Z"
+      "checked_at": "2026-12-13T13:21:45Z"
     },
     "shiurim": {
       "state": "ok",
-      "checked_at": "2026-12-13T00:02:42Z"
+      "checked_at": "2026-12-13T13:21:45Z"
     },
     "music": {
       "state": "ok",
-      "checked_at": "2026-12-13T00:02:42Z"
+      "checked_at": "2026-12-13T13:21:45Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-13T00:02:42Z"
+      "checked_at": "2026-12-13T13:21:45Z"
     }
   },
   "music": [
@@ -12611,6 +12611,22 @@
         "different_readings": false,
         "festival": null,
         "festival_he": null,
+        "has_weekly_parashah": true
+      },
+      {
+        "target_shabbat": "2029-12-08",
+        "hebrew_date": "ב׳ טבת תש״צ",
+        "israel": {
+          "en": "Mikeitz",
+          "he": "מקץ"
+        },
+        "diaspora": {
+          "en": "Mikeitz",
+          "he": "מקץ"
+        },
+        "different_readings": false,
+        "festival": "Chanuka",
+        "festival_he": "חנוכה",
         "has_weekly_parashah": true
       }
     ],
@@ -54746,6 +54762,22 @@
         "festival": null,
         "festival_he": null,
         "has_weekly_parashah": true
+      },
+      {
+        "target_shabbat": "2027-12-11",
+        "hebrew_date": "י״א כסלו תשפ״ח",
+        "israel": {
+          "en": "Vayeitzei",
+          "he": "ויצא"
+        },
+        "diaspora": {
+          "en": "Vayeitzei",
+          "he": "ויצא"
+        },
+        "different_readings": false,
+        "festival": null,
+        "festival_he": null,
+        "has_weekly_parashah": true
       }
     ],
     "haftarot": [
@@ -55560,197 +55592,197 @@
     ]
   },
   "qa": {
-    "release": "v1-4fb3f19f8479d8b45b7b5739",
-    "total": 71081,
+    "release": "v1-5f859cd3206070c77b972cec",
+    "total": 71084,
     "cards": [
       {
-        "id": "ye-97242",
-        "title": "Adding aliyah breaks at the beginning of the parsha",
+        "id": "ye-98212",
+        "title": "Why are shellfish not kosher?",
         "titles": {
-          "en": "Adding aliyah breaks at the beginning of the parsha",
+          "en": "Why are shellfish not kosher?",
           "he": ""
         },
         "language": "en",
-        "question": "Last year I was the baal korei at an aufruf. The shul's policy was to allow two extra aliyos for a simcha, for a total of 9 + maftir. The bride's grandfather z\"l, a Kohen and Holocaust survivor in his",
-        "answer": "In Orchos Rabbeinu Chelek 1, pg.121 (in the new edition on Otzar Hachochma, pg.227), 89 and 90 it's noted that the Steipler would get the third aliyah,but due to his weakness he did not do a full aliyah.",
-        "answer_count": 2,
+        "question": "I have tried to read up and understand why shell fish aren't kosher, but the reasoning for scales/fins seems to be able to apply to shellfish as well. Is there any logical explanation?",
+        "answer": "Shellfish do not have fins and scales. As the pasuk Shmini 11:9 says Among all [creatures] that are in the water, you may eat these: Any [of the creatures] in the water that has fins and scales, those you may eat, whether [it lives] in the waters, in",
+        "answer_count": 1,
         "provider": "miyodeya",
-        "category": "tanach",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-97242",
-        "source_url": "https://judaism.stackexchange.com/questions/97242/adding-aliyah-breaks-at-the-beginning-of-the-parsha",
-        "author": "sam",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-98212",
+        "source_url": "https://judaism.stackexchange.com/questions/98212/why-are-shellfish-not-kosher",
+        "author": "sabbahillel",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-4fb3f19f8479d8b45b7b5739"
+        "snapshot": "v1-5f859cd3206070c77b972cec"
       },
       {
-        "id": "ye-81878",
-        "title": "Metal on Foods at Time of Tekufa",
+        "id": "ye-82788",
+        "title": "Why no bracha if you count the omer during the day?",
         "titles": {
-          "en": "Metal on Foods at Time of Tekufa",
+          "en": "Why no bracha if you count the omer during the day?",
           "he": ""
         },
         "language": "en",
-        "question": "The Kitzur writes (33:8) that at the time of the tekufa, one should place a piece of metal on all non-cooked, non-pickled, or non-salted, food and drink. I know that this is not followed nowadays, but",
-        "answer": "A time of Tekufa (pl. Tekufos/Tekufot ) is defined as time of equinox which occurs four times a year 1 . The 1906 Jewish Encyclopedia relates the following regarding superstition at the times of the equinox: Superstition. An ancient and widely believ",
+        "question": "What is the logic behind not saying a bracha on counting the omer during the day? The omer was not brought at night, presumably.",
+        "answer": "The counting of the Omer is done at the time when the Omer was cut, which is done (ideally at least, see below) at night. It doesn't have to do with when the Omer was offered ( Shulchan Aruch Harav OC 489:3 ) As far as why we don't say a berachah whe",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-81878",
-        "source_url": "https://judaism.stackexchange.com/questions/81878/metal-on-foods-at-time-of-tekufa",
-        "author": "TrustMeI'mARabbi",
+        "url": "https://shekhina.org/qa.html?id=ye-82788",
+        "source_url": "https://judaism.stackexchange.com/questions/82788/why-no-bracha-if-you-count-the-omer-during-the-day",
+        "author": "user9643",
         "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-4fb3f19f8479d8b45b7b5739"
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-5f859cd3206070c77b972cec"
       },
       {
-        "id": "ye-64919",
-        "title": "Why did God change His method of judgement towards people after the generation of Noach? (Rash\"i on Br. 18:25)",
+        "id": "ye-65653",
+        "title": "Cohen Aliya Response",
         "titles": {
-          "en": "Why did God change His method of judgement towards people after the generation of Noach? (Rash\"i on Br. 18:25)",
+          "en": "Cohen Aliya Response",
           "he": ""
         },
         "language": "en",
-        "question": "Rashi on Genesis 18:25 (excerpt): חלילה לך יאמרו כך הוא אמנתו, שוטף הכל, צדיקים ורשעים, כך עשית לדור המבול ולדור הפלגה: My translation: People will say that this is your method (of punishment) - that ",
-        "answer": "It was not true that Hashem punished the wicked and the righteous together. In the time of Noach, only Noach and his family were tzadikim (and were less than the ten Avraham was asking for). Thus, everyone who died in the mabul deserved it. The punis",
+        "question": "After the cohen is called up for the aliya, I often hear the congregation say something. I think it ends with hayom, but I can't quite catch it. What are they saying? Response in hebrew script preferr",
+        "answer": "According to the Art Scroll Siddur in Shacharis for Shabbos (page 440 in the RCA edition) this is the quote from Devorim 4:4 in order to show that those called to the Torah are being blessed because they are completely loyal to it. This connection th",
         "answer_count": 1,
         "provider": "miyodeya",
-        "category": "tanach",
+        "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-64919",
-        "source_url": "https://judaism.stackexchange.com/questions/64919/why-did-god-change-his-method-of-judgement-towards-people-after-the-generation-o",
+        "url": "https://shekhina.org/qa.html?id=ye-65653",
+        "source_url": "https://judaism.stackexchange.com/questions/65653/cohen-aliya-response",
         "author": "sabbahillel",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-4fb3f19f8479d8b45b7b5739"
+        "snapshot": "v1-5f859cd3206070c77b972cec"
       },
       {
-        "id": "ye-46078",
-        "title": "Why must a sukkah have three walls?",
+        "id": "ye-47772",
+        "title": "Zohar and the Yetzer Hara",
         "titles": {
-          "en": "Why must a sukkah have three walls?",
+          "en": "Zohar and the Yetzer Hara",
           "he": ""
         },
         "language": "en",
-        "question": "Qitzur Shulhhan Arukh, Yalqut Yosef ( Orahh Hayim 630:1 ) states: הסוכה צריכה להיעשות משלש דפנות וסכך [A] sukkah must be made of [a minimum of] three walls and sekhakh . Why must a sukkah have three (",
-        "answer": "I heard from the Rabbi of a shul I went to growing up (and it can be found in Likkutei Torah quoting Pri Etz Chaim) that the Sukkah represents Hashem's watching over us, and therefore the Sukkah has the \"form\" of an arm giving a hug - 2 full walls an",
-        "answer_count": 2,
+        "question": "I saw an unsourced advice to a general audience about reading the Zohar Ha-Kodesh as a segula in fighting the yetzer hara. I am wondering if there is a legitimate source for this, beyond the fact that",
+        "answer": "This is basically stated by the Pele Yoets ( entry: Zohar ) who writes: למוד ספר הזוהר נשגב מאד לטהר ולקדש הנפש ואפילו אי לא ידע מאי קאמר...ראוי לכל אדם ליקח לו ספר הזוה\"ק ולא יעבור מלקרוא הפרשה מדי שבוע בשבוע וזה גדר גדול לאדם כדי שלא ישיאנו יצרו לפ",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "kabbalah",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-47772",
+        "source_url": "https://judaism.stackexchange.com/questions/47772/zohar-and-the-yetzer-hara",
+        "author": "mevaqesh",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-5f859cd3206070c77b972cec"
+      },
+      {
+        "id": "ye-29546",
+        "title": "Does the she’hechiyonu brocho apply in any way to getting married?",
+        "titles": {
+          "en": "Does the she’hechiyonu brocho apply in any way to getting married?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "A man getting married has a new suit to put on, on the day of his wedding. He will make the she’hechiyonu brocho. Should he have the “acquisition” of his wife in mind in addition when he pronounces th",
+        "answer": "Taamei Minhagim #973 quotes the Chupat Chatanim (and points you to Likutim Chapter 106) that one does not say Shehecheyanu when preforming Kedushin. This is because one says Shehecheyanu when the action of the Mitzvah completes the Mitzvah (i.e. the ",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-29546",
+        "source_url": "https://judaism.stackexchange.com/questions/29546/does-the-she-hechiyonu-brocho-apply-in-any-way-to-getting-married",
+        "author": "Menachem",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-5f859cd3206070c77b972cec"
+      },
+      {
+        "id": "ye-13075",
+        "title": "Halachic Source for Women-Only Mikvaoth?",
+        "titles": {
+          "en": "Halachic Source for Women-Only Mikvaoth?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Some (actually many) Mikvaoth are designated for women's use only, generally for reasons of cleanliness. Is there Halachic literature supporting (or urging) this? (This question is not asking for diff",
+        "answer": "Rabbi Samson Raphael Hirsch, in responsa Shemesh Marpeh, was asked regarding an influx of Eastern-European Jews to Frankfurt whose men had the custom to use the mikvah. He ruled that their custom was a wonderful thing, but if it caused one woman to n",
+        "answer_count": 3,
         "provider": "miyodeya",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-46078",
-        "source_url": "https://judaism.stackexchange.com/questions/46078/why-must-a-sukkah-have-three-walls",
-        "author": "Y e z",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-4fb3f19f8479d8b45b7b5739"
-      },
-      {
-        "id": "ye-28955",
-        "title": "Are Kol Ishah and seeing a woman's exposed hair rabbinic prohibitions according to the Shulhan 'Aruch?",
-        "titles": {
-          "en": "Are Kol Ishah and seeing a woman's exposed hair rabbinic prohibitions according to the Shulhan 'Aruch?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "According to the Shulhan 'Aruch (Even Ha'Ezer 21:1), it is: ואסור לשמוע קול ערוה או לראות שערה. והמתכוין לאחד מאלו הדברים, מכין אותו מכת מרדות. ואלו הדברים אסורים גם בחייבי לאוין.‏ Forbidden to listen",
-        "answer": "מכת מרדות is not necessarily an indication of something being Rabbinic. You can only get Torah-ordained lashes if you do an action (with 3 exceptions). You can see the a list in the first half of the last Perek in Makos . Listening and looking (and s",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "tanach",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-28955",
-        "source_url": "https://judaism.stackexchange.com/questions/28955/are-kol-ishah-and-seeing-a-womans-exposed-hair-rabbinic-prohibitions-according",
-        "author": "Danny Schoemann",
+        "url": "https://shekhina.org/qa.html?id=ye-13075",
+        "source_url": "https://judaism.stackexchange.com/questions/13075/halachic-source-for-women-only-mikvaoth",
+        "author": "Shalom",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-4fb3f19f8479d8b45b7b5739"
+        "snapshot": "v1-5f859cd3206070c77b972cec"
       },
       {
-        "id": "ye-12291",
-        "title": "Tzitzit tying: the real way",
-        "titles": {
-          "en": "Tzitzit tying: the real way",
-          "he": ""
-        },
-        "language": "en",
-        "question": "1)There are two authentic ways to tie the Sisit (Tzitzis) that have sources. Maran writes to make 7-9-11-13. First question: why does he write this is he then says Gimtarya Hashem is One, when in fact",
-        "answer": "This seems like multiple questions and I will suffice with addressing the first two: 1) The mechaber clearly states ( OC 11:14 ) that 40 wraps is for 39+1, 39 being the gematria of Hashem Echad and 1 for the name itself. This (adding 1 for the entire",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-12291",
-        "source_url": "https://judaism.stackexchange.com/questions/12291/tzitzit-tying-the-real-way",
-        "author": "Double AA",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-4fb3f19f8479d8b45b7b5739"
-      },
-      {
-        "id": "up-chabad-4161209",
-        "title": "Why Can Mere Humans “Bless” G‑d?",
+        "id": "up-chabad-5964307",
+        "title": "Nice Guy, Won't Keep Kosher",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "en",
-        "question": "Every blessing we recite throughout the day, whether before we eat, during prayers or when we do a mitzvah, starts off with the words Baruch Atah . . . , “Blessed are You, G‑d.” This begs the question",
+        "question": "I’ve finally met a guy I actually like. At my age, that’s a big deal. But there’s a huge issue: He doesn’t keep kosher and says he never will. He insists on bringing non-kosher food into my home, some",
         "answer": "",
         "answer_count": 1,
         "provider": "chabad",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-chabad-4161209",
-        "source_url": "https://www.chabad.org/library/article_cdo/aid/4161209/jewish/Why-Can-Mere-Humans-Bless-Gd.htm",
-        "author": "Yehuda Shurpin",
+        "url": "https://shekhina.org/qa.html?id=up-chabad-5964307",
+        "source_url": "https://www.chabad.org/library/article_cdo/aid/5964307/jewish/Nice-Guy-Wont-Keep-Kosher.htm",
+        "author": "Aron Moss",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-4fb3f19f8479d8b45b7b5739"
+        "snapshot": "v1-5f859cd3206070c77b972cec"
       },
       {
-        "id": "ye-135076",
-        "title": "Did Yisro REALLY know what was going on?",
+        "id": "ye-135886",
+        "title": "Sitting or standing during _Kedusha deSidrah_",
         "titles": {
-          "en": "Did Yisro REALLY know what was going on?",
+          "en": "Sitting or standing during _Kedusha deSidrah_",
           "he": ""
         },
         "language": "en",
-        "question": "The first pasuk of Parshas Yisro opens by telling us that \"Yisro had heard all that God had done for the Jewish people\" Shemos 18:1 וַיִּשְׁמַע יִתְרוֹ כֹהֵן מִדְיָן חֹתֵן מֹשֶׁה אֵת כׇּל־אֲשֶׁר עָשָׂ",
-        "answer": "A. It seems at first that Yisro had known what took place with regards to the Jewish people and their release from bondage in Egypt. Why then is it necessary for Moshe to repeat to Yisro what he already knew? The Or HaChaim asks the very same questio",
+        "question": "The common minhag is to sit during kedusha deSidrah in the morning but stand during its recitation motzei Shabbos . It seems the Shulchan Aruch Orach Chaim in siman 132 does not bring the position in ",
+        "answer": "Regarding kedushah desidra after shacharit , it would appear that there are different customs. Aruch HaShulchan 132:8 writes that he believes it to be appropriate to sit throughout ashrei - uva letzion . Similarly, Kaf HaChaim 59:20 writes, based mos",
         "answer_count": 1,
         "provider": "miyodeya",
-        "category": "tanach",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-135076",
-        "source_url": "https://judaism.stackexchange.com/questions/135076/did-yisro-really-know-what-was-going-on",
-        "author": "Shmuel",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-135886",
+        "source_url": "https://judaism.stackexchange.com/questions/135886/sitting-or-standing-during-kedusha-desidrah",
+        "author": "Joel K",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-4fb3f19f8479d8b45b7b5739"
+        "snapshot": "v1-5f859cd3206070c77b972cec"
       },
       {
-        "id": "ye-116966",
-        "title": "Can learning apocrypha count as Talmud Torah?",
+        "id": "ye-117765",
+        "title": "Fish and Meat only an issue until year 5000?",
         "titles": {
-          "en": "Can learning apocrypha count as Talmud Torah?",
+          "en": "Fish and Meat only an issue until year 5000?",
           "he": ""
         },
         "language": "en",
-        "question": "According to this post , the apocrypha may be permissible to learn. Would learning it count as Talmud Torah?",
-        "answer": "No. Doesn't \"learning Torah\" mean learning from specific holy books (and commentaries based on them), and not from other books? Would that not specifically exclude books that were considered for inclusion by the Sanhedrin and rejected? If not, what d",
-        "answer_count": 2,
+        "question": "The Aishel Avraham - Rav Avraham M’Butchach - says that the the decree not to eat meat and fish together was only made until the year 5000, but no longer applicable after that. Where does he write tha",
+        "answer": "I found it quoted in Shemiras Haguf V’HanefeshThe Mahashdam Chelek Daled Siman 124 in the name Sefer Hakana after the Year 5000",
+        "answer_count": 1,
         "provider": "miyodeya",
-        "category": "talmud",
+        "category": "halacha",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-116966",
-        "source_url": "https://judaism.stackexchange.com/questions/116966/can-learning-apocrypha-count-as-talmud-torah",
-        "author": "Maurice Mizrahi",
+        "url": "https://shekhina.org/qa.html?id=ye-117765",
+        "source_url": "https://judaism.stackexchange.com/questions/117765/fish-and-meat-only-an-issue-until-year-5000",
+        "author": "Daniel Ross",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-4fb3f19f8479d8b45b7b5739"
+        "snapshot": "v1-5f859cd3206070c77b972cec"
       },
       {
         "id": "ye-2022100414208319",
@@ -55771,7 +55803,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-4fb3f19f8479d8b45b7b5739"
+        "snapshot": "v1-5f859cd3206070c77b972cec"
       },
       {
         "id": "ye-2020092916367706",
@@ -55792,7 +55824,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-4fb3f19f8479d8b45b7b5739"
+        "snapshot": "v1-5f859cd3206070c77b972cec"
       },
       {
         "id": "yeshiva-143201",
@@ -55813,7 +55845,7 @@
         "author": "הרב חיים שרייבר",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-4fb3f19f8479d8b45b7b5739"
+        "snapshot": "v1-5f859cd3206070c77b972cec"
       },
       {
         "id": "ye-151719",
@@ -55834,7 +55866,7 @@
         "author": "Harel13",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-4fb3f19f8479d8b45b7b5739"
+        "snapshot": "v1-5f859cd3206070c77b972cec"
       },
       {
         "id": "din-url-a161703cd61093ffd126e022",
@@ -55855,7 +55887,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-4fb3f19f8479d8b45b7b5739"
+        "snapshot": "v1-5f859cd3206070c77b972cec"
       },
       {
         "id": "up-din-520181",
@@ -55876,7 +55908,7 @@
         "author": "הרב ירוחם ארלנגר‎",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-4fb3f19f8479d8b45b7b5739"
+        "snapshot": "v1-5f859cd3206070c77b972cec"
       },
       {
         "id": "up-din-107738",
@@ -55897,7 +55929,7 @@
         "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-4fb3f19f8479d8b45b7b5739"
+        "snapshot": "v1-5f859cd3206070c77b972cec"
       },
       {
         "id": "up-din-201708012459614",
@@ -55918,7 +55950,7 @@
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-4fb3f19f8479d8b45b7b5739"
+        "snapshot": "v1-5f859cd3206070c77b972cec"
       },
       {
         "id": "up-din-2017040615476794",
@@ -55939,7 +55971,7 @@
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-4fb3f19f8479d8b45b7b5739"
+        "snapshot": "v1-5f859cd3206070c77b972cec"
       }
     ]
   }
