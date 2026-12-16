@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-15T05:01:28Z",
+  "checked_at": "2026-12-16T03:42:50Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -13,25 +13,25 @@
     "qa_per_language": 9
   },
   "status": {
+    "music": {
+      "state": "ok",
+      "checked_at": "2026-12-16T03:42:50Z"
+    },
     "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-15T05:01:28Z"
+      "checked_at": "2026-12-16T03:42:50Z"
     },
     "shiurim": {
       "state": "ok",
-      "checked_at": "2026-12-15T05:01:28Z"
-    },
-    "music": {
-      "state": "ok",
-      "checked_at": "2026-12-15T05:01:28Z"
+      "checked_at": "2026-12-16T03:42:50Z"
     },
     "daf": {
       "state": "ok",
-      "checked_at": "2026-12-15T05:01:28Z"
+      "checked_at": "2026-12-16T03:42:50Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-15T05:01:28Z"
+      "checked_at": "2026-12-16T03:42:50Z"
     }
   },
   "music": [
@@ -55592,386 +55592,386 @@
     ]
   },
   "qa": {
-    "release": "v1-f6bc551fbf934021a0664480",
-    "total": 71087,
+    "release": "v1-2f204b4a0fc7606ba5e82b01",
+    "total": 71090,
     "cards": [
       {
-        "id": "ye-98979",
-        "title": "How to commence a taanis dibbur?",
+        "id": "ye-101445",
+        "title": "Should one refuse torah insights from heaven?",
         "titles": {
-          "en": "How do I accept a taanis dibbur on myself?",
+          "en": "Should one refuse torah insights from heaven?",
           "he": ""
         },
         "language": "en",
-        "question": "A taanis dibbur (fast of speech) is when one designates a period time within which to completely abstain from any non-Torah/Tefillah related speech. How can one accept a taanis dibbur on the self? How",
-        "answer": "Rabbi Matzliach Mazuz paskens that you do not need to accept it at Mincha prior to starting it. So paskens Rav Dov Lior, and Rav Ben Tzion Mutzafi( see here ).",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "tanach",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-98979",
-        "source_url": "https://judaism.stackexchange.com/questions/98979/how-to-commence-a-taanis-dibbur",
-        "author": "רבות מחשבות",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-f6bc551fbf934021a0664480"
-      },
-      {
-        "id": "ye-83451",
-        "title": "Mishna Brachos 1:3 , What should have Rabbi Tarfon done?",
-        "titles": {
-          "en": "Mishna Brachos 1:3 , What should have Rabbi Tarfon done?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "The Mishna in Meseches Brachos 1:3 recounts the Machlokes between Beis Shammai and Beis Hillel on how one should read the Shema: ( Source provided by Sefaria.org ) בֵּית שַׁמַּאי אוֹמְרִים, בָּעֶרֶב כ",
-        "answer": "The basic halacha in disputes between Bais Hillel and Bais Shammai is according to Bais Hillel as we see in Eruvin 13b. The point is that he stopped and lay down (putting himself in saccanah) when he did not have to. R'Abba stated in the name of Samu",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "talmud",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-83451",
-        "source_url": "https://judaism.stackexchange.com/questions/83451/mishna-brachos-13-what-should-have-rabbi-tarfon-done",
-        "author": "sabbahillel",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-f6bc551fbf934021a0664480"
-      },
-      {
-        "id": "ye-66354",
-        "title": "Joseph's interpretation of 7 years of famine - was his prediction false?",
-        "titles": {
-          "en": "Joseph's interpretation of 7 years of famine - was his prediction false?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "There appear to be a few conflicting verses and commentaries on this topic. When Joseph intreprest Pharaoh's dreams he says, Genesis 41:28: ה֣וּא הַדָּבָ֔ר אֲשֶׁ֥ר דִּבַּ֖רְתִּי אֶל־פַּרְעֹ֑ה אֲשֶׁ֧ר ",
-        "answer": "Even though the famine ended when Yaakov gave the bracha to Par'o ( Ramban ) they still needed food during the growing season and they needed seeds to plant for the new season. Up until now, the famine had been so severe that they could not even mana",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-66354",
-        "source_url": "https://judaism.stackexchange.com/questions/66354/josephs-interpretation-of-7-years-of-famine-was-his-prediction-false",
-        "author": "sabbahillel",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-f6bc551fbf934021a0664480"
-      },
-      {
-        "id": "ye-48375",
-        "title": "Minhag for married women to cover their hair in bed",
-        "titles": {
-          "en": "Minhag for married women to cover their hair in bed",
-          "he": ""
-        },
-        "language": "en",
-        "question": "I know(1) there is a practice in Chabad for married women to wear a tichel in bed (i.e., with their husbands). I would not be surprised if this is the same in other Chasidic groups, if not in other ul",
-        "answer": "The rebbetzin in my (Chabad) seminary said that people who are makpid on kabbalistic matters do this; others do not. One follows one's kallah teacher's instructions or else the husband's family's minhag. She did not make it sound at all like a necess",
-        "answer_count": 6,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-48375",
-        "source_url": "https://judaism.stackexchange.com/questions/48375/minhag-for-married-women-to-cover-their-hair-in-bed",
-        "author": "SAH",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-f6bc551fbf934021a0664480"
-      },
-      {
-        "id": "ye-30099",
-        "title": "What is the purpose of the lead-in to each line of the mini-Kedushah, and what is expected of the congregants?",
-        "titles": {
-          "en": "What is the purpose of the lead-in to each line of the mini-Kedushah, and what is expected of the congregants?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "In the mini-Kedushah, when the lines of Kedushah are recited in blessing Yotzer Or before the morning Keriath Shema', and in Kedushah DeSidra (colloquially known as Uva Letzion and recited at various ",
-        "answer": "The Rishonim (Rabbeinu Yehuda Ben Yakar, Rabbeinu Yonah, among others) describe these Kedushos as סיפור דברים, relating what is happening (as opposed to Kedusha D'Amida, in repetition of Shemoneh Esrei, which is our own Kedusha - where we say נקדש, l",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-30099",
-        "source_url": "https://judaism.stackexchange.com/questions/30099/what-is-the-purpose-of-the-lead-in-to-each-line-of-the-mini-kedushah-and-what-i",
-        "author": "Y e z",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-f6bc551fbf934021a0664480"
-      },
-      {
-        "id": "ye-13715",
-        "title": "Falling behind during davening",
-        "titles": {
-          "en": "Falling behind during davening",
-          "he": ""
-        },
-        "language": "en",
-        "question": "If you daven more slowly than the chazzan, should you skip what someone who came late to davening would skip so that you can reach barchu with the tzibbur?",
-        "answer": "I have to agree with everything YDK said in his answer - except for his conclusion (which he stated first). My direct answer to the question is, instead, absolutely . The question is, which parts should you skip and when are you considered \"caught up",
+        "question": "I have heard a story that the Vilna Gaon was offered torah insights by some sort of divine source, either an angel, a maggid or something else. The story goes that he refused those insights because th",
+        "answer": "So the following is not regarding a Torah insight from something like an angel. But if a person receives a Torah insight through siyata dishmaya, namely G-d plants a Torah idea in his head he shouldn't ignore it. The Sefer Chasidim 530 writes: וכל מי",
         "answer_count": 3,
         "provider": "miyodeya",
-        "category": "halacha",
+        "category": "tanach",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-13715",
-        "source_url": "https://judaism.stackexchange.com/questions/13715/falling-behind-during-davening",
-        "author": "Seth J",
+        "url": "https://shekhina.org/qa.html?id=ye-101445",
+        "source_url": "https://judaism.stackexchange.com/questions/101445/should-one-refuse-torah-insights-from-heaven",
+        "author": "Dov",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+      },
+      {
+        "id": "ye-85838",
+        "title": "Is perpetual virginity or remaining unmarried superior to marriage?",
+        "titles": {
+          "en": "Is perpetual virginity or remaining unmarried superior to marriage?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "In Judaism, is perpetual virginity or remaining unmarried a higher state of life than marriage?",
+        "answer": "The answer is definitely NO . There are a number of reasons. Since Yom Kippur is coming up, it is appropriate to point out that the Kohen Gadol is required to be married in order to perform the service. In fact an alternate was chosen for him to marr",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-85838",
+        "source_url": "https://judaism.stackexchange.com/questions/85838/is-perpetual-virginity-or-remaining-unmarried-superior-to-marriage",
+        "author": "sabbahillel",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-f6bc551fbf934021a0664480"
+        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
       },
       {
-        "id": "up-chabad-767153",
-        "title": "Where Does the Torah Say to Light Shabbat Candles?",
+        "id": "ye-68747",
+        "title": "Why was the division between Leviim and Israelim so clear cut when Moses called out for those who were with God?",
         "titles": {
-          "en": "",
+          "en": "Why was the division between Leviim and Israelim so clear cut when Moses called out for those who were with God?",
           "he": ""
         },
         "language": "en",
-        "question": "Question: I think this is a beautiful tradition, and I want to learn all I can about it. However, is it actually written in Torah to light a candle, or does it say only to observe the Sabbath and keep",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "chabad",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-chabad-767153",
-        "source_url": "https://www.chabad.org/library/article_cdo/aid/767153/jewish/Where-Does-the-Torah-Say-to-Light-Shabbat-Candles.htm",
-        "author": "Tzvi Freeman",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-f6bc551fbf934021a0664480"
-      },
-      {
-        "id": "ye-136680",
-        "title": "Can a woman take a spoon with her to the mikvah?",
-        "titles": {
-          "en": "Can a woman take a spoon with her to the mikvah?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "If a woman is going to the mikvah for herself and has a utensil that also has to be dipped in the mikvah, is there any halachic or public policy reason she can't take it with her? Possible reasons I c",
-        "answer": "This is an excellent question. Here are some thoughts that may help. The practicality of the situation is somewhat hard to get, since she would have to leave go during the tevila and going that would obviate make it hard to be able retrieve afterward",
+        "question": "When Moses declared that those who were with God should come to him, how could it be that A) No-one except the Levites joined him and B) Absolutely all the Levites joined him? Only the Levites remaine",
+        "answer": "The Bnei Levi were separate all along, according to Chazal. They studied Torah and were not involved in the work. Therefore, it stands to reason that they weren't influenced by Egyptian ideas and didn't make the same mistake as everyone else.",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-136680",
-        "source_url": "https://judaism.stackexchange.com/questions/136680/can-a-woman-take-a-spoon-with-her-to-the-mikvah",
-        "author": "Chatzkel",
+        "url": "https://shekhina.org/qa.html?id=ye-68747",
+        "source_url": "https://judaism.stackexchange.com/questions/68747/why-was-the-division-between-leviim-and-israelim-so-clear-cut-when-moses-called",
+        "author": "HaLeiVi",
         "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-f6bc551fbf934021a0664480"
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
       },
       {
-        "id": "ye-118472",
-        "title": "How do you spell maila?",
+        "id": "ye-51384",
+        "title": "Why is Moshe's family unnamed at first?",
         "titles": {
-          "en": "How do you spell maila?",
+          "en": "Why is Moshe's family unnamed at first?",
           "he": ""
         },
         "language": "en",
-        "question": "I've looked in the Jewish Languages dictionary and other places but I can't find anyone who gives a Hebrew spelling of the word maila,‎ meaning positive quality,‎ opposite of חסרון.‎ I'm guessing that",
-        "answer": "Ah,‎ I think I found it in Klein's מַעֲלָה f.n. 1 step, stair. 2 ascent. MH 3 grade, degree. NH 4 virtue, merit. [From עלה (= to go up, ascend). For the pref. see מַ◌.]",
+        "question": "In the second chapter of Shemos, we're introduced to a man who marries a woman, and they have a son who has a sister. After ten verses of narrative about this family, we're finally told the son's name",
+        "answer": "According to רמב\"ן ( Nachmanides ) on that verse ( 2:1 ), a discussion of the lineage of Moshe and his parents would prolong the narrative unnecessarily; at this point, the Torah would like to just get on with the story. ויקח את בת לוי ולא הזכיר הכתו",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "tanach",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-51384",
+        "source_url": "https://judaism.stackexchange.com/questions/51384/why-is-moshes-family-unnamed-at-first",
+        "author": "MTL",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+      },
+      {
+        "id": "ye-32018",
+        "title": "What is the correct way to serve soup on Friday night?",
+        "titles": {
+          "en": "What is the correct way to serve soup on Friday night?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "What is the correct way to serve soup on Friday night? Does one take it off the blech and then serve out? I take it that it is forbidden to serve directly from the heat source. Also, am I allowed to p",
+        "answer": "You cannot stir (or ladle from) a pot of soup on the blech , and so must serve it only when removed from the blech . As to returning it to the blech , this is permissible, provided that all the following conditions are met: You intended, when you rem",
         "answer_count": 1,
         "provider": "miyodeya",
-        "category": "history",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-32018",
+        "source_url": "https://judaism.stackexchange.com/questions/32018/what-is-the-correct-way-to-serve-soup-on-friday-night",
+        "author": "msh210",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+      },
+      {
+        "id": "ye-15891",
+        "title": "What is the Real Alter Rebbe Ksav?",
+        "titles": {
+          "en": "What is the Real Alter Rebbe Ksav?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "There is a tradition that the Alter Rebbe (R' Shneur Zalman of Liadi) innovated a new Ksav ( not the one in the Shulchan Aruch Harav) and taught it to sofrim who passed it on from teacher to student. ",
+        "answer": "Rabbi Zirkind was commissioned to write R\"T for Rav Feinstein. The Rebbe was told by R'Feinstein that his were missing from the old country and couldn't find a qualified pair to replace them, nor a sofer. The Rebbe said that if he could get him a pai",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "halacha",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-118472",
-        "source_url": "https://judaism.stackexchange.com/questions/118472/how-do-you-spell-maila",
-        "author": "ak0000",
+        "url": "https://shekhina.org/qa.html?id=ye-15891",
+        "source_url": "https://judaism.stackexchange.com/questions/15891/what-is-the-real-alter-rebbe-ksav",
+        "author": "Y M Goldstein",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+      },
+      {
+        "id": "up-aish-90910",
+        "title": "Nipples - Men",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "en",
+        "question": "This one has puzzled me for a long time, and I thought maybe you would have an answer: Why do men have nipples?",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "aish",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-aish-90910",
+        "source_url": "https://aish.com/nipples-men/",
+        "author": "Aish.com Staff",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+      },
+      {
+        "id": "ye-139138",
+        "title": "How does halachah relate to Jewish ideals according to Rabbi Lord Sacks ztz\"l",
+        "titles": {
+          "en": "How does halachah relate to Jewish ideals according to Rabbi Lord Sacks ztz\"l",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Rabbi Lord Sacks zatzal says in his “Why I Am a Jew; A Chapter from Radical Then, Radical Now”: “I am a Jew because of our people’s passionate faith in freedom, holding that each of us is a moral agen",
+        "answer": "Rabbi Sacks writes that Judaism is a breathtaking attempt to build, out of simple acts and ordinary lives, a fragment of heaven on earth, a society of human dignity under the sovereignty of God, a home for the Divine presence. He also says: The Judai",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-139138",
+        "source_url": "https://judaism.stackexchange.com/questions/139138/how-does-halachah-relate-to-jewish-ideals-according-to-rabbi-lord-sacks-ztzl",
+        "author": "Avrohom Yitzchok",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-f6bc551fbf934021a0664480"
+        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
       },
       {
-        "id": "up-din-202004122736887",
-        "title": "שימוש בכדורי טאמס בפסח",
+        "id": "ye-121202",
+        "title": "The credibility of National revelation",
         "titles": {
-          "en": "",
+          "en": "The credibility of National revelation",
           "he": ""
         },
-        "language": "he",
-        "question": "האם כרודי טאמס למניעת צרבת כשרים לפסח?",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-202004122736887",
-        "source_url": "https://din.org.il/2020/04/12/%d7%a9%d7%99%d7%9e%d7%95%d7%a9-%d7%91%d7%9b%d7%93%d7%95%d7%a8%d7%99-%d7%98%d7%90%d7%9e%d7%a1-%d7%91%d7%a4%d7%a1%d7%97/",
-        "author": "רבני בית הוראה",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-f6bc551fbf934021a0664480"
-      },
-      {
-        "id": "up-din-201802283572880",
-        "title": "משלוח מנות לקטן",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "האם מותר לשלוח משלוח מנות ולצאת בו ידי חובה: לאבא, לאח, אחות מעל גיל בר/בת מצווה?",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-201802283572880",
-        "source_url": "https://din.org.il/2018/02/28/%d7%9e%d7%a9%d7%9c%d7%95%d7%97-%d7%9e%d7%a0%d7%95%d7%aa-%d7%9c%d7%a7%d7%98%d7%9f/",
-        "author": "Din Online",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-f6bc551fbf934021a0664480"
-      },
-      {
-        "id": "ye-2025032411194239",
-        "title": "תספורת ו/או גילוח של אבל בערב שבת של פסח שחל ביום שבת",
-        "titles": {
-          "en": "",
-          "he": "תספורת ו/או גילוח של אבל בערב שבת של פסח שחל ביום שבת"
-        },
-        "language": "he",
-        "question": "שלום רב. אימא של גיסתי נפטרה שלשום והיא יושבת שבעה עם אחיה. מאחר והשלושים יסתיימו רק בחג הפסח, וערב החג הוא יום שבת, האם בכל זאת האחים יהיו רשאים להסתפר ו/או להתגלח בערב שבת כדי שלא ייכנסו מנוולים לחג",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
+        "language": "en",
+        "question": "I was discussing the credibility of \"National Revelation\" as a standard to accept or reject proof. I am a science, mathematic and law orientated person and this threshold to accept or reject a proof i",
+        "answer": "Few points to make. The probability that Moses lied to a nation and they accepted his story without question is practically impossible. If Moses came down the mountain and lied the Jews would have never accepted the Torah. It is more likely that he w",
+        "answer_count": 2,
+        "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-2025032411194239",
-        "source_url": "https://din.org.il/2025/03/24/%d7%aa%d7%a1%d7%a4%d7%95%d7%a8%d7%aa-%d7%95-%d7%90%d7%95-%d7%92%d7%99%d7%9c%d7%95%d7%97-%d7%a9%d7%9c-%d7%90%d7%91%d7%9c-%d7%91%d7%a2%d7%a8%d7%91-%d7%a9%d7%91%d7%aa-%d7%a9%d7%9c-%d7%a4%d7%a1%d7%97/",
+        "url": "https://shekhina.org/qa.html?id=ye-121202",
+        "source_url": "https://judaism.stackexchange.com/questions/121202/the-credibility-of-national-revelation",
+        "author": "Turk Hill",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+      },
+      {
+        "id": "up-din-2020041211673915",
+        "title": "משחת שיניים בפסח",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "שלום וברכה.האם מותר בפסח לצחצח במשחת שינים שהיא לא כשרה לפסח? ומה הדין לגבי מי פה?",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-din-2020041211673915",
+        "source_url": "https://din.org.il/2020/04/12/%d7%9e%d7%a9%d7%97%d7%aa-%d7%a9%d7%99%d7%a0%d7%99%d7%99%d7%9d-%d7%91%d7%a4%d7%a1%d7%97/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-f6bc551fbf934021a0664480"
+        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
       },
       {
-        "id": "ye-151478",
-        "title": "איסור לנגוש את הלווה",
-        "titles": {
-          "en": "",
-          "he": "איסור לנגוש את הלווה"
-        },
-        "language": "he",
-        "question": "הלויתי לאדם כסף, והוא לא מחזיר לי, האם אסור לי לדרוש ממנו להחזיר לי את החוב? כתוב בשו\"ע ( חושן משפט צז ב): \" אסור לנגוש את הלווה לפרוע כשיודע שאין לו\" כלומר אם המלווה יודע שאין ללווה אפשרות לפרוע את ה",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "yeshiva",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-151478",
-        "source_url": "https://www.yeshiva.org.il/ask/151478",
-        "author": "הרב מיכאל יומטוביאן",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-f6bc551fbf934021a0664480"
-      },
-      {
-        "id": "din-url-d556218595c33be47ae966d5",
-        "title": "משחק קלפים בשבת",
+        "id": "up-din-201802276670278",
+        "title": "זמן זכר למחצית השקל – ירושלים",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום רב, רציתי לדעת אם מותר לשחק סוליטר בשבת בחפיסת קלפים ידנית, במשחק הזה הרי מסדרים בסדר יורד מספרים לפי צבעים ומספרים השאלה אם זה לא נחשב למלאכת בורר שאסורה בשבת, אני שומרת שבת מתחילה שעדיין לא שומ",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=din-url-d556218595c33be47ae966d5",
-        "source_url": "https://din.org.il/2026/04/15/%d7%9e%d7%a9%d7%97%d7%a7-%d7%a7%d7%9c%d7%a4%d7%99%d7%9d-%d7%91%d7%a9%d7%91%d7%aa/",
-        "author": "רבני בית הוראה",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-f6bc551fbf934021a0664480"
-      },
-      {
-        "id": "yeshiva-153742",
-        "title": "מדוע יש הבדל במיקום 'עננו' בתענית ציבור",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "מדוע ענינו בתענית ציבור נאמרת בחזרת הש\"ץ ברפאינו ובתפילת היחיד בשומע תפילה (נוסח ספרד, אשכנזי). מדוע יש הבדל ואין אחידות בין המיקומים?",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "yeshiva",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=yeshiva-153742",
-        "source_url": "https://www.yeshiva.org.il/ask/153742",
-        "author": "הרב נועם דביר מייזלס",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-f6bc551fbf934021a0664480"
-      },
-      {
-        "id": "up-din-210452",
-        "title": "אכילת אתרוג בשמיני עצרת – מיגו דאיתקצאי מחמת יום שעבר",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "שלום ידוע שאתרוג מוקצה כל סוכות לאכילה, כיון שמיועד למצותו. השאלה האם בשמחת תורה מותר לאשה בהריון לנגוס מהאתרוג כיון שזה כבר לא מוקצה לאכילה, או שאומרים מיגו דאתקצי מהושענא רבה שהיה עדיין אסור. ולמה. ",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-210452",
-        "source_url": "https://din.org.il/2018/09/23/%d7%90%d7%9b%d7%99%d7%9c%d7%aa-%d7%90%d7%aa%d7%a8%d7%95%d7%92-%d7%91%d7%a9%d7%9e%d7%99%d7%a0%d7%99-%d7%a2%d7%a6%d7%a8%d7%aa-%d7%9e%d7%99%d7%92%d7%95-%d7%93%d7%90%d7%99%d7%aa%d7%a7%d7%a6%d7%90%d7%99/",
-        "author": "רבני בית הדין",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-f6bc551fbf934021a0664480"
-      },
-      {
-        "id": "up-din-201612225729126",
-        "title": "נרות חנוכה כנגד המזוזה",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "שלום רב שמי דניאל ויש לי שאלה:מדוע צריך לשים את החנוכיה ליד הדלת מול המזוזה?",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-201612225729126",
-        "source_url": "https://din.org.il/2016/12/22/%d7%a0%d7%a8%d7%95%d7%aa-%d7%97%d7%a0%d7%95%d7%9b%d7%94-%d7%9b%d7%a0%d7%92%d7%93-%d7%94%d7%9e%d7%96%d7%95%d7%96%d7%94/",
-        "author": "Din Online",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-f6bc551fbf934021a0664480"
-      },
-      {
-        "id": "up-din-2020072012444573",
-        "title": "תהילים בתשעה באב",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "שלום.אני קורא מספר פרקי תהילים במשך 40 יום לזיווג. האם ניתן לקרוא בתשעה באב? תודה.",
+        "question": "שלום וברכה מחצית השקל לאשכנזים: כמה יש לתת? האם 3 חצאי שקל זה לכתחילה? והאם יש עניין בשלושה מטבעות של חצי שקל או אפשר גם שקל ועוד חצי, או אפילו מטבע של 5 שקל? בני ירושלים, מתי נותנים? במנחה בתענית אסת",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "tanach",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-2020072012444573",
-        "source_url": "https://din.org.il/2020/07/20/%d7%aa%d7%94%d7%99%d7%9c%d7%99%d7%9d-%d7%91%d7%aa%d7%a9%d7%a2%d7%94-%d7%91%d7%90%d7%91/",
+        "url": "https://shekhina.org/qa.html?id=up-din-201802276670278",
+        "source_url": "https://din.org.il/2018/02/27/%d7%96%d7%9e%d7%9f-%d7%96%d7%9b%d7%a8-%d7%9c%d7%9e%d7%97%d7%a6%d7%99%d7%aa-%d7%94%d7%a9%d7%a7%d7%9c-%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d/",
+        "author": "Din Online",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+      },
+      {
+        "id": "ye-2024102211466561",
+        "title": "השרוי בלא אישה מקיים את מצוות שמחת המועד?",
+        "titles": {
+          "en": "",
+          "he": "השרוי בלא אישה מקיים את מצוות שמחת המועד?"
+        },
+        "language": "he",
+        "question": "שלום רב לכבוד תורתו,תבורכו על כל התורה האיכותית באתר והמסירות בלב רחב. אני תמיד מצוי בתחושה שאינני משיב תודה וגמול על השפע הנדיר כאן. אני שואל להבין את מהות דברי רבותינו.נאמר עליו: אדם השרוי בלא אישה,",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "tanach",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-2024102211466561",
+        "source_url": "https://din.org.il/2024/10/22/%d7%94%d7%a9%d7%a8%d7%95%d7%99-%d7%91%d7%9c%d7%90-%d7%90%d7%99%d7%a9%d7%94-%d7%9e%d7%a7%d7%99%d7%99%d7%9d-%d7%90%d7%aa-%d7%9e%d7%a6%d7%95%d7%95%d7%aa-%d7%a9%d7%9e%d7%97%d7%aa-%d7%94%d7%9e%d7%95%d7%a2/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-f6bc551fbf934021a0664480"
+        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+      },
+      {
+        "id": "ye-151424",
+        "title": "אמרתי לעצמי שאתן כסף לצדקה ואני כעת לא רוצה",
+        "titles": {
+          "en": "",
+          "he": "אמרתי לעצמי שאתן כסף לצדקה ואני כעת לא רוצה"
+        },
+        "language": "he",
+        "question": "שלום כבוד הרב אני פעם הבנתי שאם אדם אומר משהו בפה הוא חייב לקיים. פעם סיפרה לנו המחנכת שלנו על זה שהכסף שהיא קיבלה מהוריה היא שמה בצדקה כשהיא הייתה צעירה יותר. בקיץ הקודם אמא שלי \"העסיקה\" אותי וקיבלתי",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "yeshiva",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-151424",
+        "source_url": "https://www.yeshiva.org.il/ask/151424",
+        "author": "הרב דניאל קירש",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+      },
+      {
+        "id": "din-url-d46b0423cf08d565db8465fe",
+        "title": "שימוש וניקוי עדשות מגע קשות ורכות בשבת",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "בס\"ד שלום כבוד הרבנים. אני משתמש בעדשות מגע קשות. לאחר השימוש חייב להוציא אותם מהעין ולנקות אותן על ידי שפשופן בסבון מיוחד לעדשות שכאלה ולאחר מכן לטפטף עליהן תמיסה מיוחדת, נפרדת, על מנת להסיר את הסבון",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=din-url-d46b0423cf08d565db8465fe",
+        "source_url": "https://din.org.il/2023/04/17/%d7%a9%d7%99%d7%9e%d7%95%d7%a9-%d7%95%d7%a0%d7%99%d7%a7%d7%95%d7%99-%d7%a2%d7%93%d7%a9%d7%95%d7%aa-%d7%9e%d7%92%d7%a2-%d7%a7%d7%a9%d7%95%d7%aa-%d7%95%d7%a8%d7%9b%d7%95%d7%aa-%d7%91%d7%a9%d7%91%d7%aa/",
+        "author": "הרב ירוחם ארלנגר‎",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+      },
+      {
+        "id": "yeshiva-153728",
+        "title": "הזורק תינוק מראש הגג",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "שלום הרב, רציתי לדעת מה ההלכה במחלוקת בבבא קמא של \"הזורק תינוק מראש הגג ובא אחר וקבלו בסיף\"? ולמה? תודה רבה!",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "yeshiva",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=yeshiva-153728",
+        "source_url": "https://www.yeshiva.org.il/ask/153728",
+        "author": "הרב חיים שרייבר",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+      },
+      {
+        "id": "up-din-209523",
+        "title": "אופן השברים – קול ישר או נשבר / שיעור אורך השברים",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "שלום לגבי תקיעות שופר בעניין שברים מי שעושה שברים באורך כראוי כל שבר עם הפסק ביניהם של חצי שנייה לערך והצליל שלהם ישר דהיינו כך טווו…טווו…טווו… ולא טו-הו, טו-הו, טו-הו יוצא ידי חובה בזה ואם אפשר מקורו",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-din-209523",
+        "source_url": "https://din.org.il/2018/09/13/%d7%90%d7%95%d7%a4%d7%9f-%d7%94%d7%a9%d7%91%d7%a8%d7%99%d7%9d-%d7%a7%d7%95%d7%9c-%d7%99%d7%a9%d7%a8-%d7%90%d7%95-%d7%a0%d7%a9%d7%91%d7%a8-%d7%a9%d7%99%d7%a2%d7%95%d7%a8-%d7%90%d7%95%d7%a8%d7%9a/",
+        "author": "הרב ירוחם ארלנגר‎",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+      },
+      {
+        "id": "up-din-2016121914258200",
+        "title": "אכסנאי בחנוכה",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "שלום רב מה הדין בענין נרות חנוכה במקרה הבא כשהבעל נוסע לחוץ לארץ ועקב כך אשתו תהיה אצל האמא שלה. הוא בודאי ידליק בברכה בחוץ לארץ אבל מה הדין עם האשה האם היא צריכה להדליק לעצמה אצל האמא או אולי היא יכו",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-din-2016121914258200",
+        "source_url": "https://din.org.il/2016/12/19/%d7%90%d7%9b%d7%a1%d7%a0%d7%90%d7%99-%d7%91%d7%97%d7%a0%d7%95%d7%9b%d7%94/",
+        "author": "Din Online",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+      },
+      {
+        "id": "up-din-2020071911429030",
+        "title": "בניית שולחן בשלושת השבועות",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "האם מותר לבנות שולחן של איקאה היום? או שאסור בשלושת השבועות?",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-din-2020071911429030",
+        "source_url": "https://din.org.il/2020/07/19/%d7%91%d7%a0%d7%99%d7%99%d7%aa-%d7%a9%d7%95%d7%9c%d7%97%d7%9f-%d7%91%d7%a9%d7%9c%d7%95%d7%a9%d7%aa-%d7%94%d7%a9%d7%91%d7%95%d7%a2%d7%95%d7%aa/",
+        "author": "רבני בית הוראה",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
       }
     ]
   }
