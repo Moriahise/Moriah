@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-16T03:42:50Z",
+  "checked_at": "2026-12-16T15:21:46Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -15,23 +15,23 @@
   "status": {
     "music": {
       "state": "ok",
-      "checked_at": "2026-12-16T03:42:50Z"
+      "checked_at": "2026-12-16T15:21:46Z"
     },
     "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-16T03:42:50Z"
+      "checked_at": "2026-12-16T15:21:46Z"
     },
     "shiurim": {
       "state": "ok",
-      "checked_at": "2026-12-16T03:42:50Z"
+      "checked_at": "2026-12-16T15:21:46Z"
     },
     "daf": {
       "state": "ok",
-      "checked_at": "2026-12-16T03:42:50Z"
+      "checked_at": "2026-12-16T15:21:46Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-16T03:42:50Z"
+      "checked_at": "2026-12-16T15:21:46Z"
     }
   },
   "music": [
@@ -10002,6 +10002,20 @@
         "target_shabbat": "2026-12-12",
         "category": "zohar",
         "url": "https://moriahise.github.io/Zohar/shiur/5787-2026-12-12/"
+      },
+      {
+        "id": "5787-2026-12-19",
+        "title": {
+          "en": "Approach, nourishment and a future held in tears",
+          "he": "גישה, מזון ועתיד הנישא בדמעות"
+        },
+        "parashah": {
+          "en": "Vayigash",
+          "he": "ויגש"
+        },
+        "target_shabbat": "2026-12-19",
+        "category": "zohar",
+        "url": "https://moriahise.github.io/Zohar/shiur/5787-2026-12-19/"
       }
     ],
     "weeks": [
@@ -52338,6 +52352,20 @@
         "url": "https://moriahise.github.io/Shiurim/shiur/5787-2026-12-12/"
       },
       {
+        "id": "5787-2026-12-19",
+        "title": {
+          "en": "Vayigash — From Plea to Providence",
+          "he": "ויגש — מן התחינה אל ההשגחה"
+        },
+        "parashah": {
+          "en": "Vayigash",
+          "he": "ויגש"
+        },
+        "target_shabbat": "2026-12-19",
+        "category": "tanach",
+        "url": "https://moriahise.github.io/Shiurim/shiur/5787-2026-12-19/"
+      },
+      {
         "id": "5785-01-bereshit",
         "title": {
           "en": "The first threshold",
@@ -55592,7 +55620,7 @@
     ]
   },
   "qa": {
-    "release": "v1-2f204b4a0fc7606ba5e82b01",
+    "release": "v1-dda76897130da558d3c04527",
     "total": 71090,
     "cards": [
       {
@@ -55614,7 +55642,7 @@
         "author": "Dov",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+        "snapshot": "v1-dda76897130da558d3c04527"
       },
       {
         "id": "ye-85838",
@@ -55635,7 +55663,7 @@
         "author": "sabbahillel",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+        "snapshot": "v1-dda76897130da558d3c04527"
       },
       {
         "id": "ye-68747",
@@ -55656,7 +55684,7 @@
         "author": "HaLeiVi",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+        "snapshot": "v1-dda76897130da558d3c04527"
       },
       {
         "id": "ye-51384",
@@ -55677,7 +55705,7 @@
         "author": "MTL",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+        "snapshot": "v1-dda76897130da558d3c04527"
       },
       {
         "id": "ye-32018",
@@ -55698,7 +55726,7 @@
         "author": "msh210",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+        "snapshot": "v1-dda76897130da558d3c04527"
       },
       {
         "id": "ye-15891",
@@ -55719,7 +55747,7 @@
         "author": "Y M Goldstein",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+        "snapshot": "v1-dda76897130da558d3c04527"
       },
       {
         "id": "up-aish-90910",
@@ -55740,7 +55768,7 @@
         "author": "Aish.com Staff",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+        "snapshot": "v1-dda76897130da558d3c04527"
       },
       {
         "id": "ye-139138",
@@ -55761,7 +55789,7 @@
         "author": "Avrohom Yitzchok",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+        "snapshot": "v1-dda76897130da558d3c04527"
       },
       {
         "id": "ye-121202",
@@ -55782,7 +55810,7 @@
         "author": "Turk Hill",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+        "snapshot": "v1-dda76897130da558d3c04527"
       },
       {
         "id": "up-din-2020041211673915",
@@ -55803,7 +55831,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+        "snapshot": "v1-dda76897130da558d3c04527"
       },
       {
         "id": "up-din-201802276670278",
@@ -55824,7 +55852,7 @@
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+        "snapshot": "v1-dda76897130da558d3c04527"
       },
       {
         "id": "ye-2024102211466561",
@@ -55845,7 +55873,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+        "snapshot": "v1-dda76897130da558d3c04527"
       },
       {
         "id": "ye-151424",
@@ -55866,7 +55894,7 @@
         "author": "הרב דניאל קירש",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+        "snapshot": "v1-dda76897130da558d3c04527"
       },
       {
         "id": "din-url-d46b0423cf08d565db8465fe",
@@ -55887,7 +55915,7 @@
         "author": "הרב ירוחם ארלנגר‎",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+        "snapshot": "v1-dda76897130da558d3c04527"
       },
       {
         "id": "yeshiva-153728",
@@ -55908,7 +55936,7 @@
         "author": "הרב חיים שרייבר",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+        "snapshot": "v1-dda76897130da558d3c04527"
       },
       {
         "id": "up-din-209523",
@@ -55929,7 +55957,7 @@
         "author": "הרב ירוחם ארלנגר‎",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+        "snapshot": "v1-dda76897130da558d3c04527"
       },
       {
         "id": "up-din-2016121914258200",
@@ -55950,7 +55978,7 @@
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+        "snapshot": "v1-dda76897130da558d3c04527"
       },
       {
         "id": "up-din-2020071911429030",
@@ -55971,7 +55999,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-2f204b4a0fc7606ba5e82b01"
+        "snapshot": "v1-dda76897130da558d3c04527"
       }
     ]
   }
