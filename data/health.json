@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T15:21:33Z",
+  "checked_at": "2026-12-16T15:23:03Z",
   "state": "ok",
   "fresh_news_36h": 360,
   "working_news_sources": 12,
@@ -8,7 +8,7 @@
   "source_status": [
     {
       "id": "jpost",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "ok",
       "items": 30,
       "error": null,
@@ -21,14 +21,14 @@
         }
       ],
       "feed_url": "https://www.jpost.com/rss/rssfeedsisraelnews.aspx",
-      "last_success_at": "2026-12-16T15:21:33Z",
+      "last_success_at": "2026-12-16T15:23:03Z",
       "latest_at": "2026-12-16T14:24:58Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "jpost-judaism",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "stale",
       "items": 19,
       "error": "Publisher feed is reachable but its entries are old; alternatives were checked.",
@@ -54,7 +54,7 @@
     },
     {
       "id": "jpost-culture",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "ok",
       "items": 30,
       "error": null,
@@ -67,14 +67,14 @@
         }
       ],
       "feed_url": "https://www.jpost.com/rss/rssfeedsculture.aspx",
-      "last_success_at": "2026-12-16T15:21:33Z",
+      "last_success_at": "2026-12-16T15:23:03Z",
       "latest_at": "2026-12-16T13:06:47Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "toi",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "unavailable",
       "items": 0,
       "error": "HTTPError: HTTP Error 403: Forbidden",
@@ -89,7 +89,7 @@
     },
     {
       "id": "zman",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "unavailable",
       "items": 0,
       "error": "HTTPError: HTTP Error 403: Forbidden",
@@ -104,7 +104,7 @@
     },
     {
       "id": "ynet",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "ok",
       "items": 30,
       "error": null,
@@ -117,14 +117,14 @@
         }
       ],
       "feed_url": "https://www.ynet.co.il/Integration/StoryRss2.xml",
-      "last_success_at": "2026-12-16T15:21:33Z",
+      "last_success_at": "2026-12-16T15:23:03Z",
       "latest_at": "2026-12-16T15:15:53Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "ynetnews",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "ok",
       "items": 30,
       "error": null,
@@ -137,14 +137,14 @@
         }
       ],
       "feed_url": "https://www.ynetnews.com/Integration/StoryRss3082.xml",
-      "last_success_at": "2026-12-16T15:21:33Z",
+      "last_success_at": "2026-12-16T15:23:03Z",
       "latest_at": "2026-12-15T10:11:16Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yedioth",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "directory",
       "items": 0,
       "error": "No publisher-advertised feed found",
@@ -152,7 +152,7 @@
     },
     {
       "id": "maariv",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "ok",
       "items": 20,
       "error": null,
@@ -165,14 +165,14 @@
         }
       ],
       "feed_url": "https://www.maariv.co.il/Rss/RssFeedsNews",
-      "last_success_at": "2026-12-16T15:21:33Z",
+      "last_success_at": "2026-12-16T15:23:03Z",
       "latest_at": "2026-12-16T15:20:21Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "globes",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -181,18 +181,18 @@
           "url": "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2",
           "state": "valid",
           "items": 15,
-          "latest_at": "2026-12-16T14:52:00Z"
+          "latest_at": "2026-12-16T15:07:00Z"
         }
       ],
       "feed_url": "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2",
-      "last_success_at": "2026-12-16T15:21:33Z",
-      "latest_at": "2026-12-16T14:52:00Z",
+      "last_success_at": "2026-12-16T15:23:03Z",
+      "latest_at": "2026-12-16T15:07:00Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "calcalist",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "unavailable",
       "items": 0,
       "error": "HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found",
@@ -231,7 +231,7 @@
     },
     {
       "id": "themarker",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "unavailable",
       "items": 0,
       "error": "ValueError: No dated entries from the last 21 days; ValueError: DTD/entity XML rejected",
@@ -250,7 +250,7 @@
     },
     {
       "id": "israelhayom",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "ok",
       "items": 100,
       "error": null,
@@ -263,14 +263,14 @@
         }
       ],
       "feed_url": "https://www.israelhayom.co.il/rss",
-      "last_success_at": "2026-12-16T15:21:33Z",
+      "last_success_at": "2026-12-16T15:23:03Z",
       "latest_at": "2026-12-16T15:14:25Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "hamodia",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "unavailable",
       "items": 0,
       "error": "HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found",
@@ -289,7 +289,7 @@
     },
     {
       "id": "yated",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "stale",
       "items": 10,
       "error": "Publisher feed is reachable but its entries are old; alternatives were checked.",
@@ -314,7 +314,7 @@
     },
     {
       "id": "besheva",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "directory",
       "items": 0,
       "error": "No publisher-advertised feed found",
@@ -322,7 +322,7 @@
     },
     {
       "id": "arutz7",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "ok",
       "items": 20,
       "error": null,
@@ -335,14 +335,14 @@
         }
       ],
       "feed_url": "https://www.inn.co.il/Rss.aspx?act=.1",
-      "last_success_at": "2026-12-16T15:21:33Z",
+      "last_success_at": "2026-12-16T15:23:03Z",
       "latest_at": "2026-12-16T15:00:08Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "inn-en",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "ok",
       "items": 10,
       "error": null,
@@ -355,14 +355,14 @@
         }
       ],
       "feed_url": "https://www.israelnationalnews.com/Rss.aspx",
-      "last_success_at": "2026-12-16T15:21:33Z",
+      "last_success_at": "2026-12-16T15:23:03Z",
       "latest_at": "2026-12-16T15:09:30Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "makorrishon",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "unavailable",
       "items": 0,
       "error": "HTTPError: HTTP Error 403: Forbidden",
@@ -376,7 +376,7 @@
     },
     {
       "id": "kan",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "ok",
       "items": 38,
       "error": null,
@@ -389,14 +389,14 @@
         }
       ],
       "feed_url": "https://www.kan.org.il/api/newsflash/v2/Newsflash",
-      "last_success_at": "2026-12-16T15:21:33Z",
+      "last_success_at": "2026-12-16T15:23:03Z",
       "latest_at": "2026-12-16T14:50:11Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "keshet12",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "directory",
       "items": 0,
       "error": "No publisher-advertised feed found",
@@ -404,7 +404,7 @@
     },
     {
       "id": "reshet13",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "directory",
       "items": 0,
       "error": "No publisher-advertised feed found",
@@ -412,7 +412,7 @@
     },
     {
       "id": "now14",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "unavailable",
       "items": 0,
       "error": "HTTPError: HTTP Error 403: Forbidden",
@@ -427,7 +427,7 @@
     },
     {
       "id": "kankids",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "directory",
       "items": 0,
       "error": "No publisher-advertised feed found",
@@ -435,7 +435,7 @@
     },
     {
       "id": "makan",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "directory",
       "items": 0,
       "error": "No publisher-advertised feed found",
@@ -443,7 +443,7 @@
     },
     {
       "id": "knesset-tv",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "directory",
       "items": 0,
       "error": "No publisher-advertised feed found",
@@ -451,7 +451,7 @@
     },
     {
       "id": "i24news",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "directory",
       "items": 0,
       "error": "No publisher-advertised feed found",
@@ -459,7 +459,7 @@
     },
     {
       "id": "channel9",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "ok",
       "items": 50,
       "error": null,
@@ -472,14 +472,14 @@
         }
       ],
       "feed_url": "https://www.9tv.co.il/rss/mainfeed",
-      "last_success_at": "2026-12-16T15:21:33Z",
+      "last_success_at": "2026-12-16T15:23:03Z",
       "latest_at": "2026-12-16T15:00:16Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "jta",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "ok",
       "items": 20,
       "error": null,
@@ -492,14 +492,14 @@
         }
       ],
       "feed_url": "https://www.jta.org/feed",
-      "last_success_at": "2026-12-16T15:21:33Z",
+      "last_success_at": "2026-12-16T15:23:03Z",
       "latest_at": "2026-12-16T13:30:51Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yt-kan11",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -512,14 +512,14 @@
         }
       ],
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKqFqiCe1dCUxRe0_YNZ6gg",
-      "last_success_at": "2026-12-16T15:21:33Z",
+      "last_success_at": "2026-12-16T15:23:03Z",
       "latest_at": "2026-12-15T20:55:38Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yt-kannews",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -532,14 +532,14 @@
         }
       ],
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_HwfTAcjBESKZRJq6BTCpg",
-      "last_success_at": "2026-12-16T15:21:33Z",
+      "last_success_at": "2026-12-16T15:23:03Z",
       "latest_at": "2026-12-16T13:46:23Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yt-kankids",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -552,14 +552,14 @@
         }
       ],
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_fUfLFo31WTFZPxgr1EcLA",
-      "last_success_at": "2026-12-16T15:21:33Z",
+      "last_success_at": "2026-12-16T15:23:03Z",
       "latest_at": "2026-12-16T13:00:09Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yt-makan33",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -572,14 +572,14 @@
         }
       ],
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0_B_wGJuCn9YktQ0mEuHAQ",
-      "last_success_at": "2026-12-16T15:21:33Z",
+      "last_success_at": "2026-12-16T15:23:03Z",
       "latest_at": "2026-12-16T10:00:07Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yt-reshet13",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -592,14 +592,14 @@
         }
       ],
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOyYs3ZtsGMmt3L5eaywsXA",
-      "last_success_at": "2026-12-16T15:21:33Z",
+      "last_success_at": "2026-12-16T15:23:03Z",
       "latest_at": "2026-12-16T12:00:35Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yt-channel9",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -612,14 +612,14 @@
         }
       ],
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCixtbfonx_QIjS1DB96zcFg",
-      "last_success_at": "2026-12-16T15:21:33Z",
+      "last_success_at": "2026-12-16T15:23:03Z",
       "latest_at": "2026-12-15T23:04:41Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yt-i24en",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -632,14 +632,14 @@
         }
       ],
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvHDpsWKADrDia0c99X37vg",
-      "last_success_at": "2026-12-16T15:21:33Z",
+      "last_success_at": "2026-12-16T15:23:03Z",
       "latest_at": "2026-12-16T15:00:26Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yt-knesset",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -652,14 +652,14 @@
         }
       ],
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4elaDPpw25TipG2U33paLA",
-      "last_success_at": "2026-12-16T15:21:33Z",
+      "last_success_at": "2026-12-16T15:23:03Z",
       "latest_at": "2026-12-16T12:36:07Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yt-n12",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "unavailable",
       "items": 0,
       "error": "ValueError: No dated entries from the last 21 days",
@@ -673,7 +673,7 @@
     },
     {
       "id": "yt-now14",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -686,14 +686,14 @@
         }
       ],
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKEImtWikw9usC1pl_9m1nQ",
-      "last_success_at": "2026-12-16T15:21:33Z",
+      "last_success_at": "2026-12-16T15:23:03Z",
       "latest_at": "2026-12-16T14:39:40Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yt-knesset-tv",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -706,14 +706,14 @@
         }
       ],
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpjNXONNE-JUz7QACB1Cgcw",
-      "last_success_at": "2026-12-16T15:21:33Z",
+      "last_success_at": "2026-12-16T15:23:03Z",
       "latest_at": "2026-12-16T12:57:45Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yt-i24he",
-      "checked_at": "2026-12-16T15:21:33Z",
+      "checked_at": "2026-12-16T15:23:03Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -726,7 +726,7 @@
         }
       ],
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCisowXt5wZkp2sR3rFh9lnQ",
-      "last_success_at": "2026-12-16T15:21:33Z",
+      "last_success_at": "2026-12-16T15:23:03Z",
       "latest_at": "2026-12-16T14:05:06Z",
       "recovered": false,
       "recovery": "primary"
@@ -737,7 +737,7 @@
     "videos": 72,
     "active_sources": 23,
     "configured_sources": 41,
-    "translated_news": 351
+    "translated_news": 350
   },
   "translation_errors": []
 }
