@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-17T20:33:31Z",
+  "checked_at": "2026-12-18T05:15:35Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -13,25 +13,25 @@
     "qa_per_language": 9
   },
   "status": {
+    "music": {
+      "state": "ok",
+      "checked_at": "2026-12-18T05:15:35Z"
+    },
     "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-17T20:33:31Z"
-    },
-    "shiurim": {
-      "state": "ok",
-      "checked_at": "2026-12-17T20:33:31Z"
+      "checked_at": "2026-12-18T05:15:35Z"
     },
     "daf": {
       "state": "ok",
-      "checked_at": "2026-12-17T20:33:31Z"
+      "checked_at": "2026-12-18T05:15:35Z"
     },
-    "music": {
+    "shiurim": {
       "state": "ok",
-      "checked_at": "2026-12-17T20:33:31Z"
+      "checked_at": "2026-12-18T05:15:35Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-17T20:33:31Z"
+      "checked_at": "2026-12-18T05:15:35Z"
     }
   },
   "music": [
@@ -55620,386 +55620,386 @@
     ]
   },
   "qa": {
-    "release": "v1-f19bdd0b0ce4055daa9782c6",
-    "total": 71091,
+    "release": "v1-47490735cd4746ac30260702",
+    "total": 71092,
     "cards": [
       {
-        "id": "ye-101422",
-        "title": "Can one study Torah having drunk wine/being intoxicated?",
+        "id": "ye-101394",
+        "title": "Why is Hashem being separate from his creation a more acceptable belief than His creation being within Him?",
         "titles": {
-          "en": "Can one study Torah having drunk wine/being intoxicated?",
+          "en": "Why is Hashem being separate from his creation a more acceptable belief than His creation being within Him?",
           "he": ""
         },
         "language": "en",
-        "question": "As explained in this post ( How much alcohol does one need to consume in order to be halachically drunk or intoxicated? ), Gemara presents definitions of having drunk wine and being intoxicated. It an",
-        "answer": "The Gemara ( Krisus 13b ) says that it is forbidden to declare the Halacha and to expound on the meaning of the Pesukim that have Halachic repercussions ( see Rashi )when drunk. But can learn a Mishna since it is without intent to derive Halacha as w",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-101422",
-        "source_url": "https://judaism.stackexchange.com/questions/101422/can-one-study-torah-having-drunk-wine-being-intoxicated",
-        "author": "user15464",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-f19bdd0b0ce4055daa9782c6"
-      },
-      {
-        "id": "ye-85802",
-        "title": "Adjusting Potentiometer on Yom Tov (eg. oven temperature)",
-        "titles": {
-          "en": "Adjusting Potentiometer on Yom Tov (eg. oven temperature)",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Can someone point me in the direction of some Halachic sources to research the subject of potentiometers on Yom Tov? In the case of an oven, I had the understanding that as long as the fire was on the",
-        "answer": "The situation is that the rheostat must be a continuous setting situation (analogous to a gas stove with the flame already on). If the dial causes the switch to click from one setting to another, then it is forbidden. Similarly, if an indicator light",
+        "question": "I've read and been told that Hashem is separate from his creation because he is infinite and therefore he can't have the finite objects of the universe be a part of him. He must be uniform. I've also ",
+        "answer": "By \"His creation being within Him\", I assume you mean panentheism. Pantheism is the belief that the universe is god. This would be heretical. (Ask the court that excommunicated Spinoza.) Pan en theism (with an extra \"en\" in the middle) is the belief ",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-85802",
-        "source_url": "https://judaism.stackexchange.com/questions/85802/adjusting-potentiometer-on-yom-tov-eg-oven-temperature",
+        "url": "https://shekhina.org/qa.html?id=ye-101394",
+        "source_url": "https://judaism.stackexchange.com/questions/101394/why-is-hashem-being-separate-from-his-creation-a-more-acceptable-belief-than-his",
+        "author": "Micha Berger",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-47490735cd4746ac30260702"
+      },
+      {
+        "id": "ye-85758",
+        "title": "Why did Yonah not command circumcision on the people of Ninevah, especially in the light of the message of Teshuvah?",
+        "titles": {
+          "en": "Why did Yonah not command circumcision on the people of Ninevah, especially in the light of the message of Teshuvah?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Why did Yonah not command circumcision on the people of Ninevah, especially in the light of the message of Teshuvah? Whether for the purpose of Teshuvah or not, Joseph did command circumcision on the ",
+        "answer": "The people of Ninveh weren't Jewish. They weren't obligated in circumcision, and thus circumcision wouldn't do anything for them, spiritually. Circumcision is not a component of repentance. (Well, except for a Jew who was obligated and has so far opt",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-85758",
+        "source_url": "https://judaism.stackexchange.com/questions/85758/why-did-yonah-not-command-circumcision-on-the-people-of-ninevah-especially-in-t",
+        "author": "Shalom",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-47490735cd4746ac30260702"
+      },
+      {
+        "id": "ye-68670",
+        "title": "Is there anywhere in the Torah,where Hashem tells someone to get married to another?",
+        "titles": {
+          "en": "Is there anywhere in the Torah,where Hashem tells someone to get married to another?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Is there anywhere in the Torah,where Hashem tells someone to get married to another? What if someone said to you: Hashem or an angel told me ,that we are getting married? Is there anything in the Talm",
+        "answer": "Perhaps you are thinking of the navi Hoshea who was commanded to marry and whose prophesy involved this. However, this was because Hashem wanted to teach Hoshea a lesson. Hoshea could not bring himself to divorce his (apparently) unfaithful wife. If ",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "tanach",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-68670",
+        "source_url": "https://judaism.stackexchange.com/questions/68670/is-there-anywhere-in-the-torah-where-hashem-tells-someone-to-get-married-to-anot",
         "author": "sabbahillel",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-f19bdd0b0ce4055daa9782c6"
+        "snapshot": "v1-47490735cd4746ac30260702"
       },
       {
-        "id": "ye-68701",
-        "title": "How to attain Humility",
+        "id": "ye-51337",
+        "title": "Objective reasoning beyond feelings",
         "titles": {
-          "en": "How to attain Humility",
+          "en": "Objective reasoning beyond feelings",
           "he": ""
         },
         "language": "en",
-        "question": "In the beginning of the Ramban's letter to his son, he talks about the importance of not getting angry, and that this will lead to humility. He says that a person should \"speak gently to all people at",
-        "answer": "in shaarei kedusha Rav Chaim Vital says anger and arrogance are two sides of the same coin. so the first part is to get rid of arrogance (which is the first step to humility) while the second half is to go deeper into the trait of humility. (a sort o",
+        "question": "I was learning recently Tosefos in Avodah Zarah and I came to the statement from Kidushin (20a) ניזבין אינש ברתיה ולא ניזיף בריביתא. מאי טעמא? ברתיה מגרעא ונפקא, והא מוספא ואזלא A person should rather",
+        "answer": "I suspect you're not aware what is involved in the sale of a daughter. The daughter is not sold into slavery . She is essentially being given up for adoption, to use a modern parallel. The aim of the sale is to have her marry the buyer or one of his ",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-68701",
-        "source_url": "https://judaism.stackexchange.com/questions/68701/how-to-attain-humility",
-        "author": "ray",
+        "url": "https://shekhina.org/qa.html?id=ye-51337",
+        "source_url": "https://judaism.stackexchange.com/questions/51337/objective-reasoning-beyond-feelings",
+        "author": "Danny Schoemann",
         "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-f19bdd0b0ce4055daa9782c6"
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-47490735cd4746ac30260702"
       },
       {
-        "id": "ye-51361",
-        "title": "Why didn't the Israelites fight against being enslaved?",
+        "id": "ye-31964",
+        "title": "Lubavitcher Rebbe's view on Rashi",
         "titles": {
-          "en": "Why didn't the Israelites fight against being enslaved?",
+          "en": "Lubavitcher Rebbe's view on Rashi",
           "he": ""
         },
         "language": "en",
-        "question": "In Parashat Shemot, the pasuk says וַיֹּאמֶר, אֶל-עַמּוֹ: הִנֵּה, עַם בְּנֵי יִשְׂרָאֵל--רַב וְעָצוּם, מִמֶּנּוּ Pharaoh was, for whatever reason, worried that the Israelites had become more numerous ",
-        "answer": "As usual, Mefarshim quoted are from here : Part 1: Were the Jews actually greater in number than the Egyptians? Ralbag, Chizkuni, R\"A Ben Harambam and others explain that obviously the Jewish population had not grown larger than the population of the",
+        "question": "The Lubavitcher Rebbe's view on Rashi is that he is completely and utterly pshat . His main source for this is Rashi's own statement ( Genesis 3:8 ) \"ואני לא באתי אלא לפשוטו של מקרא,\" \"I only came to ",
+        "answer": "Shmuel Brin's answer really covers the question as asked. However, the concept was explored and developed much further, which you can access with the Sefer כללי רש\"י by seeing the points and checking the sources that it brings. It also brings there t",
         "answer_count": 3,
         "provider": "miyodeya",
         "category": "tanach",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-51361",
-        "source_url": "https://judaism.stackexchange.com/questions/51361/why-didnt-the-israelites-fight-against-being-enslaved",
-        "author": "רבות מחשבות",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-f19bdd0b0ce4055daa9782c6"
-      },
-      {
-        "id": "ye-31989",
-        "title": "Can I keep a siddur in my wallet?",
-        "titles": {
-          "en": "Can I keep a siddur in my wallet?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Many people have small siddurs that they use for Mincha and Marriv which they keep in their wallets. I happen to keep my wallet in my back pocket. If I pick up a siddur like this, am I able to keep it",
-        "answer": "According to Rav David Law, which now is the Rav Rashi of Israel, no. His source is in Berachot (18a) which says that someone who brings bones or a Sefer Torah from place to place on his animal should not sit on them even if they are in a container (",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-31989",
-        "source_url": "https://judaism.stackexchange.com/questions/31989/can-i-keep-a-siddur-in-my-wallet",
-        "author": "LeeNeverGup",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-f19bdd0b0ce4055daa9782c6"
-      },
-      {
-        "id": "ye-15859",
-        "title": "How did Shaul consult the Urim and Tumim?",
-        "titles": {
-          "en": "How did Shaul consult the Urim and Tumim?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "During the events of chapters 27 –31 of I Sh'muel ( David 's stay among the P'lishtim ), David had the Urim V'sumim with him, as is clear from 23 :2–6 and from 30 :7–8. Yet in 28 :6, Shaul consults Ha",
-        "answer": "Ibn Ezra ( Shemot 28:6 Peirush Aroch ) suggests that someone who was familiar with asking through the Urim VeTumim would be capable of getting answers on occasion from the Ephod. (I think he is referring to the two stones on the shoulders that clippe",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-15859",
-        "source_url": "https://judaism.stackexchange.com/questions/15859/how-did-shaul-consult-the-urim-and-tumim",
-        "author": "Double AA",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-f19bdd0b0ce4055daa9782c6"
-      },
-      {
-        "id": "up-aish-90901",
-        "title": "How God Created",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "en",
-        "question": "I understand that God does not have a physical being, but only a spiritual being. What I don't understand is how any entity without any physical being can be responsible for the creation of the planet",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "aish",
-        "category": "general",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-aish-90901",
-        "source_url": "https://aish.com/how-god-created/",
-        "author": "Aish.com Staff",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-f19bdd0b0ce4055daa9782c6"
-      },
-      {
-        "id": "ye-139102",
-        "title": "Electricity on Yom Tov",
-        "titles": {
-          "en": "Electricity on Yom Tov",
-          "he": ""
-        },
-        "language": "en",
-        "question": "What’s the difference between Yom Tov and Shabbat with respect to electricity? Are they not mostly the same with regard to Halacha, and why do they allow it on Yom Tov, and not Shabbat; same rules wit",
-        "answer": "Electricity on Yom tov, like Shabbat, is prohibited by many poskim. On Yom tov, there are Halachic leniencies regarding making flames from an existing fire, but that is not the only issue presented. Creating a new fire (like say turning on an incande",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-139102",
-        "source_url": "https://judaism.stackexchange.com/questions/139102/electricity-on-yom-tov",
-        "author": "Man of faith",
+        "url": "https://shekhina.org/qa.html?id=ye-31964",
+        "source_url": "https://judaism.stackexchange.com/questions/31964/lubavitcher-rebbes-view-on-rashi",
+        "author": "Yishai",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-f19bdd0b0ce4055daa9782c6"
+        "snapshot": "v1-47490735cd4746ac30260702"
       },
       {
-        "id": "ye-121163",
-        "title": "Who are the \"Men from far away\" mentioned in Zechariah 6:15?",
+        "id": "ye-15823",
+        "title": "Why usury or interest on loan is illegal within Jews and legal for non-Jews",
         "titles": {
-          "en": "Who are the \"Men from far away\" mentioned in Zechariah 6:15?",
+          "en": "Why usury or interest on loan is illegal within Jews and legal for non-Jews",
           "he": ""
         },
         "language": "en",
-        "question": "וּרְחוֹקִ֣ים ׀ יָבֹ֗אוּ וּבָנוּ֙ בְּהֵיכַ֣ל יְהוָ֔ה וִידַעְתֶּ֕ם כִּֽי־יְהוָ֥ה צְבָא֖וֹת שְׁלָחַ֣נִי אֲלֵיכֶ֑ם וְהָיָה֙ אִם־שָׁמ֣וֹעַ תִּשְׁמְע֔וּן בְּק֖וֹל יְהוָ֥ה אֱלֹהֵיכֶֽם׃ (ס) Men from far away ",
-        "answer": "The commentary Radak offers two explanations: ורחוקים. מגויי הארצות יבואו מארץ רחוקה לבנות בהיכל ה' כלומר להתנדב לבנין הבית ואפשר שהיה זה בימי הורדוס בבנין הגדול שבנה בבית המקדש וי\"מ ורחוקים על ישראל המפוזרים בגלות בארץ רחוקה: Non-Jews from distant l",
-        "answer_count": 1,
+        "question": "Possible Duplicate: Are we allowed to charge interest or not? Any action or deed which is not considered ethical for ourselves, should also apply on others as well. Also throughout the known history o",
+        "answer": "As I understand it, One is legally allowed to make money from his money. Just like one can rent houses and cars, one can rent money. The only reason one cannot charge interest from a Jew is because all Jews are family, and one doesn't charge interest",
+        "answer_count": 2,
         "provider": "miyodeya",
         "category": "history",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-121163",
-        "source_url": "https://judaism.stackexchange.com/questions/121163/who-are-the-men-from-far-away-mentioned-in-zechariah-615",
-        "author": "N.T.",
+        "url": "https://shekhina.org/qa.html?id=ye-15823",
+        "source_url": "https://judaism.stackexchange.com/questions/15823/why-usury-or-interest-on-loan-is-illegal-within-jews-and-legal-for-non-jews",
+        "author": "ertert3terte",
         "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-f19bdd0b0ce4055daa9782c6"
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-47490735cd4746ac30260702"
       },
       {
-        "id": "up-din-202004101833745",
-        "title": "כשרות לפסח",
+        "id": "up-aish-90777",
+        "title": "Suicide",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "en",
+        "question": "A guy who works at the same company just committed suicide. Some people are saying that this is a terrible crime, while others say it's okay because he didn't harm anyone. Can help put this into persp",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "aish",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-aish-90777",
+        "source_url": "https://aish.com/suicide/",
+        "author": "Aish.com Staff",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-47490735cd4746ac30260702"
+      },
+      {
+        "id": "ye-139060",
+        "title": "Are there more sources which say \"foreign thoughts\" are harmless if they are not \"yours\"?",
+        "titles": {
+          "en": "Are there more sources which say \"foreign thoughts\" are harmless if they are not \"yours\"?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "I have found here in the אגרא דכלה https://www.sefaria.org/Agra_DeKala,_Re'eh.14 that if there is no intention behind a foreign thought you are not to push it away but rather elevate it. I have some p",
+        "answer": "This is referring to a tzaddik who has already elevated himself beyond such thoughts: כל זה דוקא לאדם שבטלו תאוותיו ואינו מתאווה בעצם לאותן הדברים הגופניים, ואם כן מהיכן באה לו המחשבה זרה הזאת, על כרחך שבאת אליו להתחנן לו להיות בעוזרה להעלותה מהקליפה",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-139060",
+        "source_url": "https://judaism.stackexchange.com/questions/139060/are-there-more-sources-which-say-foreign-thoughts-are-harmless-if-they-are-not",
+        "author": "shmosel",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-47490735cd4746ac30260702"
+      },
+      {
+        "id": "ye-121132",
+        "title": "What is the connection between Pharaoh's butler's cups and Arba Kosos?",
+        "titles": {
+          "en": "What is the connection between Pharaoh's butler's cups and Arba Kosos?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "The Daas Zekeinim (Shemos 12:8) writes ד\"א כנגד ד' כוסות שאמר שר המשקים ליוסף - Yet another interpretation about why we drink four cups of wine on the night of the seder. It is a reminder of the four ",
+        "answer": "The Da'as Zekeinim you cite got this idea from Yerushalmi Pesachim 10:1. The Aruch HaShulchan , in his commentary on the Haggadah Leil Shimurim , addresses this question, of what do the cups in the story with the שר המשקים (the butler, as you call hi",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-121132",
+        "source_url": "https://judaism.stackexchange.com/questions/121132/what-is-the-connection-between-pharaohs-butlers-cups-and-arba-kosos",
+        "author": "robev",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-47490735cd4746ac30260702"
+      },
+      {
+        "id": "up-din-2020040915107594",
+        "title": "שמן זית למאור לפסח",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "במשך שאר השנה יש לחלב אורז של חברת דה ברידג' כשרות בדצ, אך שמתי שאין להם כשרות לפסח, כמו המון תחליפי חלב אחרים, האם עדיין צריך כשרות לפסח הרכיבים עם כוכבית אורגניים. הרכיבים: מי מעיין ,אורז,שמן חמניות",
+        "question": "שלוםברשותי שמן זית שאשתי מדליקה בו נרות שבת אלא שלא כתוב עליו כשרות לפסח, איני אוכל אותו, האם מותר להשתמש בו להדלקת נרות?בכלל ארצה לדעת האם הנאה כזו מנרות שבת נחשבת הנאה שאסור להנות מהחמץ?ישר כח",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-202004101833745",
-        "source_url": "https://din.org.il/2020/04/10/%d7%9b%d7%a9%d7%a8%d7%95%d7%aa-%d7%9c%d7%a4%d7%a1%d7%97-10/",
+        "url": "https://shekhina.org/qa.html?id=up-din-2020040915107594",
+        "source_url": "https://din.org.il/2020/04/09/%d7%a9%d7%9e%d7%9f-%d7%96%d7%99%d7%aa-%d7%9c%d7%9e%d7%90%d7%95%d7%a8-%d7%9c%d7%a4%d7%a1%d7%97/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-f19bdd0b0ce4055daa9782c6"
+        "snapshot": "v1-47490735cd4746ac30260702"
       },
       {
-        "id": "up-din-20180223787016",
-        "title": "נשים במצות משלוח מנות",
+        "id": "up-din-2018022212897370",
+        "title": "ספק דברי קבלה לחומרא ולקולא / מגילת אסתר מוקצה?",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום מבחינה הלכתית, האם החיוב לתת משלוח מנות הוא על כל אחד ואחד מבני הבית או שמספיק שמשפחה תתן משלוח מנות למשפחה אחרת (למעשה אין כ\"כ הבדל כי כולם נותנים לפחות משלוח אחד לשני בדר\"כ). תודה",
+        "question": "1.לאחר קריאת המגילה ביום, אדם בספק אם החסיר מילה. האם צריך לחזור ולקרוא שוב את המגילה? האם ספק דברי קבלה לחומרא או לקולא? 2. האם מגילת אסתר נחשבת למוקצה כאשר פורים חל במוצאש?",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-20180223787016",
-        "source_url": "https://din.org.il/2018/02/23/%d7%a0%d7%a9%d7%99%d7%9d-%d7%91%d7%9e%d7%a6%d7%95%d7%aa-%d7%9e%d7%a9%d7%9c%d7%95%d7%97-%d7%9e%d7%a0%d7%95%d7%aa/",
-        "author": "הרב ירוחם ארלנגר‎",
+        "url": "https://shekhina.org/qa.html?id=up-din-2018022212897370",
+        "source_url": "https://din.org.il/2018/02/22/%d7%a1%d7%a4%d7%a7-%d7%93%d7%91%d7%a8%d7%99-%d7%a7%d7%91%d7%9c%d7%94-%d7%9c%d7%97%d7%95%d7%9e%d7%a8%d7%90-%d7%95%d7%9c%d7%a7%d7%95%d7%9c%d7%90-%d7%9e%d7%92%d7%99%d7%9c%d7%aa-%d7%90%d7%a1%d7%aa%d7%a8/",
+        "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-f19bdd0b0ce4055daa9782c6"
+        "snapshot": "v1-47490735cd4746ac30260702"
       },
       {
-        "id": "ye-2024100910674656",
-        "title": "הכנת פתיל צף ביום טוב",
+        "id": "ye-2025051314192276",
+        "title": "איפור קבוע",
         "titles": {
           "en": "",
-          "he": "הכנת פתיל צף ביום טוב"
+          "he": "איפור קבוע"
         },
         "language": "he",
-        "question": "שלום לרבנים ראיתי שבששכ התיר לחבר פתיל צף על פי מרן לחבר כוס של פרקים מותר לפרקו ולהחזירו דאין דרך להדק כ\"כ בחוזק שיהא חשוב כתקיעה ועל כן אין לחוש שמא יתקע ואני שואל לכאורה לאסור מסימן שמ סע ח שמוכין ",
+        "question": "האם מותר לעשות איפור קבוע והאם יש הבדל בין למלאות צורת הגבה למי שחסר ומתגנה וכו? שלום וברכה לצורך קוסמטיקה בלבד אין לעשות איפור קבוע, כיון שיתכן שהדבר אסור מן התורה ולכמה דיעות מדרבנן, אולם אין צורך ל",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-2024100910674656",
-        "source_url": "https://din.org.il/2024/10/09/%d7%94%d7%9b%d7%a0%d7%aa-%d7%a4%d7%aa%d7%99%d7%9c-%d7%a6%d7%a3-%d7%91%d7%99%d7%95%d7%9d-%d7%98%d7%95%d7%91/",
-        "author": "הרב ירוחם ארלנגר‎",
+        "url": "https://shekhina.org/qa.html?id=ye-2025051314192276",
+        "source_url": "https://din.org.il/2025/05/13/%d7%90%d7%99%d7%a4%d7%95%d7%a8-%d7%a7%d7%91%d7%95%d7%a2-8/",
+        "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-f19bdd0b0ce4055daa9782c6"
+        "snapshot": "v1-47490735cd4746ac30260702"
       },
       {
-        "id": "ye-151400",
-        "title": "תשובה על ידי עסק התורה",
+        "id": "ye-151362",
+        "title": "אני מתגייס- מתי כדאי להתחיל להפגש?",
         "titles": {
           "en": "",
-          "he": "תשובה על ידי עסק התורה"
+          "he": "אני מתגייס- מתי כדאי להתחיל להפגש?"
         },
         "language": "he",
-        "question": "שלום וברכה לרב. אשמח לדעת האם ניתן לכפר על חטאים ע\"י לימוד תורה, ועל איזה חטאים מדובר? ראיתי בכתבי האריז\"ל כתוב שאדם שעבר עבירות או פגם בברית ובענייני צניעות צריך לעשות הרבה תעניות תיקונים וסיגופים. מ",
+        "question": "אני בן 21 ועומד לעשות שירות מלא, מה הזמן הכי טוב להתחיל לצאת, כי אם אני אחכה לסיום הצבא אני יהיה בן 24. אם זה משנה אני מאוד רוצה לצאת כבר תקופה ארוכה. שלום כדי לענות תשובה לשאלה זו יש להכיר אותך באופן",
         "answer": "",
         "answer_count": 1,
         "provider": "yeshiva",
-        "category": "tanach",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-151400",
-        "source_url": "https://www.yeshiva.org.il/ask/151400",
-        "author": "הרב נועם דביר מייזלס",
+        "category": "talmud",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-151362",
+        "source_url": "https://www.yeshiva.org.il/ask/151362",
+        "author": "הרב חיים שרייבר",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-f19bdd0b0ce4055daa9782c6"
+        "snapshot": "v1-47490735cd4746ac30260702"
       },
       {
-        "id": "din-url-d3bd86c97719a10e299cd05c",
-        "title": "תנור בשבת במקום פלטה",
+        "id": "din-url-d302f3d075ee0ac9550a9888",
+        "title": "הדבקת תחבושת הגיינית בשבת לפני השלכתה",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום הרב . יש לי בבית תנור עם מצב שבת , האם מותר להשתמש בו בתור פלטה בשבת . ואם כן באיזה דרכים ? הציעו לי דרך של לשים פתק \"שבת\" על התנור וכך למנוע את הבעיה של מחזי כמבשל . האם זה באמת פתרון?",
+        "question": "האם מותר בשבת לגלגל ולעטוף תחבושת הגיינית לאחר השימוש בה לפני הזריקה לפח (חשוב שהיא תישאר ארוזה גם בפח)?",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=din-url-d3bd86c97719a10e299cd05c",
-        "source_url": "https://din.org.il/2020/06/15/%d7%aa%d7%a0%d7%95%d7%a8-%d7%91%d7%a9%d7%91%d7%aa-%d7%91%d7%9e%d7%a7%d7%95%d7%9d-%d7%a4%d7%9c%d7%98%d7%94/",
-        "author": "הרב ירוחם ארלנגר‎",
+        "url": "https://shekhina.org/qa.html?id=din-url-d302f3d075ee0ac9550a9888",
+        "source_url": "https://din.org.il/2021/06/10/%d7%94%d7%93%d7%91%d7%a7%d7%aa-%d7%aa%d7%97%d7%91%d7%95%d7%a9%d7%aa-%d7%94%d7%92%d7%99%d7%99%d7%a0%d7%99%d7%aa-%d7%91%d7%a9%d7%91%d7%aa-%d7%9c%d7%a4%d7%a0%d7%99-%d7%94%d7%a9%d7%9c%d7%9b%d7%aa%d7%94/",
+        "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-f19bdd0b0ce4055daa9782c6"
+        "snapshot": "v1-47490735cd4746ac30260702"
       },
       {
-        "id": "yeshiva-153715",
-        "title": "המשך שאלה בהקשר נטילות",
+        "id": "yeshiva-153691",
+        "title": "ריבית הלוואה כמעשר",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום כבוד הרב יש לי שאלות לגביי חלק מהכתוב כאן: ״ השו\"ע (סי ד סע י\"ח) מסכם באלו מצבים יש ליטול ידים: \"אלו דברים צריך נטילה במים. הקם מהמטה והיוצא מבית הכסא. ומבית המרחץ. והנוטל צפורניו. והחולץ מנעליו.",
+        "question": "שלום לרב. אדם מהקהילה שלנו עבר תאונה והרכב טוטאלוס. הביטוח אמרו לו שיביאו לו את הכסף רק עוד שלושה חודשים. מכיוון שהוא נתקע התחיל כל שבוע מחדש לראות מי יכול לעזור לו. לקחתי על עצמי יוזמה ולקחתי עבורו ה",
         "answer": "",
         "answer_count": 1,
         "provider": "yeshiva",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=yeshiva-153715",
-        "source_url": "https://www.yeshiva.org.il/ask/153715",
-        "author": "הרב חיים שרייבר",
+        "url": "https://shekhina.org/qa.html?id=yeshiva-153691",
+        "source_url": "https://www.yeshiva.org.il/ask/153691",
+        "author": "הרב יהודה אודסר",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-f19bdd0b0ce4055daa9782c6"
+        "snapshot": "v1-47490735cd4746ac30260702"
       },
       {
-        "id": "up-din-209145",
-        "title": "ניצול היום הקדוש – ראש השנה",
+        "id": "up-din-20878",
+        "title": "אמירת 'המלך' באמצע פסוקי דזמרה",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "האם מותר וראוי ללמוד למבחן (היסטוריה) בראש השנה או שכדאי להמנע מזה ?",
+        "question": "אדם שאיחר לבוא לבית הכנסת בראש השנה, ובשעה שאומר פסוקי דזמרה אומרים הציבור 'המלך' בקול רם, האם רשאי לומר אתם?",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-209145",
-        "source_url": "https://din.org.il/2018/09/09/%d7%a0%d7%99%d7%a6%d7%95%d7%9c-%d7%94%d7%99%d7%95%d7%9d-%d7%94%d7%a7%d7%93%d7%95%d7%a9-%d7%a8%d7%90%d7%a9-%d7%94%d7%a9%d7%a0%d7%94/",
+        "url": "https://shekhina.org/qa.html?id=up-din-20878",
+        "source_url": "https://din.org.il/2011/09/26/%d7%90%d7%99%d7%97%d7%a8-%d7%9c%d7%91%d7%99%d7%aa-%d7%94%d7%9e%d7%93%d7%a8%d7%a9-%d7%91%d7%a8%d7%90%d7%a9-%d7%94%d7%a9%d7%a0%d7%94-%d7%94%d7%90%d7%9d-%d7%a8%d7%a9%d7%90%d7%99-%d7%9c%d7%95%d7%9e/",
         "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-f19bdd0b0ce4055daa9782c6"
+        "snapshot": "v1-47490735cd4746ac30260702"
       },
       {
-        "id": "up-din-201611272823308",
-        "title": "הדלקת חנוכיה בחורה רווקה שגרה ומתפרנסת לבד",
+        "id": "up-din-2015121416246077",
+        "title": "מתי מדליקים את השמש",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום הרב, רציתי לשאול האם ספרדייה שגרה במדרשה ועובדת למחייתה- צריכה להדליק חנוכיה ולברך ? תודה רבה,",
+        "question": "שלום וברכה ראיתי שמדליקים תחילה השמש וממנו מדליקים ומברכים על הנר היומי שחייבים להדליקו ראשונה. . האם יפה המינהג? או חייבים להדליק תחילה הנר היומי , והשמש יהיה הנר האחרון. תודה. חנוכה שמח.",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-201611272823308",
-        "source_url": "https://din.org.il/2016/11/27/%d7%94%d7%93%d7%9c%d7%a7%d7%aa-%d7%97%d7%a0%d7%95%d7%9b%d7%99%d7%94-%d7%91%d7%97%d7%95%d7%a8%d7%94-%d7%a8%d7%95%d7%95%d7%a7%d7%94-%d7%a9%d7%92%d7%a8%d7%94-%d7%95%d7%9e%d7%aa%d7%a4%d7%a8%d7%a0%d7%a1/",
+        "url": "https://shekhina.org/qa.html?id=up-din-2015121416246077",
+        "source_url": "https://din.org.il/2015/12/14/%d7%9e%d7%aa%d7%99-%d7%9e%d7%93%d7%9c%d7%99%d7%a7%d7%99%d7%9d-%d7%90%d7%aa-%d7%94%d7%a9%d7%9e%d7%a9-2/",
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-f19bdd0b0ce4055daa9782c6"
+        "snapshot": "v1-47490735cd4746ac30260702"
       },
       {
-        "id": "up-din-202007161873184",
-        "title": "תספורת לילד בשלושת השבועות",
+        "id": "up-din-2020071311692427",
+        "title": "מוזיקה לילד קטן בין המצרים",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום וברכה.אני אשכנזי ובני בן 8.5 לא הספיק להסתפר לפני י\"ז בתמוזהאם מותר לו כעת להסתפר?",
+        "question": "שלום כבוד הרב.האם לילד בן ארבע מותר לו לשמוע מוזיקה בבן המצרים כגון של מוטי שטיינמץ וכדו'? תודה רבה.",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-202007161873184",
-        "source_url": "https://din.org.il/2020/07/16/%d7%aa%d7%a1%d7%a4%d7%95%d7%a8%d7%aa-%d7%9c%d7%99%d7%9c%d7%93-%d7%91%d7%a9%d7%9c%d7%95%d7%a9%d7%aa-%d7%94%d7%a9%d7%91%d7%95%d7%a2%d7%95%d7%aa/",
+        "url": "https://shekhina.org/qa.html?id=up-din-2020071311692427",
+        "source_url": "https://din.org.il/2020/07/13/%d7%9e%d7%95%d7%96%d7%99%d7%a7%d7%94-%d7%9c%d7%99%d7%9c%d7%93-%d7%a7%d7%98%d7%9f-%d7%91%d7%99%d7%9f-%d7%94%d7%9e%d7%a6%d7%a8%d7%99%d7%9d/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-f19bdd0b0ce4055daa9782c6"
+        "snapshot": "v1-47490735cd4746ac30260702"
       }
     ]
   }

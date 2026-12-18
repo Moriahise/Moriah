@@ -16,6 +16,8 @@ Automated compilation; no human or rabbinic review claimed.
 
 - hamodia: HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found
 
+- yated: TimeoutError: The read operation timed out; ValueError: No dated entries from the last 21 days
+
 - makorrishon: HTTPError: HTTP Error 403: Forbidden
 
 - now14: HTTPError: HTTP Error 403: Forbidden
