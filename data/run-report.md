@@ -2,15 +2,9 @@
 
 Collected: 360 recent news links and 72 videos.
 
-Working feeds: 22/41. Fully bilingual headlines: 349/360.
+Working feeds: 24/41. Fully bilingual headlines: 350/360.
 
 Automated compilation; no human or rabbinic review claimed.
-
-- jpost: HTTPError: HTTP Error 403: Forbidden; HTTPError: HTTP Error 403: Forbidden; HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden
-
-- jpost-judaism: HTTPError: HTTP Error 403: Forbidden; HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden
-
-- jpost-culture: HTTPError: HTTP Error 403: Forbidden; HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden
 
 - toi: HTTPError: HTTP Error 403: Forbidden
 
