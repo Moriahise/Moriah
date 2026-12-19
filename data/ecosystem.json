@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-19T19:49:14Z",
+  "checked_at": "2026-12-19T23:00:02Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -15,23 +15,23 @@
   "status": {
     "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-19T19:49:14Z"
+      "checked_at": "2026-12-19T23:00:02Z"
     },
     "music": {
       "state": "ok",
-      "checked_at": "2026-12-19T19:49:14Z"
+      "checked_at": "2026-12-19T23:00:02Z"
     },
     "shiurim": {
       "state": "ok",
-      "checked_at": "2026-12-19T19:49:14Z"
+      "checked_at": "2026-12-19T23:00:02Z"
     },
     "daf": {
       "state": "ok",
-      "checked_at": "2026-12-19T19:49:14Z"
+      "checked_at": "2026-12-19T23:00:02Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-19T19:49:14Z"
+      "checked_at": "2026-12-19T23:00:02Z"
     }
   },
   "music": [
@@ -55620,386 +55620,386 @@
     ]
   },
   "qa": {
-    "release": "v1-9394963055f1b512a1422c53",
-    "total": 71094,
+    "release": "v1-f0cc00388de34b5b84393d0f",
+    "total": 71097,
     "cards": [
       {
-        "id": "ye-101356",
-        "title": "Bedikas Chametz if staying at someones house (30 days prior to and) during Pesach",
+        "id": "ye-102065",
+        "title": "is it forbidden to vote for a non-Jewish president (or other government figure)?",
         "titles": {
-          "en": "Bedikas Chametz if staying at someones house (30 days prior to and) during Pesach",
+          "en": "is it forbidden to vote for a non-Jewish president (or other government figure)?",
           "he": ""
         },
         "language": "en",
-        "question": "I was looking on halachapedia and different sources, but I couldn't find an answer to a particular question: If a Jew is staying at someone else's house (whether a Jew or a gentile, but let's say it's",
-        "answer": "A Q & A article on OUKosher.org by R' Eli Eleff seems to address your question. Namely: IF I AM A GUEST AT SOMEONE’S HOUSE, DO I NEED TO DO BEDIKAT CHAMETZ? No. If one is a guest they may rely on the owner. However, if the host is around, one should ",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-101356",
-        "source_url": "https://judaism.stackexchange.com/questions/101356/bedikas-chametz-if-staying-at-someones-house-30-days-prior-to-and-during-pesac",
-        "author": "alicht",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-9394963055f1b512a1422c53"
-      },
-      {
-        "id": "ye-85714",
-        "title": "Why do some people split the third and fourth wrap on their arm when wrapping tefillin?",
-        "titles": {
-          "en": "Why do some people split the third and fourth wrap on their arm when wrapping tefillin?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "When wrapping their tefillin shel yad, I have noticed that some people (mainly Chasidim, especially Lubavitch but also in other dynasties) wrap around the arm three times, then make a visible split an",
-        "answer": "I didn't mean to post a question and then answer it myself, but in my searches on Chabad.org I found this question and answer page which discusses why there is a custom to leave space between the third and fourth wraps of the tefillin shel yad. Quest",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-85714",
-        "source_url": "https://judaism.stackexchange.com/questions/85714/why-do-some-people-split-the-third-and-fourth-wrap-on-their-arm-when-wrapping-te",
-        "author": "ezra",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-9394963055f1b512a1422c53"
-      },
-      {
-        "id": "ye-68637",
-        "title": "In birkat kohanim, who calls out \"kohanim\"?",
-        "titles": {
-          "en": "In birkat kohanim, who calls out \"kohanim\"?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Should the chazan be the one to say kohanim or a member of the tzibbur? If you hold that it should be a member of the tzibbur due to Hefsek why would it be a Hefsek for the chazan to say kohanim?",
-        "answer": "The Rambam ( Tefillah 14:8 ) says explicitly it's the Chazzan who calls. Tosfot ( Berachot 34a ) quote Rabbeinu Tam who says that the Chazzan cannot call out \"Kohanim\" as it is a Hefsek. He proves this from the Sifri (Naso 39) which says Kohanim is s",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-68637",
-        "source_url": "https://judaism.stackexchange.com/questions/68637/in-birkat-kohanim-who-calls-out-kohanim",
-        "author": "Double AA",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-9394963055f1b512a1422c53"
-      },
-      {
-        "id": "ye-51317",
-        "title": "Chol-Kreisch Ceremony",
-        "titles": {
-          "en": "Chol-Kreisch Ceremony",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Danny Schoemmann mentions a ceremony called a chol-kreisch in this answer for giving the secular name of a child. Is this custom still observed, and if so, how is it practiced?",
-        "answer": "A description of the ceremony is given in מדריך למנהג אשכנז המובהק . My translation: On that Shabbos when the mother of the new born goes to synagogue, a \"Chol Kreisch\"is made for the child. On the day of the miloh the child acquired his Jewish name ",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-51317",
-        "source_url": "https://judaism.stackexchange.com/questions/51317/chol-kreisch-ceremony",
-        "author": "Avrohom Yitzchok",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-9394963055f1b512a1422c53"
-      },
-      {
-        "id": "ye-31934",
-        "title": "Tovelling food on Shabbos",
-        "titles": {
-          "en": "Tovelling food on Shabbos",
-          "he": ""
-        },
-        "language": "en",
-        "question": "I've heard this before many times that food that was left under ones bed that now has on it \"ruach rah\" can be \"purified\" by tovelling the food in the mikveh (perhaps someone can help with a source wi",
-        "answer": "The food does not need to be purified. Although there are minority opinions that say one should dispose of the food, the general consensus is that one may eat it. See http://doseofhalacha.blogspot.co.uk/2014/05/food-under-beds.html R’ Ovadia Yosef (Y",
+        "question": "it says in the Torah (I'm quoting from Gentiles in Halacha btw): it is written in the Torah (Deuteronomy 17:15): “Then you shall appoint a king over you, whom the Lord your G-d will choose: one from a",
+        "answer": "There are two sorts of rulership in Halacha - \"top-down\" and \"bottom-up\". The first is choosing a \"G-d sent\" position - a King - by a prophet and not by elections, and then populating all the different jobs that \"descend from it\", down to the lowest ",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-31934",
-        "source_url": "https://judaism.stackexchange.com/questions/31934/tovelling-food-on-shabbos",
-        "author": "Zvi",
+        "url": "https://shekhina.org/qa.html?id=ye-102065",
+        "source_url": "https://judaism.stackexchange.com/questions/102065/is-it-forbidden-to-vote-for-a-non-jewish-president-or-other-government-figure",
+        "author": "Al Berko",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-9394963055f1b512a1422c53"
+        "snapshot": "v1-f0cc00388de34b5b84393d0f"
       },
       {
-        "id": "ye-15778",
-        "title": "Does every Jew know his tribe?",
+        "id": "ye-86507",
+        "title": "Sewer pump usage on Shabbat",
         "titles": {
-          "en": "Does every Jew know his tribe?",
+          "en": "Sewer pump usage on Shabbat",
           "he": ""
         },
         "language": "en",
-        "question": "Possible Duplicate: Are there any Jewish people alive today who can identify themselves as coming from a particular tribe? Does every Jew know his tribe? I heard that every Jew has the name of his tri",
-        "answer": "No, and no. The only thing I have written in my hat is my name and number so I can be contacted if I lose it. In general, Jews today do not know what tribe they are from, with the exception of Levites and Kohanim (Jewish priests). Both come from the ",
+        "question": "There are sewer tanks where, when full, an electric sewer pump automatically turns on. Is it a problem to pour water down the drain (washing hands, flushing the toilet) into such a sewer system? One i",
+        "answer": "Rav Aryeh Leibowitz quotes the Nishmas Shabbos ( 6:75 - note this teshuva doesn't seem to be the correct address ) saying that if the electric sewer pump will only be activated after a few flushes, then it may only be considered a grama since it's a ",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-86507",
+        "source_url": "https://judaism.stackexchange.com/questions/86507/sewer-pump-usage-on-shabbat",
+        "author": "NJM",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-f0cc00388de34b5b84393d0f"
+      },
+      {
+        "id": "ye-69396",
+        "title": "Which side was the Llama of Yetziat Mitzrayim on?",
+        "titles": {
+          "en": "Which side was the Llama of Yetziat Mitzrayim on?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "I am wondering about the role of the Llama in Yetziat Mitzrayim. Shmot 5:4: ויאמר אליהם, מלך מצרים, למה משה ואהרון, תפריעו את-העם ממעשיו לכו, לסבלותיכם And the King of Egypt said to them: Llama, Moshe",
+        "answer": "There seems to be a misunderstanding here -- The word is not \"llama\" but \"Lama\"(with only one lamed), short for Deli Lama, the pastrami, corned beef, and beef tongue King. Once this is understood, the quotes are all easily explained: Shemot 5:4 - Of ",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "tanach",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-69396",
+        "source_url": "https://judaism.stackexchange.com/questions/69396/which-side-was-the-llama-of-yetziat-mitzrayim-on",
+        "author": "Gary",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-f0cc00388de34b5b84393d0f"
+      },
+      {
+        "id": "ye-52936",
+        "title": "How was Dovid HaMelech allowed to tolerate Shimmi ben Geira?",
+        "titles": {
+          "en": "How was Dovid HaMelech allowed to tolerate Shimmi ben Geira?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Shimmi ben Geira cursed Dovid HaMelech as he was running away from Avshalom. Dovid HaMelech commanded that he be left alone as \"Hashem put the words in his mouth\". However, the Gemara ( Yoma 22b ) wri",
+        "answer": "See Rashi there (on Yoma 22b ), the last two Rashis on the page. Rashi explains this, for Shaul, that in both these incidents, he sent the message that he was not worthy of kingship. מפני. שמחתילת מלכותו מחל על כבודו וגילה על עצמו שאינו כדאי למלוך. I",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "talmud",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-52936",
+        "source_url": "https://judaism.stackexchange.com/questions/52936/how-was-dovid-hamelech-allowed-to-tolerate-shimmi-ben-geira",
+        "author": "josh waxman",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-f0cc00388de34b5b84393d0f"
+      },
+      {
+        "id": "ye-33610",
+        "title": "Why does Yaakov say in Braishis 43(6) \"Why have you harmed me etc”",
+        "titles": {
+          "en": "Why does Yaakov say in Braishis 43(6) \"Why have you harmed me etc”",
+          "he": ""
+        },
+        "language": "en",
+        "question": "What is Yaakov’s purpose in saying Braishis 43 (6) And Israel said, \"Why have you harmed me, by telling the man that you have another brother?\" This seems like a remark unworthy of Yaakov about someth",
+        "answer": "The Medrash Rabbah (91:10) says on this verse: מעולם לא אמר יעקב אבינו דבר בטלה אלא כאן. The medrash does indeed consider this to be a remark unworthy of Yaakov (see the entire medrash for more detail). We might speculate that Yaakov said this becaus",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-15778",
-        "source_url": "https://judaism.stackexchange.com/questions/15778/does-every-jew-know-his-tribe",
-        "author": "HodofHod",
+        "url": "https://shekhina.org/qa.html?id=ye-33610",
+        "source_url": "https://judaism.stackexchange.com/questions/33610/why-does-yaakov-say-in-braishis-436-why-have-you-harmed-me-etc",
+        "author": "mocdeg",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-9394963055f1b512a1422c53"
+        "snapshot": "v1-f0cc00388de34b5b84393d0f"
       },
       {
-        "id": "up-aish-90759",
-        "title": "Free Will vs. Predestination",
+        "id": "ye-16459",
+        "title": "When was the Sifre redacted?",
+        "titles": {
+          "en": "When was the Sifre redacted?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "When was the redaction of the Sifre (midrash halakha on Bamidbar and Devarim)? I would like to know in context with Mishna, Tosefta, and other Tannaitic literature. Please source your answers.",
+        "answer": "Sifre appears to be redacted by mid-third century CE. See Fraide's From Tradition to Commentary: Torah and its Interpretation in the Midrash Sifre to Deuteronomy This would place it slightly after Mishna with its redaction at 220 CE, something widely",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "tanach",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-16459",
+        "source_url": "https://judaism.stackexchange.com/questions/16459/when-was-the-sifre-redacted",
+        "author": "minhag",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-f0cc00388de34b5b84393d0f"
+      },
+      {
+        "id": "my-1879",
+        "title": "Shnayim Vachamishim - mi yodeya?",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "en",
-        "question": "If God is truly omniscient and omnipotent (knows the future), then how do I have free will? Everything we do God must want us to do - since He is omnipotent. If I pursue one path, then this is the pat",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "aish",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-aish-90759",
-        "source_url": "https://aish.com/free-will-vs-predestination/",
-        "author": "Aish.com Staff",
+        "question": "Who knows fifty-two? Please cite/link your sources, if possible. At some point in the next few days, I will: Upvote all interesting answers. Accept the best answer. Go on to the next number.",
+        "answer": "Moed Katan 28a says that Shmuel lived for fifty two years. Sifri - on the last page - line 9 lists six pairs that had the same lifespan. One of them is Shmuel and Shlomo. Thus Shlomo HaMelech also lived for fifty two years. See also Aish.com regardin",
+        "answer_count": 11,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=my-1879",
+        "source_url": "https://judaism.stackexchange.com/questions/1879/shnayim-vachamishim-mi-yodeya",
+        "author": "Gershon Gold",
         "author_url": null,
-        "license": "",
-        "snapshot": "v1-9394963055f1b512a1422c53"
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-f0cc00388de34b5b84393d0f"
       },
       {
-        "id": "ye-139027",
-        "title": "Obligation of Tzitzit with multiple 4 cornered garments",
+        "id": "ye-139753",
+        "title": "Evidence for murex being techelet",
         "titles": {
-          "en": "Obligation of Tzitzit with multiple 4 cornered garments",
+          "en": "Evidence for murex being techelet",
           "he": ""
         },
         "language": "en",
-        "question": "According to Halacha, if one is wearing multiple four cornered garments, is it that each one of them individually is obligated in Tzitzit with a beracha, or is it only one which needs Tzitzit which ca",
-        "answer": "I'm going to learn this out from Shabbat candles a la Sefardim. Is tzitzith an obligation of the garment or on the man who is wearing a beged? Well in nerot Shabbat as well as Chanukkah it's an obligation of the house; if someone else lights with a b",
+        "question": "As a disclaimer, the Sugyot regarding Techelet are not something I have in depth researched but I am in the camp that it has been found from murex. My question is, what evidence exists in Talmud or Ch",
+        "answer": "This shiur series by R' Mordechai Hershfeld presents both sides of the murex techeiles debate, as well as discussing the Radziner cuttlefish history. I'll just give the caveat that he himself is anti-Murex, although that only really comes out in the ",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-139027",
-        "source_url": "https://judaism.stackexchange.com/questions/139027/obligation-of-tzitzit-with-multiple-4-cornered-garments",
-        "author": "Nissim Nanach",
+        "url": "https://shekhina.org/qa.html?id=ye-139753",
+        "source_url": "https://judaism.stackexchange.com/questions/139753/evidence-for-murex-being-techelet",
+        "author": "Yehuda",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-9394963055f1b512a1422c53"
+        "snapshot": "v1-f0cc00388de34b5b84393d0f"
       },
       {
-        "id": "ye-121075",
-        "title": "Is Avodah Zarah still the great danger that it once was?",
+        "id": "ye-121838",
+        "title": "Did part of the Jewish community move to Greece after the destruction of the First Temple?",
         "titles": {
-          "en": "Is Avodah Zarah still the great danger that it once was?",
+          "en": "Did part of the Jewish community move to Greece after the destruction of the First Temple?",
           "he": ""
         },
         "language": "en",
-        "question": "I have no direct sources, but I seem to recall that various Chassidic rabbis, maybe others too, have taught that idolatry no longer has any real, or effective power. I think this is limited to Jews, a",
-        "answer": "I would answer no, because paganism is no longer a thing. Yes, there is Islam and Christianity, but they are based on Judaism and do not constitute a dangerous threat to Judaism.",
-        "answer_count": 2,
+        "question": "Is there any evidence in Chazal, that after the destruction of the First Temple, some part of the Jewish community moved to Greece ? (Of course, the majority moved to Babylon.)",
+        "answer": "We don't know yet about the existence of Jewish in Greece before 300 BCE. The first recorded mention of Judaism in Greece dates from 300 to 250 BCE on the island of Rhodes. In the 2nd century BCE, Hyrcanus, a leader in the Jewish community of Athens,",
+        "answer_count": 1,
         "provider": "miyodeya",
-        "category": "halacha",
+        "category": "history",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-121075",
-        "source_url": "https://judaism.stackexchange.com/questions/121075/is-avodah-zarah-still-the-great-danger-that-it-once-was",
-        "author": "Turk Hill",
+        "url": "https://shekhina.org/qa.html?id=ye-121838",
+        "source_url": "https://judaism.stackexchange.com/questions/121838/did-part-of-the-jewish-community-move-to-greece-after-the-destruction-of-the-fir",
+        "author": "The Glacier",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-9394963055f1b512a1422c53"
+        "snapshot": "v1-f0cc00388de34b5b84393d0f"
       },
       {
-        "id": "up-din-2021032415749727",
-        "title": "בשר בפסח/ביצה צלויה",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "בס\"דשלום רב1.האם אדם שאוכל לשון בקר ביום טוב מקיים בכך את מצוות שמחת החג ? כלומר דין לשון בקר כמו כל חלק אחר של בשר בהמה ?2. איך מכינים את הביצה לקערת הסדר ? מבשלים ואז שורפים קצת עם להבה שתהיה קצת שר",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-2021032415749727",
-        "source_url": "https://din.org.il/2021/03/24/%d7%91%d7%a9%d7%a8-%d7%91%d7%a4%d7%a1%d7%97-%d7%91%d7%99%d7%a6%d7%94-%d7%a6%d7%9c%d7%95%d7%99%d7%94/",
-        "author": "רבני בית הוראה",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-9394963055f1b512a1422c53"
-      },
-      {
-        "id": "up-din-202203131841919",
-        "title": "מחצית השקל – מטבע כסף טהור",
+        "id": "up-din-202103235486243",
+        "title": "מצה עשירה לאשכנזים בשבת ערב פסח",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "מכון המקדש מנפיק מטבע הנקרא מחצית השקל שעשוי מכסף טהור לחלוטין.שאלתי האם ניתן להשתמש במטבעות אלו כדי לפדות אותם על פי מנהג האשכנזים כדברי המשנ\"ב.",
+        "question": "אל כבוד הרבנים אשמח לדעת בשבילי ו לזיכוי הרבים האם מותר לאכול השנה בשבת ערפ\" לאכול מצה עשירה בשבת ערב פסח תשפ\"א והאים ניתן להקל כדעת הנודע ביהודה השנה",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-202203131841919",
-        "source_url": "https://din.org.il/2022/03/13/%d7%9e%d7%97%d7%a6%d7%99%d7%aa-%d7%94%d7%a9%d7%a7%d7%9c-%d7%9e%d7%98%d7%91%d7%a2-%d7%9b%d7%a1%d7%a3-%d7%98%d7%94%d7%95%d7%a8/",
+        "url": "https://shekhina.org/qa.html?id=up-din-202103235486243",
+        "source_url": "https://din.org.il/2021/03/23/%d7%9e%d7%a6%d7%94-%d7%a2%d7%a9%d7%99%d7%a8%d7%94-%d7%9c%d7%90%d7%a9%d7%9b%d7%a0%d7%96%d7%99%d7%9d-%d7%91%d7%a9%d7%91%d7%aa-%d7%a2%d7%a8%d7%91-%d7%a4%d7%a1%d7%97/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-9394963055f1b512a1422c53"
+        "snapshot": "v1-f0cc00388de34b5b84393d0f"
       },
       {
-        "id": "ye-139465",
-        "title": "עניית אמן בטעות על מניין עם קטן",
+        "id": "up-din-202203097603546",
+        "title": "שומע קריאת מגילה והבעל קורא טעה ולא חזר",
         "titles": {
           "en": "",
-          "he": "עניית אמן בטעות על מניין עם קטן"
+          "he": ""
         },
         "language": "he",
-        "question": "שלום הרב. היינו 9 הבוקר ועוד קטן (בן 7 בערך) ואחד עשה קדיש בחושבו שהיינו 10: האם מה שענינו היה אמן יתומה? והאם בלא הקטן היה אותו הדין? ומה צריך לעשות למי שענה אמן יתומה? שלום וברכה, אין צורך לחשוש. לא",
+        "question": "שלום רב,1. בעל קורא שטעה בקריאת המגילה (באופן המעכב כגון ששינה משמעות וכד') והשומע הבחין בכך ותיקן לעצמו את אותה טעות ע\"י קריאה בחומש, האם יצא יד\"ח או בגלל שהקורא לא תיקן ולא יצא, גם השומע ממנו לא יצא",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-din-202203097603546",
+        "source_url": "https://din.org.il/2022/03/09/%d7%a9%d7%95%d7%9e%d7%a2-%d7%a7%d7%a8%d7%99%d7%90%d7%aa-%d7%9e%d7%92%d7%99%d7%9c%d7%94-%d7%95%d7%94%d7%91%d7%a2%d7%9c-%d7%a7%d7%95%d7%a8%d7%90-%d7%98%d7%a2%d7%94-%d7%95%d7%9c%d7%90-%d7%97%d7%96%d7%a8/",
+        "author": "רבני בית הוראה",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-f0cc00388de34b5b84393d0f"
+      },
+      {
+        "id": "ye-139438",
+        "title": "בעיות שינה",
+        "titles": {
+          "en": "",
+          "he": "בעיות שינה"
+        },
+        "language": "he",
+        "question": "שלום הרב קשה לי להירדם בלילה, וכל לילה אני נלחץ מכך שאני לא אירדם, וזה רק מקשה עלי יותר האם יש לכך סיבה/תרופה/עצה עפ\"י היהדות? כמובן אומרים קריאת שמע לפני השינה ובינתיים לקרוא בספר קדוש כמו תהלים, רמב",
         "answer": "",
         "answer_count": 1,
         "provider": "yeshiva",
         "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-139465",
-        "source_url": "https://www.yeshiva.org.il/ask/139465",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-139438",
+        "source_url": "https://www.yeshiva.org.il/ask/139438",
+        "author": "הרב דוד חי הכהן",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-f0cc00388de34b5b84393d0f"
+      },
+      {
+        "id": "ye-152137",
+        "title": "יציאה לטיול באילת עם הישיבה",
+        "titles": {
+          "en": "",
+          "he": "יציאה לטיול באילת עם הישיבה"
+        },
+        "language": "he",
+        "question": "שלום הרב! בהמשך לשאלה על הישיבה שיוצאת לטיול בהרי אילת (וגומרים באילת עצמה) האם זה אפשרי לי לצאת אולי לפי הרב עובדיה השכבה שלי רוצה להישאר שם לוילה לעוד לילה ואז לחזור. רציתי לדעת מה הדין לגבי זה בהתח",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "yeshiva",
+        "category": "halacha",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-152137",
+        "source_url": "https://www.yeshiva.org.il/ask/152137",
         "author": "הרב דניאל קירש",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-9394963055f1b512a1422c53"
+        "snapshot": "v1-f0cc00388de34b5b84393d0f"
       },
       {
-        "id": "ye-152162",
-        "title": "עץ ערבה",
-        "titles": {
-          "en": "",
-          "he": "עץ ערבה"
-        },
-        "language": "he",
-        "question": "אחד השכנים ששתל עץ ערבה על דעת עצמו ואף שכן לא התנגד וכשהגיעו ימי הסוכות רצו השכנים ליטול ערבות מאותו העץ ואותו השכן טוען שאינו מסכים ליטול משלו אין באמור פסק הלכה שהרי צריכים לשמוע את שני הצדדים אך נ",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "yeshiva",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-152162",
-        "source_url": "https://www.yeshiva.org.il/ask/152162",
-        "author": "הרב יהודה אודסר",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-9394963055f1b512a1422c53"
-      },
-      {
-        "id": "din-url-eb9e310c4466b65719069257",
-        "title": "דאודורנט בשבת",
+        "id": "din-url-ea79dbbb5b22450fda2bcde8",
+        "title": "הפעלת מונה מים בשבת",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום רב, האם מותר בשבת לשים דאודורנט ספריי על הגוף אפילו שאחרי שאני שם על הגוף זה נספג בחולצה?",
+        "question": "שלום, האם אפשר לקחת מים ממכשיר ביתי? בעקבות הוצאת המים המונה מופעל. אני שואל בשביל ספרדי שפוסק כדעת הרב עובדיה שפסיק רישא שלא ניחא ליה בדרבנן מותר. כלומר, ההפעלה של המונה היא חשמלית, אז זה איסור דרבנן",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=din-url-eb9e310c4466b65719069257",
-        "source_url": "https://din.org.il/2017/06/30/%d7%93%d7%90%d7%95%d7%93%d7%95%d7%a8%d7%a0%d7%98-%d7%91%d7%a9%d7%91%d7%aa-2/",
-        "author": "רבני בית הדין",
+        "url": "https://shekhina.org/qa.html?id=din-url-ea79dbbb5b22450fda2bcde8",
+        "source_url": "https://din.org.il/2022/05/08/%d7%94%d7%a4%d7%a2%d7%9c%d7%aa-%d7%9e%d7%95%d7%a0%d7%94-%d7%9e%d7%99%d7%9d-%d7%91%d7%a9%d7%91%d7%aa/",
+        "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-9394963055f1b512a1422c53"
+        "snapshot": "v1-f0cc00388de34b5b84393d0f"
       },
       {
-        "id": "yeshiva-154158",
-        "title": "נועם 1 בפסח",
+        "id": "yeshiva-154142",
+        "title": "שמיעת מוזיקה בזמן הזה בימי ספירת העומר",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "מה דין מכשיר נועם 1 בפסח.הניתן להכשירו? במשך השנה כן שופכין ישירות על חמץ כמו מנה חמה.",
+        "question": "שלום וברכה כבוד הרב , שמעתי רבנים שמקילים בזמן הזה בדין שמיעת מוזיקה רגילה שהיא איננה חגיגית מכיוון שמוזיקה זה כבר יותר שגרתי אצל אנשים רבים ואין בה חגיגיות מיוחדת . שאלתי מה עמדת כבוד הרב ביחס לשמיעה",
         "answer": "",
         "answer_count": 1,
         "provider": "yeshiva",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=yeshiva-154158",
-        "source_url": "https://www.yeshiva.org.il/ask/154158",
+        "url": "https://shekhina.org/qa.html?id=yeshiva-154142",
+        "source_url": "https://www.yeshiva.org.il/ask/154142",
         "author": "הרב יצחק בן יוסף",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-9394963055f1b512a1422c53"
+        "snapshot": "v1-f0cc00388de34b5b84393d0f"
       },
       {
-        "id": "up-din-263346",
-        "title": "חפתים בשבת וחג / הכנסתם לבגד – הוצאה מרשות לרשות",
+        "id": "up-din-251029",
+        "title": "החתן והכלה נרדמו; הרבנים התירו להם לנסוע בשבת",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "חפתים בשבת וחג / הכנסתם לבגד – הוצאה מרשות לרשות",
+        "question": "החתן והכלה נרדמו; הרבנים התירו להם לנסוע בשבת",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-263346",
-        "source_url": "https://din.org.il/2020/03/30/%d7%97%d7%a4%d7%aa%d7%99%d7%9d-%d7%91%d7%a9%d7%91%d7%aa-%d7%95%d7%97%d7%92-%d7%94%d7%9b%d7%a0%d7%a1%d7%aa%d7%9d-%d7%9c%d7%91%d7%92%d7%93-%d7%94%d7%95%d7%a6%d7%90%d7%94-%d7%9e%d7%a8%d7%a9%d7%95/",
-        "author": "רבני בית הוראה",
+        "url": "https://shekhina.org/qa.html?id=up-din-251029",
+        "source_url": "https://din.org.il/2020/02/25/%d7%94%d7%97%d7%aa%d7%9f-%d7%95%d7%94%d7%9b%d7%9c%d7%94-%d7%a0%d7%a8%d7%93%d7%9e%d7%95-%d7%94%d7%a8%d7%91%d7%a0%d7%99%d7%9d-%d7%94%d7%aa%d7%99%d7%a8%d7%95-%d7%9c%d7%94%d7%9d-%d7%9c%d7%a0%d7%a1%d7%95/",
+        "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-9394963055f1b512a1422c53"
+        "snapshot": "v1-f0cc00388de34b5b84393d0f"
       },
       {
-        "id": "up-din-201912279516506",
-        "title": "נר חנוכה למטה מג' טפחים",
+        "id": "up-din-201912262918913",
+        "title": "הדלקת נרות חנוכה במקום העבודה",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "מי שגר בקומה שמחציתה מתחת לקרקע באופן כשמדליק בחלון נמצא המנורה לצד רה\"ר למטה מג' טפחים האם מותר להדליק כך לכתחילה או שיש לו בחסרון של נר חנוכה שהניחה למטה מג' טפחים",
+        "question": "שלום וחנוכה שמח! אדם העובד במקום הנמצא במתחם סגור שאין בו חלון לרשות הרבים אך עם זאת העוברים והשבים בו רבים כמו תחנת אוטובוס מרכזית. האם ידליק נר ליד עמדת העבודה שלו בברכה בזמן ההדלקה או שמא יחכה וידל",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-201912279516506",
-        "source_url": "https://din.org.il/2019/12/27/%d7%a0%d7%a8-%d7%97%d7%a0%d7%95%d7%9b%d7%94-%d7%9c%d7%9e%d7%98%d7%94-%d7%9e%d7%92-%d7%98%d7%a4%d7%97%d7%99%d7%9d/",
+        "url": "https://shekhina.org/qa.html?id=up-din-201912262918913",
+        "source_url": "https://din.org.il/2019/12/26/%d7%94%d7%93%d7%9c%d7%a7%d7%aa-%d7%a0%d7%a8%d7%95%d7%aa-%d7%97%d7%a0%d7%95%d7%9b%d7%94-%d7%91%d7%9e%d7%a7%d7%95%d7%9d-%d7%94%d7%a2%d7%91%d7%95%d7%93%d7%94/",
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-9394963055f1b512a1422c53"
+        "snapshot": "v1-f0cc00388de34b5b84393d0f"
       },
       {
-        "id": "up-din-2021061612012634",
-        "title": "החלקת שיער בשלושת השבועות",
+        "id": "up-din-202106054639378",
+        "title": "טיסה בתשעה באב",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "בס\"ד שלום רב ותודה רבה על פועלכם המבורך!ב\"ה עשיתי' החלקה אורגנית (מריחת חומר חומצי על השיער והחלקתו במחליק) ויש לעשות תיקון להחלקה בטווח של חודש. האם מותר לעשות את התיקון בשלושת השבועות, לפני שנכנסים ",
+        "question": "אנחנו בתשעת הימים לא עושים כלום אבל ביום של הצום אנחנו טסים וכולנו טסים רק לטוס באותו יום אנחנו נהיה רק בחדר אפשר לטוס?",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-2021061612012634",
-        "source_url": "https://din.org.il/2021/06/16/%d7%94%d7%97%d7%9c%d7%a7%d7%aa-%d7%a9%d7%99%d7%a2%d7%a8-%d7%91%d7%a9%d7%9c%d7%95%d7%a9%d7%aa-%d7%94%d7%a9%d7%91%d7%95%d7%a2%d7%95%d7%aa/",
-        "author": "רבני בית הוראה",
+        "url": "https://shekhina.org/qa.html?id=up-din-202106054639378",
+        "source_url": "https://din.org.il/2021/06/05/%d7%98%d7%99%d7%a1%d7%94-%d7%91%d7%aa%d7%a9%d7%a2%d7%94-%d7%91%d7%90%d7%91-5/",
+        "author": "הרב ירוחם ארלנגר‎",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-9394963055f1b512a1422c53"
+        "snapshot": "v1-f0cc00388de34b5b84393d0f"
       }
     ]
   }
