@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-19T05:04:22Z",
+  "checked_at": "2026-12-19T14:07:15Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -15,23 +15,23 @@
   "status": {
     "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-19T05:04:22Z"
+      "checked_at": "2026-12-19T14:07:15Z"
     },
     "daf": {
       "state": "ok",
-      "checked_at": "2026-12-19T05:04:22Z"
+      "checked_at": "2026-12-19T14:07:15Z"
     },
     "shiurim": {
       "state": "ok",
-      "checked_at": "2026-12-19T05:04:22Z"
+      "checked_at": "2026-12-19T14:07:15Z"
     },
     "music": {
       "state": "ok",
-      "checked_at": "2026-12-19T05:04:22Z"
+      "checked_at": "2026-12-19T14:07:15Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-19T05:04:22Z"
+      "checked_at": "2026-12-19T14:07:15Z"
     }
   },
   "music": [
@@ -55620,7 +55620,7 @@
     ]
   },
   "qa": {
-    "release": "v1-1d707bbd6f71485f89fc99c2",
+    "release": "v1-f04ff24ce81d5d91257f42c0",
     "total": 71094,
     "cards": [
       {
@@ -55642,7 +55642,7 @@
         "author": "alicht",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-1d707bbd6f71485f89fc99c2"
+        "snapshot": "v1-f04ff24ce81d5d91257f42c0"
       },
       {
         "id": "ye-85714",
@@ -55663,7 +55663,7 @@
         "author": "ezra",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-1d707bbd6f71485f89fc99c2"
+        "snapshot": "v1-f04ff24ce81d5d91257f42c0"
       },
       {
         "id": "ye-68637",
@@ -55684,7 +55684,7 @@
         "author": "Double AA",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-1d707bbd6f71485f89fc99c2"
+        "snapshot": "v1-f04ff24ce81d5d91257f42c0"
       },
       {
         "id": "ye-51317",
@@ -55705,7 +55705,7 @@
         "author": "Avrohom Yitzchok",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-1d707bbd6f71485f89fc99c2"
+        "snapshot": "v1-f04ff24ce81d5d91257f42c0"
       },
       {
         "id": "ye-31934",
@@ -55726,7 +55726,7 @@
         "author": "Zvi",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-1d707bbd6f71485f89fc99c2"
+        "snapshot": "v1-f04ff24ce81d5d91257f42c0"
       },
       {
         "id": "ye-15778",
@@ -55747,7 +55747,7 @@
         "author": "HodofHod",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-1d707bbd6f71485f89fc99c2"
+        "snapshot": "v1-f04ff24ce81d5d91257f42c0"
       },
       {
         "id": "up-aish-90759",
@@ -55768,7 +55768,7 @@
         "author": "Aish.com Staff",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-1d707bbd6f71485f89fc99c2"
+        "snapshot": "v1-f04ff24ce81d5d91257f42c0"
       },
       {
         "id": "ye-139027",
@@ -55789,7 +55789,7 @@
         "author": "Nissim Nanach",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-1d707bbd6f71485f89fc99c2"
+        "snapshot": "v1-f04ff24ce81d5d91257f42c0"
       },
       {
         "id": "ye-121075",
@@ -55810,196 +55810,196 @@
         "author": "Turk Hill",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-1d707bbd6f71485f89fc99c2"
+        "snapshot": "v1-f04ff24ce81d5d91257f42c0"
       },
       {
-        "id": "up-din-2020040816547349",
-        "title": "יין ללא כשרות לפסח",
+        "id": "up-din-2021032415749727",
+        "title": "בשר בפסח/ביצה צלויה",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום כבוד הרב יש לי שאלה קניתי יין לפני חג הפסח ורק עכשיו ראיתי שלא כתוב עליו כשר לפסח אני יכול עדיין להישתמש בו לחג או שאסור?",
+        "question": "בס\"דשלום רב1.האם אדם שאוכל לשון בקר ביום טוב מקיים בכך את מצוות שמחת החג ? כלומר דין לשון בקר כמו כל חלק אחר של בשר בהמה ?2. איך מכינים את הביצה לקערת הסדר ? מבשלים ואז שורפים קצת עם להבה שתהיה קצת שר",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-2020040816547349",
-        "source_url": "https://din.org.il/2020/04/08/%d7%99%d7%99%d7%9f-%d7%9c%d7%9c%d7%90-%d7%9b%d7%a9%d7%a8%d7%95%d7%aa-%d7%9c%d7%a4%d7%a1%d7%97/",
+        "url": "https://shekhina.org/qa.html?id=up-din-2021032415749727",
+        "source_url": "https://din.org.il/2021/03/24/%d7%91%d7%a9%d7%a8-%d7%91%d7%a4%d7%a1%d7%97-%d7%91%d7%99%d7%a6%d7%94-%d7%a6%d7%9c%d7%95%d7%99%d7%94/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-1d707bbd6f71485f89fc99c2"
+        "snapshot": "v1-f04ff24ce81d5d91257f42c0"
       },
       {
-        "id": "up-din-201802158434288",
-        "title": "מגילת אסתר עם ציורים / קדיש תתקבל כשאין מנין",
+        "id": "up-din-202203131841919",
+        "title": "מחצית השקל – מטבע כסף טהור",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום! א. מגילת אסתר שיש עליה ציורים וכן כתובות עליה הברכות, האם היא כשרה? והאם זה מהודר? ב. האם אפשר לומר קדיש תתקבל מיד אחרי עמידה (או תחנון) כשיש חשש או וודאות שאם יאמרוהו אחרי ובא לציון לא יישאר מנ",
+        "question": "מכון המקדש מנפיק מטבע הנקרא מחצית השקל שעשוי מכסף טהור לחלוטין.שאלתי האם ניתן להשתמש במטבעות אלו כדי לפדות אותם על פי מנהג האשכנזים כדברי המשנ\"ב.",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-201802158434288",
-        "source_url": "https://din.org.il/2018/02/15/%d7%9e%d7%92%d7%99%d7%9c%d7%aa-%d7%90%d7%a1%d7%aa%d7%a8-%d7%a2%d7%9d-%d7%a6%d7%99%d7%95%d7%a8%d7%99%d7%9d-%d7%a7%d7%93%d7%99%d7%a9-%d7%aa%d7%aa%d7%a7%d7%91%d7%9c-%d7%9b%d7%a9%d7%90%d7%99%d7%9f/",
-        "author": "Din Online",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-1d707bbd6f71485f89fc99c2"
-      },
-      {
-        "id": "ye-202302011705705",
-        "title": "גבות מלאכותיות",
-        "titles": {
-          "en": "",
-          "he": "גבות מלאכותיות"
-        },
-        "language": "he",
-        "question": "שלום רב.האם ניתן מבחינה הלכתית לעשות גבות מלאכותיות בטיפול כזה-הנכתב על הטיפול הוא- \"מיקרובליידינג היא שיטת עבודה בה מציירים שערות דקיקות המדמות את המראה של השערות בגבה. בשיטה זו מתבצעת החדרה של פיגמנ",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-202302011705705",
-        "source_url": "https://din.org.il/2023/02/01/%d7%92%d7%91%d7%95%d7%aa-%d7%9e%d7%9c%d7%90%d7%9b%d7%95%d7%aa%d7%99%d7%95%d7%aa/",
+        "url": "https://shekhina.org/qa.html?id=up-din-202203131841919",
+        "source_url": "https://din.org.il/2022/03/13/%d7%9e%d7%97%d7%a6%d7%99%d7%aa-%d7%94%d7%a9%d7%a7%d7%9c-%d7%9e%d7%98%d7%91%d7%a2-%d7%9b%d7%a1%d7%a3-%d7%98%d7%94%d7%95%d7%a8/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-1d707bbd6f71485f89fc99c2"
+        "snapshot": "v1-f04ff24ce81d5d91257f42c0"
       },
       {
-        "id": "ye-151314",
-        "title": "גניבת זכויות יוצרים בקורס",
+        "id": "ye-139465",
+        "title": "עניית אמן בטעות על מניין עם קטן",
         "titles": {
           "en": "",
-          "he": "גניבת זכויות יוצרים בקורס"
+          "he": "עניית אמן בטעות על מניין עם קטן"
         },
         "language": "he",
-        "question": "ב\"ה שלום, אני סטודנט באוניברסיטה, ולפעמים קורה שהחומר במצגות שאיתן המרצה מעביר את ההרצאות בקורס, ממש מועתק מספרים. אני הרבה פעמים משיג את הספרים מהספרייה, אבל הרבה פעמים אני צריך להבין מה צריך ללמוד מ",
+        "question": "שלום הרב. היינו 9 הבוקר ועוד קטן (בן 7 בערך) ואחד עשה קדיש בחושבו שהיינו 10: האם מה שענינו היה אמן יתומה? והאם בלא הקטן היה אותו הדין? ומה צריך לעשות למי שענה אמן יתומה? שלום וברכה, אין צורך לחשוש. לא",
         "answer": "",
         "answer_count": 1,
         "provider": "yeshiva",
         "category": "halacha",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-151314",
-        "source_url": "https://www.yeshiva.org.il/ask/151314",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-139465",
+        "source_url": "https://www.yeshiva.org.il/ask/139465",
         "author": "הרב דניאל קירש",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-1d707bbd6f71485f89fc99c2"
+        "snapshot": "v1-f04ff24ce81d5d91257f42c0"
       },
       {
-        "id": "din-url-d1d2f2fce7f5a1cafe9c6766",
-        "title": "בית חכם בשבת",
+        "id": "ye-152162",
+        "title": "עץ ערבה",
+        "titles": {
+          "en": "",
+          "he": "עץ ערבה"
+        },
+        "language": "he",
+        "question": "אחד השכנים ששתל עץ ערבה על דעת עצמו ואף שכן לא התנגד וכשהגיעו ימי הסוכות רצו השכנים ליטול ערבות מאותו העץ ואותו השכן טוען שאינו מסכים ליטול משלו אין באמור פסק הלכה שהרי צריכים לשמוע את שני הצדדים אך נ",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "yeshiva",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-152162",
+        "source_url": "https://www.yeshiva.org.il/ask/152162",
+        "author": "הרב יהודה אודסר",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-f04ff24ce81d5d91257f42c0"
+      },
+      {
+        "id": "din-url-eb9e310c4466b65719069257",
+        "title": "דאודורנט בשבת",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "יש לי בבית חיישן משולב שמכיל בו כמה חיישניםביניהם נוכחות , טמפרטורה וכן שלט למזגן.האם ניתן להשאיר את החיישן פועל בשבת כאשר השימוש היחידי בשבת הוא בשביל השלט מזגן ולא בחיישן הנוכחות.שממשיך לפעול ולתעד ",
+        "question": "שלום רב, האם מותר בשבת לשים דאודורנט ספריי על הגוף אפילו שאחרי שאני שם על הגוף זה נספג בחולצה?",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=din-url-d1d2f2fce7f5a1cafe9c6766",
-        "source_url": "https://din.org.il/2026/01/18/%d7%91%d7%99%d7%aa-%d7%97%d7%9b%d7%9d-%d7%91%d7%a9%d7%91%d7%aa-2/",
-        "author": "רבני בית הוראה",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=din-url-eb9e310c4466b65719069257",
+        "source_url": "https://din.org.il/2017/06/30/%d7%93%d7%90%d7%95%d7%93%d7%95%d7%a8%d7%a0%d7%98-%d7%91%d7%a9%d7%91%d7%aa-2/",
+        "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-1d707bbd6f71485f89fc99c2"
+        "snapshot": "v1-f04ff24ce81d5d91257f42c0"
       },
       {
-        "id": "yeshiva-153678",
-        "title": "מתנות לאביונים בביט / פייבוקס / צ'ק / העברה",
+        "id": "yeshiva-154158",
+        "title": "נועם 1 בפסח",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "האם יוצאים ידי חובת מצוות מתנות לאביונים באמצעות מזומן, ארנקים דיגיטליים (כגון ביט ופייבוקס), צ’ק, העברה בנקאית או כרטיס אשראי? מהי הדרך המובחרת, והאם ניתן לסמוך על נתינה לעמותה גם כאשר הזיכוי בפועל י",
+        "question": "מה דין מכשיר נועם 1 בפסח.הניתן להכשירו? במשך השנה כן שופכין ישירות על חמץ כמו מנה חמה.",
         "answer": "",
         "answer_count": 1,
         "provider": "yeshiva",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=yeshiva-153678",
-        "source_url": "https://www.yeshiva.org.il/ask/153678",
-        "author": "הרב נועם דביר מייזלס",
+        "url": "https://shekhina.org/qa.html?id=yeshiva-154158",
+        "source_url": "https://www.yeshiva.org.il/ask/154158",
+        "author": "הרב יצחק בן יוסף",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-1d707bbd6f71485f89fc99c2"
+        "snapshot": "v1-f04ff24ce81d5d91257f42c0"
       },
       {
-        "id": "up-din-208594",
-        "title": "הצעת נישואין עשרת ימי תשובה",
+        "id": "up-din-263346",
+        "title": "חפתים בשבת וחג / הכנסתם לבגד – הוצאה מרשות לרשות",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "האם יש בעיה להציע נישואין בעשרת ימי תשובה?",
+        "question": "חפתים בשבת וחג / הכנסתם לבגד – הוצאה מרשות לרשות",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-208594",
-        "source_url": "https://din.org.il/2018/09/03/%d7%94%d7%a6%d7%a2%d7%aa-%d7%a0%d7%99%d7%a9%d7%95%d7%90%d7%99%d7%9f-%d7%a2%d7%a9%d7%a8%d7%aa-%d7%99%d7%9e%d7%99-%d7%aa%d7%a9%d7%95%d7%91%d7%94/",
-        "author": "רבני בית הדין",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-1d707bbd6f71485f89fc99c2"
-      },
-      {
-        "id": "up-din-2015121014187713",
-        "title": "האם אומרים יעלה ויבוא בחנוכה?",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "שלום וברכה כבוד הרב האם יש יעלה ויבוא בחנוכה? ואם היה ופספסתי בשחרית, מה הדין? תודה רבה כבוד הרב ויום נעים",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-2015121014187713",
-        "source_url": "https://din.org.il/2015/12/10/%d7%94%d7%90%d7%9d-%d7%90%d7%95%d7%9e%d7%a8%d7%99%d7%9d-%d7%99%d7%a2%d7%9c%d7%94-%d7%95%d7%99%d7%91%d7%95%d7%90-%d7%91%d7%97%d7%a0%d7%95%d7%9b%d7%94/",
-        "author": "Din Online",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-1d707bbd6f71485f89fc99c2"
-      },
-      {
-        "id": "up-din-2020071213460629",
-        "title": "תפירה סריגה וריקמה בשלושת השבועות",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "האם מותר לתפור לסרוג ולרקום בשלושת השבועותאם זה מרגיע אותי",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-2020071213460629",
-        "source_url": "https://din.org.il/2020/07/12/%d7%aa%d7%a4%d7%99%d7%a8%d7%94-%d7%a1%d7%a8%d7%99%d7%92%d7%94-%d7%95%d7%a8%d7%99%d7%a7%d7%9e%d7%94-%d7%91%d7%a9%d7%9c%d7%95%d7%a9%d7%aa-%d7%94%d7%a9%d7%91%d7%95%d7%a2%d7%95%d7%aa/",
+        "url": "https://shekhina.org/qa.html?id=up-din-263346",
+        "source_url": "https://din.org.il/2020/03/30/%d7%97%d7%a4%d7%aa%d7%99%d7%9d-%d7%91%d7%a9%d7%91%d7%aa-%d7%95%d7%97%d7%92-%d7%94%d7%9b%d7%a0%d7%a1%d7%aa%d7%9d-%d7%9c%d7%91%d7%92%d7%93-%d7%94%d7%95%d7%a6%d7%90%d7%94-%d7%9e%d7%a8%d7%a9%d7%95/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-1d707bbd6f71485f89fc99c2"
+        "snapshot": "v1-f04ff24ce81d5d91257f42c0"
+      },
+      {
+        "id": "up-din-201912279516506",
+        "title": "נר חנוכה למטה מג' טפחים",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "מי שגר בקומה שמחציתה מתחת לקרקע באופן כשמדליק בחלון נמצא המנורה לצד רה\"ר למטה מג' טפחים האם מותר להדליק כך לכתחילה או שיש לו בחסרון של נר חנוכה שהניחה למטה מג' טפחים",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-din-201912279516506",
+        "source_url": "https://din.org.il/2019/12/27/%d7%a0%d7%a8-%d7%97%d7%a0%d7%95%d7%9b%d7%94-%d7%9c%d7%9e%d7%98%d7%94-%d7%9e%d7%92-%d7%98%d7%a4%d7%97%d7%99%d7%9d/",
+        "author": "Din Online",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-f04ff24ce81d5d91257f42c0"
+      },
+      {
+        "id": "up-din-2021061612012634",
+        "title": "החלקת שיער בשלושת השבועות",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "בס\"ד שלום רב ותודה רבה על פועלכם המבורך!ב\"ה עשיתי' החלקה אורגנית (מריחת חומר חומצי על השיער והחלקתו במחליק) ויש לעשות תיקון להחלקה בטווח של חודש. האם מותר לעשות את התיקון בשלושת השבועות, לפני שנכנסים ",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-din-2021061612012634",
+        "source_url": "https://din.org.il/2021/06/16/%d7%94%d7%97%d7%9c%d7%a7%d7%aa-%d7%a9%d7%99%d7%a2%d7%a8-%d7%91%d7%a9%d7%9c%d7%95%d7%a9%d7%aa-%d7%94%d7%a9%d7%91%d7%95%d7%a2%d7%95%d7%aa/",
+        "author": "רבני בית הוראה",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-f04ff24ce81d5d91257f42c0"
       }
     ]
   }
