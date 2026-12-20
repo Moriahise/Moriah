@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-19T23:00:02Z",
+  "checked_at": "2026-12-20T04:54:40Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -13,25 +13,25 @@
     "qa_per_language": 9
   },
   "status": {
-    "zohar": {
+    "daf": {
       "state": "ok",
-      "checked_at": "2026-12-19T23:00:02Z"
-    },
-    "music": {
-      "state": "ok",
-      "checked_at": "2026-12-19T23:00:02Z"
+      "checked_at": "2026-12-20T04:54:40Z"
     },
     "shiurim": {
       "state": "ok",
-      "checked_at": "2026-12-19T23:00:02Z"
+      "checked_at": "2026-12-20T04:54:40Z"
     },
-    "daf": {
+    "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-19T23:00:02Z"
+      "checked_at": "2026-12-20T04:54:40Z"
+    },
+    "music": {
+      "state": "ok",
+      "checked_at": "2026-12-20T04:54:40Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-19T23:00:02Z"
+      "checked_at": "2026-12-20T04:54:40Z"
     }
   },
   "music": [
@@ -12641,6 +12641,22 @@
         "different_readings": false,
         "festival": "Chanuka",
         "festival_he": "חנוכה",
+        "has_weekly_parashah": true
+      },
+      {
+        "target_shabbat": "2029-12-15",
+        "hebrew_date": "ט׳ טבת תש״צ",
+        "israel": {
+          "en": "Vayigash",
+          "he": "ויגש"
+        },
+        "diaspora": {
+          "en": "Vayigash",
+          "he": "ויגש"
+        },
+        "different_readings": false,
+        "festival": null,
+        "festival_he": null,
         "has_weekly_parashah": true
       }
     ],
@@ -54801,6 +54817,22 @@
         "diaspora": {
           "en": "Vayeitzei",
           "he": "ויצא"
+        },
+        "different_readings": false,
+        "festival": null,
+        "festival_he": null,
+        "has_weekly_parashah": true
+      },
+      {
+        "target_shabbat": "2027-12-18",
+        "hebrew_date": "י״ח כסלו תשפ״ח",
+        "israel": {
+          "en": "Vayishlach",
+          "he": "וישלח"
+        },
+        "diaspora": {
+          "en": "Vayishlach",
+          "he": "וישלח"
         },
         "different_readings": false,
         "festival": null,
