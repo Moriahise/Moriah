@@ -1,8 +1,1150 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T23:29:55Z",
+  "generated_at": "2026-12-21T05:30:36Z",
   "timezone": "Asia/Jerusalem",
   "news": [
+    {
+      "id": "3a6582e024c96793a681",
+      "title": "המלחמה בחורף: כך דואגים ללוחמים",
+      "titles": {
+        "he": "המלחמה בחורף: כך דואגים ללוחמים",
+        "en": "The War in Winter: This is How to Care About the Combatants"
+      },
+      "source_id": "arutz7",
+      "family": "arutz7",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.inn.co.il/news/713680",
+      "published_at": "2026-12-21T05:20:00Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "201ef7be96f168258f82",
+      "title": "Passenger's clash with crew delays United flight to Newark by about 21 hours",
+      "titles": {
+        "en": "Passenger's clash with crew delays United flight to Newark by about 21 hours",
+        "he": "ההתנגשות של הנוסעים עם הצוות מעכבת את טיסת יונייטד לניוארק ב-21 שעות."
+      },
+      "source_id": "inn-en",
+      "family": "arutz7",
+      "section": "diaspora",
+      "source_language": "en",
+      "url": "https://www.israelnationalnews.com/flashes/701018",
+      "published_at": "2026-12-21T05:15:06Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "0b7e7d3b9cf02d429ce4",
+      "title": "הבינה המלאכותית ערכה חתונה ויצרה \"בת\": OpenAI השביתה את המודל",
+      "titles": {
+        "he": "הבינה המלאכותית ערכה חתונה ויצרה \"בת\": OpenAI השביתה את המודל",
+        "en": "The artificial intelligence made a wedding and created a “home”: OpenAI hit the model."
+      },
+      "source_id": "arutz7",
+      "family": "arutz7",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.inn.co.il/news/713679",
+      "published_at": "2026-12-21T05:15:00Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "b94d2770df0ef4f87a1c",
+      "title": "נוסע אחד עיכב טיסה שלמה ב-21 שעות",
+      "titles": {
+        "he": "נוסע אחד עיכב טיסה שלמה ב-21 שעות",
+        "en": "One passenger delayed an entire flight in 21 hours."
+      },
+      "source_id": "arutz7",
+      "family": "arutz7",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.inn.co.il/news/713678",
+      "published_at": "2026-12-21T05:06:26Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "7e0aed4120d7d28f02b2",
+      "title": "המשפחות שבחרו לעבור דווקא לגבול",
+      "titles": {
+        "he": "המשפחות שבחרו לעבור דווקא לגבול",
+        "en": "The families who have chosen to move to the border."
+      },
+      "source_id": "arutz7",
+      "family": "arutz7",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.inn.co.il/news/713620",
+      "published_at": "2026-12-21T05:04:00Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "e3b404d8fc2d9bd5eddd",
+      "title": "לא רק מחממים: 3 מרקים שמחזקים את מערכת החיסון",
+      "titles": {
+        "he": "לא רק מחממים: 3 מרקים שמחזקים את מערכת החיסון",
+        "en": "Not only heat: 3 soups that strengthen the immune system"
+      },
+      "source_id": "israelhayom",
+      "family": "israelhayom",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.israelhayom.co.il/food/recipes/article/22105475",
+      "published_at": "2026-12-21T05:03:00Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "e273eff95cd088c37c42",
+      "title": "הראלי בוול סטריט הגיע הבוקר לאסיה, אך בבנק אוף אמריקה מזהירים: הוא שברירי",
+      "titles": {
+        "he": "הראלי בוול סטריט הגיע הבוקר לאסיה, אך בבנק אוף אמריקה מזהירים: הוא שברירי",
+        "en": "Harali on Wall Street came to Asia this morning, but in the Bank of America he warned: He is fragile."
+      },
+      "source_id": "globes",
+      "family": "globes",
+      "section": "economy",
+      "source_language": "he",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001568268",
+      "published_at": "2026-12-21T04:58:00Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "1750781fd07e86d711d9",
+      "title": "ה\"תכלית\" של איזנקוט: מכון המחקר שמשרטט את מדיניות הממשלה",
+      "titles": {
+        "he": "ה\"תכלית\" של איזנקוט: מכון המחקר שמשרטט את מדיניות הממשלה",
+        "en": "Izzel's \" Purpose\": The Institute of Research that Strengthens Government Policy"
+      },
+      "source_id": "ynet",
+      "family": "yedioth",
+      "section": "science",
+      "source_language": "he",
+      "url": "https://www.ynet.co.il/news/article/yokra14992818",
+      "published_at": "2026-12-21T04:51:21Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "d09753e5f58c8fa97e6e",
+      "title": "EU calls on Jordan to abolish death penalty after executions",
+      "titles": {
+        "en": "EU calls on Jordan to abolish death penalty after executions",
+        "he": "האיחוד האירופי קורא לירדן לבטל את עונש המוות לאחר ביצוע"
+      },
+      "source_id": "inn-en",
+      "family": "arutz7",
+      "section": "diaspora",
+      "source_language": "en",
+      "url": "https://www.israelnationalnews.com/flashes/701017",
+      "published_at": "2026-12-21T04:50:28Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "7a68f75ea9f7f699cd04",
+      "title": "קייט וינסלט ביקשה היתר בנייה בשביל לעשות יוגה",
+      "titles": {
+        "he": "קייט וינסלט ביקשה היתר בנייה בשביל לעשות יוגה",
+        "en": "Kate Winslet asked for a building permit to do yoga"
+      },
+      "source_id": "israelhayom",
+      "family": "israelhayom",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.israelhayom.co.il/forreal/global/article/22108010",
+      "published_at": "2026-12-21T04:50:06Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "1cfd96a99c7c8f9076e3",
+      "title": "חוקר בכיר בגוגל התפטר ומזהיר מפני אסון הבינה המלאכותית",
+      "titles": {
+        "he": "חוקר בכיר בגוגל התפטר ומזהיר מפני אסון הבינה המלאכותית",
+        "en": "A senior Google researcher has resigned and warned against the artificial intelligence disaster."
+      },
+      "source_id": "arutz7",
+      "family": "arutz7",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.inn.co.il/news/713677",
+      "published_at": "2026-12-21T04:48:40Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "9319fc658fef57285c14",
+      "title": "איזנקוט צפוי להגיד לטראמפ: אני רוצה לבנות אמון, לא אבטיח הבטחות שלא אוכל לקיים",
+      "titles": {
+        "he": "איזנקוט צפוי להגיד לטראמפ: אני רוצה לבנות אמון, לא אבטיח הבטחות שלא אוכל לקיים",
+        "en": "“Izko is expected to tell Trump: I want to build trust, I won’t guarantee that I can’t sustain any promises."
+      },
+      "source_id": "globes",
+      "family": "globes",
+      "section": "economy",
+      "source_language": "he",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001568277",
+      "published_at": "2026-12-21T04:34:00Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "a489fd9590460bf0b8b4",
+      "title": "Naval blockade: CENTCOM reports 174 vessels redirected and seven disabled",
+      "titles": {
+        "en": "Naval blockade: CENTCOM reports 174 vessels redirected and seven disabled",
+        "he": "הסגר הימי: CENTCOM מדווח על 174 כלי שיט שהופנו ושבעה נכים"
+      },
+      "source_id": "inn-en",
+      "family": "arutz7",
+      "section": "diaspora",
+      "source_language": "en",
+      "url": "https://www.israelnationalnews.com/flashes/701016",
+      "published_at": "2026-12-21T04:23:13Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "f8459de7942ef3427e5b",
+      "title": "איך הופכים 6,000 דונם בלב המרכז לדירות - ולמה זה לוקח כל כך הרבה זמן?",
+      "titles": {
+        "he": "איך הופכים 6,000 דונם בלב המרכז לדירות - ולמה זה לוקח כל כך הרבה זמן?",
+        "en": "How do you make 6,000 acres in the heart of the center for apartments – and why does it take so long?"
+      },
+      "source_id": "globes",
+      "family": "globes",
+      "section": "economy",
+      "source_language": "he",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001567575",
+      "published_at": "2026-12-21T04:21:00Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "9effb155e110766af88f",
+      "title": "אחראי מניעת הבריונות בניו יורק שיבח מרססי צלבי קרס - ונחקר",
+      "titles": {
+        "he": "אחראי מניעת הבריונות בניו יורק שיבח מרססי צלבי קרס - ונחקר",
+        "en": "In charge of the prevention of bullying in New York, Morssi was praised - and interrogated"
+      },
+      "source_id": "israelhayom",
+      "family": "israelhayom",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22107983",
+      "published_at": "2026-12-21T04:20:07Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "b3dfc3aeaabe18bff5cf",
+      "title": "הלילה הארוך בשנה היה קר, בהמשך השבוע - מהפך במזג האוויר | התחזית המלאה",
+      "titles": {
+        "he": "הלילה הארוך בשנה היה קר, בהמשך השבוע - מהפך במזג האוויר | התחזית המלאה",
+        "en": "The long night of the year was cold, later this week – turning in the weather."
+      },
+      "source_id": "ynet",
+      "family": "yedioth",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.ynet.co.il/news/article/b9hfzvmei",
+      "published_at": "2026-12-21T04:18:15Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "2ae929458448889fa787",
+      "title": "חשש מגל פרישות של נהגים ערבים שיביא לקריסה: \"פוחדים לבוא לעבודה, רוצים להחליף מקצוע\"",
+      "titles": {
+        "he": "חשש מגל פרישות של נהגים ערבים שיביא לקריסה: \"פוחדים לבוא לעבודה, רוצים להחליף מקצוע\"",
+        "en": "Fear of the feasibility of Arab drivers who will lead to a collapse: “Fucky to come to work, want to replace a profession.”"
+      },
+      "source_id": "ynet",
+      "family": "yedioth",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.ynet.co.il/news/article/yokra14996276",
+      "published_at": "2026-12-21T04:12:51Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "01ae273ff635ef95103f",
+      "title": "במקום לשלוף את הדרכון: העיר הישראלית שמציעה חוויית חו\"ל בחורף",
+      "titles": {
+        "he": "במקום לשלוף את הדרכון: העיר הישראלית שמציעה חוויית חו\"ל בחורף",
+        "en": "Instead of picking up your passport: the Israeli city that offers a holiday experience in winter."
+      },
+      "source_id": "israelhayom",
+      "family": "israelhayom",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.israelhayom.co.il/travel/travel-in-israel/article/22101366",
+      "published_at": "2026-12-21T04:05:00Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "fd980210c18475767f9b",
+      "title": "NBA: Danny Wolf scores five points in Brooklyn's win over Washington",
+      "titles": {
+        "en": "NBA: Danny Wolf scores five points in Brooklyn's win over Washington",
+        "he": "ליגת ה-NBA: דני וולף קלע חמש נקודות בניצחונו של ברוקלין על וושינגטון"
+      },
+      "source_id": "inn-en",
+      "family": "arutz7",
+      "section": "diaspora",
+      "source_language": "en",
+      "url": "https://www.israelnationalnews.com/flashes/701015",
+      "published_at": "2026-12-21T04:02:17Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "d616b2aefd8e134ac08b",
+      "title": "אנחנו מתקרבים לאסון הבא, והפעם הכול גלוי | בן כספית",
+      "titles": {
+        "he": "אנחנו מתקרבים לאסון הבא, והפעם הכול גלוי | בן כספית",
+        "en": "We are approaching the next disaster, and this time everything is visible."
+      },
+      "source_id": "maariv",
+      "family": "maariv",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.maariv.co.il/news/opinions/article-1400795",
+      "published_at": "2026-12-21T04:00:39Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "797ea309a14de6f4b8c7",
+      "title": "איזנקוט עוד לא החליט מה יעלה בגורלו של גופמן - אבל החלטה אחת הוא כבר קיבל",
+      "titles": {
+        "he": "איזנקוט עוד לא החליט מה יעלה בגורלו של גופמן - אבל החלטה אחת הוא כבר קיבל",
+        "en": "Eisenkot has not yet decided what would happen to Gofman’s fate, but one decision he had already made."
+      },
+      "source_id": "maariv",
+      "family": "maariv",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.maariv.co.il/news/politics/article-1400754",
+      "published_at": "2026-12-21T04:00:39Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "a821963c4e5c8f2108ad",
+      "title": "טראמפ עוצם עיניים מול ארדואן, ישראל חייבת להסיר את המסכה | עמית יגור",
+      "titles": {
+        "he": "טראמפ עוצם עיניים מול ארדואן, ישראל חייבת להסיר את המסכה | עמית יגור",
+        "en": "Trump closes his eyes to Erdogan, Israel must remove the mask."
+      },
+      "source_id": "maariv",
+      "family": "maariv",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.maariv.co.il/news/opinions/article-1400747",
+      "published_at": "2026-12-21T04:00:39Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "212d199d4c906cac0d29",
+      "title": "האדמירל האמריקאי הגיע לירושלים - ואיזנקוט קיבל רמז עבה לגבי התקיפה באיראן",
+      "titles": {
+        "he": "האדמירל האמריקאי הגיע לירושלים - ואיזנקוט קיבל רמז עבה לגבי התקיפה באיראן",
+        "en": "The American admiral arrived in Jerusalem, and Yusko took a thick hint of the attack on Iran."
+      },
+      "source_id": "maariv",
+      "family": "maariv",
+      "section": "security",
+      "source_language": "he",
+      "url": "https://www.maariv.co.il/news/politics/article-1400743",
+      "published_at": "2026-12-21T04:00:39Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "b03fe9c22e0f9ba67bc7",
+      "title": "שיירת הכבוד הפכה למעצר: ראש כנופיית הפשע השתחרר מהכלא – ונעצר מחדש",
+      "titles": {
+        "he": "שיירת הכבוד הפכה למעצר: ראש כנופיית הפשע השתחרר מהכלא – ונעצר מחדש",
+        "en": "The memorial became arrested: the head of the criminal gang was released from prison - and re-arrested."
+      },
+      "source_id": "maariv",
+      "family": "maariv",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.maariv.co.il/news/law/article-1400742",
+      "published_at": "2026-12-21T04:00:39Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "ffcafa10091c20197806",
+      "title": "טלי ארז נפרדת ממפעל חייה ומספרת על הלילות ללא שינה",
+      "titles": {
+        "he": "טלי ארז נפרדת ממפעל חייה ומספרת על הלילות ללא שינה",
+        "en": "Tali Erez is separated from her life factory and tells the nights without sleep."
+      },
+      "source_id": "maariv",
+      "family": "maariv",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.maariv.co.il/news/israel/article-1400726",
+      "published_at": "2026-12-21T04:00:39Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "37d08aa2032340bfc6b6",
+      "title": "ישראל חוששת לסגת מסוריה, אבל הסכנה עלולה להיות דווקא בהישארות",
+      "titles": {
+        "he": "ישראל חוששת לסגת מסוריה, אבל הסכנה עלולה להיות דווקא בהישארות",
+        "en": "Israel is afraid to withdraw from Syria, but the danger can be at stake."
+      },
+      "source_id": "maariv",
+      "family": "maariv",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.maariv.co.il/news/opinions/article-1400720",
+      "published_at": "2026-12-21T04:00:39Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "90d307336d64c33af75b",
+      "title": "מלחמת האחים שבדרך והמשימה של יאיר גולן | אפרים גנור",
+      "titles": {
+        "he": "מלחמת האחים שבדרך והמשימה של יאיר גולן | אפרים גנור",
+        "en": "The Brothers War in the Way and Mission of Yair Golan | Ephraim Ganor"
+      },
+      "source_id": "maariv",
+      "family": "maariv",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.maariv.co.il/news/opinions/article-1400717",
+      "published_at": "2026-12-21T04:00:39Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "d58632557bdcd55b03d1",
+      "title": "מאות אנשים קיבלו לאחרונה מכתבים מרשות המסים: כיצד כדאי לפעול?",
+      "titles": {
+        "he": "מאות אנשים קיבלו לאחרונה מכתבים מרשות המסים: כיצד כדאי לפעול?",
+        "en": "Hundreds of people have recently received letters from the Tax Authority: How to act?"
+      },
+      "source_id": "globes",
+      "family": "globes",
+      "section": "economy",
+      "source_language": "he",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001568132",
+      "published_at": "2026-12-21T03:42:00Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "24d96a72d62b93f5a376",
+      "title": "יפן סוגרת את הברז לכסף הזול. סין או שוויץ עשויות להחליף אותה",
+      "titles": {
+        "he": "יפן סוגרת את הברז לכסף הזול. סין או שוויץ עשויות להחליף אותה",
+        "en": "Japan closes the tap for cheap money. China or Switzerland may replace it."
+      },
+      "source_id": "globes",
+      "family": "globes",
+      "section": "economy",
+      "source_language": "he",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001568206",
+      "published_at": "2026-12-21T03:41:00Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "5fa443c5539eb8602831",
+      "title": "הפרדוקס של ירושלים: תושבי החוץ רואים ירידות, גם כשמחירי הדירות עולים",
+      "titles": {
+        "he": "הפרדוקס של ירושלים: תושבי החוץ רואים ירידות, גם כשמחירי הדירות עולים",
+        "en": "The paradox of Jerusalem: Foreign residents see declines, even when the prices of housing are rising"
+      },
+      "source_id": "globes",
+      "family": "globes",
+      "section": "economy",
+      "source_language": "he",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001568222",
+      "published_at": "2026-12-21T03:40:00Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "eebf4dfe90c4cc130a51",
+      "title": "חיים כצמן נאלץ לחזור לצחי אבו, אבל הפעם התנאים שלו גרועים בהרבה",
+      "titles": {
+        "he": "חיים כצמן נאלץ לחזור לצחי אבו, אבל הפעם התנאים שלו גרועים בהרבה",
+        "en": "Life as a man is forced to return to the Abollahs, but this time his conditions are much worse."
+      },
+      "source_id": "globes",
+      "family": "globes",
+      "section": "economy",
+      "source_language": "he",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001568250",
+      "published_at": "2026-12-21T03:40:00Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "5aad3a314dc065b62f91",
+      "title": "הטבות במקום העלאה בשכר: כך מפצים משרדי עורכי הדין את המתמחים",
+      "titles": {
+        "he": "הטבות במקום העלאה בשכר: כך מפצים משרדי עורכי הדין את המתמחים",
+        "en": "Benefits Instead of raising a wage: This is how lawyers are distributed."
+      },
+      "source_id": "globes",
+      "family": "globes",
+      "section": "economy",
+      "source_language": "he",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001568210",
+      "published_at": "2026-12-21T03:39:00Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "2d792413413b0c32f863",
+      "title": "Lebanese PM pushes back against Hezbollah after mass protest",
+      "titles": {
+        "en": "Lebanese PM pushes back against Hezbollah after mass protest",
+        "he": "ראש הממשלה הלבנוני דוחף נגד חיזבאללה לאחר מחאה המונית"
+      },
+      "source_id": "inn-en",
+      "family": "arutz7",
+      "section": "diaspora",
+      "source_language": "en",
+      "url": "https://www.israelnationalnews.com/flashes/701014",
+      "published_at": "2026-12-21T03:38:24Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "2c7b18ed76277eed8175",
+      "title": "מה יעשו המניות הדואליות היום, וענק ההשקעות מרים דגלים אדומים לוול סטריט",
+      "titles": {
+        "he": "מה יעשו המניות הדואליות היום, וענק ההשקעות מרים דגלים אדומים לוול סטריט",
+        "en": "What will the dual stocks do today, and the investment giant raises red flags to Wall Street?"
+      },
+      "source_id": "globes",
+      "family": "globes",
+      "section": "economy",
+      "source_language": "he",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001568168",
+      "published_at": "2026-12-21T03:38:00Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "beeed31c53f5900f5f23",
+      "title": "פחות מ־1% מפרידים בין וול סטריט לקאמבק שלא נראה 18 שנה",
+      "titles": {
+        "he": "פחות מ־1% מפרידים בין וול סטריט לקאמבק שלא נראה 18 שנה",
+        "en": "Fewer than 1% of the Wall Street and Kahmbacks that don’t look 18 years."
+      },
+      "source_id": "globes",
+      "family": "globes",
+      "section": "economy",
+      "source_language": "he",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001568278",
+      "published_at": "2026-12-21T03:36:00Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "f79b387648be5a000fa4",
+      "title": "קוראת את המים בקצות האצבעות: שיטת הציד של הצפרדע מהאמזונס",
+      "titles": {
+        "he": "קוראת את המים בקצות האצבעות: שיטת הציד של הצפרדע מהאמזונס",
+        "en": "Read the water in your fingertips: The hunting method of the frog from the Amazon"
+      },
+      "source_id": "israelhayom",
+      "family": "israelhayom",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.israelhayom.co.il/tech/article/22107943",
+      "published_at": "2026-12-21T03:31:13Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "fbacd42d6794a66ffbb6",
+      "title": "Government cancels NIS 299 million cut to North, Gaza Envelope rehabilitation",
+      "titles": {
+        "en": "Government cancels NIS 299 million cut to North, Gaza Envelope rehabilitation",
+        "he": "הממשלה מבטלת 299 מיליון ש\"ח בצפון, שיקום קואליציה בעזה"
+      },
+      "source_id": "jpost",
+      "family": "jpost",
+      "section": "israel",
+      "source_language": "en",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918830",
+      "published_at": "2026-12-21T03:20:34Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "eed7d8af4a08e88457f8",
+      "title": "אתגר כפול: הציפיות של טראמפ מאיזנקוט - ומה ראש הממשלה יכול להרוויח",
+      "titles": {
+        "he": "אתגר כפול: הציפיות של טראמפ מאיזנקוט - ומה ראש הממשלה יכול להרוויח",
+        "en": "Double Challenge: Trump’s expectations of Iz take – and what Prime Minister can earn"
+      },
+      "source_id": "israelhayom",
+      "family": "israelhayom",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.israelhayom.co.il/news/geopolitics/article/22107649",
+      "published_at": "2026-12-21T03:20:00Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "c88867d894cd54c684f6",
+      "title": "Nvidia and Sheba Hospital bring cutting-edge medical research to Sderot",
+      "titles": {
+        "en": "Nvidia and Sheba Hospital bring cutting-edge medical research to Sderot",
+        "he": "Nvidia ו Sheba בית החולים להביא מחקר רפואי חדשני עבור Sderot"
+      },
+      "source_id": "inn-en",
+      "family": "arutz7",
+      "section": "diaspora",
+      "source_language": "en",
+      "url": "https://www.israelnationalnews.com/flashes/701013",
+      "published_at": "2026-12-21T03:15:23Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "5325630575cd00302e04",
+      "title": "מפקד הבסיג': ההתקפות לא ירתיעו את מדעני איראן",
+      "titles": {
+        "he": "מפקד הבסיג': ההתקפות לא ירתיעו את מדעני איראן",
+        "en": "Chief of the Basij: The attacks did not deter Iranian scientists."
+      },
+      "source_id": "arutz7",
+      "family": "arutz7",
+      "section": "security",
+      "source_language": "he",
+      "url": "https://www.inn.co.il/news/713676",
+      "published_at": "2026-12-21T03:05:15Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "64a70bcb4632e82fc644",
+      "title": "הפגנות הימין מסלימות: מי יוצא לרחוב ומה המטרה של המחאה",
+      "titles": {
+        "he": "הפגנות הימין מסלימות: מי יוצא לרחוב ומה המטרה של המחאה",
+        "en": "The right-wing demonstrations cover: who goes out to the street and what is the goal of protesting."
+      },
+      "source_id": "ynet",
+      "family": "yedioth",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.ynet.co.il/news/theheadline/article/bj8pam21h",
+      "published_at": "2026-12-21T03:00:00Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "3f69232025c60b16867c",
+      "title": "לראשונה בישראל: בית הקפה הרובוטי שנפתח בלי עובדים",
+      "titles": {
+        "he": "לראשונה בישראל: בית הקפה הרובוטי שנפתח בלי עובדים",
+        "en": "For the first time in Israel, the robot coffee house opened without workers."
+      },
+      "source_id": "israelhayom",
+      "family": "israelhayom",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.israelhayom.co.il/news/local/article/22107924",
+      "published_at": "2026-12-21T02:58:01Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "51c21f1da25734f457ad",
+      "title": "Channel 13 reporter to Eisenkot and Liberman: Stop lying",
+      "titles": {
+        "en": "Channel 13 reporter to Eisenkot and Liberman: Stop lying",
+        "he": "ערוץ 13 כתב אל אייזנקוט וליברמן: הפסיקו לשקר"
+      },
+      "source_id": "inn-en",
+      "family": "arutz7",
+      "section": "diaspora",
+      "source_language": "en",
+      "url": "https://www.israelnationalnews.com/flashes/701012",
+      "published_at": "2026-12-21T02:49:38Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "cb54b7f18d85164a6b35",
+      "title": "שש נמלים מתות ועוד 677 סיבות להיעצר: התפיסה החריגה בשדה התעופה",
+      "titles": {
+        "he": "שש נמלים מתות ועוד 677 סיבות להיעצר: התפיסה החריגה בשדה התעופה",
+        "en": "Six Dead Ports and 677 Reasons to Be Arrested: The Hungry at the airport"
+      },
+      "source_id": "israelhayom",
+      "family": "israelhayom",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.israelhayom.co.il/news/world-news/other/article/22107917",
+      "published_at": "2026-12-21T02:38:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "3007e044b8c90e78439b",
+      "title": "קושנר תומך בפירוז רצועת עזה בעקבות אזהרת ליברמן",
+      "titles": {
+        "he": "קושנר תומך בפירוז רצועת עזה בעקבות אזהרת ליברמן",
+        "en": "Kushner supports the pesos of the Gaza Strip following Lieberman's warning."
+      },
+      "source_id": "arutz7",
+      "family": "arutz7",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.inn.co.il/news/713675",
+      "published_at": "2026-12-21T02:33:00Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "83010c7ec09e15694948",
+      "title": "Basij chief insists attacks will not deter Iranian scientists",
+      "titles": {
+        "en": "Basij chief insists attacks will not deter Iranian scientists",
+        "he": "ראשי בסיג' מתעקשים כי התקפות לא ירתיעו מדענים איראנים"
+      },
+      "source_id": "inn-en",
+      "family": "arutz7",
+      "section": "diaspora",
+      "source_language": "en",
+      "url": "https://www.israelnationalnews.com/flashes/701011",
+      "published_at": "2026-12-21T02:16:10Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "0413caa3235a53b9303f",
+      "title": "נקבע מועד הפגישה בין טראמפ לאיזנקוט במאר-א-לאגו: בחצות שבין שלישי לרביעי",
+      "titles": {
+        "he": "נקבע מועד הפגישה בין טראמפ לאיזנקוט במאר-א-לאגו: בחצות שבין שלישי לרביעי",
+        "en": "The date of the meeting between Trump and Eisenko is set in Mar-A-Lago: at midnight from third to fourth."
+      },
+      "source_id": "arutz7",
+      "family": "arutz7",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.inn.co.il/news/713674",
+      "published_at": "2026-12-21T02:04:53Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "a5178bcc6da5610affd7",
+      "title": "Kushner backs Gaza demilitarization after Liberman's warning",
+      "titles": {
+        "en": "Kushner backs Gaza demilitarization after Liberman's warning",
+        "he": "קושנר חוזר לגירוש עזה לאחר האזהרה של ליברמן"
+      },
+      "source_id": "inn-en",
+      "family": "arutz7",
+      "section": "diaspora",
+      "source_language": "en",
+      "url": "https://www.israelnationalnews.com/flashes/701010",
+      "published_at": "2026-12-21T01:51:08Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "591f8a80bbdd1b9a56b6",
+      "title": "Trump-Eisenkot meeting scheduled for midnight Tuesday night, Israel time",
+      "titles": {
+        "en": "Trump-Eisenkot meeting scheduled for midnight Tuesday night, Israel time",
+        "he": "פגישת טראמפ-איסנקוט המתוכננת לליל חצות הלילה, ישראל"
+      },
+      "source_id": "inn-en",
+      "family": "arutz7",
+      "section": "diaspora",
+      "source_language": "en",
+      "url": "https://www.israelnationalnews.com/flashes/701009",
+      "published_at": "2026-12-21T01:35:36Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "d70f0436fde92e54879b",
+      "title": "בלי לנחות בארץ: כך קונים יהודי ארה\"ב דירות ביו\"ש",
+      "titles": {
+        "he": "בלי לנחות בארץ: כך קונים יהודי ארה\"ב דירות ביו\"ש",
+        "en": "Without landing in the country, American Jews buy housing in Judea."
+      },
+      "source_id": "israelhayom",
+      "family": "israelhayom",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22107906",
+      "published_at": "2026-12-21T01:29:43Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "a013829ab7e5eadbccc9",
+      "title": "Movement for Quality Government urges incitement probe into Netanyahu over riots",
+      "titles": {
+        "en": "Movement for Quality Government urges incitement probe into Netanyahu over riots",
+        "he": "התנועה לממשלת איכות קוראת להסתה לנתניהו על מהומות"
+      },
+      "source_id": "jpost",
+      "family": "jpost",
+      "section": "israel",
+      "source_language": "en",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918827",
+      "published_at": "2026-12-21T01:10:45Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "fefb309ea8657e732c1b",
+      "title": "כוכבי \"מיליארדים\" ו\"דקסטר\" בסדרת מתח ומסתורין חדשה",
+      "titles": {
+        "he": "כוכבי \"מיליארדים\" ו\"דקסטר\" בסדרת מתח ומסתורין חדשה",
+        "en": "\"Millions\" and \"Coldster\" stars in a new series of tensions and mystery"
+      },
+      "source_id": "israelhayom",
+      "family": "israelhayom",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.israelhayom.co.il/culture/tv/article/22102011",
+      "published_at": "2026-12-21T01:00:00Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "78bb92bf9f42bd4cac72",
+      "title": "Wave of data breaches hits Israel, raising fears of widespread scams using stolen information",
+      "titles": {
+        "en": "Wave of data breaches hits Israel, raising fears of widespread scams using stolen information",
+        "he": "גל של פריצות נתונים פוגע בישראל, מעלה חששות מפני הונאות נפוצות באמצעות מידע גנוב"
+      },
+      "source_id": "jpost",
+      "family": "jpost",
+      "section": "israel",
+      "source_language": "en",
+      "url": "https://www.jpost.com/israel-news/article-918825",
+      "published_at": "2026-12-21T00:25:26Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "5cd568c38f1c45c23cf4",
+      "title": "יצאו לטייל ולא יכולים לרדת: מאות תיירים נלכדו בהרי טייוואן",
+      "titles": {
+        "he": "יצאו לטייל ולא יכולים לרדת: מאות תיירים נלכדו בהרי טייוואן",
+        "en": "Take a walk and can’t go down: hundreds of tourists are trapped in the Taiwan Hills."
+      },
+      "source_id": "israelhayom",
+      "family": "israelhayom",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.israelhayom.co.il/news/world-news/other/article/22107891",
+      "published_at": "2026-12-21T00:25:06Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "c3bccb9f32e37b17a249",
+      "title": "268 קנסות לא עזרו: \"האחות המאכילה\" הופנתה לייעוץ פסיכולוגי",
+      "titles": {
+        "he": "268 קנסות לא עזרו: \"האחות המאכילה\" הופנתה לייעוץ פסיכולוגי",
+        "en": "268 fines did not help: “The Feeding Sister” was turned into psychological counseling."
+      },
+      "source_id": "israelhayom",
+      "family": "israelhayom",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.israelhayom.co.il/news/world-news/other/article/22107884",
+      "published_at": "2026-12-21T00:03:54Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "7c67dcd3b07cfaade58d",
+      "title": "Погода в Израиле на понедельник, 21 декабря",
+      "titles": {
+        "ru": "Погода в Израиле на понедельник, 21 декабря",
+        "en": "Weather in Israel on Monday, December 21",
+        "he": "מזג האוויר בישראל ביום שני, 21 בדצמבר"
+      },
+      "source_id": "channel9",
+      "family": "channel9",
+      "section": "israel",
+      "source_language": "ru",
+      "url": "https://www.9tv.co.il/item/310468",
+      "published_at": "2026-12-20T23:36:54Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine",
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "0b580766ec994f9ccb1c",
+      "title": "Female Border Police officer struck in head with brick during Saturday protests, footage shows",
+      "titles": {
+        "en": "Female Border Police officer struck in head with brick during Saturday protests, footage shows",
+        "he": "קצין משטרת הגבולות של נשים נפגע בראש עם לבנה במהלך הפגנות בשבת, מציג תמונות"
+      },
+      "source_id": "jpost",
+      "family": "jpost",
+      "section": "israel",
+      "source_language": "en",
+      "url": "https://www.jpost.com/israel-news/crime-in-israel/article-918821",
+      "published_at": "2026-12-20T23:34:16Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
     {
       "id": "18404db3efd2f9ba8fe6",
       "title": "Fires set, calls for murder heard near Yair Golan's home",
@@ -24,6 +1166,26 @@
       "provenance": "publisher_feed"
     },
     {
+      "id": "ca581ac313d8b06d0029",
+      "title": "גל חום חריג לעונה: השיא בחמישי ושישי - ומתי יחזור הגשם?",
+      "titles": {
+        "he": "גל חום חריג לעונה: השיא בחמישי ושישי - ומתי יחזור הגשם?",
+        "en": "An unusual heat wave for season: the peak on Thursday and Friday - and when will the rain return?"
+      },
+      "source_id": "israelhayom",
+      "family": "israelhayom",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.israelhayom.co.il/weather/article/22107873",
+      "published_at": "2026-12-20T23:22:13Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
       "id": "d063cc716b2a792aba38",
       "title": "אש ליד ביתו של יאיר גולן וקריאות לרצח",
       "titles": {
@@ -36,10 +1198,32 @@
       "source_language": "he",
       "url": "https://www.inn.co.il/news/713672",
       "published_at": "2026-12-20T23:02:00Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "28bc76a9c859c694f300",
+      "title": "Во сколько обойдется экономике освобождение ешиботников от призыва",
+      "titles": {
+        "ru": "Во сколько обойдется экономике освобождение ешиботников от призыва",
+        "en": "How much will it cost the economy to free ebadotniks from conscription",
+        "he": "כמה יעלה הכלכלה לדלפקניקים חופשיים מגיוס"
+      },
+      "source_id": "channel9",
+      "family": "channel9",
+      "section": "israel",
+      "source_language": "ru",
+      "url": "https://www.9tv.co.il/item/310467",
+      "published_at": "2026-12-20T22:46:32Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "news",
+      "translation": {
+        "en": "machine",
+        "he": "machine"
       },
       "provenance": "publisher_feed"
     },
@@ -56,7 +1240,7 @@
       "source_language": "he",
       "url": "https://www.ynet.co.il/news/article/rjn7qahb7g",
       "published_at": "2026-12-20T22:43:48Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -96,7 +1280,7 @@
       "source_language": "he",
       "url": "https://www.israelhayom.co.il/forreal/localy/article/22107829",
       "published_at": "2026-12-20T22:37:43Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -116,7 +1300,7 @@
       "source_language": "he",
       "url": "https://www.maariv.co.il/news/israel/article-1400796",
       "published_at": "2026-12-20T22:34:54Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -136,7 +1320,7 @@
       "source_language": "en",
       "url": "https://www.jta.org/2026/12/20/united-states/democrats-angry-over-6b-in-arms-sales-to-israel-ahead-of-eisenkot-visit",
       "published_at": "2026-12-20T22:22:26Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -156,7 +1340,7 @@
       "source_language": "he",
       "url": "https://www.israelhayom.co.il/news/geopolitics/article/22107819",
       "published_at": "2026-12-20T22:18:41Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -176,7 +1360,7 @@
       "source_language": "he",
       "url": "https://www.ynet.co.il/news/article/bjsnios11xx",
       "published_at": "2026-12-20T22:18:21Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -236,7 +1420,7 @@
       "source_language": "he",
       "url": "https://www.ynet.co.il/news/article/hjzngshwqx",
       "published_at": "2026-12-20T22:15:41Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -257,7 +1441,7 @@
       "source_language": "ru",
       "url": "https://www.9tv.co.il/item/310466",
       "published_at": "2026-12-20T22:10:45Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine",
@@ -278,7 +1462,7 @@
       "source_language": "he",
       "url": "https://www.ynet.co.il/news/article/yokra14996806",
       "published_at": "2026-12-20T22:08:00Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -298,7 +1482,7 @@
       "source_language": "he",
       "url": "https://www.ynet.co.il/news/article/yokra14996674",
       "published_at": "2026-12-20T22:06:00Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -318,7 +1502,7 @@
       "source_language": "he",
       "url": "https://www.ynet.co.il/news/article/yokra14996283",
       "published_at": "2026-12-20T22:04:00Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -338,7 +1522,7 @@
       "source_language": "en",
       "url": "https://www.jpost.com/israel-news/article-918823",
       "published_at": "2026-12-20T22:02:59Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -358,7 +1542,7 @@
       "source_language": "he",
       "url": "https://www.ynet.co.il/news/article/yokra14996457",
       "published_at": "2026-12-20T22:02:00Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -378,7 +1562,7 @@
       "source_language": "en",
       "url": "https://www.jpost.com/israel-news/article-918822",
       "published_at": "2026-12-20T22:00:39Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -398,7 +1582,7 @@
       "source_language": "he",
       "url": "https://kan.org.il/content/kan-news/politic/1132195",
       "published_at": "2026-12-20T21:58:44Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -418,7 +1602,7 @@
       "source_language": "he",
       "url": "https://www.ynet.co.il/news/article/syjxrab11qx",
       "published_at": "2026-12-20T21:55:13Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -438,7 +1622,7 @@
       "source_language": "he",
       "url": "https://www.maariv.co.il/news/politics/article-1400790",
       "published_at": "2026-12-20T21:52:13Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -477,7 +1661,7 @@
       "source_language": "he",
       "url": "https://www.inn.co.il/news/713638",
       "published_at": "2026-12-20T21:43:00Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {},
       "provenance": "publisher_feed"
@@ -735,7 +1919,7 @@
       "source_language": "he",
       "url": "https://www.ynet.co.il/news/article/sjb2ntbbxe",
       "published_at": "2026-12-20T21:25:00Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -755,7 +1939,7 @@
       "source_language": "he",
       "url": "https://www.inn.co.il/news/713673",
       "published_at": "2026-12-20T21:22:00Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -775,7 +1959,7 @@
       "source_language": "he",
       "url": "https://www.maariv.co.il/news/israel/article-1400786",
       "published_at": "2026-12-20T21:20:54Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -795,7 +1979,7 @@
       "source_language": "he",
       "url": "https://www.inn.co.il/news/713671",
       "published_at": "2026-12-20T21:17:00Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -835,7 +2019,7 @@
       "source_language": "he",
       "url": "https://www.inn.co.il/news/713655",
       "published_at": "2026-12-20T21:11:00Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -875,7 +2059,7 @@
       "source_language": "he",
       "url": "https://www.inn.co.il/news/713670",
       "published_at": "2026-12-20T20:54:00Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -895,7 +2079,7 @@
       "source_language": "he",
       "url": "https://www.ynet.co.il/news/article/h1cklssbqe",
       "published_at": "2026-12-20T20:53:40Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -916,7 +2100,7 @@
       "source_language": "ru",
       "url": "https://www.9tv.co.il/item/310465",
       "published_at": "2026-12-20T20:52:52Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine",
@@ -997,7 +2181,7 @@
       "source_language": "he",
       "url": "https://www.inn.co.il/news/713669",
       "published_at": "2026-12-20T20:42:00Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -1077,7 +2261,7 @@
       "source_language": "he",
       "url": "https://www.ynet.co.il/news/article/h1avasszqx",
       "published_at": "2026-12-20T20:26:12Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -1118,7 +2302,7 @@
       "source_language": "ru",
       "url": "https://www.9tv.co.il/item/310463",
       "published_at": "2026-12-20T20:22:22Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine",
@@ -1139,7 +2323,7 @@
       "source_language": "en",
       "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918820",
       "published_at": "2026-12-20T20:22:03Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -1179,7 +2363,7 @@
       "source_language": "he",
       "url": "https://www.maariv.co.il/news/politics/article-1400771",
       "published_at": "2026-12-20T20:14:04Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -1199,7 +2383,7 @@
       "source_language": "he",
       "url": "https://www.maariv.co.il/news/world/article-1400773",
       "published_at": "2026-12-20T20:13:08Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -1219,7 +2403,7 @@
       "source_language": "he",
       "url": "https://www.maariv.co.il/news/politics/article-1400768",
       "published_at": "2026-12-20T20:09:03Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -1239,7 +2423,7 @@
       "source_language": "ru",
       "url": "https://www.9tv.co.il/item/310462",
       "published_at": "2026-12-20T20:02:02Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -1259,7 +2443,7 @@
       "source_language": "he",
       "url": "https://www.maariv.co.il/news/world/article-1400765",
       "published_at": "2026-12-20T20:02:00Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -1279,7 +2463,7 @@
       "source_language": "en",
       "url": "https://www.jpost.com/israel-news/article-918819",
       "published_at": "2026-12-20T19:58:09Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -1299,7 +2483,7 @@
       "source_language": "he",
       "url": "https://www.globes.co.il/news/article.aspx?did=1001568276",
       "published_at": "2026-12-20T19:58:00Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -1360,7 +2544,7 @@
       "source_language": "ru",
       "url": "https://www.9tv.co.il/item/310464",
       "published_at": "2026-12-20T19:46:07Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine",
@@ -1381,7 +2565,7 @@
       "source_language": "he",
       "url": "https://kan.org.il/content/kan-news/defense/live-1131846/liveid-1132175",
       "published_at": "2026-12-20T19:43:26Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -1421,7 +2605,7 @@
       "source_language": "he",
       "url": "https://kan.org.il/content/kan-news/politic/1132129",
       "published_at": "2026-12-20T19:39:13Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -1461,7 +2645,7 @@
       "source_language": "he",
       "url": "https://kan.org.il/content/kan-news/politic/1132155",
       "published_at": "2026-12-20T19:38:36Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -1521,7 +2705,7 @@
       "source_language": "en",
       "url": "https://www.jpost.com/israel-news/article-918817",
       "published_at": "2026-12-20T19:30:47Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -1581,7 +2765,7 @@
       "source_language": "en",
       "url": "https://www.jpost.com/israel-news/article-918818",
       "published_at": "2026-12-20T19:27:38Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -1661,7 +2845,7 @@
       "source_language": "en",
       "url": "https://www.jpost.com/israel-news/article-918816",
       "published_at": "2026-12-20T19:21:26Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -1741,7 +2925,7 @@
       "source_language": "en",
       "url": "https://www.jpost.com/israel-news/sports/article-918814",
       "published_at": "2026-12-20T19:14:51Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -1842,31 +3026,11 @@
       "source_language": "ru",
       "url": "https://www.9tv.co.il/item/310460",
       "published_at": "2026-12-20T19:01:01Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine",
         "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "2c7b18ed76277eed8175",
-      "title": "מה יעשו המניות הדואליות מחר, וענק ההשקעות מרים דגלים אדומים לוול סטריט",
-      "titles": {
-        "he": "מה יעשו המניות הדואליות מחר, וענק ההשקעות מרים דגלים אדומים לוול סטריט",
-        "en": "What will the dual stocks do tomorrow, and the investment giant raises red flags to Wall Street?"
-      },
-      "source_id": "globes",
-      "family": "globes",
-      "section": "economy",
-      "source_language": "he",
-      "url": "https://www.globes.co.il/news/article.aspx?did=1001568168",
-      "published_at": "2026-12-20T19:00:00Z",
-      "observed_at": "2026-12-20T23:29:55Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
       },
       "provenance": "publisher_feed"
     },
@@ -1883,7 +3047,7 @@
       "source_language": "en",
       "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918813",
       "published_at": "2026-12-20T18:59:30Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -1943,7 +3107,7 @@
       "source_language": "en",
       "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918812",
       "published_at": "2026-12-20T18:49:49Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -1964,7 +3128,7 @@
       "source_language": "ru",
       "url": "https://www.9tv.co.il/item/310461",
       "published_at": "2026-12-20T18:46:17Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine",
@@ -2065,7 +3229,7 @@
       "source_language": "en",
       "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918811",
       "published_at": "2026-12-20T18:35:38Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -2263,7 +3427,7 @@
       "source_language": "ru",
       "url": "https://www.9tv.co.il/item/310458",
       "published_at": "2026-12-20T18:20:20Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine",
@@ -2504,7 +3668,7 @@
       "source_language": "he",
       "url": "https://www.globes.co.il/news/article.aspx?did=1001568236",
       "published_at": "2026-12-20T18:00:00Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -2544,7 +3708,7 @@
       "source_language": "en",
       "url": "https://www.jpost.com/israel-news/culture/article-918807",
       "published_at": "2026-12-20T17:57:55Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -2584,7 +3748,7 @@
       "source_language": "he",
       "url": "https://www.globes.co.il/news/article.aspx?did=1001568273",
       "published_at": "2026-12-20T17:55:00Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -2625,7 +3789,7 @@
       "source_language": "ru",
       "url": "https://www.9tv.co.il/item/310459",
       "published_at": "2026-12-20T17:52:18Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine",
@@ -2826,7 +3990,7 @@
       "source_language": "he",
       "url": "https://www.globes.co.il/news/article.aspx?did=1001568240",
       "published_at": "2026-12-20T17:35:00Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -2867,7 +4031,7 @@
       "source_language": "ru",
       "url": "https://www.9tv.co.il/item/310457",
       "published_at": "2026-12-20T17:29:29Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine",
@@ -3108,7 +4272,7 @@
       "source_language": "he",
       "url": "https://kan.org.il/content/kan-news/local/1132120",
       "published_at": "2026-12-20T16:50:33Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -3208,7 +4372,7 @@
       "source_language": "he",
       "url": "https://kan.org.il/content/kan-news/politic/live-1131844/liveid-1132116",
       "published_at": "2026-12-20T16:41:10Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -3248,7 +4412,7 @@
       "source_language": "he",
       "url": "https://kan.org.il/content/kan-news/politic/live-1131844/liveid-1132113",
       "published_at": "2026-12-20T16:32:55Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -3369,7 +4533,7 @@
       "source_language": "ru",
       "url": "https://www.9tv.co.il/item/310456",
       "published_at": "2026-12-20T16:20:07Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine",
@@ -3410,7 +4574,7 @@
       "source_language": "he",
       "url": "https://kan.org.il/content/kan-news/politic/live-1131844/liveid-1132105",
       "published_at": "2026-12-20T16:13:30Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -3451,7 +4615,7 @@
       "source_language": "ru",
       "url": "https://www.9tv.co.il/item/310455",
       "published_at": "2026-12-20T15:57:57Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine",
@@ -3472,7 +4636,7 @@
       "source_language": "he",
       "url": "https://kan.org.il/content/kan-news/politic/live-1131844/liveid-1132101",
       "published_at": "2026-12-20T15:50:48Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -3492,7 +4656,7 @@
       "source_language": "he",
       "url": "https://www.globes.co.il/news/article.aspx?did=1001568220",
       "published_at": "2026-12-20T15:43:00Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -3512,7 +4676,7 @@
       "source_language": "he",
       "url": "https://kan.org.il/content/kan-news/politic/1132011",
       "published_at": "2026-12-20T15:32:43Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -3553,7 +4717,7 @@
       "source_language": "ru",
       "url": "https://www.9tv.co.il/item/310453",
       "published_at": "2026-12-20T15:17:17Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine",
@@ -3574,7 +4738,7 @@
       "source_language": "en",
       "url": "https://www.jta.org/2026/12/20/israel/eisenkot-government-advances-new-framework-for-ultra-orthodox-military-draft",
       "published_at": "2026-12-20T15:12:03Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -3594,7 +4758,7 @@
       "source_language": "en",
       "url": "https://www.jpost.com/judaism/article-918790",
       "published_at": "2026-12-20T15:09:54Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -3614,7 +4778,7 @@
       "source_language": "en",
       "url": "https://www.jta.org/2026/12/20/israel/eisenkot-condemns-violent-anti-government-protests-after-dozens-of-police-officers-injured",
       "published_at": "2026-12-20T15:08:35Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -3673,7 +4837,7 @@
       "source_language": "he",
       "url": "https://kan.org.il/content/kan-news/global/1132026",
       "published_at": "2026-12-20T14:51:55Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -3693,7 +4857,7 @@
       "source_language": "he",
       "url": "https://kan.org.il/content/kan-news/local/1132083",
       "published_at": "2026-12-20T14:35:02Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -3713,7 +4877,7 @@
       "source_language": "he",
       "url": "https://kan.org.il/content/kan-news/politic/live-1131844/liveid-1132081",
       "published_at": "2026-12-20T14:32:26Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -3815,7 +4979,7 @@
       "source_language": "he",
       "url": "https://kan.org.il/content/kan-news/politic/live-1131844",
       "published_at": "2026-12-20T14:23:07Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -4879,7 +6043,7 @@
       "source_language": "en",
       "url": "https://www.jta.org/2026/12/20/ideas/jewish-scholar-dov-waxman-wants-to-have-a-different-conversation-about-antisemitism",
       "published_at": "2026-12-20T11:45:00Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -5266,7 +6430,7 @@
       "source_language": "en",
       "url": "https://www.jpost.com/israel-news/culture/article-918554",
       "published_at": "2026-12-20T10:55:20Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -6079,1174 +7243,93 @@
         "en": "machine"
       },
       "provenance": "publisher_feed"
-    },
-    {
-      "id": "b57b446bdd3abaa67582",
-      "title": "בלי תרופות ובלי ניתוח: פריצת הדרך האפשרית בהתמודדות עם חרדה",
-      "titles": {
-        "he": "בלי תרופות ובלי ניתוח: פריצת הדרך האפשרית בהתמודדות עם חרדה",
-        "en": "Without medication and without surgery: the possible breakthrough in dealing with anxiety"
-      },
-      "source_id": "maariv",
-      "family": "maariv",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.maariv.co.il/news/health/article-1400356",
-      "published_at": "2026-12-20T04:02:50Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "2964402d2e2728dc86b7",
-      "title": "בכירי ההנהגה הנכנסת בבית הנבחרים מתנגדים למכירת נשק לישראל בידי ממשל טראמפ",
-      "titles": {
-        "he": "בכירי ההנהגה הנכנסת בבית הנבחרים מתנגדים למכירת נשק לישראל בידי ממשל טראמפ",
-        "en": "Leaders in the House of Representatives oppose selling weapons to Israel by the Trump administration."
-      },
-      "source_id": "arutz7",
-      "family": "arutz7",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.inn.co.il/news/713578",
-      "published_at": "2026-12-20T04:02:11Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "1be56837197e5adc5368",
-      "title": "וייטנאם על המפה של החברות הישראליות, והמתיחות בין סין ורוסיה",
-      "titles": {
-        "he": "וייטנאם על המפה של החברות הישראליות, והמתיחות בין סין ורוסיה",
-        "en": "Vietnam on the map of Israeli companies, and tensions between China and Russia"
-      },
-      "source_id": "globes",
-      "family": "globes",
-      "section": "economy",
-      "source_language": "he",
-      "url": "https://www.globes.co.il/news/article.aspx?did=1001567733",
-      "published_at": "2026-12-20T04:02:00Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "ad85760656a800721d9a",
-      "title": "נתניהו שובר את הבקבוק על ראשה של ישראל - והרעב שלו רק הולך וגדל | בן כספית",
-      "titles": {
-        "he": "נתניהו שובר את הבקבוק על ראשה של ישראל - והרעב שלו רק הולך וגדל | בן כספית",
-        "en": "Netanyahu breaks the bottle on Israel’s head – and his hunger is only growing."
-      },
-      "source_id": "maariv",
-      "family": "maariv",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.maariv.co.il/news/opinions/article-1400390",
-      "published_at": "2026-12-20T04:00:39Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "c44f355a91936c5c3712",
-      "title": "\"נראה שהסיפור שלו גמור\": המכה הנוספת שספג ראש עיריית כפר סבא",
-      "titles": {
-        "he": "\"נראה שהסיפור שלו גמור\": המכה הנוספת שספג ראש עיריית כפר סבא",
-        "en": "\"His story appears to be complete\": The additional blow that the mayor of the village of Grandpa"
-      },
-      "source_id": "maariv",
-      "family": "maariv",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.maariv.co.il/news/law/article-1400376",
-      "published_at": "2026-12-20T04:00:39Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "bb729e811eceb318bcba",
-      "title": "פריז בהלם מהדיל של מיליארד דולר: ישראל עוקפת את צרפת במגרש הביתי במרוקו",
-      "titles": {
-        "he": "פריז בהלם מהדיל של מיליארד דולר: ישראל עוקפת את צרפת במגרש הביתי במרוקו",
-        "en": "Paris is shocked by a billion dollars dollar bill: Israel is attacking France on the home field in Morocco."
-      },
-      "source_id": "maariv",
-      "family": "maariv",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.maariv.co.il/news/world/article-1400369",
-      "published_at": "2026-12-20T04:00:39Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "f5f659190b9b18114ebb",
-      "title": "נתניהו מגביר את הלחץ מבחוץ, ובפנים כבר מסתמנת החוליה החלשה של איזנקוט: \"גובר הכעס\"",
-      "titles": {
-        "he": "נתניהו מגביר את הלחץ מבחוץ, ובפנים כבר מסתמנת החוליה החלשה של איזנקוט: \"גובר הכעס\"",
-        "en": "Netanyahu increases pressure from the outside, and in the face is already the weak link of Eisenkot: \"Gover Anger\""
-      },
-      "source_id": "maariv",
-      "family": "maariv",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.maariv.co.il/news/politics/article-1400321",
-      "published_at": "2026-12-20T04:00:39Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "4cad7809f54008694844",
-      "title": "איזנקוט לא חיכה אפילו יום אחד: המבצע לפירוק \"הג'ימבורי הפרטי של משפחת המלוכה\"",
-      "titles": {
-        "he": "איזנקוט לא חיכה אפילו יום אחד: המבצע לפירוק \"הג'ימבורי הפרטי של משפחת המלוכה\"",
-        "en": "Eisenko did not even wait for one day: the operation to dismantle \"The Private Jambor of the Royal Family\""
-      },
-      "source_id": "maariv",
-      "family": "maariv",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.maariv.co.il/news/politics/article-1400308",
-      "published_at": "2026-12-20T04:00:39Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "a4aa4c719688d1a46d51",
-      "title": "הגשם כבר לא איתנו, אך סימני החורף עדיין כאן | תחזית מזג האוויר",
-      "titles": {
-        "he": "הגשם כבר לא איתנו, אך סימני החורף עדיין כאן | תחזית מזג האוויר",
-        "en": "The rain is no longer with us, but the signs of winter are still here."
-      },
-      "source_id": "maariv",
-      "family": "maariv",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.maariv.co.il/news/weather/article-1400294",
-      "published_at": "2026-12-20T04:00:39Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "747d6e183b174d309b4f",
-      "title": "שיא בהדר הכרמל בחיפה: פנטהאוז נמכר ב־5 מיליון שקל",
-      "titles": {
-        "he": "שיא בהדר הכרמל בחיפה: פנטהאוז נמכר ב־5 מיליון שקל",
-        "en": "Record at the Carmel Boulevard in Haifa: a penthouse sold for 5 million shekels"
-      },
-      "source_id": "globes",
-      "family": "globes",
-      "section": "economy",
-      "source_language": "he",
-      "url": "https://www.globes.co.il/news/article.aspx?did=1001567553",
-      "published_at": "2026-12-20T04:00:00Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "fb86e5b828377fefc61b",
-      "title": "מסוכן מתמיד: ישראל חייבת להבין דבר אחד על בנימין נתניהו | שלמה שמיר",
-      "titles": {
-        "he": "מסוכן מתמיד: ישראל חייבת להבין דבר אחד על בנימין נתניהו | שלמה שמיר",
-        "en": "Constantly dangerous: Israel must understand one thing about Binyamin Netanyahu."
-      },
-      "source_id": "maariv",
-      "family": "maariv",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.maariv.co.il/news/opinions/article-1400391",
-      "published_at": "2026-12-20T03:59:39Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "3eb941eecfeb1681f6e3",
-      "title": "Foiled West Bank threat shows why Israel must keep its freedom of action in Gaza - editorial",
-      "titles": {
-        "en": "Foiled West Bank threat shows why Israel must keep its freedom of action in Gaza - editorial",
-        "he": "האיום של הגדה המערבית מפגין מדוע ישראל חייבת לשמור על חופש הפעולה שלה בעזה - מערכת המערכת"
-      },
-      "source_id": "jpost",
-      "family": "jpost",
-      "section": "opinion",
-      "source_language": "en",
-      "url": "https://www.jpost.com/israel-news/article-918710",
-      "published_at": "2026-12-20T03:57:16Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "e49a7b83d6b91c2dee60",
-      "title": "דודו זבידה מחפש את העסקה הבאה: \"לא לישון בגלל חוב זה כבר לא בשבילי\"",
-      "titles": {
-        "he": "דודו זבידה מחפש את העסקה הבאה: \"לא לישון בגלל חוב זה כבר לא בשבילי\"",
-        "en": "His uncle Zehut is looking for the following deal: “Not sleeping because of this debt is no longer for me.”"
-      },
-      "source_id": "globes",
-      "family": "globes",
-      "section": "economy",
-      "source_language": "he",
-      "url": "https://www.globes.co.il/news/article.aspx?did=1001568025",
-      "published_at": "2026-12-20T03:57:00Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "1442c3967cc440d5546d",
-      "title": "10 מנהלים מתחרים על כל משרה, עודף באקדמאים בשוק",
-      "titles": {
-        "he": "10 מנהלים מתחרים על כל משרה, עודף באקדמאים בשוק",
-        "en": "10 executives compete for every job, excess of academics in the market"
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/business/article/22099280",
-      "published_at": "2026-12-20T03:56:00Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "b00195f9cdbce058040a",
-      "title": "פעיל אופוזיציה איראני בעדות נדירה: \"נחושים לחדש את המחאה\"",
-      "titles": {
-        "he": "פעיל אופוזיציה איראני בעדות נדירה: \"נחושים לחדש את המחאה\"",
-        "en": "An Iranian opposition activist for rare testimony: “Let’s renew the check.”"
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22098780",
-      "published_at": "2026-12-20T03:55:00Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "71a18056007b2c02e7d6",
-      "title": "\"מכרו לו חלום\": כך השתדרגו ההונאות הפיננסיות ברשת למלכודת של מיליונים",
-      "titles": {
-        "he": "\"מכרו לו חלום\": כך השתדרגו ההונאות הפיננסיות ברשת למלכודת של מיליונים",
-        "en": "“Sold him a dream”: That’s how financial fraud on the net was upgraded to a trap of millions."
-      },
-      "source_id": "globes",
-      "family": "globes",
-      "section": "economy",
-      "source_language": "he",
-      "url": "https://www.globes.co.il/news/article.aspx?did=1001567996",
-      "published_at": "2026-12-20T03:54:00Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "e5b4753f3f5589d9f8f8",
-      "title": "סימני השאלה סביב מינוי אפרת טובלי למנכ\"לית משרד החקלאות",
-      "titles": {
-        "he": "סימני השאלה סביב מינוי אפרת טובלי למנכ\"לית משרד החקלאות",
-        "en": "The question marks around the appointment of a Goodbye to the Director of the Ministry of Agriculture."
-      },
-      "source_id": "globes",
-      "family": "globes",
-      "section": "economy",
-      "source_language": "he",
-      "url": "https://www.globes.co.il/news/article.aspx?did=1001568125",
-      "published_at": "2026-12-20T03:51:00Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "e9af9ec96611a517b0a3",
-      "title": "המספרים נחשפים: הזינוק במספר המטופלים פסיכולוגית מאז 7 באוקטובר",
-      "titles": {
-        "he": "המספרים נחשפים: הזינוק במספר המטופלים פסיכולוגית מאז 7 באוקטובר",
-        "en": "The numbers are exposed: a surge in the number of psychological patients since October 7"
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/health/article/22099364",
-      "published_at": "2026-12-20T03:50:00Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "5b9761fe1e6eff5563f7",
-      "title": "Jordan executes three men convicted in deadly church attack",
-      "titles": {
-        "en": "Jordan executes three men convicted in deadly church attack",
-        "he": "ירדן מוציאה להורג שלושה אנשים שהורשעו בתקיפת הכנסייה הקטלנית"
-      },
-      "source_id": "inn-en",
-      "family": "arutz7",
-      "section": "diaspora",
-      "source_language": "en",
-      "url": "https://www.israelnationalnews.com/news/439060",
-      "published_at": "2026-12-20T03:44:50Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "025a4a8f7ce7e72baa1d",
-      "title": "רה\"מ איזנקוט שוחח עם נשיא איחוד האמירויות מוחמד בן זאיד",
-      "titles": {
-        "he": "רה\"מ איזנקוט שוחח עם נשיא איחוד האמירויות מוחמד בן זאיד",
-        "en": "R. Izenkot spoke to the UAE President Muhammad Ben Zeid"
-      },
-      "source_id": "globes",
-      "family": "globes",
-      "section": "economy",
-      "source_language": "he",
-      "url": "https://www.globes.co.il/news/article.aspx?did=1001568117",
-      "published_at": "2026-12-20T03:33:00Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "ab2ee1589017b8700f1b",
-      "title": "Incoming House leaders challenge Trump's arms sales to Israel",
-      "titles": {
-        "en": "Incoming House leaders challenge Trump's arms sales to Israel",
-        "he": "מנהיגי הבית הנכנסים מאתגרים את מכירת הנשק של טראמפ לישראל"
-      },
-      "source_id": "inn-en",
-      "family": "arutz7",
-      "section": "diaspora",
-      "source_language": "en",
-      "url": "https://www.israelnationalnews.com/news/439063",
-      "published_at": "2026-12-20T03:28:15Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "64748dc29f4828b36a6a",
-      "title": "Great-grandson of Ukrainian Righteous Among the Nations couple faces deportation from Israel",
-      "titles": {
-        "en": "Great-grandson of Ukrainian Righteous Among the Nations couple faces deportation from Israel",
-        "he": "נכדו של צדיקי אוקראינה בין בני הזוג של האו\"ם עומד בפני גירוש מישראל"
-      },
-      "source_id": "jpost",
-      "family": "jpost",
-      "section": "israel",
-      "source_language": "en",
-      "url": "https://www.jpost.com/israel-news/article-918721",
-      "published_at": "2026-12-20T03:26:38Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "e393f598273fb14d829a",
-      "title": "כשיש ספק, אין ספק: הסיבה לתגובה להתרעה החריגה לפיגוע בשומרון",
-      "titles": {
-        "he": "כשיש ספק, אין ספק: הסיבה לתגובה להתרעה החריגה לפיגוע בשומרון",
-        "en": "When there is doubt, there is no doubt: the reason for a response to the killing of the terrorist attack in Samaria."
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/news/defense/article/22099443",
-      "published_at": "2026-12-20T03:18:00Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "cae45c656133f21b69cc",
-      "title": "ניידת שרופה, שוטרים מדממים ומדורות באיילון: לילה של כאוס במחאת האופוזיציה",
-      "titles": {
-        "he": "ניידת שרופה, שוטרים מדממים ומדורות באיילון: לילה של כאוס במחאת האופוזיציה",
-        "en": "Mobile burnt, bloody cops and firefighters in Ayalon: A Night of Chaos in the Resistance Battle"
-      },
-      "source_id": "ynet",
-      "family": "yedioth",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.ynet.co.il/news/article/hysfvnezxg",
-      "published_at": "2026-12-20T03:14:40Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "37386611db30ba6a04bc",
-      "title": "המלחמה על סוכני הבינה המלאכותית",
-      "titles": {
-        "he": "המלחמה על סוכני הבינה המלאכותית",
-        "en": "War on artificial intelligence agents"
-      },
-      "source_id": "ynet",
-      "family": "yedioth",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.ynet.co.il/news/theheadline/article/f8wo3h33j",
-      "published_at": "2026-12-20T03:00:00Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "93cff01e1736fe195899",
-      "title": "יו\"ר ועדת החוץ הנכנס בסנאט יחקור את החלטת טראמפ לפתוח במלחמה באיראן",
-      "titles": {
-        "he": "יו\"ר ועדת החוץ הנכנס בסנאט יחקור את החלטת טראמפ לפתוח במלחמה באיראן",
-        "en": "Chairman of the Senate Foreign Affairs Committee will review Trump’s decision to start a war in Iran."
-      },
-      "source_id": "arutz7",
-      "family": "arutz7",
-      "section": "security",
-      "source_language": "he",
-      "url": "https://www.inn.co.il/news/713577",
-      "published_at": "2026-12-20T02:57:15Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "d90052649915711bc795",
-      "title": "Jerusalem mayor calls violence against Arabs 'un-Jewish,' orders schools to hold discussions",
-      "titles": {
-        "en": "Jerusalem mayor calls violence against Arabs 'un-Jewish,' orders schools to hold discussions",
-        "he": "ראש עיריית ירושלים קורא לאלימות נגד ערבים \"לא-יהודים\" להזמין בתי ספר לקיים דיון"
-      },
-      "source_id": "jpost",
-      "family": "jpost",
-      "section": "jerusalem",
-      "source_language": "en",
-      "url": "https://www.jpost.com/israel-news/article-918716",
-      "published_at": "2026-12-20T02:40:18Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "f953928832409827efd7",
-      "title": "Incoming Senate committee chair sets his sights on Iran war",
-      "titles": {
-        "en": "Incoming Senate committee chair sets his sights on Iran war",
-        "he": "יו\"ר ועדת הסנאט הנכנס מציג את מראותיו על מלחמת איראן"
-      },
-      "source_id": "inn-en",
-      "family": "arutz7",
-      "section": "diaspora",
-      "source_language": "en",
-      "url": "https://www.israelnationalnews.com/news/439062",
-      "published_at": "2026-12-20T02:39:15Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "c218502d66c66591e7a0",
-      "title": "השמש חוזרת - עם התחממות חריגה בהמשך השבוע: התחזית המלאה",
-      "titles": {
-        "he": "השמש חוזרת - עם התחממות חריגה בהמשך השבוע: התחזית המלאה",
-        "en": "The sun returns – with unusual warming later this week: the full forecast"
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/weather/article/22099417",
-      "published_at": "2026-12-20T02:31:22Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "edcca4dd65bb5a15bb2e",
-      "title": "צפו: סגן הנשיא ואנס נקטע בקריאות בוז בכנס",
-      "titles": {
-        "he": "צפו: סגן הנשיא ואנס נקטע בקריאות בוז בכנס",
-        "en": "Watch: Vice President and Nans are interrupted by contempt calls at the conference"
-      },
-      "source_id": "arutz7",
-      "family": "arutz7",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.inn.co.il/news/713576",
-      "published_at": "2026-12-20T02:28:14Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "ffac3c2263413c9b68d7",
-      "title": "הפגנות הימין בתל אביב: 43 שוטרים נפצעו, 45 בני אדם נעצרו",
-      "titles": {
-        "he": "הפגנות הימין בתל אביב: 43 שוטרים נפצעו, 45 בני אדם נעצרו",
-        "en": "Right-wing demonstrations in Tel Aviv: 43 officers were injured, 45 people arrested"
-      },
-      "source_id": "arutz7",
-      "family": "arutz7",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.inn.co.il/news/713551",
-      "published_at": "2026-12-20T01:51:23Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "e6b6efcaab29d06c6b5b",
-      "title": "Watch: Vance confronts conservative critics amid 2028 speculation",
-      "titles": {
-        "en": "Watch: Vance confronts conservative critics amid 2028 speculation",
-        "he": "צפה: Vanceתעמת עם מבקרים שמרנים בתוך 2028 השערות"
-      },
-      "source_id": "inn-en",
-      "family": "arutz7",
-      "section": "diaspora",
-      "source_language": "en",
-      "url": "https://www.israelnationalnews.com/news/439061",
-      "published_at": "2026-12-20T01:47:07Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "976865528f0ea6c90ddc",
-      "title": "ועל העוקץ: פורטלנד ודני אבדיה ניצחו את שארלוט בתום דרמת ענק",
-      "titles": {
-        "he": "ועל העוקץ: פורטלנד ודני אבדיה ניצחו את שארלוט בתום דרמת ענק",
-        "en": "Portland and Sydney have won Charlotte at the end of a giant drama."
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/sport/world-basketball/article/22099853",
-      "published_at": "2026-12-20T01:45:34Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "186ed60d2165a011e76a",
-      "title": "Right-wing protests: 43 police officers injured, 45 people arrested",
-      "titles": {
-        "en": "Right-wing protests: 43 police officers injured, 45 people arrested",
-        "he": "הפגנות ימין: 43 שוטרים נפצעו, 45 איש נעצרו"
-      },
-      "source_id": "inn-en",
-      "family": "arutz7",
-      "section": "diaspora",
-      "source_language": "en",
-      "url": "https://www.israelnationalnews.com/news/439018",
-      "published_at": "2026-12-20T01:43:47Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "b0385c59cb145539d50e",
-      "title": "Погода в Израиле на неделю: серьезная оттепель",
-      "titles": {
-        "ru": "Погода в Израиле на неделю: серьезная оттепель",
-        "en": "Weather in Israel for a week: a serious thaw",
-        "he": "מזג אוויר בישראל למשך שבוע: שריפה רצינית"
-      },
-      "source_id": "channel9",
-      "family": "channel9",
-      "section": "israel",
-      "source_language": "ru",
-      "url": "https://www.9tv.co.il/item/310421",
-      "published_at": "2026-12-20T01:36:46Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine",
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "db9530b652cf65e2b257",
-      "title": "כוכב \"ספרות זולה\" מצטרף לעולם הפשע של \"טולסה קינג\"",
-      "titles": {
-        "he": "כוכב \"ספרות זולה\" מצטרף לעולם הפשע של \"טולסה קינג\"",
-        "en": "A cheap book star joins the world of the crime of Tulsa King."
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "culture",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/culture/tv/article/22088560",
-      "published_at": "2026-12-20T01:00:00Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "e134971c49f664de80cd",
-      "title": "Train chaos: Yariv Levin sends urgent letter to Transportation Minister",
-      "titles": {
-        "en": "Train chaos: Yariv Levin sends urgent letter to Transportation Minister",
-        "he": "תוהו ובוהו רכבת: יניב לוין שולח מכתב דחוף לשר התחבורה"
-      },
-      "source_id": "inn-en",
-      "family": "arutz7",
-      "section": "diaspora",
-      "source_language": "en",
-      "url": "https://www.israelnationalnews.com/news/439059",
-      "published_at": "2026-12-20T00:03:10Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "8887d21d384d4ee63adc",
-      "title": "אחרי חצי שנה: חתולה מלונדון נמצאה במלון במרחק 64 קילומטרים מביתה",
-      "titles": {
-        "he": "אחרי חצי שנה: חתולה מלונדון נמצאה במלון במרחק 64 קילומטרים מביתה",
-        "en": "After six months, a cat from London was found at the hotel about 64 miles away from her house."
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22099836",
-      "published_at": "2026-12-20T00:01:54Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "2363edc4f4034a106814",
-      "title": "נוסח הפטור מגיוס שיעלה להצבעה - וחוות הדעת החריפה של האוצר",
-      "titles": {
-        "he": "נוסח הפטור מגיוס שיעלה להצבעה - וחוות הדעת החריפה של האוצר",
-        "en": "The form of the exemption is a mobilization that will vote – and the disgraceful opinion of the Treasury."
-      },
-      "source_id": "ynet",
-      "family": "yedioth",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.ynet.co.il/news/article/rj1tasvbqe",
-      "published_at": "2026-12-19T23:55:32Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "36847c3534501a3e15f6",
-      "title": "חזר ממשמרת במוקד הרפואי - והותקף על ידי מפגינים: \"אמרתי לעצמי שאני בסכנת מוות\"",
-      "titles": {
-        "he": "חזר ממשמרת במוקד הרפואי - והותקף על ידי מפגינים: \"אמרתי לעצמי שאני בסכנת מוות\"",
-        "en": "She came back from the medical center and was attacked by protesters: “I told myself I was at risk of death.”"
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/health/article/22099829",
-      "published_at": "2026-12-19T23:51:14Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "422586af77a4f6955740",
-      "title": "Germany extends trust to Israel's government but expects quick action on Gaza aid, settler violence",
-      "titles": {
-        "en": "Germany extends trust to Israel's government but expects quick action on Gaza aid, settler violence",
-        "he": "גרמניה מרחיבה את האמון לממשלת ישראל, אך מצפה לפעולה מהירה בסיוע עזה, אלימות מתנחלים"
-      },
-      "source_id": "jpost",
-      "family": "jpost",
-      "section": "israel",
-      "source_language": "en",
-      "url": "https://www.jpost.com/israel-news/article-918714",
-      "published_at": "2026-12-19T23:42:58Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "4cfe83d97bf69b824686",
-      "title": "\"מכונת המלחמה של טראמפ\": הדמוקרטים תוקפים את עסקת הפצצות עם ישראל",
-      "titles": {
-        "he": "\"מכונת המלחמה של טראמפ\": הדמוקרטים תוקפים את עסקת הפצצות עם ישראל",
-        "en": "Trump's War Machine: Democrats Attack the Bombing Deal with Israel"
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22099793",
-      "published_at": "2026-12-19T23:37:49Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "3e1c59c2214e3a5b7965",
-      "title": "פורעים יידו אבנים, צלם ynet נפגע בראשו ופונה לבית חולים: \"ההפגנה הכי אלימה שתיעדתי\"",
-      "titles": {
-        "he": "פורעים יידו אבנים, צלם ynet נפגע בראשו ופונה לבית חולים: \"ההפגנה הכי אלימה שתיעדתי\"",
-        "en": "The rioters will throw stones, a ynet photographer hit his head and turns to the hospital: \"The most violent demonstration I've documented.\""
-      },
-      "source_id": "ynet",
-      "family": "yedioth",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.ynet.co.il/news/article/hjy54c4wml",
-      "published_at": "2026-12-19T23:34:46Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "645e22e4a552ea06eebc",
-      "title": "דיווח: בכיר חיזבאללה מוביל \"הפיכה\" נגד נעים קאסם",
-      "titles": {
-        "he": "דיווח: בכיר חיזבאללה מוביל \"הפיכה\" נגד נעים קאסם",
-        "en": "Report: Senior Hezbollah leader leads to a “revolution” against the Qassem move"
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22099778",
-      "published_at": "2026-12-19T23:26:33Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "85ec2eb7c2f2ecd4cf36",
-      "title": "Watch: Police officer throws child to ground during right-wing protest in Eilat",
-      "titles": {
-        "en": "Watch: Police officer throws child to ground during right-wing protest in Eilat",
-        "he": "המשטרה זורקת את הילד לקרקע במהלך מחאת הימין באילת"
-      },
-      "source_id": "inn-en",
-      "family": "arutz7",
-      "section": "diaspora",
-      "source_language": "en",
-      "url": "https://www.israelnationalnews.com/news/439058",
-      "published_at": "2026-12-19T22:56:49Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "1285b6c5baac42c6635d",
-      "title": "קריאות \"רק לא ואנס\" ויציאה מהאולם: ההשפלה של סגן הנשיא בכנס הימין | צפו",
-      "titles": {
-        "he": "קריאות \"רק לא ואנס\" ויציאה מהאולם: ההשפלה של סגן הנשיא בכנס הימין | צפו",
-        "en": "Calls of “Only Not Weans” and exiting the hall: the humiliation of Vice President at the Right Conference."
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22099726",
-      "published_at": "2026-12-19T22:54:49Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "a6e4c0eda07ada5181ba",
-      "title": "Маршрутки возвращаются? Израиль готовит транспортную реформу",
-      "titles": {
-        "ru": "Маршрутки возвращаются? Израиль готовит транспортную реформу",
-        "en": "Are shuttles coming back? Israel is preparing transport reform",
-        "he": "האם מעבורות מגיעות? ישראל מתכוננת לרפורמה"
-      },
-      "source_id": "channel9",
-      "family": "channel9",
-      "section": "israel",
-      "source_language": "ru",
-      "url": "https://www.9tv.co.il/item/310419",
-      "published_at": "2026-12-19T22:50:56Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine",
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "0c13bd4482d47ba02b65",
-      "title": "Netanyahu: Do not raise a hand against police officers",
-      "titles": {
-        "en": "Netanyahu: Do not raise a hand against police officers",
-        "he": "נתניהו: אל תרימו יד נגד השוטרים"
-      },
-      "source_id": "inn-en",
-      "family": "arutz7",
-      "section": "diaspora",
-      "source_language": "en",
-      "url": "https://www.israelnationalnews.com/news/439057",
-      "published_at": "2026-12-19T22:49:32Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "9cdab642027d844a6b43",
-      "title": "באופוזיציה מאשימים את שרת התחבורה: מנעה ממפגינים להגיע",
-      "titles": {
-        "he": "באופוזיציה מאשימים את שרת התחבורה: מנעה ממפגינים להגיע",
-        "en": "The opposition blames the transport server: preventing demonstrators from arriving"
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/news/politics/article/22099689",
-      "published_at": "2026-12-19T22:48:08Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "1c9ec1b63bb9c4b815d6",
-      "title": "הגיע הזמן להקמת מפלגה ערבית-ציונית בישראל",
-      "titles": {
-        "he": "הגיע הזמן להקמת מפלגה ערבית-ציונית בישראל",
-        "en": "It is time to establish an Arab-Zionist party in Israel."
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/opinions/article/22099680",
-      "published_at": "2026-12-19T22:42:09Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "0697726b0d00b7ddd1a6",
-      "title": "נתניהו: \"יאיר גולן הפאשיסט רוצה להפוך את המשטרה לבסיג'. אל תרימו יד על השוטרים\"",
-      "titles": {
-        "he": "נתניהו: \"יאיר גולן הפאשיסט רוצה להפוך את המשטרה לבסיג'. אל תרימו יד על השוטרים\"",
-        "en": "Netanyahu: \"Air Golan the fascist wants to turn police into a school.\""
-      },
-      "source_id": "arutz7",
-      "family": "arutz7",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.inn.co.il/news/713575",
-      "published_at": "2026-12-19T22:39:18Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "2732724108e716a0910a",
-      "title": "Reporter's Notebook: Inside the right-wing rally against Eisenkot at Tel Aviv's Kaplan",
-      "titles": {
-        "en": "Reporter's Notebook: Inside the right-wing rally against Eisenkot at Tel Aviv's Kaplan"
-      },
-      "source_id": "jpost",
-      "family": "jpost",
-      "section": "israel",
-      "source_language": "en",
-      "url": "https://www.jpost.com/israel-news/article-918712",
-      "published_at": "2026-12-19T22:32:19Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {},
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "52683268053f956c9705",
-      "title": "Мелания Трамп выступила в защиту мужа: \"Ваши обвинения и намеки - ложь\"",
-      "titles": {
-        "ru": "Мелания Трамп выступила в защиту мужа: \"Ваши обвинения и намеки - ложь\"",
-        "en": "Melania Trump defends her husband: 'Your accusations and insinuations are lies'",
-        "he": "מלניה טראמפ מגנה על בעלה: \"ההאשמות והטיעונים שלך הם שקרים\""
-      },
-      "source_id": "channel9",
-      "family": "channel9",
-      "section": "israel",
-      "source_language": "ru",
-      "url": "https://www.9tv.co.il/item/310418",
-      "published_at": "2026-12-19T22:30:53Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine",
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "6ac30c06ab593d15281e",
-      "title": "ההתרפסות של לפיד לא תביא אהבת ישראל",
-      "titles": {
-        "he": "ההתרפסות של לפיד לא תביא אהבת ישראל",
-        "en": "Lapid's rapies will not bring the love of Israel."
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/opinions/article/22099635",
-      "published_at": "2026-12-19T22:29:15Z",
-      "observed_at": "2026-12-19T22:59:51Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "962e9771c91f09aa0c1e",
-      "title": "הרשומון כבר ידוע: תפקידה האמיתי של ועדת החקירה הממלכתית",
-      "titles": {
-        "he": "הרשומון כבר ידוע: תפקידה האמיתי של ועדת החקירה הממלכתית",
-        "en": "The register is already known: the true role of the State investigative Committee."
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/opinions/article/22099616",
-      "published_at": "2026-12-19T22:22:33Z",
-      "observed_at": "2026-12-19T22:59:51Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "99b3bdb59ca8ada62673",
-      "title": "תיעוד מהפגנת הימין באילת: שוטר מטיח ילד לרצפה",
-      "titles": {
-        "he": "תיעוד מהפגנת הימין באילת: שוטר מטיח ילד לרצפה",
-        "en": "Documentation from the right-wing demonstration in Eilat: a policeman throwing a child to the ground"
-      },
-      "source_id": "arutz7",
-      "family": "arutz7",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.inn.co.il/news/713574",
-      "published_at": "2026-12-19T22:19:00Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "2271ba8652d56eaf91e6",
-      "title": "Умер правый общественный деятель Авигдор Эскин",
-      "titles": {
-        "ru": "Умер правый общественный деятель Авигдор Эскин",
-        "en": "Died right-wing public figure Avigdor Eskin",
-        "he": "הדמות הציבורית של הימין - אביגדור אסקקין"
-      },
-      "source_id": "channel9",
-      "family": "channel9",
-      "section": "israel",
-      "source_language": "ru",
-      "url": "https://www.9tv.co.il/item/310416",
-      "published_at": "2026-12-19T22:12:14Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "en": "machine",
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "639eab4b5fa3670ab21d",
-      "title": "Tiny Colorado shrew ends eight-decade US mammal discovery drought",
-      "titles": {
-        "en": "Tiny Colorado shrew ends eight-decade US mammal discovery drought",
-        "he": "שריד הקולורדו הקטן מסיים את שמונה התגליות הממאמליות של ארצות הברית"
-      },
-      "source_id": "inn-en",
-      "family": "arutz7",
-      "section": "diaspora",
-      "source_language": "en",
-      "url": "https://www.israelnationalnews.com/news/439055",
-      "published_at": "2026-12-19T22:09:23Z",
-      "observed_at": "2026-12-20T04:54:19Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
     }
   ],
   "videos": [
+    {
+      "id": "19d5a30ca89a24725b2d",
+      "title": "איזנקוט יעמוד בלחץ? כל הפרטים לקראת הפגישה עם הנשיא טראמפ בארה\"ב",
+      "titles": {
+        "he": "איזנקוט יעמוד בלחץ? כל הפרטים לקראת הפגישה עם הנשיא טראמפ בארה\"ב",
+        "en": "Ismail will be pressured? all the details for the meeting with President Trump in the United States."
+      },
+      "source_id": "yt-now14",
+      "family": "now14",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.youtube.com/watch?v=w4OTxFRuTpI",
+      "published_at": "2026-12-21T05:24:31Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "video",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed",
+      "video_id": "w4OTxFRuTpI"
+    },
+    {
+      "id": "12c6895b189757fa21ab",
+      "title": "Lapid seeks to rebuild Israel-France relations amid diplomatic thaw",
+      "titles": {
+        "en": "Lapid seeks to rebuild Israel-France relations amid diplomatic thaw",
+        "he": "לפיד מבקש לבנות מחדש את יחסי ישראל-צרפת בתוך מערכה דיפלומטית"
+      },
+      "source_id": "yt-i24en",
+      "family": "i24en",
+      "section": "security",
+      "source_language": "en",
+      "url": "https://www.youtube.com/watch?v=Ga-4iD-uY_o",
+      "published_at": "2026-12-21T04:00:37Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "video",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed",
+      "video_id": "Ga-4iD-uY_o"
+    },
+    {
+      "id": "614f895d445f0e507d8e",
+      "title": "Inside Hamas’ secret network in Israeli prisons",
+      "titles": {
+        "en": "Inside Hamas’ secret network in Israeli prisons",
+        "he": "בתוך רשת סודית של חמאס בבתי כלא ישראליים"
+      },
+      "source_id": "yt-i24en",
+      "family": "i24en",
+      "section": "security",
+      "source_language": "en",
+      "url": "https://www.youtube.com/watch?v=HNk3Oo_Tyzc",
+      "published_at": "2026-12-21T02:00:38Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "video",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed",
+      "video_id": "HNk3Oo_Tyzc"
+    },
+    {
+      "id": "fc461ff7bc01e6294b84",
+      "title": "עכשיו 14 I הצטרפו לשידור החי",
+      "titles": {
+        "he": "עכשיו 14 I הצטרפו לשידור החי",
+        "en": "Now 14 I join the live broadcast."
+      },
+      "source_id": "yt-now14",
+      "family": "now14",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.youtube.com/watch?v=v0kSILxz8Z0",
+      "published_at": "2026-12-20T23:30:16Z",
+      "observed_at": "2026-12-21T05:30:36Z",
+      "type": "video",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed",
+      "video_id": "v0kSILxz8Z0"
+    },
     {
       "id": "130736c09f9cdc819cdf",
       "title": "ООН уводит 7500 миротворцев из Ливана. Кто сдержит «Хизбаллу»?",
@@ -7259,7 +7342,7 @@
       "source_language": "ru",
       "url": "https://www.youtube.com/watch?v=SpFvllIvvro",
       "published_at": "2026-12-20T23:27:08Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {},
       "provenance": "publisher_feed",
@@ -7278,7 +7361,7 @@
       "source_language": "en",
       "url": "https://www.youtube.com/watch?v=H8EfkG1gTvo",
       "published_at": "2026-12-20T22:59:33Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "he": "machine"
@@ -7299,7 +7382,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=SQBwZUEOgus",
       "published_at": "2026-12-20T22:32:22Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7320,7 +7403,7 @@
       "source_language": "en",
       "url": "https://www.youtube.com/watch?v=jGpz3ZR0_i8",
       "published_at": "2026-12-20T22:00:36Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "he": "machine"
@@ -7341,7 +7424,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=-0vMjIgfpO8",
       "published_at": "2026-12-20T21:55:12Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7362,7 +7445,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/shorts/rwZaFxMPHks",
       "published_at": "2026-12-20T21:49:53Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7383,7 +7466,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/shorts/NiN3GvWKEsM",
       "published_at": "2026-12-20T21:41:55Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7404,7 +7487,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/shorts/FzaRRXrKw5M",
       "published_at": "2026-12-20T21:17:27Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7425,7 +7508,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/shorts/lF5yooQn0OI",
       "published_at": "2026-12-20T21:08:33Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7446,7 +7529,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=4xwsCvKRByU",
       "published_at": "2026-12-20T21:00:29Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7488,7 +7571,7 @@
       "source_language": "en",
       "url": "https://www.youtube.com/watch?v=LUPkDs17Hpk",
       "published_at": "2026-12-20T20:59:34Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "he": "machine"
@@ -7509,7 +7592,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=dEX4SkBUcDw",
       "published_at": "2026-12-20T20:56:38Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7530,7 +7613,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=LonGlSTMKJg",
       "published_at": "2026-12-20T20:36:45Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7552,7 +7635,7 @@
       "source_language": "ru",
       "url": "https://www.youtube.com/shorts/C2p1n_L-I68",
       "published_at": "2026-12-20T20:27:11Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine",
@@ -7573,7 +7656,7 @@
       "source_language": "en",
       "url": "https://www.youtube.com/watch?v=VM5cwr4AnH4",
       "published_at": "2026-12-20T20:15:53Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {},
       "provenance": "publisher_feed",
@@ -7592,7 +7675,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=KDe6zrKP1pI",
       "published_at": "2026-12-20T20:15:06Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7634,7 +7717,7 @@
       "source_language": "ru",
       "url": "https://www.youtube.com/watch?v=W06sKrU9CZk",
       "published_at": "2026-12-20T20:12:12Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7655,7 +7738,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/shorts/nptqxS2-uec",
       "published_at": "2026-12-20T20:01:27Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7676,7 +7759,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=BargAPPpPpc",
       "published_at": "2026-12-20T20:00:57Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7718,7 +7801,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=j4ngLZ1w4y4",
       "published_at": "2026-12-20T19:48:10Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7739,7 +7822,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=bwpfY8RW39w",
       "published_at": "2026-12-20T19:45:10Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7760,7 +7843,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/shorts/rCozvNZpUwA",
       "published_at": "2026-12-20T19:42:24Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7781,7 +7864,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=3ljczBzEBzs",
       "published_at": "2026-12-20T19:40:34Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7802,7 +7885,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=lJU5yDqnyNw",
       "published_at": "2026-12-20T19:40:26Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7823,7 +7906,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=jsOEpo1eBDw",
       "published_at": "2026-12-20T19:40:23Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7916,48 +7999,6 @@
       "video_id": "WmfhhoLAKgY"
     },
     {
-      "id": "757da574e74d5e64efe9",
-      "title": "\"ההפגנה הגדולה ביותר\": בעולם מאמצים את הנרטיב של תקשורת השמאל נגד מחאת הימין | החדשות",
-      "titles": {
-        "he": "\"ההפגנה הגדולה ביותר\": בעולם מאמצים את הנרטיב של תקשורת השמאל נגד מחאת הימין | החדשות",
-        "en": "“The greatest demonstration” in the world embraces the narrative of left-wing communication against right-wing protests."
-      },
-      "source_id": "yt-now14",
-      "family": "now14",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.youtube.com/watch?v=F5dh5tzsMzk",
-      "published_at": "2026-12-20T19:03:48Z",
-      "observed_at": "2026-12-20T20:01:01Z",
-      "type": "video",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed",
-      "video_id": "F5dh5tzsMzk"
-    },
-    {
-      "id": "af11a2450f9aeb223eda",
-      "title": "הכאוס ברכבת: מארגני מחאת הימין מאשימים בכשל מכוון | החדשות",
-      "titles": {
-        "he": "הכאוס ברכבת: מארגני מחאת הימין מאשימים בכשל מכוון | החדשות",
-        "en": "The chaos on the train: organizers of the right-wing protest blame deliberate failure."
-      },
-      "source_id": "yt-now14",
-      "family": "now14",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.youtube.com/watch?v=7BsuQZoRm-E",
-      "published_at": "2026-12-20T18:58:57Z",
-      "observed_at": "2026-12-20T20:01:01Z",
-      "type": "video",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed",
-      "video_id": "7BsuQZoRm-E"
-    },
-    {
       "id": "23050c56ecd8c3242433",
       "title": "Top Democrats oppose Trump's plan to bypass congress on $7B US arms sale for Israel",
       "titles": {
@@ -7979,27 +8020,6 @@
       "video_id": "OJxjh5Xtwio"
     },
     {
-      "id": "2d7f7efa0ee5598d1d9f",
-      "title": "Night of chaos in Tel Aviv as Netanyahu supporters block Ayalon, clash with police",
-      "titles": {
-        "en": "Night of chaos in Tel Aviv as Netanyahu supporters block Ayalon, clash with police",
-        "he": "לילה של כאוס בתל אביב כתומכי נתניהו חוסמים את איילון, מתנגשים עם המשטרה"
-      },
-      "source_id": "yt-i24en",
-      "family": "i24en",
-      "section": "security",
-      "source_language": "en",
-      "url": "https://www.youtube.com/watch?v=5uIFk8Ahwy4",
-      "published_at": "2026-12-20T18:18:05Z",
-      "observed_at": "2026-12-20T20:01:01Z",
-      "type": "video",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed",
-      "video_id": "5uIFk8Ahwy4"
-    },
-    {
       "id": "aa6005da3ebf408b8bf5",
       "title": "מה זו \"חבצלת\" בחדשות - ולמה הוזעקו להכין אחת ביום הלוויית אריק שרון?👇",
       "titles": {
@@ -8012,7 +8032,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/shorts/pO9v_mNlepE",
       "published_at": "2026-12-20T18:00:27Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -8033,7 +8053,7 @@
       "source_language": "ar",
       "url": "https://www.youtube.com/shorts/eCJGnheeZY0",
       "published_at": "2026-12-20T18:00:11Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -8054,7 +8074,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=Ab6wekLm6W0",
       "published_at": "2026-12-20T17:30:47Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -8075,34 +8095,13 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=nXORy2ul7nE",
       "published_at": "2026-12-20T17:26:52Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
       },
       "provenance": "publisher_feed",
       "video_id": "nXORy2ul7nE"
-    },
-    {
-      "id": "56e4d1eb8e97555fb8da",
-      "title": "Police car set ablaze, dozens of officers wounded as Tel Aviv rally against Eisenkot turns to riot",
-      "titles": {
-        "en": "Police car set ablaze, dozens of officers wounded as Tel Aviv rally against Eisenkot turns to riot",
-        "he": "המשטרה קבעה אזהרות, עשרות שוטרים נפצעו כהפגנת תל אביב נגד אייזנקוט פונים למהומות"
-      },
-      "source_id": "yt-i24en",
-      "family": "i24en",
-      "section": "security",
-      "source_language": "en",
-      "url": "https://www.youtube.com/watch?v=3MPOitR5j8U",
-      "published_at": "2026-12-20T17:00:38Z",
-      "observed_at": "2026-12-20T20:01:01Z",
-      "type": "video",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed",
-      "video_id": "3MPOitR5j8U"
     },
     {
       "id": "760b508238b5b3b713d7",
@@ -8117,7 +8116,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/shorts/NylAllb-OfM",
       "published_at": "2026-12-20T17:00:15Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -8138,7 +8137,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/shorts/Ql1Kxvkr7mY",
       "published_at": "2026-12-20T16:45:30Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -8159,7 +8158,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/shorts/eBq5rW6BaTE",
       "published_at": "2026-12-20T16:35:37Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -8180,7 +8179,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=MyPuZQAlIx0",
       "published_at": "2026-12-20T16:08:16Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -8201,7 +8200,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/shorts/BvEMEeWP9ZA",
       "published_at": "2026-12-20T16:06:07Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -8222,7 +8221,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/shorts/S72YC5_uQrc",
       "published_at": "2026-12-20T15:42:58Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -8243,7 +8242,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/shorts/C_CzEA6kN74",
       "published_at": "2026-12-20T15:22:17Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -8264,7 +8263,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=VqzhzmZvubI",
       "published_at": "2026-12-20T15:01:51Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -8285,7 +8284,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=VYGnEuf8dCw",
       "published_at": "2026-12-20T15:00:32Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -8307,7 +8306,7 @@
       "source_language": "ar",
       "url": "https://www.youtube.com/shorts/rUAv6NXNwr4",
       "published_at": "2026-12-20T14:52:33Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine",
@@ -8371,7 +8370,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=cOS2dSHCZtQ",
       "published_at": "2026-12-20T13:00:07Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -8392,7 +8391,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/shorts/4Og1xrdjGYY",
       "published_at": "2026-12-20T10:30:04Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -8413,7 +8412,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/shorts/kxz2zgT6Qhc",
       "published_at": "2026-12-20T06:04:09Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -8434,7 +8433,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/shorts/mzm66Lo9Gt8",
       "published_at": "2026-12-20T05:56:19Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -8477,7 +8476,7 @@
       "source_language": "ar",
       "url": "https://www.youtube.com/watch?v=MnmpUxbkQ-U",
       "published_at": "2026-12-19T19:50:26Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine",
@@ -8521,7 +8520,7 @@
       "source_language": "ru",
       "url": "https://www.youtube.com/watch?v=_Cd_O-p2kvU",
       "published_at": "2026-12-19T19:39:06Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine",
@@ -8544,7 +8543,7 @@
       "source_language": "ar",
       "url": "https://www.youtube.com/shorts/vzRaVZPXWWk",
       "published_at": "2026-12-19T18:00:33Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine",
@@ -8567,7 +8566,7 @@
       "source_language": "ar",
       "url": "https://www.youtube.com/watch?v=tldXVL8ht5s",
       "published_at": "2026-12-19T17:30:24Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine",
@@ -8590,7 +8589,7 @@
       "source_language": "ru",
       "url": "https://www.youtube.com/watch?v=yGSxKhXtDa4",
       "published_at": "2026-12-18T21:11:22Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine",
@@ -8613,7 +8612,7 @@
       "source_language": "ar",
       "url": "https://www.youtube.com/shorts/trHcYQp3S3U",
       "published_at": "2026-12-18T19:00:28Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine",
@@ -8654,7 +8653,7 @@
       "source_language": "ru",
       "url": "https://www.youtube.com/watch?v=1Ok1ZH65oaE",
       "published_at": "2026-12-18T15:24:36Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine",
@@ -8676,7 +8675,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=joLeW8UCZm8",
       "published_at": "2026-12-18T10:30:28Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -8766,7 +8765,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=hFreQ8X1rdo",
       "published_at": "2026-12-17T15:00:27Z",
-      "observed_at": "2026-12-20T23:29:55Z",
+      "observed_at": "2026-12-21T05:30:36Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -9682,7 +9681,7 @@
     }
   ],
   "learning_calendar": {
-    "fetched_at": "2026-12-20T23:29:55Z",
+    "fetched_at": "2026-12-21T05:30:36Z",
     "items": [
       {
         "title": "Arachin 34",
@@ -10711,7 +10710,7 @@
   "source_status": [
     {
       "id": "jpost",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "ok",
       "items": 30,
       "error": null,
@@ -10720,18 +10719,18 @@
           "url": "https://www.jpost.com/rss/rssfeedsisraelnews.aspx",
           "state": "valid",
           "items": 30,
-          "latest_at": "2026-12-20T22:02:59Z"
+          "latest_at": "2026-12-21T03:20:34Z"
         }
       ],
       "feed_url": "https://www.jpost.com/rss/rssfeedsisraelnews.aspx",
-      "last_success_at": "2026-12-20T23:29:55Z",
-      "latest_at": "2026-12-20T22:02:59Z",
+      "last_success_at": "2026-12-21T05:30:36Z",
+      "latest_at": "2026-12-21T03:20:34Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "jpost-judaism",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "ok",
       "items": 18,
       "error": null,
@@ -10744,14 +10743,14 @@
         }
       ],
       "feed_url": "https://www.jpost.com/rss/rssfeedsjudaism",
-      "last_success_at": "2026-12-20T23:29:55Z",
+      "last_success_at": "2026-12-21T05:30:36Z",
       "latest_at": "2026-12-20T15:09:54Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "jpost-culture",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "ok",
       "items": 30,
       "error": null,
@@ -10764,14 +10763,14 @@
         }
       ],
       "feed_url": "https://www.jpost.com/rss/rssfeedsculture.aspx",
-      "last_success_at": "2026-12-20T23:29:55Z",
+      "last_success_at": "2026-12-21T05:30:36Z",
       "latest_at": "2026-12-20T17:57:55Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "toi",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "unavailable",
       "items": 0,
       "error": "HTTPError: HTTP Error 403: Forbidden",
@@ -10786,7 +10785,7 @@
     },
     {
       "id": "zman",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "unavailable",
       "items": 0,
       "error": "HTTPError: HTTP Error 403: Forbidden",
@@ -10801,7 +10800,7 @@
     },
     {
       "id": "ynet",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "ok",
       "items": 30,
       "error": null,
@@ -10810,18 +10809,18 @@
           "url": "https://www.ynet.co.il/Integration/StoryRss2.xml",
           "state": "valid",
           "items": 30,
-          "latest_at": "2026-12-20T22:43:48Z"
+          "latest_at": "2026-12-21T04:51:21Z"
         }
       ],
       "feed_url": "https://www.ynet.co.il/Integration/StoryRss2.xml",
-      "last_success_at": "2026-12-20T23:29:55Z",
-      "latest_at": "2026-12-20T22:43:48Z",
+      "last_success_at": "2026-12-21T05:30:36Z",
+      "latest_at": "2026-12-21T04:51:21Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "ynetnews",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "stale",
       "items": 30,
       "error": "Publisher feed is reachable but its entries are old; alternatives were checked.",
@@ -10841,7 +10840,7 @@
     },
     {
       "id": "yedioth",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "directory",
       "items": 0,
       "error": "No publisher-advertised feed found",
@@ -10849,7 +10848,7 @@
     },
     {
       "id": "maariv",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "ok",
       "items": 20,
       "error": null,
@@ -10858,18 +10857,18 @@
           "url": "https://www.maariv.co.il/Rss/RssFeedsNews",
           "state": "valid",
           "items": 20,
-          "latest_at": "2026-12-20T22:34:54Z"
+          "latest_at": "2026-12-21T04:00:39Z"
         }
       ],
       "feed_url": "https://www.maariv.co.il/Rss/RssFeedsNews",
-      "last_success_at": "2026-12-20T23:29:55Z",
-      "latest_at": "2026-12-20T22:34:54Z",
+      "last_success_at": "2026-12-21T05:30:36Z",
+      "latest_at": "2026-12-21T04:00:39Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "globes",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -10878,18 +10877,18 @@
           "url": "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2",
           "state": "valid",
           "items": 15,
-          "latest_at": "2026-12-20T20:29:00Z"
+          "latest_at": "2026-12-21T04:58:00Z"
         }
       ],
       "feed_url": "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2",
-      "last_success_at": "2026-12-20T23:29:55Z",
-      "latest_at": "2026-12-20T20:29:00Z",
+      "last_success_at": "2026-12-21T05:30:36Z",
+      "latest_at": "2026-12-21T04:58:00Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "calcalist",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "unavailable",
       "items": 0,
       "error": "HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found",
@@ -10928,7 +10927,7 @@
     },
     {
       "id": "themarker",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "unavailable",
       "items": 0,
       "error": "ValueError: No dated entries from the last 21 days",
@@ -10942,7 +10941,7 @@
     },
     {
       "id": "israelhayom",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "ok",
       "items": 100,
       "error": null,
@@ -10951,18 +10950,18 @@
           "url": "https://www.israelhayom.co.il/rss",
           "state": "valid",
           "items": 100,
-          "latest_at": "2026-12-20T22:37:43Z"
+          "latest_at": "2026-12-21T05:03:00Z"
         }
       ],
       "feed_url": "https://www.israelhayom.co.il/rss",
-      "last_success_at": "2026-12-20T23:29:55Z",
-      "latest_at": "2026-12-20T22:37:43Z",
+      "last_success_at": "2026-12-21T05:30:36Z",
+      "latest_at": "2026-12-21T05:03:00Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "hamodia",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "unavailable",
       "items": 0,
       "error": "HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found",
@@ -10981,27 +10980,32 @@
     },
     {
       "id": "yated",
-      "checked_at": "2026-12-20T23:29:55Z",
-      "state": "unavailable",
-      "items": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden; HTTPError: HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-21T05:30:36Z",
+      "state": "stale",
+      "items": 10,
+      "error": "Publisher feed is reachable but its entries are old; alternatives were checked.",
       "attempts": [
         {
           "url": "https://yated.com/feed/",
-          "state": "failed",
-          "error": "HTTPError: HTTP Error 403: Forbidden"
+          "state": "valid",
+          "items": 10,
+          "latest_at": "2026-12-16T20:23:18Z"
         },
         {
           "url": "https://yated.com/comments/feed/",
           "state": "failed",
-          "error": "HTTPError: HTTP Error 403: Forbidden"
+          "error": "ValueError: No dated entries from the last 21 days"
         }
       ],
-      "last_success_at": "2026-12-19T19:49:04Z"
+      "feed_url": "https://yated.com/feed/",
+      "last_success_at": "2026-12-19T19:49:04Z",
+      "latest_at": "2026-12-16T20:23:18Z",
+      "recovered": false,
+      "recovery": "primary"
     },
     {
       "id": "besheva",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "directory",
       "items": 0,
       "error": "No publisher-advertised feed found",
@@ -11009,7 +11013,7 @@
     },
     {
       "id": "arutz7",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "ok",
       "items": 20,
       "error": null,
@@ -11018,18 +11022,18 @@
           "url": "https://www.inn.co.il/Rss.aspx?act=.1",
           "state": "valid",
           "items": 20,
-          "latest_at": "2026-12-20T23:02:00Z"
+          "latest_at": "2026-12-21T05:20:00Z"
         }
       ],
       "feed_url": "https://www.inn.co.il/Rss.aspx?act=.1",
-      "last_success_at": "2026-12-20T23:29:55Z",
-      "latest_at": "2026-12-20T23:02:00Z",
+      "last_success_at": "2026-12-21T05:30:36Z",
+      "latest_at": "2026-12-21T05:20:00Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "inn-en",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "ok",
       "items": 10,
       "error": null,
@@ -11038,18 +11042,18 @@
           "url": "https://www.israelnationalnews.com/Rss.aspx",
           "state": "valid",
           "items": 10,
-          "latest_at": "2026-12-20T23:24:22Z"
+          "latest_at": "2026-12-21T05:15:06Z"
         }
       ],
       "feed_url": "https://www.israelnationalnews.com/Rss.aspx",
-      "last_success_at": "2026-12-20T23:29:55Z",
-      "latest_at": "2026-12-20T23:24:22Z",
+      "last_success_at": "2026-12-21T05:30:36Z",
+      "latest_at": "2026-12-21T05:15:06Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "makorrishon",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "unavailable",
       "items": 0,
       "error": "HTTPError: HTTP Error 403: Forbidden",
@@ -11063,27 +11067,27 @@
     },
     {
       "id": "kan",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "ok",
-      "items": 33,
+      "items": 30,
       "error": null,
       "attempts": [
         {
           "url": "https://www.kan.org.il/api/newsflash/v2/Newsflash",
           "state": "valid",
-          "items": 33,
+          "items": 30,
           "latest_at": "2026-12-20T22:12:15Z"
         }
       ],
       "feed_url": "https://www.kan.org.il/api/newsflash/v2/Newsflash",
-      "last_success_at": "2026-12-20T23:29:55Z",
+      "last_success_at": "2026-12-21T05:30:36Z",
       "latest_at": "2026-12-20T22:12:15Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "keshet12",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "directory",
       "items": 0,
       "error": "No publisher-advertised feed found",
@@ -11091,7 +11095,7 @@
     },
     {
       "id": "reshet13",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "directory",
       "items": 0,
       "error": "No publisher-advertised feed found",
@@ -11099,7 +11103,7 @@
     },
     {
       "id": "now14",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "unavailable",
       "items": 0,
       "error": "HTTPError: HTTP Error 403: Forbidden",
@@ -11114,7 +11118,7 @@
     },
     {
       "id": "kankids",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "directory",
       "items": 0,
       "error": "No publisher-advertised feed found",
@@ -11122,7 +11126,7 @@
     },
     {
       "id": "makan",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "directory",
       "items": 0,
       "error": "No publisher-advertised feed found",
@@ -11130,7 +11134,7 @@
     },
     {
       "id": "knesset-tv",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "directory",
       "items": 0,
       "error": "No publisher-advertised feed found",
@@ -11138,7 +11142,7 @@
     },
     {
       "id": "i24news",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "directory",
       "items": 0,
       "error": "No publisher-advertised feed found",
@@ -11146,7 +11150,7 @@
     },
     {
       "id": "channel9",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "ok",
       "items": 50,
       "error": null,
@@ -11155,18 +11159,18 @@
           "url": "https://www.9tv.co.il/rss/mainfeed",
           "state": "valid",
           "items": 50,
-          "latest_at": "2026-12-20T22:10:45Z"
+          "latest_at": "2026-12-20T23:36:54Z"
         }
       ],
       "feed_url": "https://www.9tv.co.il/rss/mainfeed",
-      "last_success_at": "2026-12-20T23:29:55Z",
-      "latest_at": "2026-12-20T22:10:45Z",
+      "last_success_at": "2026-12-21T05:30:36Z",
+      "latest_at": "2026-12-20T23:36:54Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "jta",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "ok",
       "items": 20,
       "error": null,
@@ -11179,14 +11183,14 @@
         }
       ],
       "feed_url": "https://www.jta.org/feed",
-      "last_success_at": "2026-12-20T23:29:55Z",
+      "last_success_at": "2026-12-21T05:30:36Z",
       "latest_at": "2026-12-20T22:22:26Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yt-kan11",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -11199,14 +11203,14 @@
         }
       ],
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKqFqiCe1dCUxRe0_YNZ6gg",
-      "last_success_at": "2026-12-20T23:29:55Z",
+      "last_success_at": "2026-12-21T05:30:36Z",
       "latest_at": "2026-12-20T20:15:06Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yt-kannews",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -11219,14 +11223,14 @@
         }
       ],
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_HwfTAcjBESKZRJq6BTCpg",
-      "last_success_at": "2026-12-20T23:29:55Z",
+      "last_success_at": "2026-12-21T05:30:36Z",
       "latest_at": "2026-12-20T20:36:45Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yt-kankids",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -11239,14 +11243,14 @@
         }
       ],
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_fUfLFo31WTFZPxgr1EcLA",
-      "last_success_at": "2026-12-20T23:29:55Z",
+      "last_success_at": "2026-12-21T05:30:36Z",
       "latest_at": "2026-12-20T16:45:30Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yt-makan33",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -11259,14 +11263,14 @@
         }
       ],
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0_B_wGJuCn9YktQ0mEuHAQ",
-      "last_success_at": "2026-12-20T23:29:55Z",
+      "last_success_at": "2026-12-21T05:30:36Z",
       "latest_at": "2026-12-20T18:00:11Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yt-reshet13",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -11279,14 +11283,14 @@
         }
       ],
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOyYs3ZtsGMmt3L5eaywsXA",
-      "last_success_at": "2026-12-20T23:29:55Z",
+      "last_success_at": "2026-12-21T05:30:36Z",
       "latest_at": "2026-12-20T17:30:47Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yt-channel9",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -11299,14 +11303,14 @@
         }
       ],
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCixtbfonx_QIjS1DB96zcFg",
-      "last_success_at": "2026-12-20T23:29:55Z",
+      "last_success_at": "2026-12-21T05:30:36Z",
       "latest_at": "2026-12-20T23:27:08Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yt-i24en",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -11315,18 +11319,18 @@
           "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvHDpsWKADrDia0c99X37vg",
           "state": "valid",
           "items": 15,
-          "latest_at": "2026-12-20T22:59:33Z"
+          "latest_at": "2026-12-21T04:00:37Z"
         }
       ],
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvHDpsWKADrDia0c99X37vg",
-      "last_success_at": "2026-12-20T23:29:55Z",
-      "latest_at": "2026-12-20T22:59:33Z",
+      "last_success_at": "2026-12-21T05:30:36Z",
+      "latest_at": "2026-12-21T04:00:37Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yt-knesset",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "stale",
       "items": 15,
       "error": "Publisher feed is reachable but its entries are old; alternatives were checked.",
@@ -11346,7 +11350,7 @@
     },
     {
       "id": "yt-n12",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "unavailable",
       "items": 0,
       "error": "ValueError: No dated entries from the last 21 days",
@@ -11360,7 +11364,7 @@
     },
     {
       "id": "yt-now14",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -11369,18 +11373,18 @@
           "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKEImtWikw9usC1pl_9m1nQ",
           "state": "valid",
           "items": 15,
-          "latest_at": "2026-12-20T21:41:55Z"
+          "latest_at": "2026-12-21T05:24:31Z"
         }
       ],
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKEImtWikw9usC1pl_9m1nQ",
-      "last_success_at": "2026-12-20T23:29:55Z",
-      "latest_at": "2026-12-20T21:41:55Z",
+      "last_success_at": "2026-12-21T05:30:36Z",
+      "latest_at": "2026-12-21T05:24:31Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yt-knesset-tv",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -11393,14 +11397,14 @@
         }
       ],
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpjNXONNE-JUz7QACB1Cgcw",
-      "last_success_at": "2026-12-20T23:29:55Z",
+      "last_success_at": "2026-12-21T05:30:36Z",
       "latest_at": "2026-12-20T18:00:27Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yt-i24he",
-      "checked_at": "2026-12-20T23:29:55Z",
+      "checked_at": "2026-12-21T05:30:36Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -11413,7 +11417,7 @@
         }
       ],
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCisowXt5wZkp2sR3rFh9lnQ",
-      "last_success_at": "2026-12-20T23:29:55Z",
+      "last_success_at": "2026-12-21T05:30:36Z",
       "latest_at": "2026-12-20T22:32:22Z",
       "recovered": false,
       "recovery": "primary"
@@ -11428,7 +11432,7 @@
         "geonameid": 281184,
         "israel": true
       },
-      "fetched_at": "2026-12-20T23:29:55Z",
+      "fetched_at": "2026-12-21T05:30:36Z",
       "shabbat_date": "2026-12-26",
       "stale": false,
       "data": {
@@ -11516,7 +11520,7 @@
         "geonameid": 293397,
         "israel": true
       },
-      "fetched_at": "2026-12-20T23:29:55Z",
+      "fetched_at": "2026-12-21T05:30:36Z",
       "shabbat_date": "2026-12-26",
       "stale": false,
       "data": {
@@ -11604,7 +11608,7 @@
         "geonameid": 294801,
         "israel": true
       },
-      "fetched_at": "2026-12-20T23:29:55Z",
+      "fetched_at": "2026-12-21T05:30:36Z",
       "shabbat_date": "2026-12-26",
       "stale": false,
       "data": {
@@ -11692,7 +11696,7 @@
         "geonameid": 2761369,
         "israel": false
       },
-      "fetched_at": "2026-12-20T23:29:55Z",
+      "fetched_at": "2026-12-21T05:30:36Z",
       "shabbat_date": "2026-12-26",
       "stale": false,
       "data": {
@@ -11780,12 +11784,12 @@
         "geonameid": 2643743,
         "israel": false
       },
-      "fetched_at": "2026-12-20T23:29:55Z",
+      "fetched_at": "2026-12-21T05:30:36Z",
       "shabbat_date": "2026-12-26",
       "stale": false,
       "data": {
         "title": "Hebcal London December 2026",
-        "date": "2026-12-19T23:00:01.948Z",
+        "date": "2026-12-20T12:45:56.020Z",
         "version": "v1.37.1",
         "location": {
           "title": "London, England, UK",
@@ -11868,7 +11872,7 @@
         "geonameid": 5128581,
         "israel": false
       },
-      "fetched_at": "2026-12-20T23:29:55Z",
+      "fetched_at": "2026-12-21T05:30:36Z",
       "shabbat_date": "2026-12-26",
       "stale": false,
       "data": {
@@ -11956,19 +11960,19 @@
     "videos": 72,
     "active_sources": 22,
     "configured_sources": 41,
-    "translated_news": 350
+    "translated_news": 351
   },
   "collection": {
-    "checked_at": "2026-12-20T23:29:55Z",
+    "checked_at": "2026-12-21T05:30:36Z",
     "state": "ok",
     "fresh_news_36h": 360,
     "working_news_sources": 12,
-    "latest_news_at": "2026-12-20T23:24:22Z",
+    "latest_news_at": "2026-12-21T05:20:00Z",
     "recovered_sources": [],
     "source_status": [
       {
         "id": "jpost",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "ok",
         "items": 30,
         "error": null,
@@ -11977,18 +11981,18 @@
             "url": "https://www.jpost.com/rss/rssfeedsisraelnews.aspx",
             "state": "valid",
             "items": 30,
-            "latest_at": "2026-12-20T22:02:59Z"
+            "latest_at": "2026-12-21T03:20:34Z"
           }
         ],
         "feed_url": "https://www.jpost.com/rss/rssfeedsisraelnews.aspx",
-        "last_success_at": "2026-12-20T23:29:55Z",
-        "latest_at": "2026-12-20T22:02:59Z",
+        "last_success_at": "2026-12-21T05:30:36Z",
+        "latest_at": "2026-12-21T03:20:34Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "jpost-judaism",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "ok",
         "items": 18,
         "error": null,
@@ -12001,14 +12005,14 @@
           }
         ],
         "feed_url": "https://www.jpost.com/rss/rssfeedsjudaism",
-        "last_success_at": "2026-12-20T23:29:55Z",
+        "last_success_at": "2026-12-21T05:30:36Z",
         "latest_at": "2026-12-20T15:09:54Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "jpost-culture",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "ok",
         "items": 30,
         "error": null,
@@ -12021,14 +12025,14 @@
           }
         ],
         "feed_url": "https://www.jpost.com/rss/rssfeedsculture.aspx",
-        "last_success_at": "2026-12-20T23:29:55Z",
+        "last_success_at": "2026-12-21T05:30:36Z",
         "latest_at": "2026-12-20T17:57:55Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "toi",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "unavailable",
         "items": 0,
         "error": "HTTPError: HTTP Error 403: Forbidden",
@@ -12043,7 +12047,7 @@
       },
       {
         "id": "zman",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "unavailable",
         "items": 0,
         "error": "HTTPError: HTTP Error 403: Forbidden",
@@ -12058,7 +12062,7 @@
       },
       {
         "id": "ynet",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "ok",
         "items": 30,
         "error": null,
@@ -12067,18 +12071,18 @@
             "url": "https://www.ynet.co.il/Integration/StoryRss2.xml",
             "state": "valid",
             "items": 30,
-            "latest_at": "2026-12-20T22:43:48Z"
+            "latest_at": "2026-12-21T04:51:21Z"
           }
         ],
         "feed_url": "https://www.ynet.co.il/Integration/StoryRss2.xml",
-        "last_success_at": "2026-12-20T23:29:55Z",
-        "latest_at": "2026-12-20T22:43:48Z",
+        "last_success_at": "2026-12-21T05:30:36Z",
+        "latest_at": "2026-12-21T04:51:21Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "ynetnews",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "stale",
         "items": 30,
         "error": "Publisher feed is reachable but its entries are old; alternatives were checked.",
@@ -12098,7 +12102,7 @@
       },
       {
         "id": "yedioth",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "directory",
         "items": 0,
         "error": "No publisher-advertised feed found",
@@ -12106,7 +12110,7 @@
       },
       {
         "id": "maariv",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "ok",
         "items": 20,
         "error": null,
@@ -12115,18 +12119,18 @@
             "url": "https://www.maariv.co.il/Rss/RssFeedsNews",
             "state": "valid",
             "items": 20,
-            "latest_at": "2026-12-20T22:34:54Z"
+            "latest_at": "2026-12-21T04:00:39Z"
           }
         ],
         "feed_url": "https://www.maariv.co.il/Rss/RssFeedsNews",
-        "last_success_at": "2026-12-20T23:29:55Z",
-        "latest_at": "2026-12-20T22:34:54Z",
+        "last_success_at": "2026-12-21T05:30:36Z",
+        "latest_at": "2026-12-21T04:00:39Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "globes",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "ok",
         "items": 15,
         "error": null,
@@ -12135,18 +12139,18 @@
             "url": "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2",
             "state": "valid",
             "items": 15,
-            "latest_at": "2026-12-20T20:29:00Z"
+            "latest_at": "2026-12-21T04:58:00Z"
           }
         ],
         "feed_url": "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2",
-        "last_success_at": "2026-12-20T23:29:55Z",
-        "latest_at": "2026-12-20T20:29:00Z",
+        "last_success_at": "2026-12-21T05:30:36Z",
+        "latest_at": "2026-12-21T04:58:00Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "calcalist",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "unavailable",
         "items": 0,
         "error": "HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found",
@@ -12185,7 +12189,7 @@
       },
       {
         "id": "themarker",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "unavailable",
         "items": 0,
         "error": "ValueError: No dated entries from the last 21 days",
@@ -12199,7 +12203,7 @@
       },
       {
         "id": "israelhayom",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "ok",
         "items": 100,
         "error": null,
@@ -12208,18 +12212,18 @@
             "url": "https://www.israelhayom.co.il/rss",
             "state": "valid",
             "items": 100,
-            "latest_at": "2026-12-20T22:37:43Z"
+            "latest_at": "2026-12-21T05:03:00Z"
           }
         ],
         "feed_url": "https://www.israelhayom.co.il/rss",
-        "last_success_at": "2026-12-20T23:29:55Z",
-        "latest_at": "2026-12-20T22:37:43Z",
+        "last_success_at": "2026-12-21T05:30:36Z",
+        "latest_at": "2026-12-21T05:03:00Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "hamodia",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "unavailable",
         "items": 0,
         "error": "HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found",
@@ -12238,27 +12242,32 @@
       },
       {
         "id": "yated",
-        "checked_at": "2026-12-20T23:29:55Z",
-        "state": "unavailable",
-        "items": 0,
-        "error": "HTTPError: HTTP Error 403: Forbidden; HTTPError: HTTP Error 403: Forbidden",
+        "checked_at": "2026-12-21T05:30:36Z",
+        "state": "stale",
+        "items": 10,
+        "error": "Publisher feed is reachable but its entries are old; alternatives were checked.",
         "attempts": [
           {
             "url": "https://yated.com/feed/",
-            "state": "failed",
-            "error": "HTTPError: HTTP Error 403: Forbidden"
+            "state": "valid",
+            "items": 10,
+            "latest_at": "2026-12-16T20:23:18Z"
           },
           {
             "url": "https://yated.com/comments/feed/",
             "state": "failed",
-            "error": "HTTPError: HTTP Error 403: Forbidden"
+            "error": "ValueError: No dated entries from the last 21 days"
           }
         ],
-        "last_success_at": "2026-12-19T19:49:04Z"
+        "feed_url": "https://yated.com/feed/",
+        "last_success_at": "2026-12-19T19:49:04Z",
+        "latest_at": "2026-12-16T20:23:18Z",
+        "recovered": false,
+        "recovery": "primary"
       },
       {
         "id": "besheva",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "directory",
         "items": 0,
         "error": "No publisher-advertised feed found",
@@ -12266,7 +12275,7 @@
       },
       {
         "id": "arutz7",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "ok",
         "items": 20,
         "error": null,
@@ -12275,18 +12284,18 @@
             "url": "https://www.inn.co.il/Rss.aspx?act=.1",
             "state": "valid",
             "items": 20,
-            "latest_at": "2026-12-20T23:02:00Z"
+            "latest_at": "2026-12-21T05:20:00Z"
           }
         ],
         "feed_url": "https://www.inn.co.il/Rss.aspx?act=.1",
-        "last_success_at": "2026-12-20T23:29:55Z",
-        "latest_at": "2026-12-20T23:02:00Z",
+        "last_success_at": "2026-12-21T05:30:36Z",
+        "latest_at": "2026-12-21T05:20:00Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "inn-en",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "ok",
         "items": 10,
         "error": null,
@@ -12295,18 +12304,18 @@
             "url": "https://www.israelnationalnews.com/Rss.aspx",
             "state": "valid",
             "items": 10,
-            "latest_at": "2026-12-20T23:24:22Z"
+            "latest_at": "2026-12-21T05:15:06Z"
           }
         ],
         "feed_url": "https://www.israelnationalnews.com/Rss.aspx",
-        "last_success_at": "2026-12-20T23:29:55Z",
-        "latest_at": "2026-12-20T23:24:22Z",
+        "last_success_at": "2026-12-21T05:30:36Z",
+        "latest_at": "2026-12-21T05:15:06Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "makorrishon",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "unavailable",
         "items": 0,
         "error": "HTTPError: HTTP Error 403: Forbidden",
@@ -12320,27 +12329,27 @@
       },
       {
         "id": "kan",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "ok",
-        "items": 33,
+        "items": 30,
         "error": null,
         "attempts": [
           {
             "url": "https://www.kan.org.il/api/newsflash/v2/Newsflash",
             "state": "valid",
-            "items": 33,
+            "items": 30,
             "latest_at": "2026-12-20T22:12:15Z"
           }
         ],
         "feed_url": "https://www.kan.org.il/api/newsflash/v2/Newsflash",
-        "last_success_at": "2026-12-20T23:29:55Z",
+        "last_success_at": "2026-12-21T05:30:36Z",
         "latest_at": "2026-12-20T22:12:15Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "keshet12",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "directory",
         "items": 0,
         "error": "No publisher-advertised feed found",
@@ -12348,7 +12357,7 @@
       },
       {
         "id": "reshet13",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "directory",
         "items": 0,
         "error": "No publisher-advertised feed found",
@@ -12356,7 +12365,7 @@
       },
       {
         "id": "now14",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "unavailable",
         "items": 0,
         "error": "HTTPError: HTTP Error 403: Forbidden",
@@ -12371,7 +12380,7 @@
       },
       {
         "id": "kankids",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "directory",
         "items": 0,
         "error": "No publisher-advertised feed found",
@@ -12379,7 +12388,7 @@
       },
       {
         "id": "makan",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "directory",
         "items": 0,
         "error": "No publisher-advertised feed found",
@@ -12387,7 +12396,7 @@
       },
       {
         "id": "knesset-tv",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "directory",
         "items": 0,
         "error": "No publisher-advertised feed found",
@@ -12395,7 +12404,7 @@
       },
       {
         "id": "i24news",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "directory",
         "items": 0,
         "error": "No publisher-advertised feed found",
@@ -12403,7 +12412,7 @@
       },
       {
         "id": "channel9",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "ok",
         "items": 50,
         "error": null,
@@ -12412,18 +12421,18 @@
             "url": "https://www.9tv.co.il/rss/mainfeed",
             "state": "valid",
             "items": 50,
-            "latest_at": "2026-12-20T22:10:45Z"
+            "latest_at": "2026-12-20T23:36:54Z"
           }
         ],
         "feed_url": "https://www.9tv.co.il/rss/mainfeed",
-        "last_success_at": "2026-12-20T23:29:55Z",
-        "latest_at": "2026-12-20T22:10:45Z",
+        "last_success_at": "2026-12-21T05:30:36Z",
+        "latest_at": "2026-12-20T23:36:54Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "jta",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "ok",
         "items": 20,
         "error": null,
@@ -12436,14 +12445,14 @@
           }
         ],
         "feed_url": "https://www.jta.org/feed",
-        "last_success_at": "2026-12-20T23:29:55Z",
+        "last_success_at": "2026-12-21T05:30:36Z",
         "latest_at": "2026-12-20T22:22:26Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "yt-kan11",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "ok",
         "items": 15,
         "error": null,
@@ -12456,14 +12465,14 @@
           }
         ],
         "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKqFqiCe1dCUxRe0_YNZ6gg",
-        "last_success_at": "2026-12-20T23:29:55Z",
+        "last_success_at": "2026-12-21T05:30:36Z",
         "latest_at": "2026-12-20T20:15:06Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "yt-kannews",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "ok",
         "items": 15,
         "error": null,
@@ -12476,14 +12485,14 @@
           }
         ],
         "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_HwfTAcjBESKZRJq6BTCpg",
-        "last_success_at": "2026-12-20T23:29:55Z",
+        "last_success_at": "2026-12-21T05:30:36Z",
         "latest_at": "2026-12-20T20:36:45Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "yt-kankids",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "ok",
         "items": 15,
         "error": null,
@@ -12496,14 +12505,14 @@
           }
         ],
         "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_fUfLFo31WTFZPxgr1EcLA",
-        "last_success_at": "2026-12-20T23:29:55Z",
+        "last_success_at": "2026-12-21T05:30:36Z",
         "latest_at": "2026-12-20T16:45:30Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "yt-makan33",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "ok",
         "items": 15,
         "error": null,
@@ -12516,14 +12525,14 @@
           }
         ],
         "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0_B_wGJuCn9YktQ0mEuHAQ",
-        "last_success_at": "2026-12-20T23:29:55Z",
+        "last_success_at": "2026-12-21T05:30:36Z",
         "latest_at": "2026-12-20T18:00:11Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "yt-reshet13",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "ok",
         "items": 15,
         "error": null,
@@ -12536,14 +12545,14 @@
           }
         ],
         "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOyYs3ZtsGMmt3L5eaywsXA",
-        "last_success_at": "2026-12-20T23:29:55Z",
+        "last_success_at": "2026-12-21T05:30:36Z",
         "latest_at": "2026-12-20T17:30:47Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "yt-channel9",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "ok",
         "items": 15,
         "error": null,
@@ -12556,14 +12565,14 @@
           }
         ],
         "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCixtbfonx_QIjS1DB96zcFg",
-        "last_success_at": "2026-12-20T23:29:55Z",
+        "last_success_at": "2026-12-21T05:30:36Z",
         "latest_at": "2026-12-20T23:27:08Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "yt-i24en",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "ok",
         "items": 15,
         "error": null,
@@ -12572,18 +12581,18 @@
             "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvHDpsWKADrDia0c99X37vg",
             "state": "valid",
             "items": 15,
-            "latest_at": "2026-12-20T22:59:33Z"
+            "latest_at": "2026-12-21T04:00:37Z"
           }
         ],
         "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvHDpsWKADrDia0c99X37vg",
-        "last_success_at": "2026-12-20T23:29:55Z",
-        "latest_at": "2026-12-20T22:59:33Z",
+        "last_success_at": "2026-12-21T05:30:36Z",
+        "latest_at": "2026-12-21T04:00:37Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "yt-knesset",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "stale",
         "items": 15,
         "error": "Publisher feed is reachable but its entries are old; alternatives were checked.",
@@ -12603,7 +12612,7 @@
       },
       {
         "id": "yt-n12",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "unavailable",
         "items": 0,
         "error": "ValueError: No dated entries from the last 21 days",
@@ -12617,7 +12626,7 @@
       },
       {
         "id": "yt-now14",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "ok",
         "items": 15,
         "error": null,
@@ -12626,18 +12635,18 @@
             "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKEImtWikw9usC1pl_9m1nQ",
             "state": "valid",
             "items": 15,
-            "latest_at": "2026-12-20T21:41:55Z"
+            "latest_at": "2026-12-21T05:24:31Z"
           }
         ],
         "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKEImtWikw9usC1pl_9m1nQ",
-        "last_success_at": "2026-12-20T23:29:55Z",
-        "latest_at": "2026-12-20T21:41:55Z",
+        "last_success_at": "2026-12-21T05:30:36Z",
+        "latest_at": "2026-12-21T05:24:31Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "yt-knesset-tv",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "ok",
         "items": 15,
         "error": null,
@@ -12650,14 +12659,14 @@
           }
         ],
         "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpjNXONNE-JUz7QACB1Cgcw",
-        "last_success_at": "2026-12-20T23:29:55Z",
+        "last_success_at": "2026-12-21T05:30:36Z",
         "latest_at": "2026-12-20T18:00:27Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "yt-i24he",
-        "checked_at": "2026-12-20T23:29:55Z",
+        "checked_at": "2026-12-21T05:30:36Z",
         "state": "ok",
         "items": 15,
         "error": null,
@@ -12670,7 +12679,7 @@
           }
         ],
         "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCisowXt5wZkp2sR3rFh9lnQ",
-        "last_success_at": "2026-12-20T23:29:55Z",
+        "last_success_at": "2026-12-21T05:30:36Z",
         "latest_at": "2026-12-20T22:32:22Z",
         "recovered": false,
         "recovery": "primary"

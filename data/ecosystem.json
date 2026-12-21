@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-20T23:30:07Z",
+  "checked_at": "2026-12-21T05:30:46Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -13,25 +13,25 @@
     "qa_per_language": 9
   },
   "status": {
+    "daf": {
+      "state": "ok",
+      "checked_at": "2026-12-21T05:30:46Z"
+    },
     "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-20T23:30:07Z"
+      "checked_at": "2026-12-21T05:30:46Z"
     },
     "music": {
       "state": "ok",
-      "checked_at": "2026-12-20T23:30:07Z"
-    },
-    "daf": {
-      "state": "ok",
-      "checked_at": "2026-12-20T23:30:07Z"
+      "checked_at": "2026-12-21T05:30:46Z"
     },
     "shiurim": {
       "state": "ok",
-      "checked_at": "2026-12-20T23:30:07Z"
+      "checked_at": "2026-12-21T05:30:46Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-20T23:30:07Z"
+      "checked_at": "2026-12-21T05:30:46Z"
     }
   },
   "music": [
