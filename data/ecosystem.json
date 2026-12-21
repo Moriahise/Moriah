@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-21T05:30:46Z",
+  "checked_at": "2026-12-21T17:53:42Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -13,25 +13,25 @@
     "qa_per_language": 9
   },
   "status": {
-    "daf": {
-      "state": "ok",
-      "checked_at": "2026-12-21T05:30:46Z"
-    },
     "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-21T05:30:46Z"
-    },
-    "music": {
-      "state": "ok",
-      "checked_at": "2026-12-21T05:30:46Z"
+      "checked_at": "2026-12-21T17:53:42Z"
     },
     "shiurim": {
       "state": "ok",
-      "checked_at": "2026-12-21T05:30:46Z"
+      "checked_at": "2026-12-21T17:53:42Z"
+    },
+    "daf": {
+      "state": "ok",
+      "checked_at": "2026-12-21T17:53:42Z"
+    },
+    "music": {
+      "state": "ok",
+      "checked_at": "2026-12-21T17:53:42Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-21T05:30:46Z"
+      "checked_at": "2026-12-21T17:53:42Z"
     }
   },
   "music": [
@@ -55652,8 +55652,8 @@
     ]
   },
   "qa": {
-    "release": "v1-1983bf964dc9d9a644615602",
-    "total": 71098,
+    "release": "v1-74022123bb47101c17f50d89",
+    "total": 71100,
     "cards": [
       {
         "id": "ye-103722",
@@ -55674,7 +55674,7 @@
         "author": "chortkov2",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-1983bf964dc9d9a644615602"
+        "snapshot": "v1-74022123bb47101c17f50d89"
       },
       {
         "id": "ye-87239",
@@ -55695,7 +55695,7 @@
         "author": "Hershy S.",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-1983bf964dc9d9a644615602"
+        "snapshot": "v1-74022123bb47101c17f50d89"
       },
       {
         "id": "ye-70110",
@@ -55716,7 +55716,7 @@
         "author": "mbloch",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-1983bf964dc9d9a644615602"
+        "snapshot": "v1-74022123bb47101c17f50d89"
       },
       {
         "id": "ye-53742",
@@ -55737,7 +55737,7 @@
         "author": "Danny Schoemann",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-1983bf964dc9d9a644615602"
+        "snapshot": "v1-74022123bb47101c17f50d89"
       },
       {
         "id": "ye-34241",
@@ -55758,7 +55758,7 @@
         "author": "LN6595",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-1983bf964dc9d9a644615602"
+        "snapshot": "v1-74022123bb47101c17f50d89"
       },
       {
         "id": "ye-17107",
@@ -55779,7 +55779,7 @@
         "author": "jake",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-1983bf964dc9d9a644615602"
+        "snapshot": "v1-74022123bb47101c17f50d89"
       },
       {
         "id": "aish-url-cc737d121dd6df8f6ab2b0a2",
@@ -55800,7 +55800,7 @@
         "author": "Aish.com Staff",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-1983bf964dc9d9a644615602"
+        "snapshot": "v1-74022123bb47101c17f50d89"
       },
       {
         "id": "ye-140485",
@@ -55821,7 +55821,7 @@
         "author": "mbloch",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-1983bf964dc9d9a644615602"
+        "snapshot": "v1-74022123bb47101c17f50d89"
       },
       {
         "id": "ye-123873",
@@ -55842,7 +55842,7 @@
         "author": "Harel13",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-1983bf964dc9d9a644615602"
+        "snapshot": "v1-74022123bb47101c17f50d89"
       },
       {
         "id": "up-din-2021032312082461",
@@ -55863,7 +55863,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-1983bf964dc9d9a644615602"
+        "snapshot": "v1-74022123bb47101c17f50d89"
       },
       {
         "id": "up-din-2022030713755155",
@@ -55884,7 +55884,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-1983bf964dc9d9a644615602"
+        "snapshot": "v1-74022123bb47101c17f50d89"
       },
       {
         "id": "ye-139416",
@@ -55905,7 +55905,7 @@
         "author": "הרב אוריאל טויטו",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-1983bf964dc9d9a644615602"
+        "snapshot": "v1-74022123bb47101c17f50d89"
       },
       {
         "id": "ye-152116",
@@ -55926,7 +55926,7 @@
         "author": "הרב דניאל קירש",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-1983bf964dc9d9a644615602"
+        "snapshot": "v1-74022123bb47101c17f50d89"
       },
       {
         "id": "din-url-e9cb67a9c139e1dbdff7b64e",
@@ -55947,7 +55947,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-1983bf964dc9d9a644615602"
+        "snapshot": "v1-74022123bb47101c17f50d89"
       },
       {
         "id": "yeshiva-154133",
@@ -55968,7 +55968,7 @@
         "author": "הרב חיים שרייבר",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-1983bf964dc9d9a644615602"
+        "snapshot": "v1-74022123bb47101c17f50d89"
       },
       {
         "id": "up-din-248668",
@@ -55989,7 +55989,7 @@
         "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-1983bf964dc9d9a644615602"
+        "snapshot": "v1-74022123bb47101c17f50d89"
       },
       {
         "id": "up-din-201912256165057",
@@ -56010,7 +56010,7 @@
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-1983bf964dc9d9a644615602"
+        "snapshot": "v1-74022123bb47101c17f50d89"
       },
       {
         "id": "up-din-20200802099072",
@@ -56031,7 +56031,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-1983bf964dc9d9a644615602"
+        "snapshot": "v1-74022123bb47101c17f50d89"
       }
     ]
   }
