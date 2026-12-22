@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-22T02:07:46Z",
+  "checked_at": "2026-12-22T11:31:01Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -13,25 +13,25 @@
     "qa_per_language": 9
   },
   "status": {
-    "zohar": {
+    "daf": {
       "state": "ok",
-      "checked_at": "2026-12-22T02:07:46Z"
+      "checked_at": "2026-12-22T11:31:01Z"
     },
     "shiurim": {
       "state": "ok",
-      "checked_at": "2026-12-22T02:07:46Z"
+      "checked_at": "2026-12-22T11:31:01Z"
     },
-    "daf": {
+    "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-22T02:07:46Z"
+      "checked_at": "2026-12-22T11:31:01Z"
     },
     "music": {
       "state": "ok",
-      "checked_at": "2026-12-22T02:07:46Z"
+      "checked_at": "2026-12-22T11:31:01Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-22T02:07:46Z"
+      "checked_at": "2026-12-22T11:31:01Z"
     }
   },
   "music": [
@@ -55652,197 +55652,197 @@
     ]
   },
   "qa": {
-    "release": "v1-b5181119ed358d6131525b01",
-    "total": 71100,
+    "release": "v1-c6610aee68e7f048effbaced",
+    "total": 71103,
     "cards": [
       {
-        "id": "ye-105519",
-        "title": "Is there an idea of Beit Din unlawfully pardoning, as opposed to unlawfully killing?",
+        "id": "ye-107109",
+        "title": "What's more important in deciding halacha - precedent or the present?",
         "titles": {
-          "en": "Is there an idea of Beit Din unlawfully pardoning, as opposed to unlawfully killing?",
+          "en": "What's more important in deciding halacha - precedent or the present?",
           "he": ""
         },
         "language": "en",
-        "question": "A Jewish Court is allowed to kill a person if it considers the killing worthy even if it is unlawful by the existing Jewish Halacha. This is called עונשין שלא מן הדין ( Meggilat Taanit 86 , also Sanhe",
-        "answer": "The idea of letting off all death penalty defendants was broached in the Mishnah ( Makkot 7a ): רבי טרפון ורבי עקיבא אומרים אילו היינו בסנהדרין לא נהרג אדם מעולם רשב״ג אומר אף הן מרבין שופכי דמים בישראל R. TARFON AND R. AKIBA SAY: WERE WE MEMBERS OF ",
-        "answer_count": 2,
+        "question": "Rashi, explaining the pasuk on inquiring of a judge (Devarim 17:9), says \"and to the judge who will be in those days\": Although this judge may not be [of the same stature] as other judges who preceded",
+        "answer": "Piskei HaRosh Sanhedrin 4:6 דאמוראים האחרונים פעמים חולקין על הראשונים ואדרבה אנו תופסין דברי האחרונים עיקר כיון שידעו סברת הראשונים וסברתם והכריעו בין אלו הסברות ועמדו על עיקרו של דבר For the later amoraim at times disagreed with the earlier [ amora",
+        "answer_count": 1,
         "provider": "miyodeya",
-        "category": "halacha",
+        "category": "tanach",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-105519",
-        "source_url": "https://judaism.stackexchange.com/questions/105519/is-there-an-idea-of-beit-din-unlawfully-pardoning-as-opposed-to-unlawfully-kill",
+        "url": "https://shekhina.org/qa.html?id=ye-107109",
+        "source_url": "https://judaism.stackexchange.com/questions/107109/whats-more-important-in-deciding-halacha-precedent-or-the-present",
         "author": "Alex",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-b5181119ed358d6131525b01"
+        "snapshot": "v1-c6610aee68e7f048effbaced"
       },
       {
-        "id": "ye-88926",
-        "title": "Why krias yam suf, not bkias",
+        "id": "ye-90635",
+        "title": "Can one open the chametz closet for any reason during Pesach?",
         "titles": {
-          "en": "Why krias yam suf, not bkias",
+          "en": "Can one open the chametz closet for any reason during Pesach?",
           "he": ""
         },
         "language": "en",
-        "question": "As far as i know, the torah shebichsav never refers to the splitting of the sea as a 'kriah', i.e. a ripping. The torah says things like ויבקעו המים (Shemos 14:21) which means that the sea split. In t",
-        "answer": "Rabbeinu Bachya says that the water opened up like a zipper. The further they walked the more it opened up. That is similar to kriah which is tearing. One must say that two things happened. First there was a small cut or chop in the water to cause a ",
-        "answer_count": 5,
-        "provider": "miyodeya",
-        "category": "tanach",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-88926",
-        "source_url": "https://judaism.stackexchange.com/questions/88926/why-krias-yam-suf-not-bkias",
-        "author": "GemaraKop",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-b5181119ed358d6131525b01"
-      },
-      {
-        "id": "ye-71736",
-        "title": "When does an Eved Knani become bar mitzvah?",
-        "titles": {
-          "en": "When does an Eved Knani become bar mitzvah?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "When does an Eved Knani become bar mitzvah, at age 12 like a woman or 13 like a man?",
-        "answer": "Yes of course. the Chiuv mitsvot (duty, legislative responsibility) follows the happening of the daat (faculty of judgment). And the daat is linked with maturity (a step in psycho-physiological development) corresponding to the age of puberty. Natura",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-71736",
-        "source_url": "https://judaism.stackexchange.com/questions/71736/when-does-an-eved-knani-become-bar-mitzvah",
-        "author": "kouty",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-b5181119ed358d6131525b01"
-      },
-      {
-        "id": "ye-56106",
-        "title": "Why no addition to me'ein shalosh for Purim (and Chanukka)?",
-        "titles": {
-          "en": "Why no addition to me'ein shalosh for Purim (and Chanukka)?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "We add a paragraph to birkat hamzon for Purim (and for Chanukka). Why is there no phrase added to the me'ein shalosh (the bracha acharona) for Purim (and Chanukka)?",
-        "answer": "Halachapedia has a nice write up on this: The Maharam Rutenberg (Teshuva 70) writes that Al Hanisim is a prayer of thanks and is therefore inserted in the appropriate Berachot in Shemoneh Esrei and Birkat Hamazon. Al Hamichya does not have such a com",
+        "question": "My understanding of the prohibition of Bal Yer'aeh (Do not see / find the chametz) is that it is a \"protection\" against eating the chametz. Thus, the chametz is usually stored in a sealed closet. What",
+        "answer": "The Torah (Shmos 12:7, Devarim 16:4) uses the language of \"your chametz shall not be seen\". \"Hebrew; Lecha\". The Gemara in Pesachim (5b) teaches that this means you may not see your own chametz on Pesach but you may see the chametz owned by others (e",
         "answer_count": 2,
         "provider": "miyodeya",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-56106",
-        "source_url": "https://judaism.stackexchange.com/questions/56106/why-no-addition-to-meein-shalosh-for-purim-and-chanukka",
-        "author": "Eliyahu",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-b5181119ed358d6131525b01"
-      },
-      {
-        "id": "ye-35806",
-        "title": "What does this sentence mean?",
-        "titles": {
-          "en": "What does this sentence mean?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "I do not know if this website accept translation requests but here is the sentence, it is an hebrew religious concept, this is all I know about this sentence. A friend told it to me and I want to know",
-        "answer": "To add a little bit: This sentence (in Hebrew: ותשובה ותפלה וצדקה מעבירין את רוע הגזרה, uteshuva utefila utzedaqa ma'avirin et roa' hagezeira ) is from the well-known piyyut (liturgical poem) Unetaneh Tokef , which is recited during the High Holidays",
-        "answer_count": 3,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-35806",
-        "source_url": "https://judaism.stackexchange.com/questions/35806/what-does-this-sentence-mean",
-        "author": "Noam Sienna",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-b5181119ed358d6131525b01"
-      },
-      {
-        "id": "ye-18395",
-        "title": "Lulei Sorascha (song)",
-        "titles": {
-          "en": "Lulei Sorascha (song)",
-          "he": ""
-        },
-        "language": "en",
-        "question": "What are the words and the source of the Shlomo Carlebach song, \"Lulei Sorascha (Without Your Torah)\"? I feel that I must have encountered this verse in Tehillim (which I believe is where it comes fro",
-        "answer": "The source is Psalms 119:92 - לוּלֵי תוֹרָתְךָ שַׁעֲשֻׁעָי אָז אָבַדְתִּי בְעָנְיִי Or, in the JPS translation - Unless Thy law had been my delight, I should then have perished in mine affliction.",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "tanach",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-18395",
-        "source_url": "https://judaism.stackexchange.com/questions/18395/lulei-sorascha-song",
-        "author": "Dov F",
+        "url": "https://shekhina.org/qa.html?id=ye-90635",
+        "source_url": "https://judaism.stackexchange.com/questions/90635/can-one-open-the-chametz-closet-for-any-reason-during-pesach",
+        "author": "David Kenner",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-b5181119ed358d6131525b01"
+        "snapshot": "v1-c6610aee68e7f048effbaced"
       },
       {
-        "id": "my-157570",
-        "title": "Is Hungarian one of the 70 languages?",
+        "id": "ye-75410",
+        "title": "What to do regarding postponed havdalah on a plane?",
         "titles": {
-          "en": "",
+          "en": "What to do regarding postponed havdalah on a plane?",
           "he": ""
         },
         "language": "en",
-        "question": "I have been reading a virtual, Hungarian-language, beth midrash with Rabbi Jonatan Megyeri . In that, he speaks about 70 ancient nations from whom all of humanity descends. He also says the following ",
-        "answer": "You can find the video where the Rebbe said it here . I don't know Yiddish, but according to the English subtitles, he said that Hungarian was certainly one of the seventy languages that the Torah is to be translated into. As a side-note, one possibl",
+        "question": "If one is on a plane on Sunday night when the Tisha b'Av fast ends, is it possible to make havdalah on the plane in order to be able to break the fast? Airport security might not allow passengers to c",
+        "answer": "The criterion for beverages for havdalah (and kiddush , and the four cups at Pesach) is that they be chamer medina , a \"national drink\" or something you would serve guests. According to the OU: In a place where wine is not available, one may make hav",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=my-157570",
-        "source_url": "https://judaism.stackexchange.com/questions/157570/is-hungarian-one-of-the-70-languages",
-        "author": "Harel13",
+        "url": "https://shekhina.org/qa.html?id=ye-75410",
+        "source_url": "https://judaism.stackexchange.com/questions/75410/what-to-do-regarding-postponed-havdalah-on-a-plane",
+        "author": "Monica Cellio",
         "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-b5181119ed358d6131525b01"
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-c6610aee68e7f048effbaced"
       },
       {
-        "id": "ye-142194",
-        "title": "Is someone who is physically or mentally disabled obligated to be fruitful and multiply",
+        "id": "ye-57237",
+        "title": "Igros K'naos Regarding Rambam",
         "titles": {
-          "en": "Is someone who is physically or mentally disabled obligated to be fruitful and multiply",
+          "en": "Igros K'naos Regarding Rambam",
           "he": ""
         },
         "language": "en",
-        "question": "By this I mean, what if someone is disabled in such a way a likely spouse would not be interested in him, or he can’t properly support a child or spouse?",
-        "answer": "Here is an attempt to answer this question, taking into account many relevant points, but not all. As always it is extremely important, nay obligatory to consult a local orthodox Rabbi before making any practical decisions regarding this, and should ",
-        "answer_count": 1,
+        "question": "Where could I find the Igros K'naos regarding Rambam's works for free online? In particular I am looking for a quote from Radak about the aggados there. A screenshot of that page would suffice.",
+        "answer": "Text from the 1859 Leipzig edition: http://www.sefaria.org/Iggerot_HaRambam,_Iggeret_Kanaut",
+        "answer_count": 2,
         "provider": "miyodeya",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-142194",
-        "source_url": "https://judaism.stackexchange.com/questions/142194/is-someone-who-is-physically-or-mentally-disabled-obligated-to-be-fruitful-and-m",
-        "author": "Rabbi Kaii",
+        "url": "https://shekhina.org/qa.html?id=ye-57237",
+        "source_url": "https://judaism.stackexchange.com/questions/57237/igros-knaos-regarding-rambam",
+        "author": "Popular Isn't Right",
         "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-b5181119ed358d6131525b01"
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-c6610aee68e7f048effbaced"
       },
       {
-        "id": "ye-126325",
-        "title": "Bar Enash a designation of an authoritative representative of another?",
+        "id": "ye-37281",
+        "title": "Were Esav, Yishmael, and Nimrod Evildoers?",
         "titles": {
-          "en": "Bar Enash a designation of an authoritative representative of another?",
+          "en": "Were Esav, Yishmael, and Nimrod Evildoers?",
           "he": ""
         },
         "language": "en",
-        "question": "Daniel 7:13. In that prophetic verse, Daniel declares that he sees one like a son of (mortal) man coming with clouds to the Ancient of Days to be presented before Him. The expression ‘like a son of ma",
-        "answer": "I don't think the assumptions in your quotation are true. \"Ish\" translates very well as \"man\". It's basic meaning is a human male, but it can sometimes be used to represent a person in charge, e.g. man of the house. A simple Sefaria search of the wor",
+        "question": "This question asserts that Ishmael was an evildoer ( rasha ). However, based on a simple ( p'shat ) reading of the relevant texts (in Genesis), neither he nor Esau nor Nimrod appear to do anything \"ev",
+        "answer": "The short answer to this question is that the midrashim read history backwards. That is, since we know, for example, that Yishmael is not chosen over Yitzchak to be the \"carrier\" of God's blessing and promise to Avraham, the author of the midrash ass",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-37281",
+        "source_url": "https://judaism.stackexchange.com/questions/37281/were-esav-yishmael-and-nimrod-evildoers",
+        "author": "jake",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-c6610aee68e7f048effbaced"
+      },
+      {
+        "id": "ye-20614",
+        "title": "Gentiles and Berachoth",
+        "titles": {
+          "en": "Gentiles and Berachoth",
+          "he": ""
+        },
+        "language": "en",
+        "question": "It seems pretty obvious that gentiles shouldn't make Berachoth on any Mitzvoth (their 7 aren't exactly ritualistic, and they were not commanded in the rest of ours). But are there any Berachoth that t",
+        "answer": "We are instructed to answer Amen after a Bracha, if it's said by a Jew. If we hear the whole Bracha from a goy we also answer, otherwise we don't (we're afraid he said things we don't agree with) [SA & Rma OC 215:2] So, apparently, a goy can say a Br",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-20614",
+        "source_url": "https://judaism.stackexchange.com/questions/20614/gentiles-and-berachoth",
+        "author": "JNF",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-c6610aee68e7f048effbaced"
+      },
+      {
+        "id": "ye-5784",
+        "title": "Kiddush on Yom Kippur",
+        "titles": {
+          "en": "Kiddush on Yom Kippur",
+          "he": ""
+        },
+        "language": "en",
+        "question": "If I must eat on Yom Kippur is there a Chiyuv To make Kiddush? If there is not Is there a situation where you do?",
+        "answer": "The question of Kiddush on Yom Kippur is discussed first in the Gemara Eiruvin The Shibolei Haleket (312) writes that because one does not normally eat on Yom Kippur, the Sages never required mention of the holiday in kiddush or even bentching. In fa",
+        "answer_count": 3,
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-5784",
+        "source_url": "https://judaism.stackexchange.com/questions/5784/kiddush-on-yom-kippur",
+        "author": "הנער הזה",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-c6610aee68e7f048effbaced"
+      },
+      {
+        "id": "ye-143884",
+        "title": "If prophecy ended, how come idol worship didn't?",
+        "titles": {
+          "en": "If prophecy ended, how come idol worship didn't?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "The Vilna Gaon claims that the destruction of the yeitzer hara (evil inclination) for idol worship also removed prophecy. I want to know, why? It seems there is a connection between the yeitzer hara f",
+        "answer": "My understanding is that the desire for idol worship and prophecy were both connected with a burning desire to see and feel God. When you had such a desire to be with God that you are willing to forgo all materialism (see I Sh'muel 19:24 , Yesodei Ha",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-126325",
-        "source_url": "https://judaism.stackexchange.com/questions/126325/bar-enash-a-designation-of-an-authoritative-representative-of-another",
+        "url": "https://shekhina.org/qa.html?id=ye-143884",
+        "source_url": "https://judaism.stackexchange.com/questions/143884/if-prophecy-ended-how-come-idol-worship-didnt",
+        "author": "Mordechai",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-c6610aee68e7f048effbaced"
+      },
+      {
+        "id": "ye-128139",
+        "title": "Who was first to show that the first nine of the ten plagues could be grouped into three groups of three?",
+        "titles": {
+          "en": "Who was first to show that the first nine of the ten plagues could be grouped into three groups of three?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Who was first to show that the first nine of the ten plagues could be grouped into three groups of three? The First Plague: Water Turned to Blood דָּם (7:17-24; 7:17-24) Go to Pharoah – לֵ֣ךְ אֶל־פַּר",
+        "answer": "According to many commentators (esp. Maharal ), this was the intent of Rabbi Yehudah when he broke the plagues into three groups in his mnemonic: רַבִּי יְהוּדָה הָיָה נוֹתֵן בָּהֶם סִמָּנִים: דְּצַ\"ךְ עַדַ\"שׁ בְּאַחַ\"ב. Rabbi Yehuda was accustomed t",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-128139",
+        "source_url": "https://judaism.stackexchange.com/questions/128139/who-was-first-to-show-that-the-first-nine-of-the-ten-plagues-could-be-grouped-in",
         "author": "N.T.",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-b5181119ed358d6131525b01"
+        "snapshot": "v1-c6610aee68e7f048effbaced"
       },
       {
         "id": "up-din-20210322397884",
@@ -55863,7 +55863,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-b5181119ed358d6131525b01"
+        "snapshot": "v1-c6610aee68e7f048effbaced"
       },
       {
         "id": "up-din-2022021413305221",
@@ -55884,7 +55884,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-b5181119ed358d6131525b01"
+        "snapshot": "v1-c6610aee68e7f048effbaced"
       },
       {
         "id": "ye-139377",
@@ -55905,7 +55905,7 @@
         "author": "הרב חיים שרייבר",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-b5181119ed358d6131525b01"
+        "snapshot": "v1-c6610aee68e7f048effbaced"
       },
       {
         "id": "ye-152088",
@@ -55926,7 +55926,7 @@
         "author": "הרב דניאל קירש",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-b5181119ed358d6131525b01"
+        "snapshot": "v1-c6610aee68e7f048effbaced"
       },
       {
         "id": "din-url-e913cc65b9506b424d200c7d",
@@ -55947,7 +55947,7 @@
         "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-b5181119ed358d6131525b01"
+        "snapshot": "v1-c6610aee68e7f048effbaced"
       },
       {
         "id": "yeshiva-154120",
@@ -55968,7 +55968,7 @@
         "author": "הרב חגי בר גיורא",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-b5181119ed358d6131525b01"
+        "snapshot": "v1-c6610aee68e7f048effbaced"
       },
       {
         "id": "up-din-246778",
@@ -55989,7 +55989,7 @@
         "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-b5181119ed358d6131525b01"
+        "snapshot": "v1-c6610aee68e7f048effbaced"
       },
       {
         "id": "up-din-201912236439974",
@@ -56010,7 +56010,7 @@
         "author": "Din Online",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-b5181119ed358d6131525b01"
+        "snapshot": "v1-c6610aee68e7f048effbaced"
       },
       {
         "id": "up-din-202007306428976",
@@ -56031,7 +56031,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-b5181119ed358d6131525b01"
+        "snapshot": "v1-c6610aee68e7f048effbaced"
       }
     ]
   }
