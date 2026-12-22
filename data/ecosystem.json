@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-22T11:31:01Z",
+  "checked_at": "2026-12-22T19:16:03Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -13,25 +13,25 @@
     "qa_per_language": 9
   },
   "status": {
+    "zohar": {
+      "state": "ok",
+      "checked_at": "2026-12-22T19:16:03Z"
+    },
     "daf": {
       "state": "ok",
-      "checked_at": "2026-12-22T11:31:01Z"
+      "checked_at": "2026-12-22T19:16:03Z"
     },
     "shiurim": {
       "state": "ok",
-      "checked_at": "2026-12-22T11:31:01Z"
-    },
-    "zohar": {
-      "state": "ok",
-      "checked_at": "2026-12-22T11:31:01Z"
+      "checked_at": "2026-12-22T19:16:03Z"
     },
     "music": {
       "state": "ok",
-      "checked_at": "2026-12-22T11:31:01Z"
+      "checked_at": "2026-12-22T19:16:03Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-22T11:31:01Z"
+      "checked_at": "2026-12-22T19:16:03Z"
     }
   },
   "music": [
@@ -55652,8 +55652,8 @@
     ]
   },
   "qa": {
-    "release": "v1-c6610aee68e7f048effbaced",
-    "total": 71103,
+    "release": "v1-7ae21d268c2d76c3e1631cdc",
+    "total": 71104,
     "cards": [
       {
         "id": "ye-107109",
@@ -55674,7 +55674,7 @@
         "author": "Alex",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-c6610aee68e7f048effbaced"
+        "snapshot": "v1-7ae21d268c2d76c3e1631cdc"
       },
       {
         "id": "ye-90635",
@@ -55695,7 +55695,7 @@
         "author": "David Kenner",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-c6610aee68e7f048effbaced"
+        "snapshot": "v1-7ae21d268c2d76c3e1631cdc"
       },
       {
         "id": "ye-75410",
@@ -55716,7 +55716,7 @@
         "author": "Monica Cellio",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-c6610aee68e7f048effbaced"
+        "snapshot": "v1-7ae21d268c2d76c3e1631cdc"
       },
       {
         "id": "ye-57237",
@@ -55737,7 +55737,7 @@
         "author": "Popular Isn't Right",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-c6610aee68e7f048effbaced"
+        "snapshot": "v1-7ae21d268c2d76c3e1631cdc"
       },
       {
         "id": "ye-37281",
@@ -55758,7 +55758,7 @@
         "author": "jake",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-c6610aee68e7f048effbaced"
+        "snapshot": "v1-7ae21d268c2d76c3e1631cdc"
       },
       {
         "id": "ye-20614",
@@ -55779,7 +55779,7 @@
         "author": "JNF",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-c6610aee68e7f048effbaced"
+        "snapshot": "v1-7ae21d268c2d76c3e1631cdc"
       },
       {
         "id": "ye-5784",
@@ -55800,7 +55800,7 @@
         "author": "הנער הזה",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-c6610aee68e7f048effbaced"
+        "snapshot": "v1-7ae21d268c2d76c3e1631cdc"
       },
       {
         "id": "ye-143884",
@@ -55821,7 +55821,7 @@
         "author": "Mordechai",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-c6610aee68e7f048effbaced"
+        "snapshot": "v1-7ae21d268c2d76c3e1631cdc"
       },
       {
         "id": "ye-128139",
@@ -55842,196 +55842,196 @@
         "author": "N.T.",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-c6610aee68e7f048effbaced"
+        "snapshot": "v1-7ae21d268c2d76c3e1631cdc"
       },
       {
-        "id": "up-din-20210322397884",
-        "title": "האם זיעה גורמת לחימוץ העיסה?",
+        "id": "up-din-202204143821711",
+        "title": "מכירה לפטור מבדיקה",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "האם זיעה מחמיצה?תודה",
+        "question": "שלום וברכה.א. אני עשיתי אצלכם מכירת חמץ, וכתבתי שאני מוכר החמץ שבכל הבית (לא נוקה,ויש גם חמץ גמור) ,היום בשעה חמש ומחר, אני יוצא היום מהבית לפני השקיעה…השאלה האם צריך גם למכור את הבית, או שסוג הקניה ש",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-20210322397884",
-        "source_url": "https://din.org.il/2021/03/22/%d7%94%d7%90%d7%9d-%d7%96%d7%99%d7%a2%d7%94-%d7%92%d7%95%d7%a8%d7%9e%d7%aa-%d7%9c%d7%97%d7%99%d7%9e%d7%95%d7%a5-%d7%94%d7%a2%d7%99%d7%a1%d7%94/",
+        "url": "https://shekhina.org/qa.html?id=up-din-202204143821711",
+        "source_url": "https://din.org.il/2022/04/14/%d7%9e%d7%9b%d7%99%d7%a8%d7%94-%d7%9c%d7%a4%d7%98%d7%95%d7%a8-%d7%9e%d7%91%d7%93%d7%99%d7%a7%d7%94/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-c6610aee68e7f048effbaced"
+        "snapshot": "v1-7ae21d268c2d76c3e1631cdc"
       },
       {
-        "id": "up-din-2022021413305221",
-        "title": "דיני פורים קטן",
+        "id": "up-din-2025031313652112",
+        "title": "תרומה אלמונית למשלוח מנות",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "מה המנהג הנפוץ אצל בני תורה ביום זה?כעין ר\"ח/חוה\"מ?לובשים בגדי חג?אוכלים סעודה משפחתית חגיגית? גם ביד וגם בטו?שותים קצת יין?מוסיפים משהו גם בסעודת הלילה?האם יש שמחמירים לתת משלוח מנות כדברי הכתב סופר?",
+        "question": "האם על ידי תרומה של משלוח מנות בכסף באינטרנט אני יוצאת ידי חובה אם אין לי למי לשלוח? אני תורמת עבור מפונים 2 משלוחי מנות בכסף",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-2022021413305221",
-        "source_url": "https://din.org.il/2022/02/14/%d7%93%d7%99%d7%a0%d7%99-%d7%a4%d7%95%d7%a8%d7%99%d7%9d-%d7%a7%d7%98%d7%9f/",
+        "url": "https://shekhina.org/qa.html?id=up-din-2025031313652112",
+        "source_url": "https://din.org.il/2025/03/13/%d7%aa%d7%a8%d7%95%d7%9e%d7%94-%d7%90%d7%9c%d7%9e%d7%95%d7%a0%d7%99%d7%aa-%d7%9c%d7%9e%d7%a9%d7%9c%d7%95%d7%97-%d7%9e%d7%a0%d7%95%d7%aa/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-c6610aee68e7f048effbaced"
+        "snapshot": "v1-7ae21d268c2d76c3e1631cdc"
       },
       {
-        "id": "ye-139377",
-        "title": "לימוד עם שוטנשטיין",
+        "id": "ye-140226",
+        "title": "למי השאלה על ברכת כהנים בפדיון הבן",
         "titles": {
           "en": "",
-          "he": "לימוד עם שוטנשטיין"
+          "he": "למי השאלה על ברכת כהנים בפדיון הבן"
         },
         "language": "he",
-        "question": "מדוע עדיף ללמוד גמרא ללא פירושים כמו שוטנשטיין? אם התשובה היא משום שהיא מסבירה לך את הגמרא, הרי זוהי גם מטרת רש\"י, ותמיד צריך ללמוד עם רש\"י! אשמח להרחבה תודה שלום הבהירות של הגמרות המבוארות מביאה את ה",
+        "question": "קראתי את מאמרו שאל הרב זלמן מלמד שליט’’א https://www.yeshiva.org.il/midrash/1943 ולא הבנתי איך רואים מהטור שציטט שזה מקור לברכת כהנים בפדיון הבן שלום הטור מביא את דברי הגאונים כיצד סדר פדיון הבן ובסוף",
         "answer": "",
         "answer_count": 1,
         "provider": "yeshiva",
-        "category": "talmud",
+        "category": "halacha",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-139377",
-        "source_url": "https://www.yeshiva.org.il/ask/139377",
+        "url": "https://shekhina.org/qa.html?id=ye-140226",
+        "source_url": "https://www.yeshiva.org.il/ask/140226",
         "author": "הרב חיים שרייבר",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-c6610aee68e7f048effbaced"
+        "snapshot": "v1-7ae21d268c2d76c3e1631cdc"
       },
       {
-        "id": "ye-152088",
-        "title": "כסף שיעדתי לצדקה יכול להחשב כמעשר?",
+        "id": "ye-149307",
+        "title": "סיגרים ממולאים בתפוחי אדמה ברשתות המזון",
         "titles": {
           "en": "",
-          "he": "כסף שיעדתי לצדקה יכול להחשב כמעשר?"
+          "he": "סיגרים ממולאים בתפוחי אדמה ברשתות המזון"
         },
         "language": "he",
-        "question": "שלום כבוד הרב אם יעדתי לשים סכום כסף בצדקה ועוד לא שמתי האם מותר לי להחשיב אותו כבר כמעשר לכסף אחר שנכנס לי? תודה מראש שלום וברכה, מותר. אפרט: נראה שאין צורך להפריש כספי מעשר כספים לשם מעשר כספים דווק",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "yeshiva",
-        "category": "halacha",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-152088",
-        "source_url": "https://www.yeshiva.org.il/ask/152088",
-        "author": "הרב דניאל קירש",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-c6610aee68e7f048effbaced"
-      },
-      {
-        "id": "din-url-e913cc65b9506b424d200c7d",
-        "title": "אור אוטומטי בשבת",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "צהרים טובים אני גר בבית עם חצר שהשכנים (גויים) התקינו בה מנורה שנדלקת במעבר אדם. ראיתי שרשז\"א אוסר במנורה שהותקנה לגנבים, לעבור גם אם היתה עוד מנורה שדולקת תמיד. שאלתי היא האם זה רק בגלל שזה לתועלת לש",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=din-url-e913cc65b9506b424d200c7d",
-        "source_url": "https://din.org.il/2019/09/26/%d7%90%d7%95%d7%a8-%d7%90%d7%95%d7%98%d7%95%d7%9e%d7%98%d7%99-%d7%91%d7%a9%d7%91%d7%aa/",
-        "author": "רבני בית הדין",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-c6610aee68e7f048effbaced"
-      },
-      {
-        "id": "yeshiva-154120",
-        "title": "מצה לפני פסח",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "כמה ימים לפני פסח אפשר לאכול מצה?",
+        "question": "שלום כבוד הרבנים, אנחנו קונים לפעמים סיגרים ממולאים בתפוחי אדמה. רשת המזון מציינת שכל האוכל שהם עושים הוא או בשרי או בחזקת בשרי. הם לא יודעים לומר אם זו טוגן באותו שמן של סיגרים בשריים. אחרי מאכל בשרי",
         "answer": "",
         "answer_count": 1,
         "provider": "yeshiva",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=yeshiva-154120",
-        "source_url": "https://www.yeshiva.org.il/ask/154120",
-        "author": "הרב חגי בר גיורא",
+        "url": "https://shekhina.org/qa.html?id=ye-149307",
+        "source_url": "https://www.yeshiva.org.il/ask/149307",
+        "author": "הרבנות הראשית לישראל",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-c6610aee68e7f048effbaced"
+        "snapshot": "v1-7ae21d268c2d76c3e1631cdc"
       },
       {
-        "id": "up-din-246778",
-        "title": "הטיית מיחם חשמלי – מוקצה",
+        "id": "ye-7621",
+        "title": "Why is there a ה in \"מוהל\"?",
+        "titles": {
+          "en": "",
+          "he": "Why is there a ה in \"מוהל\"?"
+        },
+        "language": "he",
+        "question": "The Hebrew word for the act performed at a circumcision is \"לימול\". The root appears to be נ.מ.ל. Following the exceptional rules for roots whose first letter is נ , the causative participle and nomin",
+        "answer": "The root is מול, sometimes considered a biliteral root, מל. Compare קם. There are cases in the Semitic languages where a full consonant appears in the middle of such roots to \"fill them out\" to the usual triliteral form. Compare Aramaic רהט \"run\" (He",
+        "answer_count": 3,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-7621",
+        "source_url": "https://judaism.stackexchange.com/questions/7621/why-is-there-a-%d7%94-in-%d7%9e%d7%95%d7%94%d7%9c",
+        "author": "Joshua Fox",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-7ae21d268c2d76c3e1631cdc"
+      },
+      {
+        "id": "din-url-19c14e324c72576db1a8a76f",
+        "title": "לישה בבלילה עבה בשבת – שינוי",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "האם מותר להטות מיחם מים בשבת כדי להשתמש במים שבתחתית המיחם? אשמח להתייחסות לסוגיית מוקצה בנידון. תודה.",
+        "question": "שלום לרבנים 1האם דבר שלא בר גיבול וכן בלילה רכה צריך שינוי? תודה רבה",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-246778",
-        "source_url": "https://din.org.il/2020/01/05/%d7%94%d7%98%d7%99%d7%99%d7%aa-%d7%9e%d7%99%d7%97%d7%9d-%d7%97%d7%a9%d7%9e%d7%9c%d7%99-%d7%9e%d7%95%d7%a7%d7%a6%d7%94/",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=din-url-19c14e324c72576db1a8a76f",
+        "source_url": "https://din.org.il/2018/07/17/%d7%9c%d7%99%d7%a9%d7%94-%d7%91%d7%91%d7%9c%d7%99%d7%9c%d7%94-%d7%a2%d7%91%d7%94-%d7%91%d7%a9%d7%91%d7%aa-%d7%a9%d7%99%d7%a0%d7%95%d7%99/",
         "author": "רבני בית הדין",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-c6610aee68e7f048effbaced"
+        "snapshot": "v1-7ae21d268c2d76c3e1631cdc"
       },
       {
-        "id": "up-din-201912236439974",
-        "title": "הדלקת נרות חנוכה על ידי הבנות",
+        "id": "up-din-302628",
+        "title": "צום מיד אחרי חיסון קורונה",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "האם ילדות מעל גיל בת מצוה מדליקות נרות חנוכה",
+        "question": "מי שיש תועלת שיקבל חיסון [נמצא ליד קבוצת סיכון] וקיבל אפשרות להתחסן ערב הצום. האם מותר לו לצום למחרת? במידה והרופאים לא יודעים, מה הדין? והאם בגלל זה צריך להמנע מקבלת החיסון? תודה",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-201912236439974",
-        "source_url": "https://din.org.il/2019/12/23/%d7%94%d7%93%d7%9c%d7%a7%d7%aa-%d7%a0%d7%a8%d7%95%d7%aa-%d7%97%d7%a0%d7%95%d7%9b%d7%94-%d7%a2%d7%9c-%d7%99%d7%93%d7%99-%d7%94%d7%91%d7%a0%d7%95%d7%aa/",
-        "author": "Din Online",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-c6610aee68e7f048effbaced"
-      },
-      {
-        "id": "up-din-202007306428976",
-        "title": "סיגריה בצום ת\"ב",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "האם מותר לעשן בת\"ב ומה הדין באלקטרונית ומה הדין כשיוצא באלקטרונית טיפה מילוי כששואפים אבל זה מגעיל",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-202007306428976",
-        "source_url": "https://din.org.il/2020/07/30/%d7%a1%d7%99%d7%92%d7%a8%d7%99%d7%94-%d7%91%d7%a6%d7%95%d7%9d-%d7%aa%d7%91/",
+        "url": "https://shekhina.org/qa.html?id=up-din-302628",
+        "source_url": "https://din.org.il/2020/12/23/%d7%a6%d7%95%d7%9d-%d7%9e%d7%99%d7%93-%d7%90%d7%97%d7%a8%d7%99-%d7%97%d7%99%d7%a1%d7%95%d7%9f-%d7%a7%d7%95%d7%a8%d7%95%d7%a0%d7%94/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-c6610aee68e7f048effbaced"
+        "snapshot": "v1-7ae21d268c2d76c3e1631cdc"
+      },
+      {
+        "id": "up-din-2023120516716057",
+        "title": "המקום הנכון להדלקת נר חנוכה",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "לאחר העיון בשיטת פוסקי זמננו במקום ההדלקה בבנין משותף , לא הגעתי למסקנה ברורה, ולכן היו שנים שהדלקתי גם בחלון וגם בפתח הבנין.לאחרונה, חבר טען לי שכל אחד מגדולי הדור הכריע והדליק רק במקום אחד, ולא שמענ",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-din-2023120516716057",
+        "source_url": "https://din.org.il/2023/12/05/%d7%94%d7%9e%d7%a7%d7%95%d7%9d-%d7%94%d7%a0%d7%9b%d7%95%d7%9f-%d7%9c%d7%94%d7%93%d7%9c%d7%a7%d7%aa-%d7%a0%d7%a8-%d7%97%d7%a0%d7%95%d7%9b%d7%94/",
+        "author": "רבני בית הוראה",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-7ae21d268c2d76c3e1631cdc"
+      },
+      {
+        "id": "up-din-202207244081965",
+        "title": "איסור כביסה בתשעת הימים",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "א. מה ההבנה באיסור כביסה בשבעת ימי האבל ובתשעת הימים ?האם דרכו של אדם אבל להיות עם בגדים מלוכלכים?כיום, גם אדם שנמצא בדכאון אישי מכל סיבה שהיא, דואג שבבגדיו לא יהיה כתם בולט או ריח לא נעים, ודואג להחל",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-din-202207244081965",
+        "source_url": "https://din.org.il/2022/07/24/%d7%90%d7%99%d7%a1%d7%95%d7%a8-%d7%9b%d7%91%d7%99%d7%a1%d7%94-%d7%91%d7%aa%d7%a9%d7%a2%d7%aa-%d7%94%d7%99%d7%9e%d7%99%d7%9d/",
+        "author": "רבני בית הוראה",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-7ae21d268c2d76c3e1631cdc"
       }
     ]
   }
