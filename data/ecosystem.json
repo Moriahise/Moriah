@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-23T00:27:27Z",
+  "checked_at": "2026-12-23T11:26:42Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -13,25 +13,25 @@
     "qa_per_language": 9
   },
   "status": {
+    "music": {
+      "state": "ok",
+      "checked_at": "2026-12-23T11:26:42Z"
+    },
     "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-23T00:27:27Z"
-    },
-    "shiurim": {
-      "state": "ok",
-      "checked_at": "2026-12-23T00:27:27Z"
+      "checked_at": "2026-12-23T11:26:42Z"
     },
     "daf": {
       "state": "ok",
-      "checked_at": "2026-12-23T00:27:27Z"
+      "checked_at": "2026-12-23T11:26:42Z"
     },
-    "music": {
+    "shiurim": {
       "state": "ok",
-      "checked_at": "2026-12-23T00:27:27Z"
+      "checked_at": "2026-12-23T11:26:42Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-23T00:27:27Z"
+      "checked_at": "2026-12-23T11:26:42Z"
     }
   },
   "music": [
@@ -10232,6 +10232,20 @@
         "target_shabbat": "2026-12-19",
         "category": "zohar",
         "url": "https://moriahise.github.io/Zohar/shiur/5787-2026-12-19/"
+      },
+      {
+        "id": "5787-2026-12-26",
+        "title": {
+          "en": "A life entrusted to days, blessing and covenant",
+          "he": "חיים המופקדים בימים, בברכה ובברית"
+        },
+        "parashah": {
+          "en": "Vayechi",
+          "he": "ויחי"
+        },
+        "target_shabbat": "2026-12-26",
+        "category": "zohar",
+        "url": "https://moriahise.github.io/Zohar/shiur/5787-2026-12-26/"
       }
     ],
     "weeks": [
@@ -52598,6 +52612,20 @@
         "url": "https://moriahise.github.io/Shiurim/shiur/5787-2026-12-19/"
       },
       {
+        "id": "5787-2026-12-26",
+        "title": {
+          "en": "Vayechi: Blessing Without Erasing Memory",
+          "he": "ויחי: ברכה בלי למחוק את הזיכרון"
+        },
+        "parashah": {
+          "en": "Vayechi",
+          "he": "ויחי"
+        },
+        "target_shabbat": "2026-12-26",
+        "category": "tanach",
+        "url": "https://moriahise.github.io/Shiurim/shiur/5787-2026-12-26/"
+      },
+      {
         "id": "5785-01-bereshit",
         "title": {
           "en": "The first threshold",
@@ -55868,8 +55896,8 @@
     ]
   },
   "qa": {
-    "release": "v1-90d8c0a08ec559a9d428aa87",
-    "total": 71106,
+    "release": "v1-18f018f56ef0259f4ed5ae61",
+    "total": 71108,
     "cards": [
       {
         "id": "ye-108936",
@@ -55890,7 +55918,7 @@
         "author": "Harel13",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-90d8c0a08ec559a9d428aa87"
+        "snapshot": "v1-18f018f56ef0259f4ed5ae61"
       },
       {
         "id": "ye-91483",
@@ -55911,7 +55939,7 @@
         "author": "aBochur",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-90d8c0a08ec559a9d428aa87"
+        "snapshot": "v1-18f018f56ef0259f4ed5ae61"
       },
       {
         "id": "ye-76148",
@@ -55932,7 +55960,7 @@
         "author": "Loewian",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-90d8c0a08ec559a9d428aa87"
+        "snapshot": "v1-18f018f56ef0259f4ed5ae61"
       },
       {
         "id": "ye-57869",
@@ -55953,7 +55981,7 @@
         "author": "Lee",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-90d8c0a08ec559a9d428aa87"
+        "snapshot": "v1-18f018f56ef0259f4ed5ae61"
       },
       {
         "id": "ye-37967",
@@ -55974,7 +56002,7 @@
         "author": "msh210",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-90d8c0a08ec559a9d428aa87"
+        "snapshot": "v1-18f018f56ef0259f4ed5ae61"
       },
       {
         "id": "ye-22210",
@@ -55995,7 +56023,7 @@
         "author": "Michoel",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-90d8c0a08ec559a9d428aa87"
+        "snapshot": "v1-18f018f56ef0259f4ed5ae61"
       },
       {
         "id": "ye-6419",
@@ -56016,7 +56044,7 @@
         "author": "Gershon Gold",
         "author_url": null,
         "license": "CC BY-SA 2.5",
-        "snapshot": "v1-90d8c0a08ec559a9d428aa87"
+        "snapshot": "v1-18f018f56ef0259f4ed5ae61"
       },
       {
         "id": "ye-144921",
@@ -56037,7 +56065,7 @@
         "author": "Yehoshua Kahan",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-90d8c0a08ec559a9d428aa87"
+        "snapshot": "v1-18f018f56ef0259f4ed5ae61"
       },
       {
         "id": "ye-128902",
@@ -56058,7 +56086,7 @@
         "author": "Joel K",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-90d8c0a08ec559a9d428aa87"
+        "snapshot": "v1-18f018f56ef0259f4ed5ae61"
       },
       {
         "id": "up-din-202204139505938",
@@ -56079,7 +56107,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-90d8c0a08ec559a9d428aa87"
+        "snapshot": "v1-18f018f56ef0259f4ed5ae61"
       },
       {
         "id": "up-din-202503115036631",
@@ -56100,7 +56128,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-90d8c0a08ec559a9d428aa87"
+        "snapshot": "v1-18f018f56ef0259f4ed5ae61"
       },
       {
         "id": "ye-140209",
@@ -56121,7 +56149,7 @@
         "author": "הרב אליקים לבנון",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-90d8c0a08ec559a9d428aa87"
+        "snapshot": "v1-18f018f56ef0259f4ed5ae61"
       },
       {
         "id": "ye-149280",
@@ -56142,7 +56170,7 @@
         "author": "הרב משה מאיר אבינר",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-90d8c0a08ec559a9d428aa87"
+        "snapshot": "v1-18f018f56ef0259f4ed5ae61"
       },
       {
         "id": "ye-6482",
@@ -56163,7 +56191,7 @@
         "author": "Yahu",
         "author_url": null,
         "license": "CC BY-SA 2.5",
-        "snapshot": "v1-90d8c0a08ec559a9d428aa87"
+        "snapshot": "v1-18f018f56ef0259f4ed5ae61"
       },
       {
         "id": "din-url-186e426a4e20fd5af07e0bf6",
@@ -56184,7 +56212,7 @@
         "author": "הרב ירוחם ארלנגר‎",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-90d8c0a08ec559a9d428aa87"
+        "snapshot": "v1-18f018f56ef0259f4ed5ae61"
       },
       {
         "id": "up-din-301747",
@@ -56205,7 +56233,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-90d8c0a08ec559a9d428aa87"
+        "snapshot": "v1-18f018f56ef0259f4ed5ae61"
       },
       {
         "id": "up-din-2023120114242466",
@@ -56226,7 +56254,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-90d8c0a08ec559a9d428aa87"
+        "snapshot": "v1-18f018f56ef0259f4ed5ae61"
       },
       {
         "id": "up-din-202207211668761",
@@ -56247,7 +56275,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-90d8c0a08ec559a9d428aa87"
+        "snapshot": "v1-18f018f56ef0259f4ed5ae61"
       }
     ]
   }
