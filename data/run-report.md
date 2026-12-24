@@ -2,7 +2,7 @@
 
 Collected: 360 recent news links and 72 videos.
 
-Working feeds: 11/41. Fully bilingual headlines: 351/360.
+Working feeds: 22/41. Fully bilingual headlines: 355/360.
 
 Automated compilation; no human or rabbinic review claimed.
 
@@ -16,32 +16,10 @@ Automated compilation; no human or rabbinic review claimed.
 
 - hamodia: HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found
 
-- arutz7: HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden
+- yated: HTTPError: HTTP Error 403: Forbidden; HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden
 
 - makorrishon: HTTPError: HTTP Error 403: Forbidden
 
 - now14: HTTPError: HTTP Error 403: Forbidden
 
-- yt-kan11: HTTPError: HTTP Error 503: Service Unavailable
-
-- yt-kannews: HTTPError: HTTP Error 503: Service Unavailable
-
-- yt-kankids: HTTPError: HTTP Error 503: Service Unavailable
-
-- yt-makan33: HTTPError: HTTP Error 503: Service Unavailable
-
-- yt-reshet13: HTTPError: HTTP Error 503: Service Unavailable
-
-- yt-channel9: HTTPError: HTTP Error 503: Service Unavailable
-
-- yt-i24en: HTTPError: HTTP Error 503: Service Unavailable
-
-- yt-knesset: HTTPError: HTTP Error 503: Service Unavailable
-
 - yt-n12: ValueError: No dated entries from the last 21 days
-
-- yt-now14: HTTPError: HTTP Error 503: Service Unavailable
-
-- yt-knesset-tv: HTTPError: HTTP Error 503: Service Unavailable
-
-- yt-i24he: HTTPError: HTTP Error 503: Service Unavailable
