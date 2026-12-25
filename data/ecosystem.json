@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-24T21:17:19Z",
+  "checked_at": "2026-12-25T05:55:04Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -13,25 +13,25 @@
     "qa_per_language": 9
   },
   "status": {
+    "shiurim": {
+      "state": "ok",
+      "checked_at": "2026-12-25T05:55:04Z"
+    },
     "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-24T21:17:19Z"
-    },
-    "music": {
-      "state": "ok",
-      "checked_at": "2026-12-24T21:17:19Z"
+      "checked_at": "2026-12-25T05:55:04Z"
     },
     "daf": {
       "state": "ok",
-      "checked_at": "2026-12-24T21:17:19Z"
+      "checked_at": "2026-12-25T05:55:04Z"
     },
-    "shiurim": {
+    "music": {
       "state": "ok",
-      "checked_at": "2026-12-24T21:17:19Z"
+      "checked_at": "2026-12-25T05:55:04Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-24T21:17:19Z"
+      "checked_at": "2026-12-25T05:55:04Z"
     }
   },
   "music": [
@@ -55896,386 +55896,386 @@
     ]
   },
   "qa": {
-    "release": "v1-bd0a7dcb5bd4d0c34363782e",
-    "total": 71110,
+    "release": "v1-eed7ceaedeb63745ab61cf37",
+    "total": 71111,
     "cards": [
       {
-        "id": "ye-109661",
-        "title": "What is the difference between non-kosher food and insects regarding \"transference\"?",
+        "id": "ye-110430",
+        "title": "Why are some stories in the Talmud?",
         "titles": {
-          "en": "What is the difference between non-kosher food and insects regarding \"transference\"?",
+          "en": "Why are some stories in the Talmud?",
           "he": ""
         },
         "language": "en",
-        "question": "My understanding of the \"transference\" of non-kosher status to a kosher item. If I cook a non-kosher piece of chicken in the same pot as a kosher piece of chicken, the kosher piece and the pot are non",
-        "answer": "The difference between the scenarios is not an abstract difference between nonkosher food and worms, but between cooked and uncooked food and food of the same type and food of different types. First, taste only transfers if cooking occurs with heat h",
-        "answer_count": 3,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-109661",
-        "source_url": "https://judaism.stackexchange.com/questions/109661/what-is-the-difference-between-non-kosher-food-and-insects-regarding-transferen",
-        "author": "Daniel Kagan",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-bd0a7dcb5bd4d0c34363782e"
-      },
-      {
-        "id": "ye-92487",
-        "title": "Why is fasting not permitted in the first 12 day of Sivan?",
-        "titles": {
-          "en": "Why is fasting not permitted in the first 12 day of Sivan?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "The Yahrzeit for my father falls on 7 Sivan. In the past it was always my custom to fast on 8 Sivan unless it was a Shabbat. Then I would fast on 9 Sivan. This came up in discussion with my (Chabad) R",
-        "answer": "R Eli Mansour explains here During the times of the Beth Hamikdash, those who were unable to bring their sacrifices on the day of Shavuot itself – which in Israel is celebrated only on the sixth of Sivan - were allowed to do so during the six days fo",
+        "question": "I take the position that everything in the Talmud is there for a reason. That reason could be transmitting relevant facts through the generations. Even if they are not facts, surely there is a lesson ",
+        "answer": "Maimonides in his Introduction to the (his) Commentary on the Mishnah explains that Ravina and Rav Ashi, the authors of the Talmud, wanted a way to pass on the inner-most secrets of Torah (known as Torat Ha'sod) so they hid it in the Talmud by use of",
         "answer_count": 1,
         "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-92487",
-        "source_url": "https://judaism.stackexchange.com/questions/92487/why-is-fasting-not-permitted-in-the-first-12-day-of-sivan",
-        "author": "mbloch",
+        "category": "talmud",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-110430",
+        "source_url": "https://judaism.stackexchange.com/questions/110430/why-are-some-stories-in-the-talmud",
+        "author": "Harel13",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-bd0a7dcb5bd4d0c34363782e"
+        "snapshot": "v1-eed7ceaedeb63745ab61cf37"
       },
       {
-        "id": "ye-76991",
-        "title": "Source for Simchas Beis HaShoeivah nowadays",
+        "id": "ye-93210",
+        "title": "Can one use a gas grill for both meat and dairy (i.e. pizza)?",
         "titles": {
-          "en": "Source for Simchas Beis HaShoeivah nowadays",
+          "en": "Can one use a gas grill for both meat and dairy (i.e. pizza)?",
           "he": ""
         },
         "language": "en",
-        "question": "In the time when the Temple stood in Jerusalem, there was a ceremony called the Simchas Beis HaShoeivah. The central aspect of the event is, as the name implies, the drawing of water and pouring it as",
-        "answer": "According to R. Yehudah Zoldan, the earliest mention of a \"Simchas Beis HaShoeivah\" modeling after the event in the Beis HaMikdash is by Rav Chaim Abulafia in 1726, where he writes [3]: תיקנתי להם שבלילות השמחת-מצוה של סוכות שיעשו שמחת בית השואבה זכר",
+        "question": "Can a meat grill be used to cook dairy, like pizza? If so, what must one do to prepare it for the dairy?",
+        "answer": "The STAR-K writes One may not heat any fleishig product in a dairy toaster or toaster oven (unless it is double wrapped in foil). One may not grill dairy (or fish) on a fleishig grill unless the food is double wrapped in foil. Regarding the second pa",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-93210",
+        "source_url": "https://judaism.stackexchange.com/questions/93210/can-one-use-a-gas-grill-for-both-meat-and-dairy-i-e-pizza",
+        "author": "NJM",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-eed7ceaedeb63745ab61cf37"
+      },
+      {
+        "id": "ye-77687",
+        "title": "How were the patterned curtains for the mishkan woven?",
+        "titles": {
+          "en": "How were the patterned curtains for the mishkan woven?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Shemot 26:1 describes the mishkan's curtains thus: וְאֶת הַמִּשְׁכָּן תַּעֲשֶׂה עֶשֶׂר יְרִיעֹת שֵׁשׁ מָשְׁזָר וּתְכֵלֶת וְאַרְגָּמָן וְתֹלַעַת שָׁנִי כְּרֻבִים מַעֲשֵׂה חשֵׁב תַּעֲשֶׂה אֹתָם: And the",
+        "answer": "Not everybody agrees with Rashi. Abarbanel (as cited in the JPS Miqra'ot Gedolot English translation) says that the linen threads formed the warp and the colored yarns were used in the weft to make the designs. Gersonides adds that the design work in",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "tanach",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-77687",
+        "source_url": "https://judaism.stackexchange.com/questions/77687/how-were-the-patterned-curtains-for-the-mishkan-woven",
+        "author": "Monica Cellio",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-eed7ceaedeb63745ab61cf37"
+      },
+      {
+        "id": "ye-60167",
+        "title": "Reshit is Torah or khalla ? Contradiction",
+        "titles": {
+          "en": "Reshit is Torah or khalla ? Contradiction",
+          "he": ""
+        },
+        "language": "en",
+        "question": "In the beginning of midrash rabbah we read from rav Oshaya : וְאֵין רֵאשִׁית אֶלָּא תּוֹרָה There is no \"Reshit\" except Torah and there, just after : וְאֵין רֵאשִׁית אֶלָא חַלָּה There is no \"Reshit\" ",
+        "answer": "R. Eliyahu Mizrachi and Maharsha both write that that the term \"ein___ela___\" (x is only y) doesn't mean that is the only thing that it means, but rather that this is how it is being interpreted there. R. Mizrachi in his commentary to Rashi on Lech L",
+        "answer_count": 4,
+        "provider": "miyodeya",
+        "category": "tanach",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-60167",
+        "source_url": "https://judaism.stackexchange.com/questions/60167/reshit-is-torah-or-khalla-contradiction",
+        "author": "mevaqesh",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-eed7ceaedeb63745ab61cf37"
+      },
+      {
+        "id": "ye-40442",
+        "title": "What is a Parzuf?",
+        "titles": {
+          "en": "What is a Parzuf?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Can someone please explain in terms that a simple Jew can understand, the definition of the kabbalistic concept called a Partzuf ?",
+        "answer": "For the purpose of definition, I think you could say that the partzufim, like the sefirot, are the self-manifestations of divinity, which, behind the manifestations, is hidden and completely unknowable. In a few key places in the Zohar, instead of ta",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-40442",
+        "source_url": "https://judaism.stackexchange.com/questions/40442/what-is-a-parzuf",
+        "author": "paquda",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-eed7ceaedeb63745ab61cf37"
+      },
+      {
+        "id": "ye-23461",
+        "title": "What is the biography of Rav Yitzchak Meir Morgenstern?",
+        "titles": {
+          "en": "What is the biography of Rav Yitzchak Meir Morgenstern?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Rav Yitzchak Meir Morgenstern is the Rosh Yeshiva of Toras Chochom in Israel. What is his background and biography? Meaning, where did he grow up, which yeshivot did he learn at and under whom (I know",
+        "answer": "Per Wikipedia he is a Chasid of Ger from birth. He learned in the Yeshivas of Lucerne and Gateshead. He is married to the daughter of R' Yosef Lubinsky from Antwerp (known as the Chantshin Rabbi). He moved to Yerushalayim after his marriage and learn",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "history",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-76991",
-        "source_url": "https://judaism.stackexchange.com/questions/76991/source-for-simchas-beis-hashoeivah-nowadays",
-        "author": "Chaim",
+        "url": "https://shekhina.org/qa.html?id=ye-23461",
+        "source_url": "https://judaism.stackexchange.com/questions/23461/what-is-the-biography-of-rav-yitzchak-meir-morgenstern",
+        "author": "C. Ben Yosef",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-bd0a7dcb5bd4d0c34363782e"
+        "snapshot": "v1-eed7ceaedeb63745ab61cf37"
       },
       {
-        "id": "ye-59525",
-        "title": "Traditional Approaches to B'midbar Rabba",
+        "id": "ye-7849",
+        "title": "Milchigs (dairy) on Shavuos - when is the proper time?",
         "titles": {
-          "en": "Traditional Approaches to B'midbar Rabba",
+          "en": "Milchigs (dairy) on Shavuos - when is the proper time?",
           "he": ""
         },
         "language": "en",
-        "question": "What do traditional Jewish sources say about B'midbar Rabba regarding its date of redaction and authority vis-à-vis works of Chazal (such as other Midrashim).",
-        "answer": "Maharatz Chajez (in the beginning of part 2 of Kol Sifrei Maharatz Chajez, see pg. 530) has a piece inspecting the antiquity of various famous medrashim. It is conveniently printed in the standard Vilna edition of the Medrash Rabba set as one of the ",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-59525",
-        "source_url": "https://judaism.stackexchange.com/questions/59525/traditional-approaches-to-bmidbar-rabba",
-        "author": "user6591",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-bd0a7dcb5bd4d0c34363782e"
-      },
-      {
-        "id": "ye-38742",
-        "title": "What is a megillah?",
-        "titles": {
-          "en": "What is a megillah?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "5 of the books of Kesuvim are called Megillas (Maseches Sofrim 14:3 identifies 4 of them, Rus, Shir Hashirim, Eicha, and Ester. Rishonim cite versions that add in Koheles - e.g. Mordechai Megilla 783)",
-        "answer": "I'll give it a go. The tanakh uses the word megillah in various places. These often appear in works of prophesy, from Jeremiah's burnt scroll (Jer. 36:27) to Zechariah's flying scroll (Zec. 1:1), which imply that they were meant to be addressed to th",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-38742",
-        "source_url": "https://judaism.stackexchange.com/questions/38742/what-is-a-megillah",
-        "author": "Aryeh",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-bd0a7dcb5bd4d0c34363782e"
-      },
-      {
-        "id": "ye-22832",
-        "title": "How old was Esther?",
-        "titles": {
-          "en": "How old was Esther?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "How old was Esther when she was selected by Achashveirosh? I am familiar with the Yalkut (Esther 2:8) which offers ages up to 80 and seems to settle on 74/75 the numerical value of Haddasah, however t",
-        "answer": "Bereishit Rabbah 39 :13 (39:4 in some edition) brings a machloket Rav and Shemuel if Esther was 40 or 80 years old respectively. According to the opinion of the Rabbanan, she was 75 years old.",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-22832",
-        "source_url": "https://judaism.stackexchange.com/questions/22832/how-old-was-esther",
-        "author": "Double AA",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-bd0a7dcb5bd4d0c34363782e"
-      },
-      {
-        "id": "ye-7014",
-        "title": "Chametz owned by a public company",
-        "titles": {
-          "en": "Chametz owned by a public company",
-          "he": ""
-        },
-        "language": "en",
-        "question": "I work for a publicly-owned company, and I have reason to believe that the majority of the shares of this company are owned by Jews. In the office there are snacks that are available for employees to ",
-        "answer": "Even if Jews own a majority of the company they don't have an active role in its day to day operations. The Chametz would only be an issue if a Jew was responsible for supplying the snacks and he actually owned them during Pesach. Most likely the sna",
-        "answer_count": 2,
+        "question": "When is the proper time to eat dairy on Shavuos? (night meal, day meal, prior to day meal, Shul Kiddush)",
+        "answer": "There are many different minhagim when it comes to Milchigs on Shvous. I know the Yekehs have a milchig meal at night. Many people have the Minhag to eat a Milchig meal by day. The chassidim on the other hand, will have some milchigs after kiddush (b",
+        "answer_count": 3,
         "provider": "miyodeya",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-7014",
-        "source_url": "https://judaism.stackexchange.com/questions/7014/chametz-owned-by-a-public-company",
-        "author": "Jordan Brown",
+        "url": "https://shekhina.org/qa.html?id=ye-7849",
+        "source_url": "https://judaism.stackexchange.com/questions/7849/milchigs-dairy-on-shavuos-when-is-the-proper-time",
+        "author": "BFree",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-bd0a7dcb5bd4d0c34363782e"
+        "snapshot": "v1-eed7ceaedeb63745ab61cf37"
       },
       {
-        "id": "ye-145796",
-        "title": "When to assume someone’s a liar",
+        "id": "ye-146688",
+        "title": "What happened to a Hebrew slave",
         "titles": {
-          "en": "When to assume someone’s a liar",
+          "en": "What happened to a Hebrew slave",
           "he": ""
         },
         "language": "en",
-        "question": "If someone tells you to make up something, for example, (showing that they have no problem lying) and then afterwards they tell you something, do you have to assume it’s a lie? Example case: you’re re",
-        "answer": "I'm not paskening anything here, please ask your LOR. Rabbeinu Yona in Pirkei Avot 1:6 says the following: \"והוי דן את כל האדם לכף זכות. זה מדבר עם אדם שאין יודעין בו אם הוא צדיק ואם הוא רשע. ואם מכירין אותו והוא איש בינוני פעמים עושה רע ופעמים עושה ",
+        "question": "When a Hebrew slave sold themselves into slavery did they have to sell everything they owned or anything else?",
+        "answer": "A hebrew slave is not allowed to sell himself unless he is extremely poorand owns literally nothing. As such a Jewish person who still owns assets wouldn't be able to sell oneself. We're he to sell those assets, than he would still have money and wou",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-145796",
-        "source_url": "https://judaism.stackexchange.com/questions/145796/when-to-assume-someone-s-a-liar",
-        "author": "Yeshivish 101",
+        "url": "https://shekhina.org/qa.html?id=ye-146688",
+        "source_url": "https://judaism.stackexchange.com/questions/146688/what-happened-to-a-hebrew-slave",
+        "author": "Yoreinu",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-bd0a7dcb5bd4d0c34363782e"
+        "snapshot": "v1-eed7ceaedeb63745ab61cf37"
       },
       {
-        "id": "ye-129680",
-        "title": "Why is it believed that Angels spoke with Moses at Sinai, when he spoke with God 'face to face'?",
+        "id": "ye-130485",
+        "title": "May a man shave pubic hair on the grounds that it’s practical?",
         "titles": {
-          "en": "Why is it believed that Angels spoke with Moses at Sinai, when he spoke with God 'face to face'?",
+          "en": "May a man shave pubic hair on the grounds that it’s practical?",
           "he": ""
         },
         "language": "en",
-        "question": "Why is it believed that the angels or angel spoke to Moses, as God's mediator, when Exodus 33:11 says Moses saw God face to face and directly spoke with him? Is this communication through the angels d",
-        "answer": "The \"face to face\" interaction of God is through the angel(s), hence there is no contradiction. It doesn't imply Moses directly saw God, he only saw a little glory of God. The angel of God bears the name of God, and he is God himself. The intimacy an",
-        "answer_count": 2,
+        "question": "I heard and read in some places that there is an exception to lo yilbash; that being practical usage/practice. Shaving pubic hair helps lower sweating, risk of fungal infection, chafing, etc.; in othe",
+        "answer": "This shouldn't have anything to do with practicality (it is immensely practical for women to wear pants). In any case, because it is common for men to shave pubic hair this wouldn't be an issue (unless one wants to be a \"chaver\"). See שו\"ע יו\"ד סימן ",
+        "answer_count": 1,
         "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-129680",
-        "source_url": "https://judaism.stackexchange.com/questions/129680/why-is-it-believed-that-angels-spoke-with-moses-at-sinai-when-he-spoke-with-god",
-        "author": "Michael16",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-130485",
+        "source_url": "https://judaism.stackexchange.com/questions/130485/may-a-man-shave-pubic-hair-on-the-grounds-that-it-s-practical",
+        "author": "Yoreinu",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-bd0a7dcb5bd4d0c34363782e"
+        "snapshot": "v1-eed7ceaedeb63745ab61cf37"
       },
       {
-        "id": "up-din-202204131421206",
-        "title": "הערמה במכירת חמץ",
+        "id": "up-din-202403315932145",
+        "title": "״מגיד״ לילדים בליל הסדר",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "אני מצרף קושיית הרב יצחק ברנד על המכירה, ואשמח לשמוע תשובה: מקור המכירה בנוי על התוספתא (פ”ב ו-ז) וירושלמי (פ”ב ב): “ישראל וגוי שהיו באין בספינה וחמץ ביד ישראל הרי זה מוכרו לנכרי ונותנו במתנה וחוזר ול",
+        "question": "שלום,רציתי לדעת אם בזמן ״מגיד״ בליל הסדר אפשר לומר מהר את כל מה שכתוב בהגדה ב״מגיד״, ולפני שמסיימים עם הברכה ושתיית הכוס, להקדיש את עיקר הזמן לספר לילדים סיפורים בעל פה על יציאת מצרים, ולהקריא להם מתו",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-202204131421206",
-        "source_url": "https://din.org.il/2022/04/13/%d7%94%d7%a2%d7%a8%d7%9e%d7%94-%d7%91%d7%9e%d7%9b%d7%99%d7%a8%d7%aa-%d7%97%d7%9e%d7%a5/",
+        "url": "https://shekhina.org/qa.html?id=up-din-202403315932145",
+        "source_url": "https://din.org.il/2024/03/31/%d7%b4%d7%9e%d7%92%d7%99%d7%93%d7%b4-%d7%9c%d7%99%d7%9c%d7%93%d7%99%d7%9d-%d7%91%d7%9c%d7%99%d7%9c-%d7%94%d7%a1%d7%93%d7%a8/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-bd0a7dcb5bd4d0c34363782e"
+        "snapshot": "v1-eed7ceaedeb63745ab61cf37"
       },
       {
-        "id": "up-din-202503102997357",
-        "title": "פורים ביום שישי – פורס מפה לנוהגים בכך",
+        "id": "ye-202108038567537",
+        "title": "מוקצה בחול המועד",
         "titles": {
           "en": "",
-          "he": ""
+          "he": "מוקצה בחול המועד"
         },
         "language": "he",
-        "question": "מי שעושה \"פורס מפה ומקדש\" האם עדיף שיאמר קבלת שבת קודם, האם עדיף שיאמר תוך כדי הסעודה, או שידחה הכל לאחר הסעודה",
+        "question": "האם יש חוששים לטלטול תפילין בחול המועד אין דין מוקצה בחול המועד. דרכי משה סי' תקמד.",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-202503102997357",
-        "source_url": "https://din.org.il/2025/03/10/%d7%a4%d7%95%d7%a8%d7%99%d7%9d-%d7%91%d7%99%d7%95%d7%9d-%d7%a9%d7%99%d7%a9%d7%99-%d7%a4%d7%95%d7%a8%d7%a1-%d7%9e%d7%a4%d7%94-%d7%9c%d7%a0%d7%95%d7%94%d7%92%d7%99%d7%9d-%d7%91%d7%9b%d7%9a/",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-202108038567537",
+        "source_url": "https://din.org.il/2021/08/03/%d7%9e%d7%95%d7%a7%d7%a6%d7%94-%d7%91%d7%97%d7%95%d7%9c-%d7%94%d7%9e%d7%95%d7%a2%d7%93-2/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-bd0a7dcb5bd4d0c34363782e"
+        "snapshot": "v1-eed7ceaedeb63745ab61cf37"
       },
       {
-        "id": "ye-140187",
-        "title": "ברית לתינוק שרק האבא יהודי",
+        "id": "ye-141045",
+        "title": "הלוואה ליהודי עני בריבית",
         "titles": {
           "en": "",
-          "he": "ברית לתינוק שרק האבא יהודי"
+          "he": "הלוואה ליהודי עני בריבית"
         },
         "language": "he",
-        "question": "אבא שגדל ללא הורים במשפחה אומנת וכך שמר על זיקה ליהדות ומבקש למול את בנו גם אם זה ללא ברכה תוך הבנה שהתינוק לא יהודי אבל זה חשוב לו. האם מותר יהיה למול אותו כדי לחזקו ואוליי לקרב אותו? העניין מתרחש בח",
+        "question": "שמעון מעוניין להלוות לחברו היהודי העני ראובן בריבית לצורכי מחיה. מכיוון שיש איסור מהתורה להלוות בריבית, שמעון מעוניין לעקוף את האיסור מהתורה ע״י הקמת חברה שתקרא ״שמעון״ שתלווה לראובן בריבית, כך ששמעון",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "yeshiva",
+        "category": "tanach",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-141045",
+        "source_url": "https://www.yeshiva.org.il/ask/141045",
+        "author": "הרב יהודה אודסר",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-eed7ceaedeb63745ab61cf37"
+      },
+      {
+        "id": "ye-147501",
+        "title": "דוד חשמל ללא קולטים",
+        "titles": {
+          "en": "",
+          "he": "דוד חשמל ללא קולטים"
+        },
+        "language": "he",
+        "question": "שלום כבוד הרב, אני גר בבניין גבוה, בדירה שלי יש רק דוד חשמל. אין אפשרות להתקין דוד שמש עם קולטים. הדוד מופעל באופן אוטומטי בשעות קבועות עם טיימר 1. מה קורה בשבת ? האם אני יכול לשטוף רגליים עם מים חמים",
         "answer": "",
         "answer_count": 1,
         "provider": "yeshiva",
         "category": "halacha",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-140187",
-        "source_url": "https://www.yeshiva.org.il/ask/140187",
-        "author": "הרבנות הראשית לישראל",
+        "url": "https://shekhina.org/qa.html?id=ye-147501",
+        "source_url": "https://www.yeshiva.org.il/ask/147501",
+        "author": "הרב יצחק בן יוסף",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-bd0a7dcb5bd4d0c34363782e"
+        "snapshot": "v1-eed7ceaedeb63745ab61cf37"
       },
       {
-        "id": "ye-149254",
-        "title": "עקיצת דבורה",
+        "id": "ye-36717",
+        "title": "How long can יוצא ונכנס be?",
         "titles": {
           "en": "",
-          "he": "עקיצת דבורה"
+          "he": "How long can יוצא ונכנס be?"
         },
         "language": "he",
-        "question": "שלום כבוד הרב , חלמתי אתמול חלום על דבורה שעוקצת אותי ביד שמאל וכשאני באה להוציא את העוקץ הוא לא שם , חוץ מזה אני לא זוכרת מה עוד קרה בחלום . אשמח לדעת מה זה אומר ? יתכן והיה לך כאב ביד והוא נעלם וזהו",
+        "question": "In regards to kosher supervision, what is the largest single gap that a mashgiach can leave the premise and still be considered practicing יוצא ונכנס?",
+        "answer": "From the Kashrus Organizations, it sounds like it depends on what product the Mashgiach is being יוצא ונכנס for. At least for the milking process, the time frame for the Mashgiach's entering/leaving given by the OU is \"In general, Poskim have ruled t",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-36717",
+        "source_url": "https://judaism.stackexchange.com/questions/36717/how-long-can-%d7%99%d7%95%d7%a6%d7%90-%d7%95%d7%a0%d7%9b%d7%a0%d7%a1-be",
+        "author": "NJM",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-eed7ceaedeb63745ab61cf37"
+      },
+      {
+        "id": "din-url-315499e3afa90c10046c8206",
+        "title": "הפסקת חשמל בשבת",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "שלום רבא. מה הדין אם קרתה הפסקת חשמל בשבת, לגבי אכילת החמין, וכן השימוש בחשמל.ב. האם אפשר לחמם על הפלטה שניצל, למרות שהחשמל הושב בשבת על ידי יהודי, אחרי ההפסקה.תודה",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=din-url-315499e3afa90c10046c8206",
+        "source_url": "https://din.org.il/2020/10/25/%d7%94%d7%a4%d7%a1%d7%a7%d7%aa-%d7%97%d7%a9%d7%9e%d7%9c-%d7%91%d7%a9%d7%91%d7%aa/",
+        "author": "רבני בית הוראה",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-eed7ceaedeb63745ab61cf37"
+      },
+      {
+        "id": "up-din-346699",
+        "title": "הנאה ממעשה שבת",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "שלום לכבוד הרבאני גדלתי בבית דתי ואני שומרת שבת מקטנות יש הלכה שאומרת שאם אני שומעת מוזיקה בשבת אסור לי להינות ממנה וגם שהיא לא תזכיר לי מוזיקה אחרת מי ששמעתי את ההלכה הזאת כל פעם שיוצא שאני שומעת מוז",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-din-346699",
+        "source_url": "https://din.org.il/2021/09/25/%d7%94%d7%a0%d7%90%d7%94-%d7%9e%d7%9e%d7%a2%d7%a9%d7%94-%d7%a9%d7%91%d7%aa-8/",
+        "author": "רבני בית הוראה",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-eed7ceaedeb63745ab61cf37"
+      },
+      {
+        "id": "ye-136455",
+        "title": "איך אדע כמה זה כזית לברכה אחרונה?",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "איך אני יכולה לדעת כמה זה 27 גרם בשביל לברך על המחיה כמה זה ביחידות למשל עוגיה או ביסקוויט?",
         "answer": "",
         "answer_count": 1,
         "provider": "yeshiva",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-149254",
-        "source_url": "https://www.yeshiva.org.il/ask/149254",
-        "author": "הרב דוד חי הכהן",
+        "url": "https://shekhina.org/qa.html?id=ye-136455",
+        "source_url": "https://www.yeshiva.org.il/ask/136455",
+        "author": "",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-bd0a7dcb5bd4d0c34363782e"
+        "snapshot": "v1-eed7ceaedeb63745ab61cf37"
       },
       {
-        "id": "ye-5749",
-        "title": "Eglah Arufah (עגלה ערופה) Measurement",
-        "titles": {
-          "en": "",
-          "he": "Eglah Arufah (עגלה ערופה) Measurement"
-        },
-        "language": "he",
-        "question": "How does one measure, for עגלה ערופה purposes, which city the dead is closest to: from which part of the body?",
-        "answer": "The Mishnah in Sotah 45b cites a dispute between R' Eliezer, R' Akiva and R' Eliezer ben Yaakov as to whether the measurement is done from the corspe's navel, from his nose, or from his neck. The halachah follows R' Akiva, that the measurement is don",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-5749",
-        "source_url": "https://judaism.stackexchange.com/questions/5749/eglah-arufah-%d7%a2%d7%92%d7%9c%d7%94-%d7%a2%d7%a8%d7%95%d7%a4%d7%94-measurement",
-        "author": "Dave",
-        "author_url": null,
-        "license": "CC BY-SA 2.5",
-        "snapshot": "v1-bd0a7dcb5bd4d0c34363782e"
-      },
-      {
-        "id": "din-url-170c038f0cb3f0958e28730c",
-        "title": "קומקום חשמלי – הפעלתו לפני שבת ויציקת המים לסיר בשבת",
+        "id": "up-din-202307206243618",
+        "title": "שטיפת בגדי ספורט בתשעת הימים",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "1. האם מותר להדליק קומקום חשמלי סמוך לשבת בשביל שהוא ירתח ויתכבה בשבת.2.אם מותר, האם מותר לערות ממנו מים רותחים בשבת לתוך סיר עם מים העומד על פלטה, בלעך?",
+        "question": "שלום לכבוד הרב.האם מותר לשטוף במים ולהניח לייבוש בגדי ספורט לאחר אימון, לצורך שימוש חוזר כשאין בגד ספורט אחר.וכן האם מותר לשטוף במים עם קצת סבון מגבת מטבח מלוכלכת, ולא להשתמש בה לאחר מכןתודה רבה",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=din-url-170c038f0cb3f0958e28730c",
-        "source_url": "https://din.org.il/2021/04/18/%d7%a7%d7%95%d7%9e%d7%a7%d7%95%d7%9d-%d7%97%d7%a9%d7%9e%d7%9c%d7%99-%d7%94%d7%a4%d7%a2%d7%9c%d7%aa%d7%95-%d7%9c%d7%a4%d7%a0%d7%99-%d7%a9%d7%91%d7%aa-%d7%95%d7%99%d7%a6%d7%99%d7%a7%d7%aa-%d7%94%d7%9e/",
+        "url": "https://shekhina.org/qa.html?id=up-din-202307206243618",
+        "source_url": "https://din.org.il/2023/07/20/%d7%a9%d7%98%d7%99%d7%a4%d7%aa-%d7%91%d7%92%d7%93%d7%99-%d7%a1%d7%a4%d7%95%d7%a8%d7%98-%d7%91%d7%aa%d7%a9%d7%a2%d7%aa-%d7%94%d7%99%d7%9e%d7%99%d7%9d/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-bd0a7dcb5bd4d0c34363782e"
-      },
-      {
-        "id": "up-din-299317",
-        "title": "הנאה ממלאכה שנעשתה בשבת",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "בס\"דשלום רבידוע שאם הודלק אור על ידי יהודי בשבת , והמשיך לדלוק עד מוצאי שבת , מותר ליהודי אחר ששומר שבת להנות מהאור החל ממוצאי שבת .מה הדין לגבי תמונות ווידאו שצולמות בשבת על ידי יהודי ? לאחר זמן מה ב",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-299317",
-        "source_url": "https://din.org.il/2020/11/26/%d7%94%d7%a0%d7%90%d7%94-%d7%9e%d7%9e%d7%9c%d7%90%d7%9b%d7%94-%d7%a9%d7%a0%d7%a2%d7%a9%d7%aa%d7%94-%d7%91%d7%a9%d7%91%d7%aa/",
-        "author": "רבני בית הוראה",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-bd0a7dcb5bd4d0c34363782e"
-      },
-      {
-        "id": "up-din-2023112210565474",
-        "title": "חנוכייה מהודרת או חיים צנועים?",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "אני מאד אוהב חנוכיה פשוטההאם הסיבה שרוב גדולי ליטא מדליקים בפשוטה זה בגלל שהם העדיפו את הפשטות? וביתר דקדוק חשבו שלהדר זה להיות פשוט?על הגריש\"א זצ\"ל מסופר שטען שייגנב אם ישים כסף, ומשמע שלולא כן היה ע",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-2023112210565474",
-        "source_url": "https://din.org.il/2023/11/22/%d7%97%d7%a0%d7%95%d7%9b%d7%99%d7%99%d7%94-%d7%9e%d7%94%d7%95%d7%93%d7%a8%d7%aa-%d7%90%d7%95-%d7%97%d7%99%d7%99%d7%9d-%d7%a6%d7%a0%d7%95%d7%a2%d7%99%d7%9d/",
-        "author": "רבני בית הוראה",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-bd0a7dcb5bd4d0c34363782e"
-      },
-      {
-        "id": "up-din-2022071910361941",
-        "title": "מוזיקה בימים אלו למי שזה משפיע עליו נפשית",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "שלום רבהאם אני יכולה למצוא התר לשמוע מוזיקה שקטה בשקטאני שומעת בימים רגילים כל הזמן מוזיקה ולא מסוגלת בלי זהלעבוד זה ממש מוריד לי את המצב רוח לאורך כל היום",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-2022071910361941",
-        "source_url": "https://din.org.il/2022/07/19/%d7%9e%d7%95%d7%96%d7%99%d7%a7%d7%94-%d7%91%d7%99%d7%9e%d7%99%d7%9d-%d7%90%d7%9c%d7%95-%d7%9c%d7%9e%d7%99-%d7%a9%d7%96%d7%94-%d7%9e%d7%a9%d7%a4%d7%99%d7%a2-%d7%a2%d7%9c%d7%99%d7%95-%d7%a0%d7%a4%d7%a9/",
-        "author": "רבני בית הוראה",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-bd0a7dcb5bd4d0c34363782e"
+        "snapshot": "v1-eed7ceaedeb63745ab61cf37"
       }
     ]
   }
