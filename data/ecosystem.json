@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-26T20:07:34Z",
+  "checked_at": "2026-12-26T23:39:45Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -15,23 +15,23 @@
   "status": {
     "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-26T20:07:34Z"
-    },
-    "music": {
-      "state": "ok",
-      "checked_at": "2026-12-26T20:07:34Z"
+      "checked_at": "2026-12-26T23:39:45Z"
     },
     "daf": {
       "state": "ok",
-      "checked_at": "2026-12-26T20:07:34Z"
+      "checked_at": "2026-12-26T23:39:45Z"
+    },
+    "music": {
+      "state": "ok",
+      "checked_at": "2026-12-26T23:39:45Z"
     },
     "shiurim": {
       "state": "ok",
-      "checked_at": "2026-12-26T20:07:34Z"
+      "checked_at": "2026-12-26T23:39:45Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-26T20:07:34Z"
+      "checked_at": "2026-12-26T23:39:45Z"
     }
   },
   "music": [
@@ -55896,386 +55896,386 @@
     ]
   },
   "qa": {
-    "release": "v1-1fc3b5fd552cac1720ddd35b",
+    "release": "v1-5889ee5c057172ed1f113ae3",
     "total": 71113,
     "cards": [
       {
-        "id": "ye-111205",
-        "title": "Can I have flowers planted on my grave?",
+        "id": "ye-112143",
+        "title": "What was the reason why Jews specifically used the substitute Adonay/Kyrios for the Tetragrammaton?",
         "titles": {
-          "en": "Can I have flowers planted on my grave?",
+          "en": "What was the reason why Jews specifically used the substitute Adonay/Kyrios for the Tetragrammaton?",
           "he": ""
         },
         "language": "en",
-        "question": "The MY question Why don't Jewish people put flowers on graves? asks about a visitor leaving flowers on a grave. The reason we don’t is that it’s “chukas hagoyim” Does the same logic apply for a the de",
-        "answer": "The prohibition of placing flowers on a grave is not a strict prohibition, and appears to be more of a matter of custom. I had never seen this outside of Israel but, having gone to too many military funerals during the 2023-2024 Gaza War, I was surpr",
+        "question": "God has one name. ‘’I am Yhwh and that is my name’’ (אֲנִ֥י יְהוָ֖ה ה֣וּא שְׁמִ֑י Isaiah 42:8). In the Hebrew Pentateuch, the name of God is the Tetragrammaton (the four-letter) ‘Yhwh’. The Jews respe",
+        "answer": "The English word “God” (“got” in German and “Godh” in Iceland) is derived from a root to call, meaning to call upon. It does not denote an anthropomorphic and anthropopathic being. For G-d has no human form and emotion. The Torah describes G-d as a “",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "tanach",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-112143",
+        "source_url": "https://judaism.stackexchange.com/questions/112143/what-was-the-reason-why-jews-specifically-used-the-substitute-adonay-kyrios-for",
+        "author": "Turk Hill",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+      },
+      {
+        "id": "ye-94637",
+        "title": "Sepharad vs Sephardic siddurs/nusachs",
+        "titles": {
+          "en": "Sepharad vs Sephardic siddurs/nusachs",
+          "he": ""
+        },
+        "language": "en",
+        "question": "I understand from Chabad's website, as well as my own Rabbi (who is Yeshivish) now that there is a difference between \"Sepharad\" and \"Sepharadi\" traditions and siddurs. How do these differ? Who uses w",
+        "answer": "The nusach used by Jews of Sephardic extraction (meaning either Jews who live in Spain and Portugal, or are descended from those who were expelled from those places in 1492) is called \"Nusach Sepharadi\". This term has been (incorrectly) used to descr",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-94637",
+        "source_url": "https://judaism.stackexchange.com/questions/94637/sepharad-vs-sephardic-siddurs-nusachs",
+        "author": "ezra",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+      },
+      {
+        "id": "ye-79047",
+        "title": "Chazal's organizational skills",
+        "titles": {
+          "en": "Chazal's organizational skills",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Why didn't Chazal organize the Shas in a more organized fashion and put all sugyahs that are related into one place instead of having us have to go from Mesechta to Mesechta trying to work through a s",
+        "answer": "Shas is organized, by definition,. (shas = shisha (6) sidrai (orginized sets) mishna (of the mishna)). if you do not understand the organization it does not mean it is not organized The Rambam explains the organization of the mishna in his introducti",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "talmud",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-79047",
+        "source_url": "https://judaism.stackexchange.com/questions/79047/chazals-organizational-skills",
+        "author": "hazoriz",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+      },
+      {
+        "id": "ye-61630",
+        "title": "Source in Hazal for holding sisith during qiryath shema`?",
+        "titles": {
+          "en": "Source in Hazal for holding sisith during qiryath shema`?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Is there a source in Hazal specifically for grasping the (front) two ssissith during the recitation of the shema` ? If not, where does it stem from and what is the purpose? Thanks. Kol tuv.",
+        "answer": "I shall excerpt some items from this Beurei Hatefila article that addresses the origin of the custom to kiss the tzizit during Kri'at Shema . Oviously, kissing them involves holding them, so the article addresses specifically your question and more: ",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-61630",
+        "source_url": "https://judaism.stackexchange.com/questions/61630/source-in-hazal-for-holding-sisith-during-qiryath-shema",
+        "author": "DanF",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+      },
+      {
+        "id": "ye-43764",
+        "title": "Saying \"thank you\" before taking a bite",
+        "titles": {
+          "en": "Saying \"thank you\" before taking a bite",
+          "he": ""
+        },
+        "language": "en",
+        "question": "The halacha as codified by Shulchan Aruch O.C. 167:6 is that if one interrupts between making Hamotzi and eating the bread, as long as the interruption is related to the meal (not just to eating the b",
+        "answer": "I think the Magen Avraham understands that one is permitted to make a interruption to facilitate the beginning of the meal. So just like the leader can't start eating until he has clarified if his animals have eaten yet and the lack of that knowledge",
         "answer_count": 2,
         "provider": "miyodeya",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-111205",
-        "source_url": "https://judaism.stackexchange.com/questions/111205/can-i-have-flowers-planted-on-my-grave",
-        "author": "mbloch",
+        "url": "https://shekhina.org/qa.html?id=ye-43764",
+        "source_url": "https://judaism.stackexchange.com/questions/43764/saying-thank-you-before-taking-a-bite",
+        "author": "eramm",
         "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-1fc3b5fd552cac1720ddd35b"
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-5889ee5c057172ed1f113ae3"
       },
       {
-        "id": "ye-93894",
-        "title": "Shalom Bayit vs. Making shabbat bread",
+        "id": "ye-26771",
+        "title": "Naming an orphan",
         "titles": {
-          "en": "Shalom Bayit vs. Making shabbat bread",
+          "en": "Naming an orphan",
           "he": ""
         },
         "language": "en",
-        "question": "If someone has the option to fix their marriage and save it or make bread for Shabbat (which would put fixing the relationship on hold) which one should be the priority?",
-        "answer": "I'm afraid your question assumes a great deal of information we don't have here, and would really best be addressed to a competent rabbi in-person. But for theory's sake: assuming one could easily buy bread -- if baking it from scratch themselves wou",
+        "question": "In light of the recent story in the news of a baby born an orphan. :( Who names him (and performs the bris)? I assume the grandparents, but is there any tradition of which side has priority? (I am awa",
+        "answer": "Regarding the Milah, the Shulchan Aruch states (YD 261) that if the father doesn't circumcise his son, the obligation to ensure he is circumcised devolves onto the local Beit Din. Regarding the name, the Ritva (Responsum 158) seems to take it for gra",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-93894",
-        "source_url": "https://judaism.stackexchange.com/questions/93894/shalom-bayit-vs-making-shabbat-bread",
-        "author": "Shalom",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-1fc3b5fd552cac1720ddd35b"
-      },
-      {
-        "id": "ye-78384",
-        "title": "Hidden Meaning in \"Oyfn Pripetshik\"",
-        "titles": {
-          "en": "Hidden Meaning in \"Oyfn Pripetshik\"",
-          "he": ""
-        },
-        "language": "en",
-        "question": "There is a certain Yiddish lullaby called \"Oyfn Pripetshik,\" which was written by Mark Warshawsky in the late 1800s. Here you can see the lyrics in the original Yiddish with no translation, and here y",
-        "answer": "The pshat of this song may be its primary meaning, but I think that there is a shadow behind the fire of something else. I think the \"children\" are the B'nei Yisroel. The warm shtub is a metaphor for the beis hamikdash with its perpetual fire, which ",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-78384",
-        "source_url": "https://judaism.stackexchange.com/questions/78384/hidden-meaning-in-oyfn-pripetshik",
-        "author": "SAH",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-1fc3b5fd552cac1720ddd35b"
-      },
-      {
-        "id": "ye-60881",
-        "title": "Why did David dwell with Achish in Gath?",
-        "titles": {
-          "en": "Why did David dwell with Achish in Gath?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Achish was a Philistine, so why did David go to Gath to dwell with him. I mean, I know that Saul would never stop looking to kill David but on the other hand... the Philistines? Am I missing something",
-        "answer": "The previous verse explains it pretty clearly ( http://www.chabad.org/library/bible_cdo/aid/15856 ): 1And David said to himself, \"Now, I shall perish one day in the hand of Saul; there is nothing better for me than that I shall escape to the land of ",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-60881",
-        "source_url": "https://judaism.stackexchange.com/questions/60881/why-did-david-dwell-with-achish-in-gath",
-        "author": "Shamiach",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-1fc3b5fd552cac1720ddd35b"
-      },
-      {
-        "id": "ye-41192",
-        "title": "Why do we cut nails for mikvah but not hand washing?",
-        "titles": {
-          "en": "Why do we cut nails for mikvah but not hand washing?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "When it comes to determining what counts as a chatzitzah for mikvah, we say that nails which are too long (the length that they would bother the person), then they have to be cut or they would constit",
-        "answer": "The custom for women to trim their nails before going to the Mikva is recorded in Shulchan Arukh YD 198:18 but the reason given is related to avoiding dirt under the nail in the part of the nail which extends past the flesh. The Levush (ibid :18) the",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-41192",
-        "source_url": "https://judaism.stackexchange.com/questions/41192/why-do-we-cut-nails-for-mikvah-but-not-hand-washing",
+        "url": "https://shekhina.org/qa.html?id=ye-26771",
+        "source_url": "https://judaism.stackexchange.com/questions/26771/naming-an-orphan",
         "author": "Double AA",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-1fc3b5fd552cac1720ddd35b"
+        "snapshot": "v1-5889ee5c057172ed1f113ae3"
       },
       {
-        "id": "ye-26143",
-        "title": "How big did Mordechai get, and was it only in the king's palace?",
+        "id": "ye-9703",
+        "title": "Need a Torah-based quote for \"reaching new levels\"",
         "titles": {
-          "en": "How big did Mordechai get, and was it only in the king's palace?",
+          "en": "Need a Torah-based quote for \"reaching new levels\"",
           "he": ""
         },
         "language": "en",
-        "question": "According to the Megillah ( 9:4 ), Mordechai grew to a very large size whenever he was in the king's palace (כִּי־גָדוֹל מָרְדֳּכַי בְּבֵית הַמֶּלֶךְ ... כִּי־הָאִישׁ מָרְדֳּכַי, הוֹלֵךְ וְגָדוֹל). Ho",
-        "answer": "It is known that מרדכי's other name was \"פתחיה\". The names are related as follows: If you double the g'matriya of the first three letters of \"מרדכי\", you get the first three of \"פתחיה\"; and if you halve the last two of \"מרדכי\", you get the last two o",
-        "answer_count": 3,
-        "provider": "miyodeya",
-        "category": "tanach",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-26143",
-        "source_url": "https://judaism.stackexchange.com/questions/26143/how-big-did-mordechai-get-and-was-it-only-in-the-kings-palace",
-        "author": "msh210",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-1fc3b5fd552cac1720ddd35b"
-      },
-      {
-        "id": "ye-8990",
-        "title": "What is the difference between Rashi and Rabbeinu Tam's tefillin?",
-        "titles": {
-          "en": "What is the difference between Rashi and Rabbeinu Tam's tefillin?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "I understand that there are two types of tefillin, the standard Rashi, and Rabbeinu Tam's. How do they actually differ in construction and in makeup? I have heard that the scriptural passages are arra",
-        "answer": "The main difference between them is the order of the passages: whether \" Sh'ma \" appears before ( Rashi ) or after ( Rabenu Tam ) \" V'haya im shamoa \". An additional difference is that, in the head t'fila , the parchment containing \" V'haya im shamoa",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "tanach",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-8990",
-        "source_url": "https://judaism.stackexchange.com/questions/8990/what-is-the-difference-between-rashi-and-rabbeinu-tams-tefillin",
-        "author": "msh210",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-1fc3b5fd552cac1720ddd35b"
-      },
-      {
-        "id": "ye-150927",
-        "title": "If the seventy sages wrote a Sefer Torah in Greek, shouldn't the Greek transliteration of the Tetragrammaton be a name that may not be erased?",
-        "titles": {
-          "en": "If the seventy sages wrote a Sefer Torah in Greek, shouldn't the Greek transliteration of the Tetragrammaton be a name that may not be erased?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Megillah 8b has Rabban Shimon state that, although there are translations in other languages, only Greek Torah Scrolls possess the sanctity of a proper scroll. Traditionally this is probably related t",
-        "answer": "This is from Hebrew Wikipedia מילים שמשמשות כשם ה' בשפות זרות (כמו God ו-الله) – הרמב\"ם כותב שדינם ככינויים ולא כשמות ה' ממש,[11] ובכינויים אין איסור מחיקה.[5] על פי זה, הדעה המקובלת בפוסקים היא שאין איסור למחוק שמות אלה.[12] אמנם, רבי יאיר חיים בכרך",
-        "answer_count": 1,
+        "question": "Can someone please recommend an appropriate biblical quote or passage that illustrates (or somehow relates to) the ethic \"reaching new levels\" (spiritual, emotional, educational)?",
+        "answer": "\"Yelchu Mchail el Choil\" ( Thilim 84:8 ) \"They advance from strength to strength\". ח יֵלְכוּ, מֵחַיִל אֶל-חָיִל; יֵרָאֶה אֶל-אֱלֹהִים בְּצִיּוֹן. They go from strength to strength, every one of them appeareth before God in Zion.",
+        "answer_count": 5,
         "provider": "miyodeya",
         "category": "tanach",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-150927",
-        "source_url": "https://judaism.stackexchange.com/questions/150927/if-the-seventy-sages-wrote-a-sefer-torah-in-greek-shouldnt-the-greek-translite",
-        "author": "Avrohom Yitzchok",
+        "url": "https://shekhina.org/qa.html?id=ye-9703",
+        "source_url": "https://judaism.stackexchange.com/questions/9703/need-a-torah-based-quote-for-reaching-new-levels",
+        "author": "ertert3terte",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-1fc3b5fd552cac1720ddd35b"
+        "snapshot": "v1-5889ee5c057172ed1f113ae3"
       },
       {
-        "id": "ye-131296",
-        "title": "Bracha of leshev basuccah sitting down",
+        "id": "ye-153944",
+        "title": "Taking something without permission",
         "titles": {
-          "en": "Bracha of leshev basuccah sitting down",
+          "en": "Taking something without permission",
           "he": ""
         },
         "language": "en",
-        "question": "The Mishna Berura says in three places (that I know of) that every birchas hamizvah must be said standing up (סי' ח' ס\"ק ב', סי' תפט שעה\"צ ס\"ק ז', וסי' תקפה ס\"ק א-ב). If this is true, why doesn't anyo",
-        "answer": "The Shulchan Aruch in 643:2 says one should say it standing. The Rama comments that we say it sitting down. The Pri Migadim in Eishel Avraham 8:2 (towards the end) says that the reason we say it sitting down is because it’s like challah, and it’s mor",
+        "question": "I teach in a yeshiva and found a cheese danish in a shopping bag under my desk. I tried to locate the Rebbi who uses the classroom in the morning, but I was told he already left for the day. I started",
+        "answer": "I'm not a posek, please ask your LOR There seems to be a machloket in this matter: Tosfoat Bava Metzia 22a ד״ה מר זוטרא לא אכל, Hagahot Ashri, and Hagahot Mordechai brought down by the Shach Choshen Mishpat Siman 358 Seif Katan 1 say that one is not ",
         "answer_count": 1,
         "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-131296",
-        "source_url": "https://judaism.stackexchange.com/questions/131296/bracha-of-leshev-basuccah-sitting-down",
-        "author": "Chatzkel",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-1fc3b5fd552cac1720ddd35b"
-      },
-      {
-        "id": "up-din-2024031611551155",
-        "title": "בדיקת חמץ על ידי שליח",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "שבת שלום במשנה ברורה כתב שאם אנשים לא שמעו את הברכה של בעל הבית אין לשלוח אותם לבדוק.ואם קשה לו יבקש מאחר והוא לא יברך.לכאורה: אם שמעון גר בבית לבד ובאמצע הבדיקה מגיע ראובן וקשה לשמעון לבדוק את כל הבי",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-2024031611551155",
-        "source_url": "https://din.org.il/2024/03/16/%d7%91%d7%93%d7%99%d7%a7%d7%aa-%d7%97%d7%9e%d7%a5-%d7%a2%d7%9c-%d7%99%d7%93%d7%99-%d7%a9%d7%9c%d7%99%d7%97-2/",
-        "author": "רבני בית הוראה",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-1fc3b5fd552cac1720ddd35b"
-      },
-      {
-        "id": "ye-2021040112603297",
-        "title": "כיבוס בחול המועד כשכל הבגדים התלכלכו",
-        "titles": {
-          "en": "",
-          "he": "כיבוס בחול המועד כשכל הבגדים התלכלכו"
-        },
-        "language": "he",
-        "question": "שלום כבוד הרב יש לי שאלההאם יש היתר מסויים שמתיר לכבס בגדים בחול המועד למי שלא הספיק לפני המועד לכבס בגדים או שנגמרו לו במועד שיוכל לכבסוהאם מותר לקנות אוזניות כדי לשמוע בהם שיעורים בחול המועד עצמו רא",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-2021040112603297",
-        "source_url": "https://din.org.il/2021/04/01/%d7%9b%d7%99%d7%91%d7%95%d7%a1-%d7%91%d7%97%d7%95%d7%9c-%d7%94%d7%9e%d7%95%d7%a2%d7%93-%d7%9b%d7%a9%d7%9b%d7%9c-%d7%94%d7%91%d7%92%d7%93%d7%99%d7%9d-%d7%94%d7%aa%d7%9c%d7%9b%d7%9c%d7%9b%d7%95/",
-        "author": "רבני בית הוראה",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-1fc3b5fd552cac1720ddd35b"
-      },
-      {
-        "id": "ye-141008",
-        "title": "סידור לתפילת יחיד",
-        "titles": {
-          "en": "",
-          "he": "סידור לתפילת יחיד"
-        },
-        "language": "he",
-        "question": "תודה רבה רבינו שאלה האם יש סידור מיוחד לתפילת יחיד שאדע איך להתפלל בדיוק נכון בלי לטעות בס\"ד שלום לך יקירי. תפילת יחיד היא ממש כמו תפילה בציבור, אלא שלא אומרים בה קדישים, ברכו את ה' המבורך, ולא אומרים",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "yeshiva",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-141008",
-        "source_url": "https://www.yeshiva.org.il/ask/141008",
-        "author": "הרב יצחק גרינבלט",
+        "url": "https://shekhina.org/qa.html?id=ye-153944",
+        "source_url": "https://judaism.stackexchange.com/questions/153944/taking-something-without-permission",
+        "author": "Yeshivish 101",
         "author_url": null,
-        "license": "",
-        "snapshot": "v1-1fc3b5fd552cac1720ddd35b"
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-5889ee5c057172ed1f113ae3"
       },
       {
-        "id": "ye-147469",
-        "title": "בני עקיבא סניף מעורב",
+        "id": "ye-132097",
+        "title": "Is this section of Me'am Loez only including those who never committed sexual sins?",
+        "titles": {
+          "en": "Is this section of Me'am Loez only including those who never committed sexual sins?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "I’m reading the Meam Loez, first volume (Bereshit) page 92. There it says there are 1022 stars that can be seen at night, same numerical value as the Brit Mila, so one who does not defile the covenant",
+        "answer": "Because it is written in Ladino originally, it it difficult to determine what Rabbi Yaakov Culi zl meant. The Torah Anthology, Me'am Loez you are citing doesn't say the gematria of brit milah (circumcision) is 1022, it is ברית קדוש, brit kodosh, that",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-132097",
+        "source_url": "https://judaism.stackexchange.com/questions/132097/is-this-section-of-meam-loez-only-including-those-who-never-committed-sexual-si",
+        "author": "BID",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+      },
+      {
+        "id": "up-din-2024021115082306",
+        "title": "כיור גרניט – קנייתו / הכשרה לפסח",
         "titles": {
           "en": "",
-          "he": "בני עקיבא סניף מעורב"
+          "he": ""
         },
         "language": "he",
-        "question": "שלום רב, אני מדריכה בסניף בני עקיבא מעורב השאלה שלי אם זה בסדר? הרי זה המחויבות האישית שלי וממש לא בא לי לעזוב ואני שאלתי את קו ההלכה והתשובה לא הייתה כלכך מסמלת לזה שזה בסדר אבל זה הסביבה שלי חברות ש",
+        "question": "שלום אני באמצע שיפוצים אני רוצה לבחור כיור עשוי מגרניטהאם זה לא מומלץ לגבי הכשר הכיור לפסח או למקרה של בילבול בין בשר וחלב (יהיה בכל אופן 2 כיור אבל למקרה של טעות )שואל לספרדים",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-din-2024021115082306",
+        "source_url": "https://din.org.il/2024/02/11/%d7%9b%d7%99%d7%95%d7%a8-%d7%92%d7%a8%d7%a0%d7%99%d7%98-%d7%a7%d7%a0%d7%99%d7%99%d7%aa%d7%95-%d7%94%d7%9b%d7%a9%d7%a8%d7%94-%d7%9c%d7%a4%d7%a1%d7%97/",
+        "author": "רבני בית הוראה",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+      },
+      {
+        "id": "ye-202103312005250",
+        "title": "כיבוס בגד נקי בחול המועד",
+        "titles": {
+          "en": "",
+          "he": "כיבוס בגד נקי בחול המועד"
+        },
+        "language": "he",
+        "question": "האם מוצר להעביר שטיפה על מגבות חדשות בחול המועד לפני השימוש הראשוני? איסור כיבוס הוא גם בבגד נקי, ממילא יש להמנע. מועדים לשמחה. ראה ארחות שבת פרק יג הערה עד.",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-202103312005250",
+        "source_url": "https://din.org.il/2021/03/31/%d7%9b%d7%99%d7%91%d7%95%d7%a1-%d7%91%d7%92%d7%93-%d7%a0%d7%a7%d7%99-%d7%91%d7%97%d7%95%d7%9c-%d7%94%d7%9e%d7%95%d7%a2%d7%93/",
+        "author": "רבני בית הוראה",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+      },
+      {
+        "id": "ye-140955",
+        "title": "האם מותר לעשות הפסק בין ברכות השחר לשאר התפילה?",
+        "titles": {
+          "en": "",
+          "he": "האם מותר לעשות הפסק בין ברכות השחר לשאר התפילה?"
+        },
+        "language": "he",
+        "question": "שלום :) אני בעזרת ה עוד מעט חוזרת ללימודים וחשוב לי להתפלל את תפילת שחרית בבית הכנסת של האוניבריסטה, עם זאת אני רוצה גם לעשות הליכה בבוקר לפני הלימודים. רציתי לדעת אם זה אפשרי שאגיד את ברכות השחר בבוק",
         "answer": "",
         "answer_count": 1,
         "provider": "yeshiva",
         "category": "halacha",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-147469",
-        "source_url": "https://www.yeshiva.org.il/ask/147469",
-        "author": "הרבנית נעמי שפירא",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-140955",
+        "source_url": "https://www.yeshiva.org.il/ask/140955",
+        "author": "הרב יצחק בן יוסף",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-1fc3b5fd552cac1720ddd35b"
+        "snapshot": "v1-5889ee5c057172ed1f113ae3"
       },
       {
-        "id": "ye-36305",
-        "title": "What does ודוק or ודו\"ק mean?",
+        "id": "ye-147448",
+        "title": "חלום על סבי ששמח",
         "titles": {
           "en": "",
-          "he": "What does ודוק or ודו\"ק mean?"
+          "he": "חלום על סבי ששמח"
         },
         "language": "he",
-        "question": "ודוק or ודו\"ק appears extensively in rabbinic literature, particularly in Ashkenazi Halachic writings since the 17th century. I was once told that it meant that the author thought the proposed stateme",
-        "answer": "It usually means דייק ונמצא קל - which translates approximately to \"Think about it, and you’ll see that it’s pretty simple/straightforward\". There are no set rules when to use it - each person has his own way of speaking/writing.",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-36305",
-        "source_url": "https://judaism.stackexchange.com/questions/36305/what-does-%d7%95%d7%93%d7%95%d7%a7-or-%d7%95%d7%93%d7%95%d7%a7-mean",
-        "author": "user4523",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-1fc3b5fd552cac1720ddd35b"
-      },
-      {
-        "id": "din-url-30df6514d6d535a606f00cb6",
-        "title": "אוהל משחק בשבת",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "שלום לרבנים.1.האם בשבת רק עשיית מחיצות עראיות מותרת ולא מחיצות קבועות?2.מה צריך לעשות אם הילדים הקטנים (שבע ותשע) בונים עם הספות בנין עם מחיצות וגג?3.מה עדיף ללמוד בגיל 13-15 יותר- ש\"ע עם אחרונים או ג",
+        "question": "סבי נפטר לפני קצת יותר משנה. כשבוע אחרי האזכרה של השנה ראיתי בחלום שהיה איזה מפגש משפחתי אחרי שהוא נפטר, ואמי אמרה כמה חבל שסבא לא פה, והנה הוא הופיע, שאלוהו- איך הגעת? והוא אמר משהו כמו- זה בסדר... ו",
         "answer": "",
         "answer_count": 1,
-        "provider": "din",
+        "provider": "yeshiva",
         "category": "talmud",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=din-url-30df6514d6d535a606f00cb6",
-        "source_url": "https://din.org.il/2020/04/27/%d7%90%d7%95%d7%94%d7%9c-%d7%9e%d7%a9%d7%97%d7%a7-%d7%91%d7%a9%d7%91%d7%aa/",
-        "author": "רבני בית הוראה",
+        "url": "https://shekhina.org/qa.html?id=ye-147448",
+        "source_url": "https://www.yeshiva.org.il/ask/147448",
+        "author": "הרב דוד חי הכהן",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-1fc3b5fd552cac1720ddd35b"
+        "snapshot": "v1-5889ee5c057172ed1f113ae3"
       },
       {
-        "id": "up-din-345131",
-        "title": "שכר שבת למשגיח כשרות / עשיית מלאכה על ידי גוי במטבח מלון",
+        "id": "ye-35602",
+        "title": "Any sources that discuss חזרה (review) programs in detail?",
+        "titles": {
+          "en": "",
+          "he": "Any sources that discuss חזרה (review) programs in detail?"
+        },
+        "language": "he",
+        "question": "What sources provide details of in what frequency one should review one's material? For me, two come to mind. The Gemara (where?) that a student would review all his learning every 30 days, which Tosf",
+        "answer": "the Steipler zt'l gave a method for learning/reviewing mishnayot here . can be applied to other material. I think it's based on Eruvin 54b see here where it says: \"the ideal seder of learning\" hence the frequency is four times,etc. then move on until",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "kabbalah",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-35602",
+        "source_url": "https://judaism.stackexchange.com/questions/35602/any-sources-that-discuss-%d7%97%d7%96%d7%a8%d7%94-review-programs-in-detail",
+        "author": "ray",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+      },
+      {
+        "id": "din-url-30567a26bba2b588df7688e9",
+        "title": "פלאטה מתגלגלת – הטמנה במקצת?",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום וברכה א. האם יש התר למשגיח כשרות לעבוד בשבת להשגיח במהלך הסעודות? ב. האם ניתן לחמם את האוכל בנריות חימום? ג. האם מלצר נוכרי יכול לשטוף את הכלים בסוף הסעודה ולשנע אותם למחסן (בשבת)? בברכת גמר חתימ",
+        "question": "שלום. בדין פלטה חשמלית המתגלגלת. כל יסוד ההיתר בפלטה הוא שאין מחזי ובדרך אגב הזכירו למה אין בזה בעיה של הטמנה במקצת שלדעת מרן שוע אסורה כידוע. אולם בנידון הפלטה המתגלגלת אין התייחסות לענין ההטמנה במקצ",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-345131",
-        "source_url": "https://din.org.il/2021/09/14/%d7%a9%d7%9b%d7%a8-%d7%a9%d7%91%d7%aa-%d7%9c%d7%9e%d7%a9%d7%92%d7%99%d7%97-%d7%9b%d7%a9%d7%a8%d7%95%d7%aa-%d7%a2%d7%a9%d7%99%d7%99%d7%aa-%d7%9e%d7%9c%d7%90%d7%9b%d7%94-%d7%a2%d7%9c-%d7%99%d7%93/",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=din-url-30567a26bba2b588df7688e9",
+        "source_url": "https://din.org.il/2025/11/20/%d7%a4%d7%9c%d7%90%d7%98%d7%94-%d7%9e%d7%aa%d7%92%d7%9c%d7%92%d7%9c%d7%aa-%d7%94%d7%98%d7%9e%d7%a0%d7%94-%d7%91%d7%9e%d7%a7%d7%a6%d7%aa/",
         "author": "הרב ירוחם ארלנגר‎",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-1fc3b5fd552cac1720ddd35b"
+        "snapshot": "v1-5889ee5c057172ed1f113ae3"
       },
       {
-        "id": "ye-136425",
-        "title": "דוד המלך בספרות חז\"ל",
+        "id": "up-din-344440",
+        "title": "כואבי עיניים בצום גדליה",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום כבוד הרב, בחז\"ל יש תאורים שממש נראים בעיניי כתמוהים אודות דוד המלך, לדוגמא במסכת סנהדרין על כמות הבעילות שהוא בעל, או במסכת מגילה יד: עם אביגיל, ואשמח לכמה שאלות אודות כך. א. למה הגמרא מביאה לי א",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "yeshiva",
-        "category": "talmud",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-136425",
-        "source_url": "https://www.yeshiva.org.il/ask/136425",
-        "author": "",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-1fc3b5fd552cac1720ddd35b"
-      },
-      {
-        "id": "up-din-2023072013686484",
-        "title": "בגד חדש לברית מילה בתשעת הימים",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "האם אמו של התינוק יכולה לרכוש וללבוש בגד חדש לכבוד הברית של בנה בתשעת הימים?",
+        "question": "מה ההגדרה של כואבי עיינים לפטור מצום. מי שיש לו דלקת בעין פטור מצום? מה הקשר בין הדלקת לבין הצורך באוכל? ומה הדין מי שיש לו \"שעורה\" בעין, והאזור של ארובת העין מגורה וכואב",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-2023072013686484",
-        "source_url": "https://din.org.il/2023/07/20/%d7%91%d7%92%d7%93-%d7%97%d7%93%d7%a9-%d7%9c%d7%91%d7%a8%d7%99%d7%aa-%d7%9e%d7%99%d7%9c%d7%94-%d7%91%d7%aa%d7%a9%d7%a2%d7%aa-%d7%94%d7%99%d7%9e%d7%99%d7%9d/",
+        "url": "https://shekhina.org/qa.html?id=up-din-344440",
+        "source_url": "https://din.org.il/2021/09/09/%d7%9b%d7%95%d7%90%d7%91%d7%99-%d7%a2%d7%99%d7%a0%d7%99%d7%99%d7%9d-%d7%91%d7%a6%d7%95%d7%9d-%d7%92%d7%93%d7%9c%d7%99%d7%94/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-1fc3b5fd552cac1720ddd35b"
+        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+      },
+      {
+        "id": "ye-136389",
+        "title": "יחוד סבא עם נכדתו וסבתא עם נכדה",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "לרב שלום, האם מותר יחוד סבא עם נכדתו וסבתא עם נכדה?",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "yeshiva",
+        "category": "halacha",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-136389",
+        "source_url": "https://www.yeshiva.org.il/ask/136389",
+        "author": "",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+      },
+      {
+        "id": "up-din-202307196668700",
+        "title": "תשלום לדירה בתשעת הימים",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "שלום,אני אשכנזי, האם מותר לי לעשות תשלום לדירה (כבר חתמנו חוזה לפני תקופה) בתשעת הימים? (בגלל המדד ניתן לשלם רק בחצי השני של החודש הלועזי) תודה!",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-din-202307196668700",
+        "source_url": "https://din.org.il/2023/07/19/%d7%aa%d7%a9%d7%9c%d7%95%d7%9d-%d7%9c%d7%93%d7%99%d7%a8%d7%94-%d7%91%d7%aa%d7%a9%d7%a2%d7%aa-%d7%94%d7%99%d7%9e%d7%99%d7%9d/",
+        "author": "רבני בית הוראה",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-5889ee5c057172ed1f113ae3"
       }
     ]
   }
