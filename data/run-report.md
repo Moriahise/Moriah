@@ -2,7 +2,7 @@
 
 Collected: 360 recent news links and 72 videos.
 
-Working feeds: 21/41. Fully bilingual headlines: 351/360.
+Working feeds: 22/41. Fully bilingual headlines: 247/360.
 
 Automated compilation; no human or rabbinic review claimed.
 
@@ -22,8 +22,4 @@ Automated compilation; no human or rabbinic review claimed.
 
 - now14: HTTPError: HTTP Error 403: Forbidden
 
-- yt-kannews: HTTPError: HTTP Error 503: Service Unavailable
-
-- yt-kankids: HTTPError: HTTP Error 503: Service Unavailable
-
-- yt-n12: HTTPError: HTTP Error 503: Service Unavailable
+- yt-n12: ValueError: No dated entries from the last 21 days
