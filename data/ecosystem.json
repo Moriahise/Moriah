@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-27T05:38:44Z",
+  "checked_at": "2026-12-27T15:18:23Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -15,23 +15,23 @@
   "status": {
     "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-27T05:38:44Z"
+      "checked_at": "2026-12-27T15:18:23Z"
     },
     "shiurim": {
       "state": "ok",
-      "checked_at": "2026-12-27T05:38:44Z"
-    },
-    "music": {
-      "state": "ok",
-      "checked_at": "2026-12-27T05:38:44Z"
+      "checked_at": "2026-12-27T15:18:23Z"
     },
     "daf": {
       "state": "ok",
-      "checked_at": "2026-12-27T05:38:44Z"
+      "checked_at": "2026-12-27T15:18:23Z"
+    },
+    "music": {
+      "state": "ok",
+      "checked_at": "2026-12-27T15:18:23Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-27T05:38:44Z"
+      "checked_at": "2026-12-27T15:18:23Z"
     }
   },
   "music": [
@@ -55928,197 +55928,197 @@
     ]
   },
   "qa": {
-    "release": "v1-5889ee5c057172ed1f113ae3",
-    "total": 71113,
+    "release": "v1-0c70f668b52969a44b1abc29",
+    "total": 71114,
     "cards": [
       {
-        "id": "ye-112143",
-        "title": "What was the reason why Jews specifically used the substitute Adonay/Kyrios for the Tetragrammaton?",
+        "id": "ye-111171",
+        "title": "Supernatural occurrences in Tanakh not condoned by G-d",
         "titles": {
-          "en": "What was the reason why Jews specifically used the substitute Adonay/Kyrios for the Tetragrammaton?",
+          "en": "Supernatural occurrences in Tanakh not condoned by G-d",
           "he": ""
         },
         "language": "en",
-        "question": "God has one name. ‘’I am Yhwh and that is my name’’ (אֲנִ֥י יְהוָ֖ה ה֣וּא שְׁמִ֑י Isaiah 42:8). In the Hebrew Pentateuch, the name of God is the Tetragrammaton (the four-letter) ‘Yhwh’. The Jews respe",
-        "answer": "The English word “God” (“got” in German and “Godh” in Iceland) is derived from a root to call, meaning to call upon. It does not denote an anthropomorphic and anthropopathic being. For G-d has no human form and emotion. The Torah describes G-d as a “",
-        "answer_count": 2,
+        "question": "What examples do we have in Tanakh of non-righteous individuals being able to \"tap into\" the supernatural realm? By \"tap into\", I am referring to any indication that even non-righteous individuals can",
+        "answer": "In Shmuel Perek 28, King Shaul consults with a witch who seems to have the power to speak to the dead, even though doing so is forbidden by the Torah. See Shmuel 28:7-20. See https://en.wikipedia.org/wiki/Witch_of_Endor",
+        "answer_count": 3,
         "provider": "miyodeya",
         "category": "tanach",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-112143",
-        "source_url": "https://judaism.stackexchange.com/questions/112143/what-was-the-reason-why-jews-specifically-used-the-substitute-adonay-kyrios-for",
-        "author": "Turk Hill",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-111171",
+        "source_url": "https://judaism.stackexchange.com/questions/111171/supernatural-occurrences-in-tanakh-not-condoned-by-g-d",
+        "author": "chessprogrammer",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+        "snapshot": "v1-0c70f668b52969a44b1abc29"
       },
       {
-        "id": "ye-94637",
-        "title": "Sepharad vs Sephardic siddurs/nusachs",
+        "id": "ye-93856",
+        "title": "What is the literal meaning of the 42 encampments in the wilderness?",
         "titles": {
-          "en": "Sepharad vs Sephardic siddurs/nusachs",
+          "en": "What is the literal meaning of the 42 encampments in the wilderness?",
           "he": ""
         },
         "language": "en",
-        "question": "I understand from Chabad's website, as well as my own Rabbi (who is Yeshivish) now that there is a difference between \"Sepharad\" and \"Sepharadi\" traditions and siddurs. How do these differ? Who uses w",
-        "answer": "The nusach used by Jews of Sephardic extraction (meaning either Jews who live in Spain and Portugal, or are descended from those who were expelled from those places in 1492) is called \"Nusach Sepharadi\". This term has been (incorrectly) used to descr",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-94637",
-        "source_url": "https://judaism.stackexchange.com/questions/94637/sepharad-vs-sephardic-siddurs-nusachs",
-        "author": "ezra",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-5889ee5c057172ed1f113ae3"
-      },
-      {
-        "id": "ye-79047",
-        "title": "Chazal's organizational skills",
-        "titles": {
-          "en": "Chazal's organizational skills",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Why didn't Chazal organize the Shas in a more organized fashion and put all sugyahs that are related into one place instead of having us have to go from Mesechta to Mesechta trying to work through a s",
-        "answer": "Shas is organized, by definition,. (shas = shisha (6) sidrai (orginized sets) mishna (of the mishna)). if you do not understand the organization it does not mean it is not organized The Rambam explains the organization of the mishna in his introducti",
+        "question": "As written in Bamidbar 33 , we read of the 42 places in which the people were encamped. I know that some have attributed the 42 encampments to the 42 letter name of Hashem. But I wanted to know the li",
+        "answer": "Here is a rough draft I wrote which suggests both the roots of each place name, and a personal life-journey interpretation (it is too long to post here as an answer): I believe that most life-patterns are universal and applicable on many levels, so t",
         "answer_count": 1,
         "provider": "miyodeya",
-        "category": "talmud",
+        "category": "history",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-79047",
-        "source_url": "https://judaism.stackexchange.com/questions/79047/chazals-organizational-skills",
-        "author": "hazoriz",
+        "url": "https://shekhina.org/qa.html?id=ye-93856",
+        "source_url": "https://judaism.stackexchange.com/questions/93856/what-is-the-literal-meaning-of-the-42-encampments-in-the-wilderness",
+        "author": "simyou",
         "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-0c70f668b52969a44b1abc29"
       },
       {
-        "id": "ye-61630",
-        "title": "Source in Hazal for holding sisith during qiryath shema`?",
+        "id": "ye-78357",
+        "title": "Avodah Zarah-Is there a Mitzvah in burning excerpts of the christian bible?",
         "titles": {
-          "en": "Source in Hazal for holding sisith during qiryath shema`?",
+          "en": "Avodah Zarah-Is there a Mitzvah in burning excerpts of the christian bible?",
           "he": ""
         },
         "language": "en",
-        "question": "Is there a source in Hazal specifically for grasping the (front) two ssissith during the recitation of the shema` ? If not, where does it stem from and what is the purpose? Thanks. Kol tuv.",
-        "answer": "I shall excerpt some items from this Beurei Hatefila article that addresses the origin of the custom to kiss the tzizit during Kri'at Shema . Oviously, kissing them involves holding them, so the article addresses specifically your question and more: ",
+        "question": "Should one burn excerpts of the christian bible or Jews for j booklets?",
+        "answer": "The commandment for the Jews conquering Canaan to destroy idols they'd encounter there -- once they acquire them -- does not apply to books. If you are given missionary literature, just throw it in the garbage. (Even if it contains pieces of Tanakh o",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-61630",
-        "source_url": "https://judaism.stackexchange.com/questions/61630/source-in-hazal-for-holding-sisith-during-qiryath-shema",
-        "author": "DanF",
+        "url": "https://shekhina.org/qa.html?id=ye-78357",
+        "source_url": "https://judaism.stackexchange.com/questions/78357/avodah-zarah-is-there-a-mitzvah-in-burning-excerpts-of-the-christian-bible",
+        "author": "Shalom",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+        "snapshot": "v1-0c70f668b52969a44b1abc29"
       },
       {
-        "id": "ye-43764",
-        "title": "Saying \"thank you\" before taking a bite",
+        "id": "ye-60842",
+        "title": "Understanding the bestowment and receiving the greatest good (HaShem Himself)?",
         "titles": {
-          "en": "Saying \"thank you\" before taking a bite",
+          "en": "Understanding the bestowment and receiving the greatest good (HaShem Himself)?",
           "he": ""
         },
         "language": "en",
-        "question": "The halacha as codified by Shulchan Aruch O.C. 167:6 is that if one interrupts between making Hamotzi and eating the bread, as long as the interruption is related to the meal (not just to eating the b",
-        "answer": "I think the Magen Avraham understands that one is permitted to make a interruption to facilitate the beginning of the meal. So just like the leader can't start eating until he has clarified if his animals have eaten yet and the lack of that knowledge",
-        "answer_count": 2,
+        "question": "The Ramchal, in short, teaches (Derech HaShem) that HaShem is absolutely, completely and perfectly good; His essence/nature so to speak is the totality of goodness. Because of this He wanted to bestow",
+        "answer": "Hashem gives from Himself literally, just not totally. It is obviously impossible to grasp Hashem, but He does shine His glory. When someone is able to connect to Hashem, He is bestowing Himself in whatever amount. The Rambam says that perception of ",
+        "answer_count": 3,
         "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-43764",
-        "source_url": "https://judaism.stackexchange.com/questions/43764/saying-thank-you-before-taking-a-bite",
-        "author": "eramm",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-60842",
+        "source_url": "https://judaism.stackexchange.com/questions/60842/understanding-the-bestowment-and-receiving-the-greatest-good-hashem-himself",
+        "author": "HaLeiVi",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+        "snapshot": "v1-0c70f668b52969a44b1abc29"
       },
       {
-        "id": "ye-26771",
-        "title": "Naming an orphan",
+        "id": "ye-41166",
+        "title": "Good idea to fast on the day of conversion?",
         "titles": {
-          "en": "Naming an orphan",
+          "en": "Good idea to fast on the day of conversion?",
           "he": ""
         },
         "language": "en",
-        "question": "In light of the recent story in the news of a baby born an orphan. :( Who names him (and performs the bris)? I assume the grandparents, but is there any tradition of which side has priority? (I am awa",
-        "answer": "Regarding the Milah, the Shulchan Aruch states (YD 261) that if the father doesn't circumcise his son, the obligation to ensure he is circumcised devolves onto the local Beit Din. Regarding the name, the Ritva (Responsum 158) seems to take it for gra",
+        "question": "Is there any reason someone would refrain from eating on the day of conversion up until it is complete?",
+        "answer": "Tshuvos Vhanhogos 2:506 in the name of Seridai Aish 2:108 says that there are some when converting that fast on the day of immersion. However Tshuvos Vhanhogos says that a convert should only fast up until the immersion, as after that it is a Yom Tov",
         "answer_count": 1,
         "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-26771",
-        "source_url": "https://judaism.stackexchange.com/questions/26771/naming-an-orphan",
-        "author": "Double AA",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-41166",
+        "source_url": "https://judaism.stackexchange.com/questions/41166/good-idea-to-fast-on-the-day-of-conversion",
+        "author": "Gershon Gold",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+        "snapshot": "v1-0c70f668b52969a44b1abc29"
       },
       {
-        "id": "ye-9703",
-        "title": "Need a Torah-based quote for \"reaching new levels\"",
+        "id": "ye-26124",
+        "title": "Bracha on giving Machatzis HaShekel",
         "titles": {
-          "en": "Need a Torah-based quote for \"reaching new levels\"",
+          "en": "Bracha on giving Machatzis HaShekel",
           "he": ""
         },
         "language": "en",
-        "question": "Can someone please recommend an appropriate biblical quote or passage that illustrates (or somehow relates to) the ethic \"reaching new levels\" (spiritual, emotional, educational)?",
-        "answer": "\"Yelchu Mchail el Choil\" ( Thilim 84:8 ) \"They advance from strength to strength\". ח יֵלְכוּ, מֵחַיִל אֶל-חָיִל; יֵרָאֶה אֶל-אֱלֹהִים בְּצִיּוֹן. They go from strength to strength, every one of them appeareth before God in Zion.",
+        "question": "In the times of the Beis HaMikdash when the Machatzis HaShekel was given was a bracha recited?",
+        "answer": "Kovaitz Bais Aharon V'Yisroel 105 page 95 mentions in the name of the Teshuvas HaRashba 18 that a Bracha was not said on the Mitzva of Machtzis HaShekel. However further in Kovaitz Bais Aharon V'Yisroel 105 page 96 it mentions a Yerushalmi Meshectas ",
+        "answer_count": 3,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-26124",
+        "source_url": "https://judaism.stackexchange.com/questions/26124/bracha-on-giving-machatzis-hashekel",
+        "author": "Gershon Gold",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-0c70f668b52969a44b1abc29"
+      },
+      {
+        "id": "ye-8955",
+        "title": "What is the nature of the numeral \"ashtei-asar\" (11)?",
+        "titles": {
+          "en": "What is the nature of the numeral \"ashtei-asar\" (11)?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "What is the nature of the numeral ashtei-asar (meaning 11) as in ( BeMidbar 29:20 , Parashat Pinchas): וּבַיּוֹם הַשְּׁלִישִׁי פָּרִים עַשְׁתֵּי-עָשָׂר What is the basic word? Is this using semichus, ",
+        "answer": "Radak cites an explanation that it's a contraction of על שתי, the number that is \"on top of\" two, i.e. one. However, he rejects this interpretation (as does Ibn Ezra, cited in msh210's answer). I have long wondered about the reason for the unique con",
         "answer_count": 5,
         "provider": "miyodeya",
-        "category": "tanach",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-9703",
-        "source_url": "https://judaism.stackexchange.com/questions/9703/need-a-torah-based-quote-for-reaching-new-levels",
-        "author": "ertert3terte",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-8955",
+        "source_url": "https://judaism.stackexchange.com/questions/8955/what-is-the-nature-of-the-numeral-ashtei-asar-11",
+        "author": "Dave",
         "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-0c70f668b52969a44b1abc29"
       },
       {
-        "id": "ye-153944",
-        "title": "Taking something without permission",
+        "id": "ye-150874",
+        "title": "How did the high priests enter the holy of holies in the tabernacle if there was no door in the veil?",
         "titles": {
-          "en": "Taking something without permission",
+          "en": "How did the high priests enter the holy of holies in the tabernacle if there was no door in the veil?",
           "he": ""
         },
         "language": "en",
-        "question": "I teach in a yeshiva and found a cheese danish in a shopping bag under my desk. I tried to locate the Rebbi who uses the classroom in the morning, but I was told he already left for the day. I started",
-        "answer": "I'm not a posek, please ask your LOR There seems to be a machloket in this matter: Tosfoat Bava Metzia 22a ד״ה מר זוטרא לא אכל, Hagahot Ashri, and Hagahot Mordechai brought down by the Shach Choshen Mishpat Siman 358 Seif Katan 1 say that one is not ",
+        "question": "I read somewhere in a commentary that the high priests would go through the veil since there was no door. Please help me understand this.",
+        "answer": "There was 1 curtain in the Tabernacle (Mishkan) and it's a Machloket (disagreement) whether there was 1 or 2 curtains in the Bait Hamikdash. He would enter and exit by going in between the curtain and the wall. Since his hands were both full when he ",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-153944",
-        "source_url": "https://judaism.stackexchange.com/questions/153944/taking-something-without-permission",
-        "author": "Yeshivish 101",
+        "url": "https://shekhina.org/qa.html?id=ye-150874",
+        "source_url": "https://judaism.stackexchange.com/questions/150874/how-did-the-high-priests-enter-the-holy-of-holies-in-the-tabernacle-if-there-was",
+        "author": "Chaim",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+        "snapshot": "v1-0c70f668b52969a44b1abc29"
       },
       {
-        "id": "ye-132097",
-        "title": "Is this section of Me'am Loez only including those who never committed sexual sins?",
+        "id": "ye-131241",
+        "title": "Purchasing a replacement Tallis",
         "titles": {
-          "en": "Is this section of Me'am Loez only including those who never committed sexual sins?",
+          "en": "Purchasing a replacement Tallis",
           "he": ""
         },
         "language": "en",
-        "question": "I’m reading the Meam Loez, first volume (Bereshit) page 92. There it says there are 1022 stars that can be seen at night, same numerical value as the Brit Mila, so one who does not defile the covenant",
-        "answer": "Because it is written in Ladino originally, it it difficult to determine what Rabbi Yaakov Culi zl meant. The Torah Anthology, Me'am Loez you are citing doesn't say the gematria of brit milah (circumcision) is 1022, it is ברית קדוש, brit kodosh, that",
-        "answer_count": 1,
+        "question": "I am replacing a custom made tallis. What should I look for? What are the dimensions that I need? I do not wear mine covering my head.",
+        "answer": "Why don't you try Ben's Tallit Shop which has a \"Tallit Size Wizard\" which takes you through the steps of picking the right sizing.",
+        "answer_count": 2,
         "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-132097",
-        "source_url": "https://judaism.stackexchange.com/questions/132097/is-this-section-of-meam-loez-only-including-those-who-never-committed-sexual-si",
-        "author": "BID",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-131241",
+        "source_url": "https://judaism.stackexchange.com/questions/131241/purchasing-a-replacement-tallis",
+        "author": "Dov",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+        "snapshot": "v1-0c70f668b52969a44b1abc29"
       },
       {
         "id": "up-din-2024021115082306",
@@ -56139,7 +56139,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+        "snapshot": "v1-0c70f668b52969a44b1abc29"
       },
       {
         "id": "ye-202103312005250",
@@ -56160,7 +56160,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+        "snapshot": "v1-0c70f668b52969a44b1abc29"
       },
       {
         "id": "ye-140955",
@@ -56181,7 +56181,7 @@
         "author": "הרב יצחק בן יוסף",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+        "snapshot": "v1-0c70f668b52969a44b1abc29"
       },
       {
         "id": "ye-147448",
@@ -56202,7 +56202,7 @@
         "author": "הרב דוד חי הכהן",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+        "snapshot": "v1-0c70f668b52969a44b1abc29"
       },
       {
         "id": "ye-35602",
@@ -56223,7 +56223,7 @@
         "author": "ray",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+        "snapshot": "v1-0c70f668b52969a44b1abc29"
       },
       {
         "id": "din-url-30567a26bba2b588df7688e9",
@@ -56244,7 +56244,7 @@
         "author": "הרב ירוחם ארלנגר‎",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+        "snapshot": "v1-0c70f668b52969a44b1abc29"
       },
       {
         "id": "up-din-344440",
@@ -56265,7 +56265,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+        "snapshot": "v1-0c70f668b52969a44b1abc29"
       },
       {
         "id": "ye-136389",
@@ -56286,7 +56286,7 @@
         "author": "",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+        "snapshot": "v1-0c70f668b52969a44b1abc29"
       },
       {
         "id": "up-din-202307196668700",
@@ -56307,7 +56307,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-5889ee5c057172ed1f113ae3"
+        "snapshot": "v1-0c70f668b52969a44b1abc29"
       }
     ]
   }
