@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-26T23:39:45Z",
+  "checked_at": "2026-12-27T05:38:44Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -15,23 +15,23 @@
   "status": {
     "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-26T23:39:45Z"
-    },
-    "daf": {
-      "state": "ok",
-      "checked_at": "2026-12-26T23:39:45Z"
-    },
-    "music": {
-      "state": "ok",
-      "checked_at": "2026-12-26T23:39:45Z"
+      "checked_at": "2026-12-27T05:38:44Z"
     },
     "shiurim": {
       "state": "ok",
-      "checked_at": "2026-12-26T23:39:45Z"
+      "checked_at": "2026-12-27T05:38:44Z"
+    },
+    "music": {
+      "state": "ok",
+      "checked_at": "2026-12-27T05:38:44Z"
+    },
+    "daf": {
+      "state": "ok",
+      "checked_at": "2026-12-27T05:38:44Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-26T23:39:45Z"
+      "checked_at": "2026-12-27T05:38:44Z"
     }
   },
   "music": [
@@ -12883,6 +12883,22 @@
         "diaspora": {
           "en": "Vayigash",
           "he": "ויגש"
+        },
+        "different_readings": false,
+        "festival": null,
+        "festival_he": null,
+        "has_weekly_parashah": true
+      },
+      {
+        "target_shabbat": "2029-12-22",
+        "hebrew_date": "ט״ז טבת תש״צ",
+        "israel": {
+          "en": "Vayechi",
+          "he": "ויחי"
+        },
+        "diaspora": {
+          "en": "Vayechi",
+          "he": "ויחי"
         },
         "different_readings": false,
         "festival": null,
@@ -55081,6 +55097,22 @@
         "different_readings": false,
         "festival": null,
         "festival_he": null,
+        "has_weekly_parashah": true
+      },
+      {
+        "target_shabbat": "2027-12-25",
+        "hebrew_date": "כ״ה כסלו תשפ״ח",
+        "israel": {
+          "en": "Vayeishev",
+          "he": "וישב"
+        },
+        "diaspora": {
+          "en": "Vayeishev",
+          "he": "וישב"
+        },
+        "different_readings": false,
+        "festival": "Chanuka",
+        "festival_he": "חנוכה",
         "has_weekly_parashah": true
       }
     ],
