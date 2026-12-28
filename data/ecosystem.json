@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-28T06:17:21Z",
+  "checked_at": "2026-12-28T18:58:47Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -13,25 +13,25 @@
     "qa_per_language": 9
   },
   "status": {
-    "zohar": {
-      "state": "ok",
-      "checked_at": "2026-12-28T06:17:21Z"
-    },
     "daf": {
       "state": "ok",
-      "checked_at": "2026-12-28T06:17:21Z"
+      "checked_at": "2026-12-28T18:58:47Z"
+    },
+    "zohar": {
+      "state": "ok",
+      "checked_at": "2026-12-28T18:58:47Z"
     },
     "music": {
       "state": "ok",
-      "checked_at": "2026-12-28T06:17:21Z"
+      "checked_at": "2026-12-28T18:58:47Z"
     },
     "shiurim": {
       "state": "ok",
-      "checked_at": "2026-12-28T06:17:21Z"
+      "checked_at": "2026-12-28T18:58:47Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-28T06:17:21Z"
+      "checked_at": "2026-12-28T18:58:47Z"
     }
   },
   "music": [
@@ -55928,197 +55928,197 @@
     ]
   },
   "qa": {
-    "release": "v1-0c70f668b52969a44b1abc29",
-    "total": 71114,
+    "release": "v1-0a013da6e8b6ec1eb01ef819",
+    "total": 71115,
     "cards": [
       {
-        "id": "ye-111151",
-        "title": "How short was Pharaoh?",
+        "id": "ye-110313",
+        "title": "Forefathers and consumerism - why they had more that they can eat?",
         "titles": {
-          "en": "How short was Pharaoh?",
+          "en": "Forefathers and consumerism - why they had more that they can eat?",
           "he": ""
         },
         "language": "en",
-        "question": "What is the source that says the height of Pharaoh who enslaved the Jews in Egypt was very short? What was his exact height?",
-        "answer": "The Gemara in Moed Katan 18a says the Pharoh that was in the times of Moshe was 1 Amah.",
+        "question": "Yaakov said ( Gen 33.11 ): ... כִּי־חַנַּנִי אֱלֹהִים וְכִי יֶשׁ־לִי־כֹל ...׃ ... for God has favored me and I have everything... Rashi: יש לי כל : כָּל סִפּוּקִי; וְעֵשָׂו דִּבֵּר בִּלְשׁוֹן גַּאֲוָה",
+        "answer": "חיי מוהר\"ן כה:ג הָעוֹלָם אוֹמְרִים כִּי הַצַּדִּיק הָאֱמֶת הַמֻּפְלָג בְּמַעֲלָה אֵין צָרִיךְ לְמָעוֹת הַרְבֵּה כִּי לָמָּה לוֹ מָעוֹת וַאֲנִי אָמַרְתִּי שֶׁיֵּשׁ הִתְבּוֹנְנוּת כָּזֶה שֶׁצָּרִיךְ לָזֶה כָּל הוֹן דְּעָלְמָא Life of Rabbi Nachman Me-B",
         "answer_count": 1,
         "provider": "miyodeya",
-        "category": "general",
+        "category": "tanach",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-111151",
-        "source_url": "https://judaism.stackexchange.com/questions/111151/how-short-was-pharaoh",
-        "author": "Shlomy",
+        "url": "https://shekhina.org/qa.html?id=ye-110313",
+        "source_url": "https://judaism.stackexchange.com/questions/110313/forefathers-and-consumerism-why-they-had-more-that-they-can-eat",
+        "author": "Alaychem goes to Codidact",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-0c70f668b52969a44b1abc29"
+        "snapshot": "v1-0a013da6e8b6ec1eb01ef819"
       },
       {
-        "id": "ye-93830",
-        "title": "Placing a cheirem on a person",
+        "id": "ye-93104",
+        "title": "Me'am Lo'ez on not beginning a new mesechta on Rosh Chodesh",
         "titles": {
-          "en": "Placing a cheirem on a person",
+          "en": "Me'am Lo'ez on not beginning a new mesechta on Rosh Chodesh",
           "he": ""
         },
         "language": "en",
-        "question": "Is it possible for a layperson or an important person to put a cheirem on another person or does it have to be a Rabbi?",
-        "answer": "One need not be a Rabbi to place someone in Niduy or Cheirem (see Shulchan Aruch Yoreh Deah 334:34 ). However, there are a number of differences, for example, between a Rabbi's and a student's niduy/cheirem (see Yoreh Deah 334: 15 – 16 ). A person mu",
-        "answer_count": 2,
+        "question": "It is brought down by the Me'am Lo'ez to Vayikra (page 64) that it is customary not to begin learning a new mesechta on Rosh Chodesh. The footnote gives as a source \"Tur; Hagah; Taanis 32; Yoreh Deah ",
+        "answer": "Is the custom practiced today? The רמ\"א יו\"ד סי' קע\"ט סעיף ב [as understood by the פתחי תשובה יו\"ד רמ\"ה ס\"ק ה] writes that our minhag is to start a new מסכת even on Rosh Chodesh. Also, what does he mean by \"Taanis 32,\" since the gemara in Taanis only",
+        "answer_count": 1,
         "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-93830",
-        "source_url": "https://judaism.stackexchange.com/questions/93830/placing-a-cheirem-on-a-person",
+        "category": "talmud",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-93104",
+        "source_url": "https://judaism.stackexchange.com/questions/93104/meam-loez-on-not-beginning-a-new-mesechta-on-rosh-chodesh",
         "author": "פרי זהב",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-0c70f668b52969a44b1abc29"
+        "snapshot": "v1-0a013da6e8b6ec1eb01ef819"
       },
       {
-        "id": "ye-78323",
-        "title": "Help me locate a midrash I only vaguely remember",
+        "id": "ye-77588",
+        "title": "Additional reason for putting on and tying shoes in a particular order?",
         "titles": {
-          "en": "Help me locate a midrash I only vaguely remember",
+          "en": "Additional reason for putting on and tying shoes in a particular order?",
           "he": ""
         },
         "language": "en",
-        "question": "I have part of a midrash floating around in my head, and I was hoping someone would recognize it and point me towards a source. Here's what I remember: It spoke of two people that were sentenced to th",
-        "answer": "The bells rung for me are in the Rashi on Bamidbor 27 (13) . Verse 13 says And when you have seen it, you too will be gathered to your people, just as Aaron your brother was gathered. Verse 14 starts, Because you disobeyed My command in the desert of",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-78323",
-        "source_url": "https://judaism.stackexchange.com/questions/78323/help-me-locate-a-midrash-i-only-vaguely-remember",
-        "author": "Avrohom Yitzchok",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-0c70f668b52969a44b1abc29"
-      },
-      {
-        "id": "ye-60804",
-        "title": "Use induction on Yom Tov",
-        "titles": {
-          "en": "Use induction on Yom Tov",
-          "he": ""
-        },
-        "language": "en",
-        "question": "May one use an induction stove-top on Yom Tov? I assume there's a fundamental difference if the pot is already on the stove before Yom Tov, and food is just poured inside; this should be permitted. Bu",
-        "answer": "This Star-K article by Rabbi Tzvi Rosen says: Although induction cooking offers a koshering benefit, the cooktop cannot be used on Shabbos or Yom Yov because the cooking connection is made once the pot is put onto the coil area. Similarly, one would ",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-60804",
-        "source_url": "https://judaism.stackexchange.com/questions/60804/use-induction-on-yom-tov",
-        "author": "Yishai",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-0c70f668b52969a44b1abc29"
-      },
-      {
-        "id": "ye-41118",
-        "title": "What happens when a Jew eats non-Kosher food by mistake?",
-        "titles": {
-          "en": "What happens when a Jew eats non-Kosher food by mistake?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "If non-kosher food is eaten accidentally, do you have to do anything afterward? Is some form of “purification” required? If so, what?",
-        "answer": "\"Purification?\" No. (And this kind of thinking has unfortunately lead to OCD in some people.) Technically, if I eat a non-kosher-slaughtered chicken, that renders me \"ritually impure\", and I can't enter the Temple until I do a ritual bath and wait un",
+        "question": "As discussed in the answers to the question Why does Halacha say to tie your shoes in a specific order? , the primary reason for doing so has to do with balancing preferences for privileging both left",
+        "answer": "This is an interesting question and is mentioned in Talmud (but I cannot remember the exact source). You give \"honour\" to the right in which order you put the shoes on. This is partly derived from the order of the Temple service, and also we partly k",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-41118",
-        "source_url": "https://judaism.stackexchange.com/questions/41118/what-happens-when-a-jew-eats-non-kosher-food-by-mistake",
-        "author": "Shalom",
+        "url": "https://shekhina.org/qa.html?id=ye-77588",
+        "source_url": "https://judaism.stackexchange.com/questions/77588/additional-reason-for-putting-on-and-tying-shoes-in-a-particular-order",
+        "author": "CashCow",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-0c70f668b52969a44b1abc29"
+        "snapshot": "v1-0a013da6e8b6ec1eb01ef819"
       },
       {
-        "id": "ye-26103",
-        "title": "If two separate studies intersect, is it a good sign?",
+        "id": "ye-60080",
+        "title": "In how many of the 613 mitzvot are women obligated?",
         "titles": {
-          "en": "If two separate studies intersect, is it a good sign?",
+          "en": "In how many of the 613 mitzvot are women obligated?",
           "he": ""
         },
         "language": "en",
-        "question": "There is an expression that I have always heard, which is that when two separate Torah studies one is learning happen to reference each other, it is a good sign. A variant of this that I've heard is t",
-        "answer": "Chasam Sofer is quoted as saying that if you come across something from the week's parsha while studying gemara it is a good omen for your learning. I believe it's in a comment on a Rashi in Vayigash but I haven't seen it first hand. I do know, howev",
+        "question": "Women are exempt from some of the 613 mitzvot. How many of the 613 mitzvot apply to women? Is there a list (or lists)? Online? (To clarify: Ignore other factors, such as geographic location; include m",
+        "answer": "According to Gaonic tradition, there are 30 Mitzvot that women are exempted from. בתשובות הגאונים ליק (סימן קכ) מובאת מסורת בשם ר' סעדיה גאון וכתוב שם כך:‏ כתב רבנו סעדיה גאון ז\"ל שלשים מצות הן שהאנשים חייבים והנשים פטורות , ולא פירש אותן. והרב ר' יצ",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-60080",
+        "source_url": "https://judaism.stackexchange.com/questions/60080/in-how-many-of-the-613-mitzvot-are-women-obligated",
+        "author": "Danny Schoemann",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-0a013da6e8b6ec1eb01ef819"
+      },
+      {
+        "id": "ye-40300",
+        "title": "How does Silence lead to wisdom",
+        "titles": {
+          "en": "How does Silence lead to wisdom",
+          "he": ""
+        },
+        "language": "en",
+        "question": "In pirkei avot it says that silence is an ingredient to becoming wise. (ch.6 \"Torah is acquired with forty-eight qualities....minimizing talk\") how does keeping silent make a person wiser? It also see",
+        "answer": "The Baal Shem Tov : When silent one is able to think ( about higher worlds - Mizritcher Maggid ), which creates wisdom. (Slightly simplified). The Mizritcher Maggid : When silent he receives from levels higher than him, but when being a giver [speaki",
+        "answer_count": 4,
+        "provider": "miyodeya",
+        "category": "kabbalah",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-40300",
+        "source_url": "https://judaism.stackexchange.com/questions/40300/how-does-silence-lead-to-wisdom",
+        "author": "Yishai",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-0a013da6e8b6ec1eb01ef819"
+      },
+      {
+        "id": "ye-23375",
+        "title": "Why did Avraham prefer the daughters of Aner, Eshkol and Mamre over Eliezer's daughter?",
+        "titles": {
+          "en": "Why did Avraham prefer the daughters of Aner, Eshkol and Mamre over Eliezer's daughter?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Rashi on Bereishis 24:39 says that Abraham said to [Eliezer] “My son is blessed, and you are cursed [Eliezer was a descendant of Canaan who had been cursed by Noah], and an accursed one cannot unite w",
+        "answer": "Daas Zekeinim Baalei Tosfiyos says that you have to say that Anair Eshkol and Mamrei were not from Canaan. However over here Daas Zekeinim Baalei Tosfiyos says they were from Cannan, however they were still better than Eliezer as they were not Avadim",
         "answer_count": 2,
         "provider": "miyodeya",
         "category": "tanach",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-26103",
-        "source_url": "https://judaism.stackexchange.com/questions/26103/if-two-separate-studies-intersect-is-it-a-good-sign",
-        "author": "Yitzchak",
+        "url": "https://shekhina.org/qa.html?id=ye-23375",
+        "source_url": "https://judaism.stackexchange.com/questions/23375/why-did-avraham-prefer-the-daughters-of-aner-eshkol-and-mamre-over-eliezers-da",
+        "author": "Gershon Gold",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-0c70f668b52969a44b1abc29"
+        "snapshot": "v1-0a013da6e8b6ec1eb01ef819"
       },
       {
-        "id": "ye-8921",
-        "title": "Nefesh, neshama and ruach as words for \"soul\"",
+        "id": "ye-7746",
+        "title": "What practices are affected by a belief in demons?",
         "titles": {
-          "en": "Nefesh, neshama and ruach as words for \"soul\"",
+          "en": "What practices are affected by a belief in demons?",
           "he": ""
         },
         "language": "en",
-        "question": "All three words can mean something like \"soul\", e.g., neshama in גלגול נשמות, and ruach in וַתְּחִי רוּחַ יַעֲקֹב אֲבִיהֶם (Bereshit 45:27). So, what is the difference?",
-        "answer": "The names of nefesh, ruach, neshamah, yechidah, chayah (in that order) is from Bereishis Rabba 14:11. I wish to add two more positions to the discussion. The first is Rav Saadia Gaon's (Emunos veDeios 6:3). Rav Saadia Gaon was an Aristotilian rationa",
-        "answer_count": 7,
+        "question": "Inspired by R' Slifkin's new monograph, Wrestling with Demons , and acknowledging the fact that the existence of sheidim and other things magical in nature is an age-old dispute, I am wondering about ",
+        "answer": "Some people are careful to spill off a little bit of water (and other liquids?) before drinking, a practice explained in the Gemara ( Chullin 105b, bottom ) as due to concern that a shed may have drunk from it. However, most people don't worry about ",
+        "answer_count": 5,
         "provider": "miyodeya",
-        "category": "tanach",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-8921",
-        "source_url": "https://judaism.stackexchange.com/questions/8921/nefesh-neshama-and-ruach-as-words-for-soul",
-        "author": "Micha Berger",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-0c70f668b52969a44b1abc29"
-      },
-      {
-        "id": "ye-150840",
-        "title": "What did Chava say to Adam?",
-        "titles": {
-          "en": "What did Chava say to Adam?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Gen. 3:17 explicitly says that Hashem punished Adam \"because you listened to the voice of your wife\" (ולאדם אמר כי-שמעת לקול אשתך). What did she say? It's not there in the text. I would have expected ",
-        "answer": "The Gra in Aderes Eliyahu on this pasuk says, quite simply, that she told him it was good: שמעת בקול אשתך שאמרה כי טוב הוא בלי טעם האמנת לה יותר ממני לעבור על מצותי והוא מפני שכרוך אתה אחריה בעבור רוב העונג ולא תחסר לך כל ...You listened to the voice",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-150840",
-        "source_url": "https://judaism.stackexchange.com/questions/150840/what-did-chava-say-to-adam",
-        "author": "Yehuda",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-7746",
+        "source_url": "https://judaism.stackexchange.com/questions/7746/what-practices-are-affected-by-a-belief-in-demons",
+        "author": "Alex",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-0c70f668b52969a44b1abc29"
+        "snapshot": "v1-0a013da6e8b6ec1eb01ef819"
       },
       {
-        "id": "ye-131197",
-        "title": "Barchi Nafshi on Rosh Hashana",
+        "id": "ye-146588",
+        "title": "Rewriting Egyptian Government Protocol?",
         "titles": {
-          "en": "Barchi Nafshi on Rosh Hashana",
+          "en": "Rewriting Egyptian Government Protocol?",
           "he": ""
         },
         "language": "en",
-        "question": "Why don't we say Barchi Nafshi on Rosh Hashanah like we say it on all other Rosh Chodesh.",
-        "answer": "In order to confuse the Satan, we don’t make rosh hashana into Rosh Chodesh. For the same reason, we don’t read parshas bereishis, despite being the start of the year. {For a comprehensive explanation of this idea, see Likkutei Sichos chelek chof dal",
+        "question": "Rashi (41:12) writes regarding Yosef HaTzaddik: עֶבֶד. וְכָתוּב בְּנִמּוּסֵי מִצְרַיִם שֶׁאֵין עֶבֶד מוֹלֵךְ וְלֹא לוֹבֵשׁ בִּגְדֵי שָׂרִים - It is written in Egyptian protocol that a servant may not ",
+        "answer": "The Oznaim LaTorah (Bereishis 41:38) writes: Pharaoh, as an absolute ruler, did not need his servants' consent to appoint Joseph. But because it was against fundamental Egyptian law to make a slave a ruler, Pharaoh appeased his servants by asking whe",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "tanach",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-146588",
+        "source_url": "https://judaism.stackexchange.com/questions/146588/rewriting-egyptian-government-protocol",
+        "author": "NJM",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-0a013da6e8b6ec1eb01ef819"
+      },
+      {
+        "id": "ye-130300",
+        "title": "Potential Basar V'Chalav issues with a hot water urn",
+        "titles": {
+          "en": "Potential Basar V'Chalav issues with a hot water urn",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Is a public hot water urn, used by many people for both dairy and meat products (eg. Coffee with milk, meat instant soup mix), problematic? Assuming no non-Kosher products were used, and the only issu",
+        "answer": "Now we have a very simple idea over here, okay. See the Tur in the very end of siman צב (that would be in Yoreh Deah) who quotes the Rosh saying that in a situation with two pots, one meat and the other milk and they are on top of one another, the st",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-131197",
-        "source_url": "https://judaism.stackexchange.com/questions/131197/barchi-nafshi-on-rosh-hashana",
-        "author": "הגוי קדוש",
+        "url": "https://shekhina.org/qa.html?id=ye-130300",
+        "source_url": "https://judaism.stackexchange.com/questions/130300/potential-basar-vchalav-issues-with-a-hot-water-urn",
+        "author": "Shmuel Koppel",
         "author_url": null,
         "license": "CC BY-SA 4.0",
-        "snapshot": "v1-0c70f668b52969a44b1abc29"
+        "snapshot": "v1-0a013da6e8b6ec1eb01ef819"
       },
       {
         "id": "up-din-202306192614951",
@@ -56139,7 +56139,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-0c70f668b52969a44b1abc29"
+        "snapshot": "v1-0a013da6e8b6ec1eb01ef819"
       },
       {
         "id": "ye-202103295785526",
@@ -56160,7 +56160,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-0c70f668b52969a44b1abc29"
+        "snapshot": "v1-0a013da6e8b6ec1eb01ef819"
       },
       {
         "id": "ye-140933",
@@ -56181,7 +56181,7 @@
         "author": "הרב יואב חנניה אוקנין",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-0c70f668b52969a44b1abc29"
+        "snapshot": "v1-0a013da6e8b6ec1eb01ef819"
       },
       {
         "id": "ye-147430",
@@ -56202,7 +56202,7 @@
         "author": "הרב יצחק בן יוסף",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-0c70f668b52969a44b1abc29"
+        "snapshot": "v1-0a013da6e8b6ec1eb01ef819"
       },
       {
         "id": "ye-34041",
@@ -56223,7 +56223,7 @@
         "author": "Sambusak",
         "author_url": null,
         "license": "CC BY-SA 3.0",
-        "snapshot": "v1-0c70f668b52969a44b1abc29"
+        "snapshot": "v1-0a013da6e8b6ec1eb01ef819"
       },
       {
         "id": "din-url-2fc5baabb0069fb5159e5a25",
@@ -56244,7 +56244,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-0c70f668b52969a44b1abc29"
+        "snapshot": "v1-0a013da6e8b6ec1eb01ef819"
       },
       {
         "id": "up-din-344260",
@@ -56265,7 +56265,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-0c70f668b52969a44b1abc29"
+        "snapshot": "v1-0a013da6e8b6ec1eb01ef819"
       },
       {
         "id": "ye-136337",
@@ -56286,7 +56286,7 @@
         "author": "",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-0c70f668b52969a44b1abc29"
+        "snapshot": "v1-0a013da6e8b6ec1eb01ef819"
       },
       {
         "id": "up-din-2023071913292110",
@@ -56307,7 +56307,7 @@
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
-        "snapshot": "v1-0c70f668b52969a44b1abc29"
+        "snapshot": "v1-0a013da6e8b6ec1eb01ef819"
       }
     ]
   }
