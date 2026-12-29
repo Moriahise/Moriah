@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T12:27:32Z",
+  "checked_at": "2026-12-29T22:13:27Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -13,25 +13,25 @@
     "qa_per_language": 9
   },
   "status": {
-    "music": {
+    "daf": {
       "state": "ok",
-      "checked_at": "2026-12-29T12:27:32Z"
+      "checked_at": "2026-12-29T22:13:27Z"
     },
     "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-29T12:27:32Z"
+      "checked_at": "2026-12-29T22:13:27Z"
     },
-    "daf": {
+    "music": {
       "state": "ok",
-      "checked_at": "2026-12-29T12:27:32Z"
+      "checked_at": "2026-12-29T22:13:27Z"
     },
     "shiurim": {
       "state": "ok",
-      "checked_at": "2026-12-29T12:27:32Z"
+      "checked_at": "2026-12-29T22:13:27Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-29T12:27:32Z"
+      "checked_at": "2026-12-29T22:13:27Z"
     }
   },
   "music": [
@@ -55932,378 +55932,378 @@
     "total": 71116,
     "cards": [
       {
-        "id": "ye-110277",
-        "title": "Differences in Halachic wording - \"This isn't X\" or \"This is not Kosher X\"",
+        "id": "ye-110221",
+        "title": "Festive meals on Chanuka",
         "titles": {
-          "en": "Differences in Halachic wording - \"This isn't X\" or \"This is not Kosher X\"",
+          "en": "Festive meals on Chanuka",
           "he": ""
         },
         "language": "en",
-        "question": "In Succah 8b I noticed two different wordings regarding a Succah: א\"ר לוי משום ר\"מ שתי סוכות של יוצרים זו לפנים מזו - הפנימית אינה סוכה R' Levi said in the name of R' Meir: two craftsmen’s booths, one",
-        "answer": "The Gemorah seems to go on to make the following distinction. The first case is not a sukkah because it is not a temporary dwelling. The Gemora continues to say that therefore as a permanent structure it is obligated in a Mezuza The second case is a ",
+        "question": "The Shulchan Aruch states the meals on Chanuka are (only) permissible feasts (not seudas mitzvah) since these days were never instituted as days of festive meals. The Ramma quotes an opinion stating t",
+        "answer": "If you look at the Mishnah Berura there it could be read as follows שלא קבעום למשתה ושמחה, אלא להודות ולהלל. Perhaps he means that they established it as a day of thanks and praise to the exclusion of feasting. Meaning, it’s not that the Rabbis just ",
         "answer_count": 1,
         "provider": "miyodeya",
-        "category": "talmud",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-110277",
-        "source_url": "https://judaism.stackexchange.com/questions/110277/differences-in-halachic-wording-this-isnt-x-or-this-is-not-kosher-x",
-        "author": "Schmerel",
+        "category": "halacha",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-110221",
+        "source_url": "https://judaism.stackexchange.com/questions/110221/festive-meals-on-chanuka",
+        "author": "ASL",
         "author_url": null,
         "license": "CC BY-SA 4.0",
         "snapshot": "v1-12740d9acbc5371bd7a301dd"
       },
       {
-        "id": "ye-93073",
-        "title": "Source about Yirmiyahu and drunkenness",
+        "id": "ye-93049",
+        "title": "How is the mitzvah to remember what Hashem did to Miriam a source for not speaking Lashon Hora?",
         "titles": {
-          "en": "Source about Yirmiyahu and drunkenness",
+          "en": "How is the mitzvah to remember what Hashem did to Miriam a source for not speaking Lashon Hora?",
           "he": ""
         },
         "language": "en",
-        "question": "I'm 99% sure that I've seen someone write what I found to be a very beautiful and very sad pshat relating to Yirmiyahu 23:9 . It's not any of the mefarshim Sefaria has on that pasuk. I thought it was ",
-        "answer": "No connection to drunkenness, but this Malbim seems to say that he made an effort to not become happy, to avoid \"bad\" prophecy. מלבים ירמיה פרק ט\"ו פסוק י\"ז לא ישבתי בסוד וחברת משחקים שאעלז ואשמח למען תחול עלי הנבואה על ידי השממה כי מפני ידך ונבואתך ",
+        "question": "Rashi in Devarim 24:9 quotes Sifrei: זכור את אשר עשה ה' אלהיך למרים. אִם בָּאתָ לְהִזָּהֵר שֶׁלֹּא תִלְקֶה בְּצָרַעַת אַל תְּסַפֵּר לְשׁוֹן הָרָע, זָכוֹר הֶעָשׂוּי לְמִרְיָם שֶׁדִּבְּרָה בְאָחִיהָ וְלָקְתָה בִנְגָע",
+        "answer": "Firstly, as noted above, thinking of the \"what\" will motivate people to think of the \"why\". But here are a couple of points in the Mefarshim that soften this question, if not answer it entirely: Shadal notes that Tzara'as is a spiritual and nature-de",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "tanach",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-93049",
+        "source_url": "https://judaism.stackexchange.com/questions/93049/how-is-the-mitzvah-to-remember-what-hashem-did-to-miriam-a-source-for-not-speaki",
+        "author": "רבות מחשבות",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-12740d9acbc5371bd7a301dd"
+      },
+      {
+        "id": "ye-77528",
+        "title": "Is the olive oil I get for my menorah regular regular olive oil?",
+        "titles": {
+          "en": "Is the olive oil I get for my menorah regular regular olive oil?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Some are accustomed to light for Shabbos, Yom Tov, and Chanukah with olive oil. Is this olive oil (such as the one sold at my local judaica store here ) the same type that one can get in a grocery sto",
+        "answer": "Olive oil sold in the stores will work fine (or even better than) the Judaica store oils. Some of the Judaica oils are really low quality even though they charge more for it on average. I've used both and never noticed much of a difference in burning",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-77528",
+        "source_url": "https://judaism.stackexchange.com/questions/77528/is-the-olive-oil-i-get-for-my-menorah-regular-regular-olive-oil",
+        "author": "Aaron",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-12740d9acbc5371bd7a301dd"
+      },
+      {
+        "id": "ye-60022",
+        "title": "Waiting between meat and a product with negligible dairy",
+        "titles": {
+          "en": "Waiting between meat and a product with negligible dairy",
+          "he": ""
+        },
+        "language": "en",
+        "question": "After eating meat, there's a strong custom to wait a while before eating dairy, but does this apply if the dairy (or meat) food contained an amount of dairy/meat that, if it fell into the first food b",
+        "answer": "The seffer Maadanei HaShulchan in סימן פ׳ט s.v. 33 & 34 says that the תבשיל של בשר and תבשיל של גבינה which are subject to the minhag to be treated as real meat and milk as far as waiting goes, are specifically referring to תבשיל which do not have שש",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-60022",
+        "source_url": "https://judaism.stackexchange.com/questions/60022/waiting-between-meat-and-a-product-with-negligible-dairy",
+        "author": "user6591",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-12740d9acbc5371bd7a301dd"
+      },
+      {
+        "id": "ye-40251",
+        "title": "What is the unique energy of Tishrei that corresponds to Sukkot?",
+        "titles": {
+          "en": "What is the unique energy of Tishrei that corresponds to Sukkot?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Ramchal and many others teach that every moed/festival/zman has a certain energy that it brings down with it, and every year we can access that particular force to serve Hashem in the relevant way. Th",
+        "answer": "I've heard that after the sin of the Golden Calf, the Clouds of Glory were taken away. After Yom Kippur, Moshe told the Jews to start donating for the Mishkan. On Sukkos, all the necessary materials were obtained, and the Clouds of Glory returned.",
+        "answer_count": 3,
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-40251",
+        "source_url": "https://judaism.stackexchange.com/questions/40251/what-is-the-unique-energy-of-tishrei-that-corresponds-to-sukkot",
+        "author": "Ypnypn",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-12740d9acbc5371bd7a301dd"
+      },
+      {
+        "id": "ye-23319",
+        "title": "Shechting non-Kosher animals",
+        "titles": {
+          "en": "Shechting non-Kosher animals",
+          "he": ""
+        },
+        "language": "en",
+        "question": "The question was asked: If someone for example is sick and must eat from a non-kosher animal. Must it be shechted (slaughtered) first like a kosher animal? I don't see any reason why it should, since ",
+        "answer": "The Rambam rules (Avot HaTumah 2:1) that if one shechts a non-kosher animal it does not attain Nevelah status until it finishes dying, unlike by kosher Shechita where it is considered dead immediately after the Shechita even as it is twitching (and a",
         "answer_count": 2,
         "provider": "miyodeya",
         "category": "tanach",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-93073",
-        "source_url": "https://judaism.stackexchange.com/questions/93073/source-about-yirmiyahu-and-drunkenness",
-        "author": "פרי זהב",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-12740d9acbc5371bd7a301dd"
-      },
-      {
-        "id": "ye-77556",
-        "title": "Use of the tetragrammaton in other names",
-        "titles": {
-          "en": "Use of the tetragrammaton in other names",
-          "he": ""
-        },
-        "language": "en",
-        "question": "One of the most striking things to me about Jewish practice is the reverence shown for the Tetragrammaton and, I suppose by extension, all other ways of referring to the Creator. It occurred to me rec",
-        "answer": "I have found an article on the following website that may answer your question. It is too extensive to quote here so I have simply included a link the webpage. https://thinkingyid.com/2016/10/07/the-tetragrammaton/ Note: The author of the article has",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-77556",
-        "source_url": "https://judaism.stackexchange.com/questions/77556/use-of-the-tetragrammaton-in-other-names",
-        "author": "The Thinking Yid",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-12740d9acbc5371bd7a301dd"
-      },
-      {
-        "id": "ye-60057",
-        "title": "Why weren't the spies afflicted with tzara'at (leprosy)?",
-        "titles": {
-          "en": "Why weren't the spies afflicted with tzara'at (leprosy)?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Refer to Avot D'Rebbi Natan ch. 9 (ver. א . In summary, he comments on Numbers 14:22: surely all those men that have seen My glory, and My signs, which I wrought in Egypt and in the wilderness, yet ha",
-        "answer": "Their sin was too great for tzaraat and therefore they were punished with death. The general principle is that if a bigger punishment is given the lesser one is withheld. For example someone who sets fire to an object on Shabbat and gets stoned to de",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-60057",
-        "source_url": "https://judaism.stackexchange.com/questions/60057/why-werent-the-spies-afflicted-with-tzaraat-leprosy",
-        "author": "CashCow",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-12740d9acbc5371bd7a301dd"
-      },
-      {
-        "id": "ye-40280",
-        "title": "Raziel Hamalach Book as a Segula",
-        "titles": {
-          "en": "Raziel Hamalach Book as a Segula",
-          "he": ""
-        },
-        "language": "en",
-        "question": "What is the origin of owning the book Raziel Hamalach as a segula for protection against harm?",
-        "answer": "The book Sefer haBayis by R'Yosef Yitzchok Lerner Section 2, halakha 22 states One should keep a copy of the book Raziel haMalakh in the house (28) The book actually has a copy of sefer Raziel haMalakh in the back. The footnote (28) states: A custom ",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-40280",
-        "source_url": "https://judaism.stackexchange.com/questions/40280/raziel-hamalach-book-as-a-segula",
-        "author": "Y DJ",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-12740d9acbc5371bd7a301dd"
-      },
-      {
-        "id": "ye-23345",
-        "title": "Who was Cain's wife?",
-        "titles": {
-          "en": "Who was Cain's wife?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "I saw this problem on reddit today and I think that we cursorily covered this in Tanach class. Who was Cain's wife? In בראשית ד' י\"ז it says \" וַיֵּדַע קַיִן אֶת-אִשְׁתּוֹ\" but it never says who she i",
-        "answer": "The Gemara in Sanhedrin 38b says that Kayin married his twin sister. The Medrash HaGadol says her name was Kenunoso . (Source: Tamma DeKra from Rav Chaim Kanievski.)",
-        "answer_count": 4,
-        "provider": "miyodeya",
-        "category": "tanach",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-23345",
-        "source_url": "https://judaism.stackexchange.com/questions/23345/who-was-cains-wife",
-        "author": "Yehuda",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-12740d9acbc5371bd7a301dd"
-      },
-      {
-        "id": "ye-7717",
-        "title": "Is there a purchasable copy of the Shulchan Aruch in Hebrew and English?",
-        "titles": {
-          "en": "Is there a purchasable copy of the Shulchan Aruch in Hebrew and English?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "I'm looking to buy an actual Shulchan Aruch, not a Kitzur. I already own the Artscroll Kitzur and, while it is an amazing work, doesn't help very much when I want to research the actual halacha, where",
-        "answer": "Some partial English translation are available, see here: http://www.jtsa.edu/x1212.xml#english_translations But to answer your question, no there is no purchasable Hebrew/English Shulchan Aruch available. (If you just need Orach Chayim, the English ",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-7717",
-        "source_url": "https://judaism.stackexchange.com/questions/7717/is-there-a-purchasable-copy-of-the-shulchan-aruch-in-hebrew-and-english",
-        "author": "Curiouser",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-12740d9acbc5371bd7a301dd"
-      },
-      {
-        "id": "ye-146543",
-        "title": "Where can I find the Shivat Tzion Tiklal",
-        "titles": {
-          "en": "Where can I find the Shivat Tzion Tiklal",
-          "he": ""
-        },
-        "language": "en",
-        "question": "I am trying to find a Yemenite Shivat Tzion Tiklal to buy, but there are a very limited number of results on Google. Can anyone help me find it? I want to find a source to the oldest, least changed or",
-        "answer": "This answer includes material I wrote in the comments above: The תכלאל שיבת ציון was published in 1952 and has been out of print for more than half a century. If one wanted to procure this three volume set their best bet would probably be at a second",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-146543",
-        "source_url": "https://judaism.stackexchange.com/questions/146543/where-can-i-find-the-shivat-tzion-tiklal",
-        "author": "Deuteronomy",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-12740d9acbc5371bd7a301dd"
-      },
-      {
-        "id": "ye-130269",
-        "title": "Making shabbat morning kiddush at shul and again at home... what is the story?",
-        "titles": {
-          "en": "Making shabbat morning kiddush at shul and again at home... what is the story?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Say everyone heard kiddush at shul on shabbat morning. Now all are at home. Do we make kiddush again? And if so, is that from a source, or just because it feels like the right thing to do? Ditto relat",
-        "answer": "Kiddush needs to be said before your morning meal (OC 289:1) but need not, though can be, said before later meals (291:4). Most rishonim held that a meal is constituted by bread (or at least pseudo-bread intended as a fixed meal) and most rishonim he",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-130269",
-        "source_url": "https://judaism.stackexchange.com/questions/130269/making-shabbat-morning-kiddush-at-shul-and-again-at-home-what-is-the-story",
+        "url": "https://shekhina.org/qa.html?id=ye-23319",
+        "source_url": "https://judaism.stackexchange.com/questions/23319/shechting-non-kosher-animals",
         "author": "Double AA",
         "author_url": null,
-        "license": "CC BY-SA 4.0",
+        "license": "CC BY-SA 3.0",
         "snapshot": "v1-12740d9acbc5371bd7a301dd"
       },
       {
-        "id": "up-din-202304256864751",
-        "title": "טעו ובישלו עם קטניות – כשרות הכלים",
+        "id": "ye-7677",
+        "title": "Shelosha Ve'arba'im Umatayim - mi yodeya?",
         "titles": {
-          "en": "",
+          "en": "Shelosha Ve'arba'im Umatayim - mi yodeya?",
           "he": ""
         },
-        "language": "he",
-        "question": "התברר בדיעבד שהשתמשנו בשמן שהוא קטניות. מה עושים עם הכלים שנה הבאה!",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-202304256864751",
-        "source_url": "https://din.org.il/2023/04/25/%d7%98%d7%a2%d7%95-%d7%95%d7%91%d7%99%d7%a9%d7%9c%d7%95-%d7%a2%d7%9d-%d7%a7%d7%98%d7%a0%d7%99%d7%95%d7%aa-%d7%9b%d7%a9%d7%a8%d7%95%d7%aa-%d7%94%d7%9b%d7%9c%d7%99%d7%9d/",
-        "author": "רבני בית הוראה",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-12740d9acbc5371bd7a301dd"
-      },
-      {
-        "id": "ye-2021032511829080",
-        "title": "לימוד מקצוע בחול המועד",
-        "titles": {
-          "en": "",
-          "he": "לימוד מקצוע בחול המועד"
-        },
-        "language": "he",
-        "question": "שלום וברכה!האם מותר בחול המועד ללמוד קורס דיגטלי? שלום וברכה אם מדובר בלימוד מקצוע ממש הדבר אסור, אבל אם מדובר בלימוד חכמות, כמו פסיכולוגיה או טבע, יש להקל, כיון שאדם נהנה מעצם זה שמחכים, ולא רק מהנוש",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-2021032511829080",
-        "source_url": "https://din.org.il/2021/03/25/%d7%9c%d7%99%d7%9e%d7%95%d7%93-%d7%9e%d7%a7%d7%a6%d7%95%d7%a2-%d7%91%d7%97%d7%95%d7%9c-%d7%94%d7%9e%d7%95%d7%a2%d7%93/",
-        "author": "רבני בית הוראה",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-12740d9acbc5371bd7a301dd"
-      },
-      {
-        "id": "ye-140912",
-        "title": "לדון לכף זכות - מול מידת האמת",
-        "titles": {
-          "en": "",
-          "he": "לדון לכף זכות - מול מידת האמת"
-        },
-        "language": "he",
-        "question": "שלום לרבנים. מה צריך להיות היחס בין הניסיון לדון אנשים לכף זכות, לבין שמירה על מידת האמת? האם כשאני רואה מישהו עושה מעשה שנראה לא טוב, אני צריך לשכנע את עצמי שיש לו סיבה טובה גם אם זה לא נראה כל כך הג",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "yeshiva",
-        "category": "tanach",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-140912",
-        "source_url": "https://www.yeshiva.org.il/ask/140912",
-        "author": "הרב חיים שרייבר",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-12740d9acbc5371bd7a301dd"
-      },
-      {
-        "id": "ye-147404",
-        "title": "הבנק לקח עמלה על מחיר השיעור",
-        "titles": {
-          "en": "",
-          "he": "הבנק לקח עמלה על מחיר השיעור"
-        },
-        "language": "he",
-        "question": "קבעתי עם מישהו שיעור פרטי עבור 100 שקל בהעברה בבנק והבנק לקח 2 שקל. האם זה אומר שהמחיר המלא לא שולם? אין לי בעיה להוריד אבל בכללי הלקוח שילם תשלום מלא לפי בקשתך. אחד מאפשרויות העברת התשלום היתה על ידי",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "yeshiva",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-147404",
-        "source_url": "https://www.yeshiva.org.il/ask/147404",
-        "author": "הרב יהודה אודסר",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-12740d9acbc5371bd7a301dd"
-      },
-      {
-        "id": "ye-33688",
-        "title": "Rashi's \"בטל\" w.r.t. r'shuyos",
-        "titles": {
-          "en": "",
-          "he": "Rashi's \"בטל\" w.r.t. r'shuyos"
-        },
-        "language": "he",
-        "question": "In the Bavli , Shabas 7, amud 1 , Rashi twice uses the word \"בטל\" in contexts where I don't understand its meaning. I wonder whether anyone can help. The first time is: ברשות הרבים כי האי גוונא מקום פ",
-        "answer": "The best translation in the context here is: A)...and is nullified (loses its identity) with respect to a public domain or a private domain, and so transfer between the public or private domain is permitted. B)...and is nullified even with respect to",
+        "language": "en",
+        "question": "Who knows two hundred forty-three? Please cite/link your sources, if possible. At some point at least twenty-four hours from now, I will: Upvote all interesting answers. Accept the best answer. Go on ",
+        "answer": "בראשית: יז. ה. ולא יקרא עוד את שמך אברם והיה שמך אברהם כי אב המון גוים נתתיך אברם = 243 Why was the letter \"Hai\" added to Avraham's name?",
         "answer_count": 2,
         "provider": "miyodeya",
-        "category": "talmud",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-33688",
-        "source_url": "https://judaism.stackexchange.com/questions/33688/rashis-%d7%91%d7%98%d7%9c-w-r-t-rshuyos",
-        "author": "user4523",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-7677",
+        "source_url": "https://judaism.stackexchange.com/questions/7677/shelosha-vearbaim-umatayim-mi-yodeya",
+        "author": "Gershon Gold",
         "author_url": null,
         "license": "CC BY-SA 3.0",
         "snapshot": "v1-12740d9acbc5371bd7a301dd"
       },
       {
-        "id": "din-url-2f797c5db39166146f61a704",
-        "title": "בורר בקילוף יתר",
+        "id": "ye-146498",
+        "title": "Is every Jewish woman's ambition to be the mother of the Messiah?",
+        "titles": {
+          "en": "Is every Jewish woman's ambition to be the mother of the Messiah?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "On the (primarily Christian) Biblical Hermeneutics Stack Exchange, an answer to the question \" Luke 1:28 favored vs highly favored \" claimed that: And that is, it was every Jewish women’s ambition to ",
+        "answer": "Not at all. According to the Bible, the future messiah will be a descendant of King David, so the vast majority of women who are not married to one of his descendants know they have no shot. There is a tradition that there was a prophecy that the Jew",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-146498",
+        "source_url": "https://judaism.stackexchange.com/questions/146498/is-every-jewish-womans-ambition-to-be-the-mother-of-the-messiah",
+        "author": "N.T.",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-12740d9acbc5371bd7a301dd"
+      },
+      {
+        "id": "ye-130234",
+        "title": "Who is Rav Chafetz Ben Yatzliach?",
+        "titles": {
+          "en": "Who is Rav Chafetz Ben Yatzliach?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "In the Introduction to the Duties of the Heart, Bahya ibn Paquda mentions a book by Rav Chafetz ben Yatzliach which summarises the commandments of the Torah. Is anything known about this figure?",
+        "answer": "According to Mordechai Margulies Rabbi Chefetz Ben Yatzliach was a late 10th century rabbi (ie end of the Gaonic period) who lived in Mosul, Iraq, and was given the title Aluf, Gaon and Reish Kallah by various Rishonim who quoted him. According to Ma",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "tanach",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-130234",
+        "source_url": "https://judaism.stackexchange.com/questions/130234/who-is-rav-chafetz-ben-yatzliach",
+        "author": "Lo ani",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-12740d9acbc5371bd7a301dd"
+      },
+      {
+        "id": "up-din-202304168310938",
+        "title": "קוואקר אינסטנט אחרי פסח",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום וברכה.רציתי לשאול אם אני רוצה לאכול רק חצי קלמנטינה בשבת האם מותר לי להוריד את כל הקליפה",
+        "question": "בקהילתי מחמירים עד שבועות ברכישת חמץ שנמכר לנכרי, האם קוואקר לבישול מהיר, מעובד במים, כך שהוא חמץ ?",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=din-url-2f797c5db39166146f61a704",
-        "source_url": "https://din.org.il/2024/09/01/%d7%91%d7%95%d7%a8%d7%a8-%d7%91%d7%a7%d7%99%d7%9c%d7%95%d7%a3-%d7%99%d7%aa%d7%a8/",
+        "url": "https://shekhina.org/qa.html?id=up-din-202304168310938",
+        "source_url": "https://din.org.il/2023/04/16/%d7%a7%d7%95%d7%95%d7%90%d7%a7%d7%a8-%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%a0%d7%98-%d7%90%d7%97%d7%a8%d7%99-%d7%a4%d7%a1%d7%97/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
         "snapshot": "v1-12740d9acbc5371bd7a301dd"
       },
       {
-        "id": "up-din-344042",
-        "title": "מקרר ששכחו לנתק בו את האור לפני שבת",
+        "id": "ye-2021032215056185",
+        "title": "להראות דירה בחול המועד לצורך השכרה",
         "titles": {
           "en": "",
-          "he": ""
+          "he": "להראות דירה בחול המועד לצורך השכרה"
         },
         "language": "he",
-        "question": "מה עושים כאשר המקרר חשמלי ושכחנו לכבות אותו במקרה שפתחנו אותו בטעות ובמקרה שצריך לפתוח אותו אבל אי אפשר?",
+        "question": "יש לנו ביישוב דירה פנויה להשכרה.משפחה ירושלמית התקשרה לומר שמחפשים לשכור דירה ביישוב וחושבים לנצל את חופשת חול המועד בכדי לבוא ליישוב ולראות את הדירה. האם מותר להראות להם את הדירה בחול המועד? מותר לרא",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-344042",
-        "source_url": "https://din.org.il/2021/09/04/%d7%9e%d7%a7%d7%a8%d7%a8-%d7%a9%d7%a9%d7%9b%d7%97%d7%95-%d7%9c%d7%a0%d7%aa%d7%a7-%d7%91%d7%95-%d7%90%d7%aa-%d7%94%d7%90%d7%95%d7%a8-%d7%9c%d7%a4%d7%a0%d7%99-%d7%a9%d7%91%d7%aa/",
-        "author": "הרב ירוחם ארלנגר‎",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-2021032215056185",
+        "source_url": "https://din.org.il/2021/03/22/%d7%9c%d7%94%d7%a8%d7%90%d7%95%d7%aa-%d7%93%d7%99%d7%a8%d7%94-%d7%91%d7%97%d7%95%d7%9c-%d7%94%d7%9e%d7%95%d7%a2%d7%93-%d7%9c%d7%a6%d7%95%d7%a8%d7%9a-%d7%94%d7%a9%d7%9b%d7%a8%d7%94/",
+        "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
         "snapshot": "v1-12740d9acbc5371bd7a301dd"
       },
       {
-        "id": "ye-136268",
-        "title": "מכירת מוצרים לא מקוריים",
+        "id": "ye-140863",
+        "title": "השם עמיהוד לבן",
+        "titles": {
+          "en": "",
+          "he": "השם עמיהוד לבן"
+        },
+        "language": "he",
+        "question": "האם השם עמיהוד מומלץ לבן, ומה משמעות השם? שלום וברכה. השם עמיהוד מקורו בספר במדבר (פרק א' פס' י'): \"לבני יוסף לאפרים אלישמע בן עמיהוד\", עמיהוד היה אביו של אלישמע נשיא שבט אפרים, ומבני בניו של יוסף הצד",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "yeshiva",
+        "category": "tanach",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-140863",
+        "source_url": "https://www.yeshiva.org.il/ask/140863",
+        "author": "הרב נועם דביר מייזלס",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-12740d9acbc5371bd7a301dd"
+      },
+      {
+        "id": "ye-147387",
+        "title": "שירת נשים בשולחן שבת",
+        "titles": {
+          "en": "",
+          "he": "שירת נשים בשולחן שבת"
+        },
+        "language": "he",
+        "question": "בס\"ד שלום רב! אני משרתת בשירות לאומי בתפקיד שדורש נוכחות גם בשבתות, ולכן אני נוהגת להתארח אצל משפחות ביישוב. העונג שבת הכי גדול שלי הוא שירי שבת, אבל כשאני מתארחת אני לא יודעת איך לנהוג... ידוע לי שאנ",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "yeshiva",
+        "category": "halacha",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-147387",
+        "source_url": "https://www.yeshiva.org.il/ask/147387",
+        "author": "הרב דניאל קירש",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-12740d9acbc5371bd7a301dd"
+      },
+      {
+        "id": "ye-31142",
+        "title": "Acronym for ה׳תש״ע",
+        "titles": {
+          "en": "",
+          "he": "Acronym for ה׳תש״ע"
+        },
+        "language": "he",
+        "question": "I know that every Hebrew year has one or more acronym for it. What acronyms do we use for the year ה׳תש״ע? Google is not helping me.",
+        "answer": "תהא שנת עוז, עליון, עליה, ענוה, עלצון",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-31142",
+        "source_url": "https://judaism.stackexchange.com/questions/31142/acronym-for-%d7%94-%d7%aa%d7%a9-%d7%a2",
+        "author": "Meir Zirkind",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-12740d9acbc5371bd7a301dd"
+      },
+      {
+        "id": "din-url-2e95907287458a760cf422c6",
+        "title": "הסרת תוית מחיר מבגד בשבת",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום רב, מה היהדות אומרת על מכירת מוצרים מבלי לציין שהם מקוריים או לא,ֶ אך ניתן להסיק ממחיר המוצר שהוא אינו מקורי? לדוגמה, מכירת חולצה של מותג יוקרתי במחיר של 100 שח, מבלי להגיד שהוא מקורי או מזויף, כ",
+        "question": "שלום האם מותר להסיר בשבת תווית של מחיר שמחובר לבגד על ידי חוט. תודה",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=din-url-2e95907287458a760cf422c6",
+        "source_url": "https://din.org.il/2019/08/25/%d7%94%d7%a1%d7%a8%d7%aa-%d7%aa%d7%95%d7%99%d7%aa-%d7%9e%d7%97%d7%99%d7%a8-%d7%9e%d7%91%d7%92%d7%93-%d7%91%d7%a9%d7%91%d7%aa/",
+        "author": "רבני בית הדין",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-12740d9acbc5371bd7a301dd"
+      },
+      {
+        "id": "up-din-343803",
+        "title": "חיוב נשים בסליחות / איפור בשבת",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "א. האם יש עניןחוב שנשים יגידו סליחות בביתב. ראיתי איפור שמשווק עם כשרות לשבת. זה שנים ידעתי שדעת הגר\"ע יוסף היה להתיר בסוגים מסויימים ועפ\"ז הקילו הספרדים. אמנם החידוש באיפור שראיתי גם הכשרים של רבנים ",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-din-343803",
+        "source_url": "https://din.org.il/2021/09/01/%d7%97%d7%99%d7%95%d7%91-%d7%a0%d7%a9%d7%99%d7%9d-%d7%91%d7%a1%d7%9c%d7%99%d7%97%d7%95%d7%aa-%d7%90%d7%99%d7%a4%d7%95%d7%a8-%d7%91%d7%a9%d7%91%d7%aa/",
+        "author": "רבני בית הוראה",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-12740d9acbc5371bd7a301dd"
+      },
+      {
+        "id": "ye-136225",
+        "title": "טעה וברך על המחיה לאחר שתיית יין",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "טעה וברך על המחיה לאחר שתיית יין, מה הדין?",
         "answer": "",
         "answer_count": 1,
         "provider": "yeshiva",
-        "category": "general",
+        "category": "halacha",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-136268",
-        "source_url": "https://www.yeshiva.org.il/ask/136268",
+        "url": "https://shekhina.org/qa.html?id=ye-136225",
+        "source_url": "https://www.yeshiva.org.il/ask/136225",
         "author": "",
         "author_url": null,
         "license": "",
         "snapshot": "v1-12740d9acbc5371bd7a301dd"
       },
       {
-        "id": "up-din-202307182631362",
-        "title": "שירה בבר מצוה בשלושת השבועות",
+        "id": "up-din-202307171246862",
+        "title": "ברכת שהחיינו על פרי חדש בשבת שאחרי ראש חודש אב",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "יש היום לתלמיד שלי בר מצוה בו ביום ועושים בכתה סעודה קטנה, האם מותר לשיר כל הכתה יחד ?",
+        "question": "שלום וברכה האם מותר לברך על פרי חדש שהחיינו בשבת שאחרי ראש חודש אב, שלפני ט' באב? תודה רבה",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-202307182631362",
-        "source_url": "https://din.org.il/2023/07/18/%d7%a9%d7%99%d7%a8%d7%94-%d7%91%d7%91%d7%a8-%d7%9e%d7%a6%d7%95%d7%94-%d7%91%d7%a9%d7%9c%d7%95%d7%a9%d7%aa-%d7%94%d7%a9%d7%91%d7%95%d7%a2%d7%95%d7%aa/",
+        "url": "https://shekhina.org/qa.html?id=up-din-202307171246862",
+        "source_url": "https://din.org.il/2023/07/17/%d7%91%d7%a8%d7%9b%d7%aa-%d7%a9%d7%94%d7%97%d7%99%d7%99%d7%a0%d7%95-%d7%a2%d7%9c-%d7%a4%d7%a8%d7%99-%d7%97%d7%93%d7%a9-%d7%91%d7%a9%d7%91%d7%aa-%d7%a9%d7%90%d7%97%d7%a8%d7%99-%d7%a8%d7%90%d7%a9-%d7%97/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
