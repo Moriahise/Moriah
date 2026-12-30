@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T22:13:27Z",
+  "checked_at": "2026-12-30T06:13:23Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -13,25 +13,25 @@
     "qa_per_language": 9
   },
   "status": {
-    "daf": {
-      "state": "ok",
-      "checked_at": "2026-12-29T22:13:27Z"
-    },
     "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-29T22:13:27Z"
-    },
-    "music": {
-      "state": "ok",
-      "checked_at": "2026-12-29T22:13:27Z"
+      "checked_at": "2026-12-30T06:13:23Z"
     },
     "shiurim": {
       "state": "ok",
-      "checked_at": "2026-12-29T22:13:27Z"
+      "checked_at": "2026-12-30T06:13:23Z"
+    },
+    "daf": {
+      "state": "ok",
+      "checked_at": "2026-12-30T06:13:23Z"
+    },
+    "music": {
+      "state": "ok",
+      "checked_at": "2026-12-30T06:13:23Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-29T22:13:27Z"
+      "checked_at": "2026-12-30T06:13:23Z"
     }
   },
   "music": [
@@ -10246,6 +10246,20 @@
         "target_shabbat": "2026-12-26",
         "category": "zohar",
         "url": "https://moriahise.github.io/Zohar/shiur/5787-2026-12-26/"
+      },
+      {
+        "id": "5787-2027-01-02",
+        "title": {
+          "en": "Light, separation and a people who endure",
+          "he": "אור, פירוד ועם העומד בסבל"
+        },
+        "parashah": {
+          "en": "Shemos",
+          "he": "שמות"
+        },
+        "target_shabbat": "2027-01-02",
+        "category": "zohar",
+        "url": "https://moriahise.github.io/Zohar/shiur/5787-2027-01-02/"
       }
     ],
     "weeks": [
@@ -52640,6 +52654,20 @@
         "target_shabbat": "2026-12-26",
         "category": "tanach",
         "url": "https://moriahise.github.io/Shiurim/shiur/5787-2026-12-26/"
+      },
+      {
+        "id": "5787-2027-01-02",
+        "title": {
+          "en": "Shemos: How Redemption Begins",
+          "he": "שמות: כיצד מתחילה הגאולה"
+        },
+        "parashah": {
+          "en": "Shemos",
+          "he": "שמות"
+        },
+        "target_shabbat": "2027-01-02",
+        "category": "tanach",
+        "url": "https://moriahise.github.io/Shiurim/shiur/5787-2027-01-02/"
       },
       {
         "id": "5785-01-bereshit",
