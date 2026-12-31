@@ -1,8 +1,1176 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T22:04:09Z",
+  "generated_at": "2026-12-31T06:12:29Z",
   "timezone": "Asia/Jerusalem",
   "news": [
+    {
+      "id": "30bfecf94660797eb1d2",
+      "title": "Golan announces crime cabinet, accuses Ben-Gvir of abandoning Arab society amid rising crime rates",
+      "titles": {
+        "en": "Golan announces crime cabinet, accuses Ben-Gvir of abandoning Arab society amid rising crime rates",
+        "he": "גולן מכריז על הקבינט לפשע, מאשים את בן-ג'וי בנטישה של החברה הערבית בתוך העלאת שיעורי פשע."
+      },
+      "source_id": "jpost",
+      "family": "jpost",
+      "section": "israel",
+      "source_language": "en",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919892",
+      "published_at": "2026-12-31T06:11:38Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "1fea9486430a79d6ed03",
+      "title": "אייר קנדה מחזירה את הקו הישיר למונטריאול",
+      "titles": {
+        "he": "אייר קנדה מחזירה את הקו הישיר למונטריאול",
+        "en": "Air Canada Returns the Direct Line to Montreal"
+      },
+      "source_id": "now14",
+      "family": "now14",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.c14.co.il/article/2004496",
+      "published_at": "2026-12-31T06:11:08Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "278efb8f594d5feaf845",
+      "title": "ЦАХАЛ подвел итоги 2026 года: из сектора Газа не выпущено ни одной ракеты",
+      "titles": {
+        "ru": "ЦАХАЛ подвел итоги 2026 года: из сектора Газа не выпущено ни одной ракеты",
+        "en": "The IDF summed up the results of 2026: not a single rocket was fired from Gaza",
+        "he": "צה\"ל סיכם את התוצאות של 2026: לא רקטה אחת נורו מעזה"
+      },
+      "source_id": "channel9",
+      "family": "channel9",
+      "section": "israel",
+      "source_language": "ru",
+      "url": "https://www.9tv.co.il/item/320909",
+      "published_at": "2026-12-31T05:46:46Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine",
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "12b86132e6df978e03d8",
+      "title": "טראמפ דן בחידוש הלחימה הנרחבת באיראן בימים הקרובים",
+      "titles": {
+        "he": "טראמפ דן בחידוש הלחימה הנרחבת באיראן בימים הקרובים",
+        "en": "Trump has discussed Iran’s extensive fighting in the coming days."
+      },
+      "source_id": "globes",
+      "family": "globes",
+      "section": "economy",
+      "source_language": "he",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001569743",
+      "published_at": "2026-12-31T05:46:00Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "b6a282cd1dad5f5d2b1f",
+      "title": "Евреем можешь ты не быть, но и премьером быть не можешь: в Кнессет внесена поправка об еврействе главы правительства",
+      "titles": {
+        "ru": "Евреем можешь ты не быть, но и премьером быть не можешь: в Кнессет внесена поправка об еврействе главы правительства",
+        "en": "You may not be a Jew, but you can’t be prime minister: the Knesset has made an amendment on the Jewishness of the head of government",
+        "he": "אתה לא יכול להיות יהודי, אבל אתה לא יכול להיות ראש ממשלה: הכנסת עשתה תיקון על יהדות ראש הממשלה."
+      },
+      "source_id": "channel9",
+      "family": "channel9",
+      "section": "israel",
+      "source_language": "ru",
+      "url": "https://www.9tv.co.il/item/320907",
+      "published_at": "2026-12-31T05:45:42Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine",
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "007f0cbb862396cff4a8",
+      "title": "Israel Dog Unit proves dogs' ability to detect explosive drones",
+      "titles": {
+        "en": "Israel Dog Unit proves dogs' ability to detect explosive drones",
+        "he": "יחידת הכלבים הישראלית מוכיחה שהיכולת של כלבים לזהות רחפנים"
+      },
+      "source_id": "inn-en",
+      "family": "arutz7",
+      "section": "diaspora",
+      "source_language": "en",
+      "url": "https://www.israelnationalnews.com/flashes/702086",
+      "published_at": "2026-12-31T05:42:42Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "c6b76bb97b0d4958e831",
+      "title": "Мэр Чикаго умудрился превратить обсуждение городского бюджета в грандиозный скандал вокруг Израиля",
+      "titles": {
+        "ru": "Мэр Чикаго умудрился превратить обсуждение городского бюджета в грандиозный скандал вокруг Израиля",
+        "en": "Chicago Mayor Turns City Budget Discussion into Israel Scandal",
+        "he": "ראש העיר של שיקגו הופך את דיון התקציב העירוני בישראל"
+      },
+      "source_id": "channel9",
+      "family": "channel9",
+      "section": "israel",
+      "source_language": "ru",
+      "url": "https://www.9tv.co.il/item/320908",
+      "published_at": "2026-12-31T05:35:13Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine",
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "748cb2dab5c3cbb3fbe8",
+      "title": "3 קצינים ששירתו כמג\"דים בעזה נחקרו באזהרה בחשד למעורבות ב\"נוהל יתוש\"",
+      "titles": {
+        "he": "3 קצינים ששירתו כמג\"דים בעזה נחקרו באזהרה בחשד למעורבות ב\"נוהל יתוש\""
+      },
+      "source_id": "ynet",
+      "family": "yedioth",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.ynet.co.il/news/article/ski7rp7fml",
+      "published_at": "2026-12-31T05:34:17Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {},
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "fca537152092f30cba85",
+      "title": "מצב השווקים: החוזים בניו יורק אדומים אחרי שלושה ימי ירידות רצופים",
+      "titles": {
+        "he": "מצב השווקים: החוזים בניו יורק אדומים אחרי שלושה ימי ירידות רצופים",
+        "en": "Market situation: New York contracts are red after three consecutive days."
+      },
+      "source_id": "globes",
+      "family": "globes",
+      "section": "economy",
+      "source_language": "he",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001569748",
+      "published_at": "2026-12-31T05:09:00Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "2befb5ada8755d42bafa",
+      "title": "הדיון של טראמפ על תקיפה באיראן בימים הקרובים: גם הר המכוש על הכוונת, מחלוקת בין יועציו",
+      "titles": {
+        "he": "הדיון של טראמפ על תקיפה באיראן בימים הקרובים: גם הר המכוש על הכוונת, מחלוקת בין יועציו",
+        "en": "Trump’s debate about Iran’s attack in the coming days: The Mount, which is also burdened by the intention, a dispute between his advisors."
+      },
+      "source_id": "ynet",
+      "family": "yedioth",
+      "section": "security",
+      "source_language": "he",
+      "url": "https://www.ynet.co.il/news/article/bj8jjixgqg",
+      "published_at": "2026-12-31T04:52:28Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "6dc36c023a9dcb740de9",
+      "title": "Rothman mocks coalition as Knesset session grinds to a halt",
+      "titles": {
+        "en": "Rothman mocks coalition as Knesset session grinds to a halt",
+        "he": "רוטמן לעג לקואליציה כטקס ישיבות הכנסת כדי לעצור"
+      },
+      "source_id": "inn-en",
+      "family": "arutz7",
+      "section": "diaspora",
+      "source_language": "en",
+      "url": "https://www.israelnationalnews.com/flashes/702085",
+      "published_at": "2026-12-31T04:52:15Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "762503735340c7c7af9a",
+      "title": "Завтра была война? Трамп не исключает нового столкновения с Ираном",
+      "titles": {
+        "ru": "Завтра была война? Трамп не исключает нового столкновения с Ираном",
+        "en": "Was there a war tomorrow? Trump doesn't rule out another clash with Iran",
+        "he": "האם הייתה מלחמה מחר?טראמפ לא ישלוט בעימות נוסף עם איראן"
+      },
+      "source_id": "channel9",
+      "family": "channel9",
+      "section": "israel",
+      "source_language": "ru",
+      "url": "https://www.9tv.co.il/item/320906",
+      "published_at": "2026-12-31T04:30:49Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine",
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "df0f05299baad38aabd2",
+      "title": "Iranian military chief renews threat over Khamenei's death",
+      "titles": {
+        "en": "Iranian military chief renews threat over Khamenei's death",
+        "he": "ראש צבא איראן חידש את האיום על מותו של ח'אמנאי"
+      },
+      "source_id": "inn-en",
+      "family": "arutz7",
+      "section": "diaspora",
+      "source_language": "en",
+      "url": "https://www.israelnationalnews.com/flashes/702084",
+      "published_at": "2026-12-31T04:29:23Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "03007273e9bc70f2361c",
+      "title": "IDF sums up 2026: Thousands of strikes and senior terrorist leaders eliminated",
+      "titles": {
+        "en": "IDF sums up 2026: Thousands of strikes and senior terrorist leaders eliminated",
+        "he": "צה\"ל מסתכם ב-2026: אלפי שביתות ומנהיגי טרור בכירים סילקו"
+      },
+      "source_id": "inn-en",
+      "family": "arutz7",
+      "section": "diaspora",
+      "source_language": "en",
+      "url": "https://www.israelnationalnews.com/flashes/702083",
+      "published_at": "2026-12-31T04:16:19Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "f3c8fb7983521aabd722",
+      "title": "What is administrative detention and why is Israel using it for settler extremists? - explainer",
+      "titles": {
+        "en": "What is administrative detention and why is Israel using it for settler extremists? - explainer",
+        "he": "מהו מעצר מינהלי ומדוע ישראל משתמשת בו עבור קיצונים מתנחלים?"
+      },
+      "source_id": "jpost",
+      "family": "jpost",
+      "section": "israel",
+      "source_language": "en",
+      "url": "https://www.jpost.com/israel-news/article-919890",
+      "published_at": "2026-12-31T04:13:38Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "65f1e768f25a7b66a043",
+      "title": "Фермерство, преступность и борьба против сноса построек. Репортаж из Негева",
+      "titles": {
+        "ru": "Фермерство, преступность и борьба против сноса построек. Репортаж из Негева",
+        "en": "Farming, crime and the fight against demolition.Report from the Negev",
+        "he": "חקלאות, פשע ומאבק נגד הריסת.גירוש מהנגב"
+      },
+      "source_id": "channel9",
+      "family": "channel9",
+      "section": "israel",
+      "source_language": "ru",
+      "url": "https://www.9tv.co.il/item/320902",
+      "published_at": "2026-12-31T04:00:06Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine",
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "ed467983b613ea39da15",
+      "title": "IDF's 2026 in numbers: Thousands of strikes in Iran, Lebanon, no rocket fire from Gaza",
+      "titles": {
+        "en": "IDF's 2026 in numbers: Thousands of strikes in Iran, Lebanon, no rocket fire from Gaza",
+        "he": "2026 של צה\"ל במספרים: אלפי שביתות באיראן, לבנון, לא ירי רקטות מעזה"
+      },
+      "source_id": "jpost",
+      "family": "jpost",
+      "section": "security",
+      "source_language": "en",
+      "url": "https://www.jpost.com/israel-news/defense-news/article-919881",
+      "published_at": "2026-12-31T04:00:04Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "647d3e45dd9aa9c460c9",
+      "title": "נמאס מהבלגן? ההרגלים הפשוטים שיעשו לכם סדר בבית",
+      "titles": {
+        "he": "נמאס מהבלגן? ההרגלים הפשוטים שיעשו לכם סדר בבית",
+        "en": "Tired of the mess? the simple habits that will make you order at home"
+      },
+      "source_id": "now14",
+      "family": "now14",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.c14.co.il/article/2004368",
+      "published_at": "2026-12-31T04:00:00Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "5960bc42638c87a34375",
+      "title": "'הכריות היו כבדות מדי': העובד בנמל התעופה חשף הברחת ענק",
+      "titles": {
+        "he": "'הכריות היו כבדות מדי': העובד בנמל התעופה חשף הברחת ענק",
+        "en": "The mining was too heavy: the worker at the airport exposed a huge smuggling."
+      },
+      "source_id": "now14",
+      "family": "now14",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.c14.co.il/article/2004489",
+      "published_at": "2026-12-31T04:00:00Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "4a01bf1ec13d3ad62987",
+      "title": "טסלה חוגגת: המדינה שעברה כמעט כולה לרכב חשמלי",
+      "titles": {
+        "he": "טסלה חוגגת: המדינה שעברה כמעט כולה לרכב חשמלי",
+        "en": "Tesla is celebrating: the country that has almost all gone to electric vehicles."
+      },
+      "source_id": "now14",
+      "family": "now14",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.c14.co.il/article/2004488",
+      "published_at": "2026-12-31T04:00:00Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "5dbd8c3b5a827dba1905",
+      "title": "בת 88 ונראית מהעתיד: המכונית שמשגעת את אספני הרכב",
+      "titles": {
+        "he": "בת 88 ונראית מהעתיד: המכונית שמשגעת את אספני הרכב",
+        "en": "She is 88 years old and looks from the future: The car that goes crazy for car collectors."
+      },
+      "source_id": "now14",
+      "family": "now14",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.c14.co.il/article/2004487",
+      "published_at": "2026-12-31T04:00:00Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "20c2156bab5d8362e450",
+      "title": "במחיר מפתיע: פולקסווגן מחזירה לחיים את ה-Up",
+      "titles": {
+        "he": "במחיר מפתיע: פולקסווגן מחזירה לחיים את ה-Up",
+        "en": "At a surprising price, Volkswagen brings back the up."
+      },
+      "source_id": "now14",
+      "family": "now14",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.c14.co.il/article/2004484",
+      "published_at": "2026-12-31T04:00:00Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "402e9c9e702fa02db316",
+      "title": "NYPD raises security ahead of iconic Times Square ball drop",
+      "titles": {
+        "en": "NYPD raises security ahead of iconic Times Square ball drop",
+        "he": "NYPD מעלה את האבטחה לפני הכדור נופל אייקוני טיימס"
+      },
+      "source_id": "inn-en",
+      "family": "arutz7",
+      "section": "diaspora",
+      "source_language": "en",
+      "url": "https://www.israelnationalnews.com/flashes/702082",
+      "published_at": "2026-12-31T03:54:12Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "1ea7a5609d4c5dc2c489",
+      "title": "התחזית: ערב השנה החדשה ללא שינוי בטמפרטורות, לקראת התחממות - וגשם",
+      "titles": {
+        "he": "התחזית: ערב השנה החדשה ללא שינוי בטמפרטורות, לקראת התחממות - וגשם",
+        "en": "The forecast: New Year’s Eve without change in temperatures, towards warming – and rain"
+      },
+      "source_id": "ynet",
+      "family": "yedioth",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.ynet.co.il/news/article/zacdti6rt",
+      "published_at": "2026-12-31T03:44:55Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "5ca9458d30d3266f76f0",
+      "title": "התחזית שהחמיצה: הקבלנים צפו שמחירי הדירות יזנקו, בשטח הם נשחקו בכ-10%",
+      "titles": {
+        "he": "התחזית שהחמיצה: הקבלנים צפו שמחירי הדירות יזנקו, בשטח הם נשחקו בכ-10%",
+        "en": "The forecast: the contractors observed that the housing prices were incubated, on the ground they played about 10%."
+      },
+      "source_id": "globes",
+      "family": "globes",
+      "section": "economy",
+      "source_language": "he",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001569706",
+      "published_at": "2026-12-31T03:34:00Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "5b01677e8686bd7413b4",
+      "title": "US envoy welcomes Turkey's removal of Russian S-400 systems",
+      "titles": {
+        "en": "US envoy welcomes Turkey's removal of Russian S-400 systems",
+        "he": "שליח ארה\"ב מברך על הסרת מערכות S-400 של רוסיה"
+      },
+      "source_id": "inn-en",
+      "family": "arutz7",
+      "section": "diaspora",
+      "source_language": "en",
+      "url": "https://www.israelnationalnews.com/flashes/702081",
+      "published_at": "2026-12-31T03:33:33Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "ed0dae1c216cc6b5d1a3",
+      "title": "המרוץ לראשות לשכת עורכי הדין נפתח. מי בבורסת השמות הפוטנציאלית?",
+      "titles": {
+        "he": "המרוץ לראשות לשכת עורכי הדין נפתח. מי בבורסת השמות הפוטנציאלית?",
+        "en": "The race for the head of the attorney’s office opens up, who is on the potential names exchange?"
+      },
+      "source_id": "globes",
+      "family": "globes",
+      "section": "economy",
+      "source_language": "he",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001569700",
+      "published_at": "2026-12-31T03:33:00Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "e07cca19b896fe129391",
+      "title": "החשמונאים שברו שיא אבל הסיפור האמיתי הוא מי התגייס",
+      "titles": {
+        "he": "החשמונאים שברו שיא אבל הסיפור האמיתי הוא מי התגייס",
+        "en": "The Hasmoneans who broke a record, but the real story is who joined."
+      },
+      "source_id": "ynet",
+      "family": "yedioth",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.ynet.co.il/news/article/bjjrfqzfxl",
+      "published_at": "2026-12-31T03:32:00Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "9055b8381579fa1f28c9",
+      "title": "עד 50 מיליון שקל בשנה: המכה שמתכנן משרד הפנים לתעשייה האווירית",
+      "titles": {
+        "he": "עד 50 מיליון שקל בשנה: המכה שמתכנן משרד הפנים לתעשייה האווירית",
+        "en": "Up to 50 million shekels a year: the blow designed by the Ministry of Interior for the Air Industry"
+      },
+      "source_id": "globes",
+      "family": "globes",
+      "section": "economy",
+      "source_language": "he",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001569681",
+      "published_at": "2026-12-31T03:31:00Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "8b5132a23b1c8bd8de92",
+      "title": "חשד בישראל: הפרצה בסין שמאפשרת לאיראן לעקוף סנקציות",
+      "titles": {
+        "he": "חשד בישראל: הפרצה בסין שמאפשרת לאיראן לעקוף סנקציות",
+        "en": "suspected in Israel: the outbreak in China that enables Iran to bypass sanctions"
+      },
+      "source_id": "globes",
+      "family": "globes",
+      "section": "economy",
+      "source_language": "he",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001569693",
+      "published_at": "2026-12-31T03:29:00Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "15597ced56712320c9e2",
+      "title": "התיק שקרס והמינוף: כך פספס שאול אלוביץ' מיליארדים בבזק ובאנלייט",
+      "titles": {
+        "he": "התיק שקרס והמינוף: כך פספס שאול אלוביץ' מיליארדים בבזק ובאנלייט",
+        "en": "The false and fake case: Saul Alovitch missed billions in flash and analytics."
+      },
+      "source_id": "globes",
+      "family": "globes",
+      "section": "economy",
+      "source_language": "he",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001569708",
+      "published_at": "2026-12-31T03:28:00Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "a7c0b1a830f30367eaae",
+      "title": "איך שיקולי מס משפיעים על רכישת דירה לילדים ועוד שבעה פסקי דין שכדאי להכיר",
+      "titles": {
+        "he": "איך שיקולי מס משפיעים על רכישת דירה לילדים ועוד שבעה פסקי דין שכדאי להכיר",
+        "en": "How tax considerations affect the purchase of an apartment for children and seven more judgments you should know"
+      },
+      "source_id": "globes",
+      "family": "globes",
+      "section": "economy",
+      "source_language": "he",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001569510",
+      "published_at": "2026-12-31T03:26:00Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "f1183a928ff201502b38",
+      "title": "נערכים לביטול הפטור ממס: משכירי דירות מכניסים סעיפים חדשים לחוזה",
+      "titles": {
+        "he": "נערכים לביטול הפטור ממס: משכירי דירות מכניסים סעיפים חדשים לחוזה",
+        "en": "The cancellation of the exemption from tax: apartment renters bring new clauses to the contract"
+      },
+      "source_id": "globes",
+      "family": "globes",
+      "section": "economy",
+      "source_language": "he",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001569676",
+      "published_at": "2026-12-31T03:25:00Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "6888af705dd3ed35dd32",
+      "title": "סופות במקום זיקוקים: בוטלו חגיגות השנה החדשה בלוס אנג'לס",
+      "titles": {
+        "he": "סופות במקום זיקוקים: בוטלו חגיגות השנה החדשה בלוס אנג'לס",
+        "en": "Terminals instead of fireworks: New Year celebrations in Los Angeles were cancelled."
+      },
+      "source_id": "ynet",
+      "family": "yedioth",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.ynet.co.il/news/article/hy11mysxm7x",
+      "published_at": "2026-12-31T03:20:04Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "a7432db61293d264427d",
+      "title": "ברית המשרתים עוד תקום",
+      "titles": {
+        "he": "ברית המשרתים עוד תקום",
+        "en": "The servant's covenant will rise."
+      },
+      "source_id": "ynet",
+      "family": "yedioth",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.ynet.co.il/news/article/r1zqw5fgxe",
+      "published_at": "2026-12-31T03:17:00Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "260fe46c424d7349ea92",
+      "title": "‘Death to Arabs’: Joint List takes Teddy Stadium chants to FIFA",
+      "titles": {
+        "en": "‘Death to Arabs’: Joint List takes Teddy Stadium chants to FIFA",
+        "he": "\"מוות לערבים\": הרשימה המשותפת לוקחת את מזמורי האצטדיון של טדי ל-FIFA"
+      },
+      "source_id": "inn-en",
+      "family": "arutz7",
+      "section": "diaspora",
+      "source_language": "en",
+      "url": "https://www.israelnationalnews.com/flashes/702080",
+      "published_at": "2026-12-31T03:09:27Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "a3d621a29eeaf4eb4de2",
+      "title": "US intelligence reveals limited IRGC presence in Cuba",
+      "titles": {
+        "en": "US intelligence reveals limited IRGC presence in Cuba",
+        "he": "המודיעין האמריקאי חושף נוכחות מוגבלת של IRGC בקובה"
+      },
+      "source_id": "inn-en",
+      "family": "arutz7",
+      "section": "diaspora",
+      "source_language": "en",
+      "url": "https://www.israelnationalnews.com/flashes/702079",
+      "published_at": "2026-12-31T02:51:16Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "327b8986c3acb511d9cd",
+      "title": "Podcast | Shifrah & Puah: Profiles in courage",
+      "titles": {
+        "en": "Podcast | Shifrah & Puah: Profiles in courage"
+      },
+      "source_id": "inn-en",
+      "family": "arutz7",
+      "section": "diaspora",
+      "source_language": "en",
+      "url": "https://www.israelnationalnews.com/flashes/702078",
+      "published_at": "2026-12-31T02:32:29Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {},
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "99cb94e1f8d2b4b900c0",
+      "title": "UAE to prosecute Flydubai co-pilot accused of targeting Israel",
+      "titles": {
+        "en": "UAE to prosecute Flydubai co-pilot accused of targeting Israel",
+        "he": "איחוד האמירויות להעמיד לדין טייס משותף של Flydubai מואשם בתקיפת ישראל"
+      },
+      "source_id": "inn-en",
+      "family": "arutz7",
+      "section": "diaspora",
+      "source_language": "en",
+      "url": "https://www.israelnationalnews.com/flashes/702077",
+      "published_at": "2026-12-31T02:17:08Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "bdcf7f8bdca5e33e1e35",
+      "title": "בדרך לסוף עידן הבנזין? המהלך הדרמטי של סין",
+      "titles": {
+        "he": "בדרך לסוף עידן הבנזין? המהלך הדרמטי של סין",
+        "en": "On the way to the end of the gasoline era?"
+      },
+      "source_id": "now14",
+      "family": "now14",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.c14.co.il/article/2004483",
+      "published_at": "2026-12-31T02:00:00Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "b39b86a46d44e92ca256",
+      "title": "הביסה את פרארי: המרצדס האגדית יוצאת למכירה בסכום מטורף",
+      "titles": {
+        "he": "הביסה את פרארי: המרצדס האגדית יוצאת למכירה בסכום מטורף",
+        "en": "Previous PostPrevious Ferrari: The legendary Mercedes Is For Sale in a Crazy amount"
+      },
+      "source_id": "now14",
+      "family": "now14",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.c14.co.il/article/2004481",
+      "published_at": "2026-12-31T02:00:00Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "cb6f96baa785ff58f488",
+      "title": "הסוד המדאיג שמאחורי ההצלחה הסינית בשוק הרכב",
+      "titles": {
+        "he": "הסוד המדאיג שמאחורי ההצלחה הסינית בשוק הרכב",
+        "en": "The Secret Behind Chinese Success in the Car Market"
+      },
+      "source_id": "now14",
+      "family": "now14",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.c14.co.il/article/2004480",
+      "published_at": "2026-12-31T02:00:00Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "ab11ff6950f2cf3b58d0",
+      "title": "ריססו את הצמח בקוטל עשבים - והתגובה הפתיעה את כולם",
+      "titles": {
+        "he": "ריססו את הצמח בקוטל עשבים - והתגובה הפתיעה את כולם",
+        "en": "Removing the plant in a herbic car – and the reaction surprised everyone."
+      },
+      "source_id": "now14",
+      "family": "now14",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.c14.co.il/article/2004477",
+      "published_at": "2026-12-31T02:00:00Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "92307082052c0a1e1218",
+      "title": "הערכת ה-CIA סותרת את טראמפ: איום ישיר מקובה? \"לכטב\"מים אין יכולת להגיע\"",
+      "titles": {
+        "he": "הערכת ה-CIA סותרת את טראמפ: איום ישיר מקובה? \"לכטב\"מים אין יכולת להגיע\"",
+        "en": "The CIA's assessment contradicts Trump: A direct threat from Cuba? \"The U.S. has no capacity to reach\""
+      },
+      "source_id": "ynet",
+      "family": "yedioth",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.ynet.co.il/news/article/hjr008mqfxx",
+      "published_at": "2026-12-31T01:41:24Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "67d3a03f86fb6a9ee511",
+      "title": "NIS 236,000 transferred after murder: A Bat Yam pharmacist linked to professor's death in Bulgaria",
+      "titles": {
+        "en": "NIS 236,000 transferred after murder: A Bat Yam pharmacist linked to professor's death in Bulgaria",
+        "he": "236,000 ש\"ח הועברו לאחר הרצח: אבת ים הרוקח הקשור למוות של פרופסור בבולגריה"
+      },
+      "source_id": "jpost",
+      "family": "jpost",
+      "section": "israel",
+      "source_language": "en",
+      "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919884",
+      "published_at": "2026-12-31T01:00:52Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "f388ed66410b3ef0294f",
+      "title": "Погода в Израиле на четверг, 31 декабря",
+      "titles": {
+        "ru": "Погода в Израиле на четверг, 31 декабря",
+        "en": "Weather in Israel on Thursday, December 31",
+        "he": "מזג האוויר בישראל ביום חמישי, 31 בדצמבר"
+      },
+      "source_id": "channel9",
+      "family": "channel9",
+      "section": "israel",
+      "source_language": "ru",
+      "url": "https://www.9tv.co.il/item/320905",
+      "published_at": "2026-12-31T00:44:13Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine",
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "002250a2a369bb123af3",
+      "title": "Lapid instructs Miami consul not to assist MKs, families without approval",
+      "titles": {
+        "en": "Lapid instructs Miami consul not to assist MKs, families without approval",
+        "he": "לפיד מורה לקונסול מיאמי לא לסייע לחכ\"כים, משפחות ללא אישור"
+      },
+      "source_id": "jpost",
+      "family": "jpost",
+      "section": "israel",
+      "source_language": "en",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919883",
+      "published_at": "2026-12-31T00:07:12Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "a6a0db7d4e02a3da400e",
+      "title": "In snub, Schumer excludes El-Sayed from Senate Foreign Relations Committee",
+      "titles": {
+        "en": "In snub, Schumer excludes El-Sayed from Senate Foreign Relations Committee",
+        "he": "ב-Sotub, Schumer שולל את אל-אמר מועדת יחסי החוץ של הסנאט"
+      },
+      "source_id": "jta",
+      "family": "jta",
+      "section": "diaspora",
+      "source_language": "en",
+      "url": "https://www.jta.org/2026/12/30/politics/in-snub-schumer-excludes-el-sayed-from-senate-foreign-relations-committee",
+      "published_at": "2026-12-31T00:05:08Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "076dbbffe67f1246d3ff",
+      "title": "דרמה בקונגרס היהודי העולמי: הנשיא פורש לאחר כ-20 שנה, מאבק ירושה פרץ בארגון",
+      "titles": {
+        "he": "דרמה בקונגרס היהודי העולמי: הנשיא פורש לאחר כ-20 שנה, מאבק ירושה פרץ בארגון",
+        "en": "Drama in the World Jewish Congress: President retires after 20 years, an inheritance struggle broke into an organization."
+      },
+      "source_id": "ynet",
+      "family": "yedioth",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.ynet.co.il/news/article/byjllymzql",
+      "published_at": "2026-12-30T22:49:27Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "d3d4c2759d0240a87fa7",
+      "title": "\"Миру нужна сильная ООН\": Гутерриш распрощался с Нью-Йорком",
+      "titles": {
+        "ru": "\"Миру нужна сильная ООН\": Гутерриш распрощался с Нью-Йорком",
+        "en": "\"The world needs a strong UN\": Guterres says goodbye to New York",
+        "he": "\"העולם זקוק לאו\"ם חזק\", אומר גוטרס לניו יורק."
+      },
+      "source_id": "channel9",
+      "family": "channel9",
+      "section": "israel",
+      "source_language": "ru",
+      "url": "https://www.9tv.co.il/item/320904",
+      "published_at": "2026-12-30T22:46:05Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine",
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "7e29be8c0544a8a251f3",
+      "title": "קשיש נספה בשריפה בדירה באשדוד",
+      "titles": {
+        "he": "קשיש נספה בשריפה בדירה באשדוד",
+        "en": "An elderly man was exposed in a fire in the apartment."
+      },
+      "source_id": "ynet",
+      "family": "yedioth",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.ynet.co.il/news/article/bjcf4emgql",
+      "published_at": "2026-12-30T22:43:49Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "5d1180e1d07f4bb65fb7",
+      "title": "פוטין איים להשמיד לו לוויינים: \"כך הפך אילון מאסק למעצמת-על של איש אחד\"",
+      "titles": {
+        "he": "פוטין איים להשמיד לו לוויינים: \"כך הפך אילון מאסק למעצמת-על של איש אחד\"",
+        "en": "Putin threatened to destroy him with satellites: \"This is how Musk became a superpower of one man.\""
+      },
+      "source_id": "ynet",
+      "family": "yedioth",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.ynet.co.il/news/article/hkpb1117z7x",
+      "published_at": "2026-12-30T22:31:40Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "47a54249e7260fcac93c",
+      "title": "כוננות גבוהה בישראל: טראמפ כינס דיון על איראן ושוקל לתקוף בימים הקרובים",
+      "titles": {
+        "he": "כוננות גבוהה בישראל: טראמפ כינס דיון על איראן ושוקל לתקוף בימים הקרובים",
+        "en": "High alert in Israel: Trump convenes a debate on Iran and is easy to attack in the coming days"
+      },
+      "source_id": "ynet",
+      "family": "yedioth",
+      "section": "security",
+      "source_language": "he",
+      "url": "https://www.ynet.co.il/news/article/hkze36zgql",
+      "published_at": "2026-12-30T22:28:49Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "0c62010e489701f53516",
+      "title": "בלבנון טוענים שלא היה נשק על האוטובוס שהותקף בצפון המדינה; \"2 סורים נעצרו\"",
+      "titles": {
+        "he": "בלבנון טוענים שלא היה נשק על האוטובוס שהותקף בצפון המדינה; \"2 סורים נעצרו\"",
+        "en": "Lebanon says there was no weapon on the bus attacked in the north of the country; “2 Syrians were arrested.”"
+      },
+      "source_id": "ynet",
+      "family": "yedioth",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.ynet.co.il/news/article/h1zx9afmme",
+      "published_at": "2026-12-30T22:18:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "483e07ce528cb57afc41",
+      "title": "אני התאמצתי להבין את הכאב שלכם, עכשיו תורכם",
+      "titles": {
+        "he": "אני התאמצתי להבין את הכאב שלכם, עכשיו תורכם",
+        "en": "I’ve been trying to understand your pain, now your turn."
+      },
+      "source_id": "ynet",
+      "family": "yedioth",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.ynet.co.il/news/article/yokra15007262",
+      "published_at": "2026-12-30T22:03:00Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "3aba60f3f59a3c23f2d6",
+      "title": "מאבק ברמה של הטרלה לאומית",
+      "titles": {
+        "he": "מאבק ברמה של הטרלה לאומית",
+        "en": "A Struggle at the Level of National Traction"
+      },
+      "source_id": "ynet",
+      "family": "yedioth",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.ynet.co.il/news/article/yokra15007427",
+      "published_at": "2026-12-30T22:03:00Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "735935e7d0cbf298275e",
+      "title": "התחלה טובה לשרת האוצר",
+      "titles": {
+        "he": "התחלה טובה לשרת האוצר",
+        "en": "Good start to the Treasurer."
+      },
+      "source_id": "ynet",
+      "family": "yedioth",
+      "section": "israel",
+      "source_language": "he",
+      "url": "https://www.ynet.co.il/news/article/yokra15007434",
+      "published_at": "2026-12-30T22:03:00Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
+      "id": "06028891b6268a565715",
+      "title": "New York Jewish leaders reflect on a year of Mayor Mamdani",
+      "titles": {
+        "en": "New York Jewish leaders reflect on a year of Mayor Mamdani",
+        "he": "מנהיגים יהודיים בניו יורק משקפים שנה של ראש העיר מאמנדאני"
+      },
+      "source_id": "jta",
+      "family": "jta",
+      "section": "diaspora",
+      "source_language": "en",
+      "url": "https://www.jta.org/2026/12/30/ny/new-york-jewish-leaders-reflect-on-a-year-of-mayor-mamdani",
+      "published_at": "2026-12-30T22:00:00Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
     {
       "id": "369655cc8a62e90190c5",
       "title": "IDF dismantles Hezbollah underground terror shaft built near a mosque in southern Lebanon",
@@ -24,26 +1192,6 @@
       "provenance": "publisher_feed"
     },
     {
-      "id": "5d1180e1d07f4bb65fb7",
-      "title": "פוטין איים להשמיד לו לוויינים: \"כך הפך אילון מאסק למעצמת-על של איש אחד\"",
-      "titles": {
-        "he": "פוטין איים להשמיד לו לוויינים: \"כך הפך אילון מאסק למעצמת-על של איש אחד\"",
-        "en": "Putin threatened to destroy him with satellites: \"This is how Musk became a superpower of one man.\""
-      },
-      "source_id": "ynet",
-      "family": "yedioth",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.ynet.co.il/news/article/hkpb1117z7x",
-      "published_at": "2026-12-30T21:56:11Z",
-      "observed_at": "2026-12-30T22:04:09Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
       "id": "36270750ed4f8892a524",
       "title": "Body of 22-year-old Israeli woman killed in ATV accident in Georgia released",
       "titles": {
@@ -56,7 +1204,7 @@
       "source_language": "en",
       "url": "https://www.jpost.com/israel-news/article-919880",
       "published_at": "2026-12-30T21:54:23Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -137,7 +1285,7 @@
       "source_language": "ru",
       "url": "https://www.9tv.co.il/item/320901",
       "published_at": "2026-12-30T21:33:41Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "en": "machine",
@@ -147,10 +1295,10 @@
     },
     {
       "id": "851187ef370b157bc05a",
-      "title": "What is administrative detention and why is Israel using it against settlers?",
+      "title": "What is administrative detention and why is Israel using it for settler extremists?",
       "titles": {
-        "en": "What is administrative detention and why is Israel using it against settlers?",
-        "he": "מהו מעצר מינהלי ומדוע ישראל משתמשת בו נגד מתנחלים?"
+        "en": "What is administrative detention and why is Israel using it for settler extremists?",
+        "he": "מהו מעצר מינהלי ומדוע ישראל משתמשת בו למען קיצונים מתנחלים?"
       },
       "source_id": "jta",
       "family": "jta",
@@ -158,7 +1306,7 @@
       "source_language": "en",
       "url": "https://www.jta.org/2026/12/30/israel/what-is-administrative-detention-and-why-is-israel-using-it-against-settlers",
       "published_at": "2026-12-30T21:30:35Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -182,26 +1330,6 @@
       "type": "news",
       "translation": {
         "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "7e29be8c0544a8a251f3",
-      "title": "קשיש נספה בשריפה בדירה באשדוד",
-      "titles": {
-        "he": "קשיש נספה בשריפה בדירה באשדוד",
-        "en": "An elderly man was exposed in a fire in the apartment."
-      },
-      "source_id": "ynet",
-      "family": "yedioth",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.ynet.co.il/news/article/bjcf4emgql",
-      "published_at": "2026-12-30T21:26:25Z",
-      "observed_at": "2026-12-30T22:04:09Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
       },
       "provenance": "publisher_feed"
     },
@@ -299,7 +1427,7 @@
       "source_language": "ru",
       "url": "https://www.9tv.co.il/item/320900",
       "published_at": "2026-12-30T21:09:01Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "en": "machine",
@@ -320,27 +1448,7 @@
       "source_language": "he",
       "url": "https://www.globes.co.il/news/article.aspx?did=1001569598",
       "published_at": "2026-12-30T21:05:00Z",
-      "observed_at": "2026-12-30T22:04:09Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "076dbbffe67f1246d3ff",
-      "title": "דרמה בקונגרס היהודי העולמי: הנשיא פורש לאחר כ-20 שנה, מאבק ירושה פרץ בארגון",
-      "titles": {
-        "he": "דרמה בקונגרס היהודי העולמי: הנשיא פורש לאחר כ-20 שנה, מאבק ירושה פרץ בארגון",
-        "en": "Drama in the World Jewish Congress: President retires after 20 years, an inheritance struggle broke into an organization."
-      },
-      "source_id": "ynet",
-      "family": "yedioth",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.ynet.co.il/news/article/byjllymzql",
-      "published_at": "2026-12-30T21:02:18Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -360,7 +1468,7 @@
       "source_language": "en",
       "url": "https://www.jta.org/2026/12/30/global/ron-lauder-is-stepping-down-as-president-of-the-world-jewish-congress",
       "published_at": "2026-12-30T20:55:34Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -445,6 +1553,28 @@
       "provenance": "publisher_feed"
     },
     {
+      "id": "312aa6daf8edf0864ca6",
+      "title": "Ноа, обнаружившая телефон военной прокурорши, не получит желанные 220 тысяч шекелей",
+      "titles": {
+        "ru": "Ноа, обнаружившая телефон военной прокурорши, не получит желанные 220 тысяч шекелей",
+        "en": "Noah, who found the phone of a military prosecutor, will not receive the desired 220 thousand shekels",
+        "he": "נח, שמצא את הטלפון של תובע צבאי, לא יקבל 220 אלף שקלים."
+      },
+      "source_id": "channel9",
+      "family": "channel9",
+      "section": "israel",
+      "source_language": "ru",
+      "url": "https://www.9tv.co.il/item/320903",
+      "published_at": "2026-12-30T20:30:58Z",
+      "observed_at": "2026-12-31T06:12:29Z",
+      "type": "news",
+      "translation": {
+        "en": "machine",
+        "he": "machine"
+      },
+      "provenance": "publisher_feed"
+    },
+    {
       "id": "37c018c67f2d7c936b0c",
       "title": "בישראל חוששים ממהלך מפתיע | טראמפ מכנס דיון מיוחד לגבי איראן",
       "titles": {
@@ -485,31 +1615,11 @@
       "provenance": "publisher_feed"
     },
     {
-      "id": "47a54249e7260fcac93c",
-      "title": "כוננות גבוהה בישראל: טראמפ מכנס דיון על איראן ושוקל לתקוף בימים הקרובים",
-      "titles": {
-        "he": "כוננות גבוהה בישראל: טראמפ מכנס דיון על איראן ושוקל לתקוף בימים הקרובים",
-        "en": "High alert in Israel: Trump convenes a debate on Iran and is easy to attack in the coming days"
-      },
-      "source_id": "ynet",
-      "family": "yedioth",
-      "section": "security",
-      "source_language": "he",
-      "url": "https://www.ynet.co.il/news/article/hkze36zgql",
-      "published_at": "2026-12-30T20:19:13Z",
-      "observed_at": "2026-12-30T22:04:09Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
       "id": "c7900e96ef42561cf8e5",
-      "title": "Jewish violence against West Bank Palestinians is terrorism, Supreme Court Pres. Amit declares",
+      "title": "High Court urges use of Counter-Terrorism Law to combat Jewish terrorism in West Bank",
       "titles": {
-        "en": "Jewish violence against West Bank Palestinians is terrorism, Supreme Court Pres. Amit declares",
-        "he": "אלימות יהודית נגד פלסטינים בגדה המערבית היא טרור, בית המשפט העליון. עמית מכריז"
+        "en": "High Court urges use of Counter-Terrorism Law to combat Jewish terrorism in West Bank",
+        "he": "בית המשפט העליון קורא להשתמש בחוק נגד הטרור כדי להילחם בטרור היהודי בגדה המערבית"
       },
       "source_id": "jpost",
       "family": "jpost",
@@ -517,7 +1627,7 @@
       "source_language": "en",
       "url": "https://www.jpost.com/israel-news/article-919877",
       "published_at": "2026-12-30T20:15:53Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -597,7 +1707,7 @@
       "source_language": "en",
       "url": "https://www.jpost.com/israel-news/article-919875",
       "published_at": "2026-12-30T20:00:58Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -658,7 +1768,7 @@
       "source_language": "ru",
       "url": "https://www.9tv.co.il/item/320899",
       "published_at": "2026-12-30T19:49:55Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "en": "machine",
@@ -720,7 +1830,7 @@
       "source_language": "ru",
       "url": "https://www.9tv.co.il/item/320898",
       "published_at": "2026-12-30T19:42:39Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "en": "machine",
@@ -822,7 +1932,7 @@
       "source_language": "ru",
       "url": "https://www.9tv.co.il/item/320897",
       "published_at": "2026-12-30T19:23:36Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "en": "machine",
@@ -882,7 +1992,7 @@
       "source_language": "en",
       "url": "https://www.jpost.com/israel-news/culture/article-919872",
       "published_at": "2026-12-30T19:06:01Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {},
       "provenance": "publisher_feed"
@@ -900,7 +2010,7 @@
       "source_language": "he",
       "url": "https://www.globes.co.il/news/article.aspx?did=1001569710",
       "published_at": "2026-12-30T19:01:00Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -940,30 +2050,10 @@
       "source_language": "en",
       "url": "https://www.jpost.com/israel-news/culture/article-919871",
       "published_at": "2026-12-30T18:51:48Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "0c62010e489701f53516",
-      "title": "בלבנון טוענים שלא היה נשק על האוטובוס שהותקף בצפון המדינה; \"2 סורים נעצרו\"",
-      "titles": {
-        "he": "בלבנון טוענים שלא היה נשק על האוטובוס שהותקף בצפון המדינה; \"2 סורים נעצרו\"",
-        "en": "Lebanon says there was no weapon on the bus attacked in the north of the country; “2 Syrians were arrested.”"
-      },
-      "source_id": "ynet",
-      "family": "yedioth",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.ynet.co.il/news/article/h1zx9afmme",
-      "published_at": "2026-12-30T18:47:17Z",
-      "observed_at": "2026-12-30T22:04:09Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
       },
       "provenance": "publisher_feed"
     },
@@ -980,7 +2070,7 @@
       "source_language": "en",
       "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919870",
       "published_at": "2026-12-30T18:46:06Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -1081,7 +2171,7 @@
       "source_language": "ru",
       "url": "https://www.9tv.co.il/item/320896",
       "published_at": "2026-12-30T18:34:59Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "en": "machine",
@@ -1122,7 +2212,7 @@
       "source_language": "en",
       "url": "https://www.jpost.com/israel-news/culture/article-919867",
       "published_at": "2026-12-30T18:31:47Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -1142,7 +2232,7 @@
       "source_language": "en",
       "url": "https://www.jpost.com/israel-news/article-919865",
       "published_at": "2026-12-30T18:29:22Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -1162,7 +2252,7 @@
       "source_language": "en",
       "url": "https://www.jpost.com/israel-news/defense-news/article-919845",
       "published_at": "2026-12-30T18:25:45Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -1182,7 +2272,7 @@
       "source_language": "en",
       "url": "https://www.jpost.com/israel-news/defense-news/article-919859",
       "published_at": "2026-12-30T18:24:09Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -1243,7 +2333,7 @@
       "source_language": "ru",
       "url": "https://www.9tv.co.il/item/320894",
       "published_at": "2026-12-30T18:02:10Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "en": "machine",
@@ -1264,7 +2354,7 @@
       "source_language": "he",
       "url": "https://www.globes.co.il/news/article.aspx?did=1001569733",
       "published_at": "2026-12-30T17:59:00Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -1284,7 +2374,7 @@
       "source_language": "he",
       "url": "https://www.globes.co.il/news/article.aspx?did=1001569679",
       "published_at": "2026-12-30T17:58:00Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -2015,7 +3105,7 @@
       "source_language": "he",
       "url": "https://www.globes.co.il/news/article.aspx?did=1001569667",
       "published_at": "2026-12-30T15:38:00Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -2439,7 +3529,7 @@
       "source_language": "en",
       "url": "https://www.jta.org/2026/12/30/united-states/texas-comptroller-directs-the-state-to-stop-purchasing-israel-bonds",
       "published_at": "2026-12-30T15:02:09Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -2459,7 +3549,7 @@
       "source_language": "en",
       "url": "https://www.jta.org/2026/12/30/culture/the-jewish-word-of-the-year-is-yiddish-for-freckles",
       "published_at": "2026-12-30T15:00:00Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -3569,7 +4659,7 @@
       "source_language": "en",
       "url": "https://www.jta.org/2026/12/30/israel/israels-attorney-general-says-chanting-death-to-arabs-violates-law",
       "published_at": "2026-12-30T12:08:50Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -3609,7 +4699,7 @@
       "source_language": "he",
       "url": "https://www.globes.co.il/news/article.aspx?did=1001569637",
       "published_at": "2026-12-30T12:00:00Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "en": "machine"
@@ -3999,7 +5089,7 @@
       "source_language": "en",
       "url": "https://www.jta.org/2026/12/30/global/should-jews-in-germany-pack-their-bags",
       "published_at": "2026-12-30T10:04:27Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -4019,7 +5109,7 @@
       "source_language": "en",
       "url": "https://www.jta.org/2026/12/30/united-states/8-fascinating-jewish-news-stories-from-2026-that-you-might-have-missed",
       "published_at": "2026-12-30T10:00:00Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -5427,7 +6517,7 @@
       "source_language": "en",
       "url": "https://www.jpost.com/judaism/article-919761",
       "published_at": "2026-12-30T01:30:41Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -5589,7 +6679,7 @@
       "source_language": "en",
       "url": "https://www.jta.org/2026/12/29/israel/us-democrats-accuse-israel-of-unlawfully-detaining-a-palestinian-american",
       "published_at": "2026-12-29T22:57:38Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -5689,7 +6779,7 @@
       "source_language": "en",
       "url": "https://www.jta.org/2026/12/29/ny/israels-youngest-knesset-representative-has-new-york-roots",
       "published_at": "2026-12-29T22:30:00Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "news",
       "translation": {
         "he": "machine"
@@ -6155,1092 +7245,6 @@
         "en": "machine"
       },
       "provenance": "publisher_feed"
-    },
-    {
-      "id": "612ed45ea5ad63219c45",
-      "title": "המחשב הנייד בדרך החוצה? האפליקציה שמריצה תוכנות Windows בטלפון",
-      "titles": {
-        "he": "המחשב הנייד בדרך החוצה? האפליקציה שמריצה תוכנות Windows בטלפון",
-        "en": "Is your laptop running Windows software on the phone?"
-      },
-      "source_id": "arutz7",
-      "family": "arutz7",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.inn.co.il/news/714510",
-      "published_at": "2026-12-29T21:20:56Z",
-      "observed_at": "2026-12-29T22:13:15Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "4624b4a7ad88290eab66",
-      "title": "אחרי חודשים של מאבק בבנק לאומי: ערוץ 14 פרסם התנצלות",
-      "titles": {
-        "he": "אחרי חודשים של מאבק בבנק לאומי: ערוץ 14 פרסם התנצלות",
-        "en": "After months of fighting the National Bank: Channel 14 apologises."
-      },
-      "source_id": "arutz7",
-      "family": "arutz7",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.inn.co.il/news/714512",
-      "published_at": "2026-12-29T21:19:00Z",
-      "observed_at": "2026-12-29T22:13:15Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "61b508a0585aed75bc86",
-      "title": "דרמה בשידור: מתמודדת \"הכוכב הבא\" גילחה את ראשה על הבמה",
-      "titles": {
-        "he": "דרמה בשידור: מתמודדת \"הכוכב הבא\" גילחה את ראשה על הבמה",
-        "en": "Drama: The Next Star contested her head on stage"
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/culture/tv/article/22171654",
-      "published_at": "2026-12-29T21:06:14Z",
-      "observed_at": "2026-12-29T22:13:15Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "76fcd33917c6c7fad216",
-      "title": "\"תומך טרור מתועב\": סערה בעקבות מינוי יועץ התקשורת של נמרוד שפר",
-      "titles": {
-        "he": "\"תומך טרור מתועב\": סערה בעקבות מינוי יועץ התקשורת של נמרוד שפר",
-        "en": "\"Abominable terrorist supporter\": a storm following the appointment of the Nimrod media advisor Shaffer"
-      },
-      "source_id": "arutz7",
-      "family": "arutz7",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.inn.co.il/news/714511",
-      "published_at": "2026-12-29T21:06:00Z",
-      "observed_at": "2026-12-29T22:13:15Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "ce7180122a2edc361475",
-      "title": "Terrorist who crossed yellow line eliminated in northern Gaza",
-      "titles": {
-        "en": "Terrorist who crossed yellow line eliminated in northern Gaza",
-        "he": "הטרור שחצה את הקו הצהוב בצפון עזה"
-      },
-      "source_id": "inn-en",
-      "family": "arutz7",
-      "section": "diaspora",
-      "source_language": "en",
-      "url": "https://www.israelnationalnews.com/flashes/701940",
-      "published_at": "2026-12-29T20:57:03Z",
-      "observed_at": "2026-12-29T22:13:15Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "c9be151ec6456616fea8",
-      "title": "עוד תקיפה באיראן תהיה הצלחה מבצעית שתוביל שוב לכישלון",
-      "titles": {
-        "he": "עוד תקיפה באיראן תהיה הצלחה מבצעית שתוביל שוב לכישלון",
-        "en": "Another attack in Iran will be an operational success that will lead to failure again."
-      },
-      "source_id": "ynet",
-      "family": "yedioth",
-      "section": "security",
-      "source_language": "he",
-      "url": "https://www.ynet.co.il/news/article/sjqgtcwgqx",
-      "published_at": "2026-12-29T20:56:49Z",
-      "observed_at": "2026-12-29T22:13:15Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "f805e8c8d5b935bba2d0",
-      "title": "תקרית חריגה בעזה: מסוק של חיל האוויר חיסל מחבל חמאס שהתקרב לקו הצהוב",
-      "titles": {
-        "he": "תקרית חריגה בעזה: מסוק של חיל האוויר חיסל מחבל חמאס שהתקרב לקו הצהוב",
-        "en": "An unusual incident in Gaza: a helicopter by the Air Force eliminated a Hamas terrorist approaching the Yellow Line."
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/news/defense/article/22171549",
-      "published_at": "2026-12-29T20:55:26Z",
-      "observed_at": "2026-12-29T22:13:15Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "acaf15df35505a90619e",
-      "title": "Haredi man stabbed in the back on Bnei Brak street, Shin Bet joins investigation - report",
-      "titles": {
-        "en": "Haredi man stabbed in the back on Bnei Brak street, Shin Bet joins investigation - report",
-        "he": "האיש החרדי נדקר בגב ברחוב בני ברק, שין בי מצטרף לחקירה - דו\"ח"
-      },
-      "source_id": "jpost",
-      "family": "jpost",
-      "section": "israel",
-      "source_language": "en",
-      "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919744",
-      "published_at": "2026-12-29T20:44:45Z",
-      "observed_at": "2026-12-30T06:13:14Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "1cfa24e956e4ab4e8366",
-      "title": "הפועל תל אביב נגד מכבי תל אביב: פיני גרשון ועפר \"ג'ובה\" גרוס מסכמים",
-      "titles": {
-        "he": "הפועל תל אביב נגד מכבי תל אביב: פיני גרשון ועפר \"ג'ובה\" גרוס מסכמים",
-        "en": "The Tel Aviv Act Against the Maccabi of Tel Aviv: Finan Grail and dirt \"Joova\" Gross from agreements"
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22168714",
-      "published_at": "2026-12-29T20:44:41Z",
-      "observed_at": "2026-12-29T21:35:10Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "37ecda8c771fd55bf5f2",
-      "title": "Yossi Yehoshua warns IDF is falling apart",
-      "titles": {
-        "en": "Yossi Yehoshua warns IDF is falling apart",
-        "he": "יוסי יהושע מזהיר כי צה\"ל מתפרק"
-      },
-      "source_id": "inn-en",
-      "family": "arutz7",
-      "section": "diaspora",
-      "source_language": "en",
-      "url": "https://www.israelnationalnews.com/flashes/701939",
-      "published_at": "2026-12-29T20:39:09Z",
-      "observed_at": "2026-12-29T22:13:15Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "712a19488288b21249a0",
-      "title": "יום שני ברציפות של ירידות בוול סטריט, מניות השבבים הכבידו על הנאסד\"ק",
-      "titles": {
-        "he": "יום שני ברציפות של ירידות בוול סטריט, מניות השבבים הכבידו על הנאסד\"ק",
-        "en": "Monday in a row of downs on Wall Street, the chip stocks have been deposited on Nasdaq."
-      },
-      "source_id": "globes",
-      "family": "globes",
-      "section": "economy",
-      "source_language": "he",
-      "url": "https://www.globes.co.il/news/article.aspx?did=1001569350",
-      "published_at": "2026-12-29T20:37:00Z",
-      "observed_at": "2026-12-29T22:13:15Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "2b61da01a18a6846c995",
-      "title": "תפסיקו להתעלם ממנו: הפריט שאתם שוכחים כששואבים את הבית",
-      "titles": {
-        "he": "תפסיקו להתעלם ממנו: הפריט שאתם שוכחים כששואבים את הבית",
-        "en": "Stop ignoring it: the item you forget when you fill your house."
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/lifestyle/design/article/22171260",
-      "published_at": "2026-12-29T20:32:12Z",
-      "observed_at": "2026-12-29T21:35:10Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "c5bdf9a9f309b1b69811",
-      "title": "יוסי יהושוע: \"הצבא מתפרק מול העיניים\"",
-      "titles": {
-        "he": "יוסי יהושוע: \"הצבא מתפרק מול העיניים\"",
-        "en": "Yossi Yusuf: \"The army is falling in front of the eyes.\""
-      },
-      "source_id": "arutz7",
-      "family": "arutz7",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.inn.co.il/news/714509",
-      "published_at": "2026-12-29T20:32:00Z",
-      "observed_at": "2026-12-29T22:13:15Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "87a7f688b15365ae6503",
-      "title": "'She died before her husband's eyes': Family of Israeli killed in Georgia seeks answers",
-      "titles": {
-        "en": "'She died before her husband's eyes': Family of Israeli killed in Georgia seeks answers",
-        "he": "\"היא מתה לפני עיניה של בעלה\": משפחה ישראלית שנהרגה בגאורגיה מבקשת תשובות"
-      },
-      "source_id": "jpost",
-      "family": "jpost",
-      "section": "israel",
-      "source_language": "en",
-      "url": "https://www.jpost.com/israel-news/article-919745",
-      "published_at": "2026-12-29T20:31:15Z",
-      "observed_at": "2026-12-30T06:13:14Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "27cbf84a57c96a316fd5",
-      "title": "Axios: Трамп обдумывает новые удары по Ирану – Вэнс и Алон обсуждают ситуацию",
-      "titles": {
-        "ru": "Axios: Трамп обдумывает новые удары по Ирану – Вэнс и Алон обсуждают ситуацию",
-        "en": "Axios: Trump is considering new strikes on Iran – Vance and Alon discuss the situation",
-        "he": "Axios: טראמפ שוקל התקפות חדשות על איראן - Vance ו-Al אלון"
-      },
-      "source_id": "channel9",
-      "family": "channel9",
-      "section": "israel",
-      "source_language": "ru",
-      "url": "https://www.9tv.co.il/item/320853",
-      "published_at": "2026-12-29T20:27:18Z",
-      "observed_at": "2026-12-30T06:13:14Z",
-      "type": "news",
-      "translation": {
-        "en": "machine",
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "9858276587201345407a",
-      "title": "Negev resident arrested for sexual assault threats against MK Almog Cohen's daughters",
-      "titles": {
-        "en": "Negev resident arrested for sexual assault threats against MK Almog Cohen's daughters",
-        "he": "תושב הנגב נעצר בשל איומים על תקיפה מינית נגד בנות ח\"כ אלמו כהן"
-      },
-      "source_id": "jpost",
-      "family": "jpost",
-      "section": "israel",
-      "source_language": "en",
-      "url": "https://www.jpost.com/israel-news/article-919741",
-      "published_at": "2026-12-29T20:27:04Z",
-      "observed_at": "2026-12-30T06:13:14Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "f194367e1f5b4d90b81e",
-      "title": "היעדים המסתמנים לתקיפה באיראן - והחשש מהסלמה במפרץ",
-      "titles": {
-        "he": "היעדים המסתמנים לתקיפה באיראן - והחשש מהסלמה במפרץ",
-        "en": "The targets marked by an attack on Iran - and the fear of escalation in the Gulf"
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "security",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/news/geopolitics/article/22171224",
-      "published_at": "2026-12-29T20:18:40Z",
-      "observed_at": "2026-12-29T21:35:10Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "c87ec1902c139f57211f",
-      "title": "גנבו לה 260 אלף שקל, ואת התרופות של ילדיה: \"במשטרה הציעו לי לעבור דירה\"",
-      "titles": {
-        "he": "גנבו לה 260 אלף שקל, ואת התרופות של ילדיה: \"במשטרה הציעו לי לעבור דירה\"",
-        "en": "She stole 260 thousand shekels, and her children’s medicines: “In the police they offered me to move into an apartment.”"
-      },
-      "source_id": "ynet",
-      "family": "yedioth",
-      "section": "economy",
-      "source_language": "he",
-      "url": "https://www.ynet.co.il/news/article/r1mxvyzz7e",
-      "published_at": "2026-12-29T20:13:58Z",
-      "observed_at": "2026-12-29T22:13:15Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "c692c9e60f8b1cd83d34",
-      "title": "Yehudit Ravitz, one of Israel’s most beloved singers, turns 70",
-      "titles": {
-        "en": "Yehudit Ravitz, one of Israel’s most beloved singers, turns 70",
-        "he": "יהודיט ראויץ, אחד הזמרים האהובים ביותר של ישראל, הופך 70"
-      },
-      "source_id": "jpost-culture",
-      "family": "jpost",
-      "section": "culture",
-      "source_language": "en",
-      "url": "https://www.jpost.com/israel-news/culture/article-919743",
-      "published_at": "2026-12-29T20:08:01Z",
-      "observed_at": "2026-12-30T22:04:09Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "4961bcbbf1b6b64ca61c",
-      "title": "עשור אחרי הטבח שזעזע את יפן: הוצא להורג \"מעריץ היטלר\" שרצח 19 אנשים עם מוגבלות",
-      "titles": {
-        "he": "עשור אחרי הטבח שזעזע את יפן: הוצא להורג \"מעריץ היטלר\" שרצח 19 אנשים עם מוגבלות",
-        "en": "A decade after the massacre that shocked Japan: executed \"Hitler\" who killed 19 people with disabilities"
-      },
-      "source_id": "ynet",
-      "family": "yedioth",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.ynet.co.il/news/article/hjp6c00bm7l",
-      "published_at": "2026-12-29T20:07:11Z",
-      "observed_at": "2026-12-29T22:13:15Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "76132f9ce1f992c89dbc",
-      "title": "Yossi Taieb's new challenge as Knesset immigration chair",
-      "titles": {
-        "en": "Yossi Taieb's new challenge as Knesset immigration chair",
-        "he": "האתגר החדש של יוסי טאיב ככיסא ההגירה בכנסת"
-      },
-      "source_id": "inn-en",
-      "family": "arutz7",
-      "section": "diaspora",
-      "source_language": "en",
-      "url": "https://www.israelnationalnews.com/flashes/701938",
-      "published_at": "2026-12-29T20:07:08Z",
-      "observed_at": "2026-12-29T22:13:15Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "67d31a64171e8f58eb76",
-      "title": "החלומות שנגדעו: אמילי בת ה-22 נהרגה לעיני בעלה",
-      "titles": {
-        "he": "החלומות שנגדעו: אמילי בת ה-22 נהרגה לעיני בעלה",
-        "en": "Her 22-year-old Emily was killed in her husband’s eyes."
-      },
-      "source_id": "maariv",
-      "family": "maariv",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.maariv.co.il/news/israel/article-1403756",
-      "published_at": "2026-12-29T19:57:22Z",
-      "observed_at": "2026-12-29T21:35:10Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "f868490731055ab0c6ac",
-      "title": "Opposition leaders urge Eisenkot to disclose alleged deals with Ra’am and the Joint List",
-      "titles": {
-        "en": "Opposition leaders urge Eisenkot to disclose alleged deals with Ra’am and the Joint List",
-        "he": "מנהיגי האופוזיציה קוראים לאיזנקוט לחשוף עסקאות לכאורה עם רא'אם והרשימה המשותפת"
-      },
-      "source_id": "inn-en",
-      "family": "arutz7",
-      "section": "diaspora",
-      "source_language": "en",
-      "url": "https://www.israelnationalnews.com/flashes/701937",
-      "published_at": "2026-12-29T19:52:52Z",
-      "observed_at": "2026-12-29T22:13:15Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "8845c90d6f8a655f4a54",
-      "title": "שנה למחאה: איראן ענייה יותר, כועסת לא פחות",
-      "titles": {
-        "he": "שנה למחאה: איראן ענייה יותר, כועסת לא פחות",
-        "en": "A year for protest: Iran is poorer, angry no less"
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "security",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22171447",
-      "published_at": "2026-12-29T19:49:24Z",
-      "observed_at": "2026-12-29T21:35:10Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "ef5d07da63f05b676465",
-      "title": "Hetz Company welcomes new haredi paratroopers",
-      "titles": {
-        "en": "Hetz Company welcomes new haredi paratroopers",
-        "he": "חברת Hetz מקדמת בברכה paratroopers חרדים חדשים"
-      },
-      "source_id": "inn-en",
-      "family": "arutz7",
-      "section": "diaspora",
-      "source_language": "en",
-      "url": "https://www.israelnationalnews.com/flashes/701936",
-      "published_at": "2026-12-29T19:46:52Z",
-      "observed_at": "2026-12-29T22:13:15Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "f624059f5949328b0155",
-      "title": "שבוע אחרי פגישת טראמפ ואיזנקוט: התשובה המסתורית מוושינגטון",
-      "titles": {
-        "he": "שבוע אחרי פגישת טראמפ ואיזנקוט: התשובה המסתורית מוושינגטון",
-        "en": "One week after Trump’s meeting, Louise: The mysterious answer from Washington"
-      },
-      "source_id": "maariv",
-      "family": "maariv",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.maariv.co.il/news/world/article-1403753",
-      "published_at": "2026-12-29T19:46:51Z",
-      "observed_at": "2026-12-29T21:35:10Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "bae75475e67b060c2624",
-      "title": "כבר לא דו\"צ מול טלפרומפטר: האתגר האמיתי של הגרי",
-      "titles": {
-        "he": "כבר לא דו\"צ מול טלפרומפטר: האתגר האמיתי של הגרי",
-        "en": "Not yet a report in front of teleprompter: the real challenge of the tiger."
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/news/politics/article/22171418",
-      "published_at": "2026-12-29T19:46:08Z",
-      "observed_at": "2026-12-29T21:35:10Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "8df33f104e867b670223",
-      "title": "האקר פרץ לגוגל. האם הוא הצליח לגנוב את אחד הסודות המסחריים היקרים בעולם?",
-      "titles": {
-        "he": "האקר פרץ לגוגל. האם הוא הצליח לגנוב את אחד הסודות המסחריים היקרים בעולם?",
-        "en": "The hacker broke into Google. Did he steal one of the world’s most expensive commercial secrets?"
-      },
-      "source_id": "globes",
-      "family": "globes",
-      "section": "economy",
-      "source_language": "he",
-      "url": "https://www.globes.co.il/news/article.aspx?did=1001569589",
-      "published_at": "2026-12-29T19:46:00Z",
-      "observed_at": "2026-12-30T06:13:14Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "c80fd2983ed8e3662afa",
-      "title": "Noa Zomer to become president of the IDF’s Military Court of Appeals",
-      "titles": {
-        "en": "Noa Zomer to become president of the IDF’s Military Court of Appeals",
-        "he": "נוה זומר להיות נשיא בית הדין הצבאי של צה\"ל לערעורים"
-      },
-      "source_id": "inn-en",
-      "family": "arutz7",
-      "section": "diaspora",
-      "source_language": "en",
-      "url": "https://www.israelnationalnews.com/flashes/701935",
-      "published_at": "2026-12-29T19:45:24Z",
-      "observed_at": "2026-12-29T22:13:15Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "5fb1131c888ce7d3fe92",
-      "title": "Нетаниягу обратился к Айзенкоту по поводу охраны семьи – тот оставил решение за ШАБАКом",
-      "titles": {
-        "ru": "Нетаниягу обратился к Айзенкоту по поводу охраны семьи – тот оставил решение за ШАБАКом",
-        "en": "Netanyahu appealed to Eisenkot about the protection of the family – he left the decision for the Shin Bet",
-        "he": "נתניהו פנה לאיזנקוט על ההגנה של המשפחה - הוא עזב את ההחלטה עבור השב\"כ."
-      },
-      "source_id": "channel9",
-      "family": "channel9",
-      "section": "israel",
-      "source_language": "ru",
-      "url": "https://www.9tv.co.il/item/320852",
-      "published_at": "2026-12-29T19:44:19Z",
-      "observed_at": "2026-12-30T06:13:14Z",
-      "type": "news",
-      "translation": {
-        "en": "machine",
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "cbea7751e76c653141fd",
-      "title": "\"גניבה שלמה של הסיפור שלנו\": המאבק על אתרי המורשת ביהודה ושומרון",
-      "titles": {
-        "he": "\"גניבה שלמה של הסיפור שלנו\": המאבק על אתרי המורשת ביהודה ושומרון",
-        "en": "“A complete theft of our story”: The Struggle for Heritage Sites in Judea and Samaria"
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/news/local/article/22171378",
-      "published_at": "2026-12-29T19:44:16Z",
-      "observed_at": "2026-12-29T21:35:10Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "6f2eeaf12e0daea8fe59",
-      "title": "Jewish parenting site reveals most popular baby names for 2026",
-      "titles": {
-        "en": "Jewish parenting site reveals most popular baby names for 2026",
-        "he": "אתר הורות יהודי חושף את שמות התינוקות הפופולריים ביותר עבור 2026"
-      },
-      "source_id": "inn-en",
-      "family": "arutz7",
-      "section": "diaspora",
-      "source_language": "en",
-      "url": "https://www.israelnationalnews.com/flashes/701934",
-      "published_at": "2026-12-29T19:41:12Z",
-      "observed_at": "2026-12-29T22:13:15Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "1349f6d4dcd08b51634c",
-      "title": "שער ענק לכישרון מהנוער: 2:5 למכבי חיפה על הפועל פתח תקווה",
-      "titles": {
-        "he": "שער ענק לכישרון מהנוער: 2:5 למכבי חיפה על הפועל פתח תקווה",
-        "en": "A huge gate for talent from youth: 2:5 to the Haifa Brigade on the verge of hope."
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22170661",
-      "published_at": "2026-12-29T19:38:42Z",
-      "observed_at": "2026-12-29T21:35:10Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "93ba9de6a42d6fd93218",
-      "title": "סודיות, כאוס ונסיגה: מאחורי פתיחת המלחמה של טראמפ באיראן",
-      "titles": {
-        "he": "סודיות, כאוס ונסיגה: מאחורי פתיחת המלחמה של טראמפ באיראן",
-        "en": "Secrecy, chaos and withdrawal: Behind Trump's Opening of War in Iran"
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "security",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22170871",
-      "published_at": "2026-12-29T19:33:18Z",
-      "observed_at": "2026-12-29T21:35:10Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "7e84154e88f9e46c8e02",
-      "title": "אי השוויון הוא מס כבד - שכולנו משלמים",
-      "titles": {
-        "he": "אי השוויון הוא מס כבד - שכולנו משלמים",
-        "en": "Inequality is a heavy tax – we all pay."
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/opinions/article/22171287",
-      "published_at": "2026-12-29T19:24:49Z",
-      "observed_at": "2026-12-29T21:35:10Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "50257c21e4b039f5ef47",
-      "title": "הפנייה הדחופה ליעקב אשר: עצירת גיוס עובדים זרים עלולה לייקר את הדירות",
-      "titles": {
-        "he": "הפנייה הדחופה ליעקב אשר: עצירת גיוס עובדים זרים עלולה לייקר את הדירות",
-        "en": "The urgent appeal to Yaakov, which: stopping recruiting foreign workers may enrich the apartments."
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/news/politics/article/22171206",
-      "published_at": "2026-12-29T19:20:28Z",
-      "observed_at": "2026-12-29T21:35:10Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "2a186fc20faf560d3bbe",
-      "title": "ראשי סיעות האופוזיציה לאיזנקוט: חשוף את ההסכמים עם רע\"ם והמשותפת",
-      "titles": {
-        "he": "ראשי סיעות האופוזיציה לאיזנקוט: חשוף את ההסכמים עם רע\"ם והמשותפת",
-        "en": "Opposition to Eisenkot: Expose agreements with the UN and its partners"
-      },
-      "source_id": "arutz7",
-      "family": "arutz7",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.inn.co.il/news/714508",
-      "published_at": "2026-12-29T19:17:00Z",
-      "observed_at": "2026-12-29T22:13:15Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "f2a446198810b2f81ec3",
-      "title": "לא על הכיסאות נלחמנו, אלא על המדינה",
-      "titles": {
-        "he": "לא על הכיסאות נלחמנו, אלא על המדינה",
-        "en": "Not on the chairs we fought, but about the country."
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/opinions/article/22171242",
-      "published_at": "2026-12-29T19:14:26Z",
-      "observed_at": "2026-12-29T21:35:10Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "1c48758a68a0b5a107ba",
-      "title": "Trump blames Democrats for Iran holding out on deal",
-      "titles": {
-        "en": "Trump blames Democrats for Iran holding out on deal",
-        "he": "טראמפ מאשים את הדמוקרטים נגד איראן בנוגע להסכם"
-      },
-      "source_id": "inn-en",
-      "family": "arutz7",
-      "section": "diaspora",
-      "source_language": "en",
-      "url": "https://www.israelnationalnews.com/flashes/701933",
-      "published_at": "2026-12-29T19:12:24Z",
-      "observed_at": "2026-12-29T22:13:15Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "f5133106e78b09079c0b",
-      "title": "Wounded soldier leaves Sheba after eight months of rehab",
-      "titles": {
-        "en": "Wounded soldier leaves Sheba after eight months of rehab",
-        "he": "חייל מזועזע עוזב את שאב לאחר שמונה חודשים של שיקום"
-      },
-      "source_id": "inn-en",
-      "family": "arutz7",
-      "section": "diaspora",
-      "source_language": "en",
-      "url": "https://www.israelnationalnews.com/flashes/701932",
-      "published_at": "2026-12-29T19:09:18Z",
-      "observed_at": "2026-12-29T21:35:10Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "9bb2a1cb142b16df931a",
-      "title": "על פי טיוטת חוק ההסדרים: רשות הגז תאוחד לתוך רשות החשמל",
-      "titles": {
-        "he": "על פי טיוטת חוק ההסדרים: רשות הגז תאוחד לתוך רשות החשמל",
-        "en": "According to the draft of the Orders Law: The Gas Authority will be incorporated into the electricity authority"
-      },
-      "source_id": "globes",
-      "family": "globes",
-      "section": "economy",
-      "source_language": "he",
-      "url": "https://www.globes.co.il/news/article.aspx?did=1001569588",
-      "published_at": "2026-12-29T19:07:00Z",
-      "observed_at": "2026-12-29T22:13:15Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "f60ba70cfc0b1195cec2",
-      "title": "הליכודניקים באים! הליכודניקים באים!",
-      "titles": {
-        "he": "הליכודניקים באים! הליכודניקים באים!",
-        "en": "The Likudniks are coming!"
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/opinions/article/22171144",
-      "published_at": "2026-12-29T19:04:42Z",
-      "observed_at": "2026-12-29T21:35:10Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "8bbd84a300592dee31e8",
-      "title": "IDF opens hotline for Hamas financiers to 'sever ties' with terror organization, turn themselves in",
-      "titles": {
-        "en": "IDF opens hotline for Hamas financiers to 'sever ties' with terror organization, turn themselves in",
-        "he": "צה\"ל פותח קו חם לכספים של חמאס כדי \"לנתק את הקשרים\" עם ארגון טרור, להפוך את עצמם לתוך הארגון."
-      },
-      "source_id": "jpost",
-      "family": "jpost",
-      "section": "economy",
-      "source_language": "en",
-      "url": "https://www.jpost.com/israel-news/defense-news/article-919724",
-      "published_at": "2026-12-29T19:04:14Z",
-      "observed_at": "2026-12-30T06:13:14Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "afe0396392516f805f6c",
-      "title": "היסטוריה בצה\"ל: נועה זומר תמונה לנשיאת בית הדין הצבאי לערעורים",
-      "titles": {
-        "he": "היסטוריה בצה\"ל: נועה זומר תמונה לנשיאת בית הדין הצבאי לערעורים",
-        "en": "History in the IDF: Zoroamer pictures the President of the Military Tribunal for Appeals"
-      },
-      "source_id": "arutz7",
-      "family": "arutz7",
-      "section": "security",
-      "source_language": "he",
-      "url": "https://www.inn.co.il/news/714507",
-      "published_at": "2026-12-29T19:03:00Z",
-      "observed_at": "2026-12-29T22:13:15Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "e693080ae3e7c2859953",
-      "title": "טראמפ כבר גיבש מתווה לאיראן: המהלך של איזנקוט",
-      "titles": {
-        "he": "טראמפ כבר גיבש מתווה לאיראן: המהלך של איזנקוט",
-        "en": "Trump has already been aligned with Iran: Izzel's move."
-      },
-      "source_id": "maariv",
-      "family": "maariv",
-      "section": "security",
-      "source_language": "he",
-      "url": "https://www.maariv.co.il/news/world/article-1403735",
-      "published_at": "2026-12-29T19:01:57Z",
-      "observed_at": "2026-12-29T21:35:10Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "de8001e72875ef24d4b5",
-      "title": "מפקידים 25 אלף שקל בשנה ולא מוכרים מניות: המשקיעים הצעירים סופרים שנה רביעית של רווחים",
-      "titles": {
-        "he": "מפקידים 25 אלף שקל בשנה ולא מוכרים מניות: המשקיעים הצעירים סופרים שנה רביעית של רווחים",
-        "en": "25 thousand shekels a year and don’t sell shares: young investors count the fourth year of profits."
-      },
-      "source_id": "globes",
-      "family": "globes",
-      "section": "economy",
-      "source_language": "he",
-      "url": "https://www.globes.co.il/news/article.aspx?did=1001569475",
-      "published_at": "2026-12-29T19:00:00Z",
-      "observed_at": "2026-12-29T22:13:15Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "a94495e51cf8cbff4fc3",
-      "title": "Watch: Itamar Ben-Gvir attends soccer match at Teddy Stadium",
-      "titles": {
-        "en": "Watch: Itamar Ben-Gvir attends soccer match at Teddy Stadium",
-        "he": "צפו: איתמר בן-ג'וי משתתף במשחק כדורגל באצטדיון טדי"
-      },
-      "source_id": "inn-en",
-      "family": "arutz7",
-      "section": "diaspora",
-      "source_language": "en",
-      "url": "https://www.israelnationalnews.com/flashes/701931",
-      "published_at": "2026-12-29T18:58:55Z",
-      "observed_at": "2026-12-29T21:35:10Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "8e40a47be5e111085f1c",
-      "title": "קאמבק ענק ברבע הרביעי: הפועל ניצחה את מכבי תל אביב ביורוליג",
-      "titles": {
-        "he": "קאמבק ענק ברבע הרביעי: הפועל ניצחה את מכבי תל אביב ביורוליג",
-        "en": "A giant Cameback in the fourth quarter: The worker won the Tel Aviv Boys."
-      },
-      "source_id": "israelhayom",
-      "family": "israelhayom",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22170558",
-      "published_at": "2026-12-29T18:55:39Z",
-      "observed_at": "2026-12-29T21:35:10Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "69e149a10e4dbb468c1d",
-      "title": "Минобороны получит 2,6 млрд шекелей за счет сокращения бюджетов министерств",
-      "titles": {
-        "ru": "Минобороны получит 2,6 млрд шекелей за счет сокращения бюджетов министерств",
-        "en": "The Ministry of Defense will receive 2.6 billion shekels due to the reduction of budgets of ministries",
-        "he": "משרד הביטחון יקבל 2.6 מיליארד שקלים בשל צמצום תקציבי המשרדים"
-      },
-      "source_id": "channel9",
-      "family": "channel9",
-      "section": "israel",
-      "source_language": "ru",
-      "url": "https://www.9tv.co.il/item/320851",
-      "published_at": "2026-12-29T18:52:31Z",
-      "observed_at": "2026-12-30T06:13:14Z",
-      "type": "news",
-      "translation": {
-        "en": "machine",
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "e9184514d9189d2b7a42",
-      "title": "בני ברק: אברך בן 45 נדקר בגבו ונפצע בינוני, שב\"כ מעורב בחקירה",
-      "titles": {
-        "he": "בני ברק: אברך בן 45 נדקר בגבו ונפצע בינוני, שב\"כ מעורב בחקירה",
-        "en": "Bnei Brak: A 45-year-old Abram was stabbed in his back and a medium wound, which is then involved in an investigation."
-      },
-      "source_id": "arutz7",
-      "family": "arutz7",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://www.inn.co.il/news/714506",
-      "published_at": "2026-12-29T18:51:00Z",
-      "observed_at": "2026-12-29T22:13:15Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "067424af67da49c509ad",
-      "title": "גורם סורי: הלחץ שמפעיל נתניהו יקשה להגיע להסכם עם ישראל",
-      "titles": {
-        "he": "גורם סורי: הלחץ שמפעיל נתניהו יקשה להגיע להסכם עם ישראל",
-        "en": "Syrian cause: The pressure exerted by Netanyahu will make it difficult to reach an agreement with Israel."
-      },
-      "source_id": "kan",
-      "family": "kan",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://kan.org.il/content/kan-news/politic/1135151",
-      "published_at": "2026-12-29T18:49:11Z",
-      "observed_at": "2026-12-30T06:13:14Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "e0874d9c4ed7332d8264",
-      "title": "היועמ\"שית נגד התערבות שב\"כ במחאות: הסמכות של הארגון - לעסוק בטרור",
-      "titles": {
-        "he": "היועמ\"שית נגד התערבות שב\"כ במחאות: הסמכות של הארגון - לעסוק בטרור",
-        "en": "The PLO’s position against intervention in the protests: the organization’s authority – to deal with terrorism."
-      },
-      "source_id": "kan",
-      "family": "kan",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://kan.org.il/content/kan-news/politic/1135175",
-      "published_at": "2026-12-29T18:48:48Z",
-      "observed_at": "2026-12-30T06:13:14Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "6dd88b5786a4f551c22f",
-      "title": "El Al abolishes makeup requirement for flight attendants in response to discrimination lawsuit",
-      "titles": {
-        "en": "El Al abolishes makeup requirement for flight attendants in response to discrimination lawsuit",
-        "he": "אל אל-על מבטלת את דרישת האיפור לדיילים בתגובה לתביעה באפליה"
-      },
-      "source_id": "jpost",
-      "family": "jpost",
-      "section": "israel",
-      "source_language": "en",
-      "url": "https://www.jpost.com/israel-news/article-919720",
-      "published_at": "2026-12-29T18:48:40Z",
-      "observed_at": "2026-12-30T06:13:14Z",
-      "type": "news",
-      "translation": {
-        "he": "machine"
-      },
-      "provenance": "publisher_feed"
-    },
-    {
-      "id": "fbb47cfcbccb762b8006",
-      "title": "גורמים ישראלים: הפיצוץ בדאחייה - התלקחות חומרי נפץ במפעל כטב\"מים",
-      "titles": {
-        "he": "גורמים ישראלים: הפיצוץ בדאחייה - התלקחות חומרי נפץ במפעל כטב\"מים",
-        "en": "Israeli officials: The explosion in her arms - the explosives at the factory were taken as drones."
-      },
-      "source_id": "kan",
-      "family": "kan",
-      "section": "israel",
-      "source_language": "he",
-      "url": "https://kan.org.il/content/kan-news/defense/1135188",
-      "published_at": "2026-12-29T18:48:17Z",
-      "observed_at": "2026-12-30T06:13:14Z",
-      "type": "news",
-      "translation": {
-        "en": "machine"
-      },
-      "provenance": "publisher_feed"
     }
   ],
   "videos": [
@@ -7359,7 +7363,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=C6Rbv4NrOXw",
       "published_at": "2026-12-30T20:37:59Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7380,7 +7384,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=RJH88w8Z_os",
       "published_at": "2026-12-30T20:37:57Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7570,7 +7574,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=kqFqah8il50",
       "published_at": "2026-12-30T19:34:02Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7591,7 +7595,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=HAU8l3v9KaA",
       "published_at": "2026-12-30T19:33:56Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7612,7 +7616,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=lhlLrj4mEsc",
       "published_at": "2026-12-30T19:33:52Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7633,7 +7637,7 @@
       "source_language": "he",
       "url": "https://www.youtube.com/watch?v=-Lwz8VJJhuk",
       "published_at": "2026-12-30T19:33:44Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "video",
       "translation": {
         "en": "machine"
@@ -7865,7 +7869,7 @@
       "source_language": "ar",
       "url": "https://www.youtube.com/shorts/KAT-ZjGMXmo",
       "published_at": "2026-12-30T17:16:46Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "video",
       "translation": {
         "en": "machine",
@@ -7930,7 +7934,7 @@
       "source_language": "ar",
       "url": "https://www.youtube.com/shorts/ueef_YGouVs",
       "published_at": "2026-12-30T17:00:03Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "video",
       "translation": {
         "en": "machine",
@@ -8310,7 +8314,7 @@
       "source_language": "ar",
       "url": "https://www.youtube.com/shorts/RTWpJNpC5Hc",
       "published_at": "2026-12-30T12:02:06Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "video",
       "translation": {
         "en": "machine",
@@ -8544,7 +8548,7 @@
       "source_language": "ar",
       "url": "https://www.youtube.com/watch?v=bFc8LZkHoFo",
       "published_at": "2026-12-29T18:00:16Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "video",
       "translation": {},
       "provenance": "publisher_feed",
@@ -8690,7 +8694,7 @@
       "source_language": "ar",
       "url": "https://www.youtube.com/shorts/ec7vxrG4UM8",
       "published_at": "2026-12-29T16:30:04Z",
-      "observed_at": "2026-12-30T22:04:09Z",
+      "observed_at": "2026-12-31T06:12:29Z",
       "type": "video",
       "translation": {
         "en": "machine",
@@ -9667,7 +9671,7 @@
     }
   ],
   "learning_calendar": {
-    "fetched_at": "2026-12-30T22:04:09Z",
+    "fetched_at": "2026-12-31T06:12:29Z",
     "items": [
       {
         "title": "Temurah 11",
@@ -10696,7 +10700,7 @@
   "source_status": [
     {
       "id": "jpost",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "ok",
       "items": 30,
       "error": null,
@@ -10705,18 +10709,18 @@
           "url": "https://www.jpost.com/rss/rssfeedsisraelnews.aspx",
           "state": "valid",
           "items": 30,
-          "latest_at": "2026-12-30T21:54:23Z"
+          "latest_at": "2026-12-31T06:11:38Z"
         }
       ],
       "feed_url": "https://www.jpost.com/rss/rssfeedsisraelnews.aspx",
-      "last_success_at": "2026-12-30T22:04:09Z",
-      "latest_at": "2026-12-30T21:54:23Z",
+      "last_success_at": "2026-12-31T06:12:29Z",
+      "latest_at": "2026-12-31T06:11:38Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "jpost-judaism",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -10729,14 +10733,14 @@
         }
       ],
       "feed_url": "https://www.jpost.com/rss/rssfeedsjudaism",
-      "last_success_at": "2026-12-30T22:04:09Z",
+      "last_success_at": "2026-12-31T06:12:29Z",
       "latest_at": "2026-12-30T01:30:41Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "jpost-culture",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "ok",
       "items": 30,
       "error": null,
@@ -10749,17 +10753,17 @@
         }
       ],
       "feed_url": "https://www.jpost.com/rss/rssfeedsculture.aspx",
-      "last_success_at": "2026-12-30T22:04:09Z",
+      "last_success_at": "2026-12-31T06:12:29Z",
       "latest_at": "2026-12-30T19:06:01Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "toi",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "unavailable",
       "items": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
       "attempts": [
         {
           "url": "https://www.timesofisrael.com/feed/",
@@ -10767,16 +10771,14 @@
           "error": "HTTPError: HTTP Error 403: Forbidden"
         }
       ],
-      "discovery_at": "2026-12-30T22:04:09Z",
-      "discovered_urls": [],
       "last_success_at": "2026-10-24T11:07:07Z"
     },
     {
       "id": "zman",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "unavailable",
       "items": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
       "attempts": [
         {
           "url": "https://www.zman.co.il/feed/",
@@ -10784,13 +10786,11 @@
           "error": "HTTPError: HTTP Error 403: Forbidden"
         }
       ],
-      "discovery_at": "2026-12-30T22:04:09Z",
-      "discovered_urls": [],
       "last_success_at": "2026-10-24T11:07:07Z"
     },
     {
       "id": "ynet",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "ok",
       "items": 30,
       "error": null,
@@ -10799,51 +10799,49 @@
           "url": "https://www.ynet.co.il/Integration/StoryRss2.xml",
           "state": "valid",
           "items": 30,
-          "latest_at": "2026-12-30T21:56:11Z"
+          "latest_at": "2026-12-31T05:34:17Z"
         }
       ],
       "feed_url": "https://www.ynet.co.il/Integration/StoryRss2.xml",
-      "last_success_at": "2026-12-30T22:04:09Z",
-      "latest_at": "2026-12-30T21:56:11Z",
+      "last_success_at": "2026-12-31T06:12:29Z",
+      "latest_at": "2026-12-31T05:34:17Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "ynetnews",
-      "checked_at": "2026-12-30T22:04:09Z",
-      "state": "ok",
+      "checked_at": "2026-12-31T06:12:29Z",
+      "state": "stale",
       "items": 30,
-      "error": null,
+      "error": "Publisher feed is reachable but its entries are old; alternatives were checked.",
       "attempts": [
         {
           "url": "https://www.ynetnews.com/Integration/StoryRss3082.xml",
           "state": "valid",
           "items": 30,
-          "latest_at": "2026-12-29T09:38:59Z"
+          "latest_at": "2026-12-25T06:31:07Z"
         }
       ],
       "feed_url": "https://www.ynetnews.com/Integration/StoryRss3082.xml",
       "last_success_at": "2026-12-30T22:04:09Z",
-      "latest_at": "2026-12-29T09:38:59Z",
-      "recovered": true,
+      "latest_at": "2026-12-25T06:31:07Z",
+      "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yedioth",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "directory",
       "items": 0,
       "error": "No publisher-advertised feed found",
-      "attempts": [],
-      "discovery_at": "2026-12-30T22:04:09Z",
-      "discovered_urls": []
+      "attempts": []
     },
     {
       "id": "maariv",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "unavailable",
       "items": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "error": "HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden",
       "attempts": [
         {
           "url": "https://www.maariv.co.il/Rss/RssFeedsNews",
@@ -10851,11 +10849,13 @@
           "error": "HTTPError: HTTP Error 403: Forbidden"
         }
       ],
+      "discovery_at": "2026-12-31T06:12:29Z",
+      "discovered_urls": [],
       "last_success_at": "2026-12-30T16:03:01Z"
     },
     {
       "id": "globes",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -10864,21 +10864,21 @@
           "url": "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2",
           "state": "valid",
           "items": 15,
-          "latest_at": "2026-12-30T21:13:00Z"
+          "latest_at": "2026-12-31T05:46:00Z"
         }
       ],
       "feed_url": "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2",
-      "last_success_at": "2026-12-30T22:04:09Z",
-      "latest_at": "2026-12-30T21:13:00Z",
+      "last_success_at": "2026-12-31T06:12:29Z",
+      "latest_at": "2026-12-31T05:46:00Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "calcalist",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "unavailable",
       "items": 0,
-      "error": "HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found",
+      "error": "HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found",
       "attempts": [
         {
           "url": "https://www.calcalist.co.il/GeneralRSS/0,16335,L-6,00.xml",
@@ -10909,57 +10909,29 @@
           "url": "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3772,00.xml",
           "state": "failed",
           "error": "HTTPError: HTTP Error 404: Not Found"
-        },
-        {
-          "url": "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3783,00.xml",
-          "state": "failed",
-          "error": "HTTPError: HTTP Error 404: Not Found"
-        },
-        {
-          "url": "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3781,00.xml",
-          "state": "failed",
-          "error": "HTTPError: HTTP Error 404: Not Found"
-        },
-        {
-          "url": "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3791,00.xml",
-          "state": "failed",
-          "error": "HTTPError: HTTP Error 404: Not Found"
         }
-      ],
-      "discovery_at": "2026-12-30T22:04:09Z",
-      "discovered_urls": [
-        "https://www.calcalist.co.il/GeneralRSS/0,16335,L-8,00.xml",
-        "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3674,00.xml",
-        "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3673,00.xml",
-        "https://www.calcalist.co.il/GeneralRSS/0,16335,L-14,00.xml",
-        "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3772,00.xml",
-        "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3783,00.xml",
-        "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3781,00.xml",
-        "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3791,00.xml"
       ]
     },
     {
       "id": "themarker",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "unavailable",
       "items": 0,
-      "error": "ValueError: No dated entries from the last 21 days; Discovery: HTTPError: HTTP Error 403: Forbidden",
+      "error": "ValueError: No dated entries from the last 21 days",
       "attempts": [
         {
           "url": "https://www.themarker.com/cmlink/1.144",
           "state": "failed",
           "error": "ValueError: No dated entries from the last 21 days"
         }
-      ],
-      "discovery_at": "2026-12-30T22:04:09Z",
-      "discovered_urls": []
+      ]
     },
     {
       "id": "israelhayom",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "unavailable",
       "items": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
       "attempts": [
         {
           "url": "https://www.israelhayom.co.il/rss",
@@ -10967,13 +10939,11 @@
           "error": "HTTPError: HTTP Error 403: Forbidden"
         }
       ],
-      "discovery_at": "2026-12-30T22:04:09Z",
-      "discovered_urls": [],
       "last_success_at": "2026-12-30T16:03:01Z"
     },
     {
       "id": "hamodia",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "unavailable",
       "items": 0,
       "error": "HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found",
@@ -10988,63 +10958,56 @@
           "state": "failed",
           "error": "HTTPError: HTTP Error 404: Not Found"
         }
-      ],
-      "discovery_at": "2026-12-30T22:04:09Z",
-      "discovered_urls": []
+      ]
     },
     {
       "id": "yated",
-      "checked_at": "2026-12-30T22:04:09Z",
-      "state": "ok",
-      "items": 10,
-      "error": null,
+      "checked_at": "2026-12-31T06:12:29Z",
+      "state": "unavailable",
+      "items": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden; HTTPError: HTTP Error 403: Forbidden",
       "attempts": [
         {
           "url": "https://yated.com/feed/",
-          "state": "valid",
-          "items": 10,
-          "latest_at": "2026-12-30T16:31:05Z"
+          "state": "failed",
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://yated.com/comments/feed/",
+          "state": "failed",
+          "error": "HTTPError: HTTP Error 403: Forbidden"
         }
       ],
-      "feed_url": "https://yated.com/feed/",
-      "last_success_at": "2026-12-30T22:04:09Z",
-      "latest_at": "2026-12-30T16:31:05Z",
-      "recovered": true,
-      "recovery": "primary"
+      "last_success_at": "2026-12-30T22:04:09Z"
     },
     {
       "id": "besheva",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "directory",
       "items": 0,
-      "error": "Discovery: HTTPError: HTTP Error 403: Forbidden",
-      "attempts": [],
-      "discovery_at": "2026-12-30T22:04:09Z",
-      "discovered_urls": []
+      "error": "No publisher-advertised feed found",
+      "attempts": []
     },
     {
       "id": "arutz7",
-      "checked_at": "2026-12-30T22:04:09Z",
-      "state": "ok",
-      "items": 20,
-      "error": null,
+      "checked_at": "2026-12-31T06:12:29Z",
+      "state": "unavailable",
+      "items": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden",
       "attempts": [
         {
           "url": "https://www.inn.co.il/Rss.aspx?act=.1",
-          "state": "valid",
-          "items": 20,
-          "latest_at": "2026-12-30T21:40:00Z"
+          "state": "failed",
+          "error": "HTTPError: HTTP Error 403: Forbidden"
         }
       ],
-      "feed_url": "https://www.inn.co.il/Rss.aspx?act=.1",
-      "last_success_at": "2026-12-30T22:04:09Z",
-      "latest_at": "2026-12-30T21:40:00Z",
-      "recovered": false,
-      "recovery": "primary"
+      "discovery_at": "2026-12-31T06:12:29Z",
+      "discovered_urls": [],
+      "last_success_at": "2026-12-30T22:04:09Z"
     },
     {
       "id": "inn-en",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "ok",
       "items": 10,
       "error": null,
@@ -11053,37 +11016,35 @@
           "url": "https://www.israelnationalnews.com/Rss.aspx",
           "state": "valid",
           "items": 10,
-          "latest_at": "2026-12-30T21:56:16Z"
+          "latest_at": "2026-12-31T05:42:42Z"
         }
       ],
       "feed_url": "https://www.israelnationalnews.com/Rss.aspx",
-      "last_success_at": "2026-12-30T22:04:09Z",
-      "latest_at": "2026-12-30T21:56:16Z",
+      "last_success_at": "2026-12-31T06:12:29Z",
+      "latest_at": "2026-12-31T05:42:42Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "makorrishon",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "unavailable",
       "items": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
       "attempts": [
         {
           "url": "https://www.makorrishon.co.il/feed/",
           "state": "failed",
           "error": "HTTPError: HTTP Error 403: Forbidden"
         }
-      ],
-      "discovery_at": "2026-12-30T22:04:09Z",
-      "discovered_urls": []
+      ]
     },
     {
       "id": "kan",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "unavailable",
       "items": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "error": "HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden",
       "attempts": [
         {
           "url": "https://www.kan.org.il/api/newsflash/v2/Newsflash",
@@ -11091,88 +11052,81 @@
           "error": "HTTPError: HTTP Error 403: Forbidden"
         }
       ],
+      "discovery_at": "2026-12-31T06:12:29Z",
+      "discovered_urls": [],
       "last_success_at": "2026-12-30T16:03:01Z"
     },
     {
       "id": "keshet12",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "directory",
       "items": 0,
       "error": "No publisher-advertised feed found",
-      "attempts": [],
-      "discovery_at": "2026-12-30T22:04:09Z",
-      "discovered_urls": []
+      "attempts": []
     },
     {
       "id": "reshet13",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "directory",
       "items": 0,
       "error": "No publisher-advertised feed found",
-      "attempts": [],
-      "discovery_at": "2026-12-30T22:04:09Z",
-      "discovered_urls": []
+      "attempts": []
     },
     {
       "id": "now14",
-      "checked_at": "2026-12-30T22:04:09Z",
-      "state": "unavailable",
-      "items": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-31T06:12:29Z",
+      "state": "ok",
+      "items": 10,
+      "error": null,
       "attempts": [
         {
           "url": "https://www.c14.co.il/feed/",
-          "state": "failed",
-          "error": "HTTPError: HTTP Error 403: Forbidden"
+          "state": "valid",
+          "items": 10,
+          "latest_at": "2026-12-31T06:11:08Z"
         }
       ],
-      "discovery_at": "2026-12-30T22:04:09Z",
-      "discovered_urls": [],
-      "last_success_at": "2026-12-13T00:02:31Z"
+      "feed_url": "https://www.c14.co.il/feed/",
+      "last_success_at": "2026-12-31T06:12:29Z",
+      "latest_at": "2026-12-31T06:11:08Z",
+      "recovered": true,
+      "recovery": "primary"
     },
     {
       "id": "kankids",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "directory",
       "items": 0,
       "error": "No publisher-advertised feed found",
-      "attempts": [],
-      "discovery_at": "2026-12-30T22:04:09Z",
-      "discovered_urls": []
+      "attempts": []
     },
     {
       "id": "makan",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "directory",
       "items": 0,
-      "error": "Discovery: HTTPError: HTTP Error 403: Forbidden",
-      "attempts": [],
-      "discovery_at": "2026-12-30T22:04:09Z",
-      "discovered_urls": []
+      "error": "No publisher-advertised feed found",
+      "attempts": []
     },
     {
       "id": "knesset-tv",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "directory",
       "items": 0,
       "error": "No publisher-advertised feed found",
-      "attempts": [],
-      "discovery_at": "2026-12-30T22:04:09Z",
-      "discovered_urls": []
+      "attempts": []
     },
     {
       "id": "i24news",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "directory",
       "items": 0,
       "error": "No publisher-advertised feed found",
-      "attempts": [],
-      "discovery_at": "2026-12-30T22:04:09Z",
-      "discovered_urls": []
+      "attempts": []
     },
     {
       "id": "channel9",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "ok",
       "items": 50,
       "error": null,
@@ -11181,18 +11135,18 @@
           "url": "https://www.9tv.co.il/rss/mainfeed",
           "state": "valid",
           "items": 50,
-          "latest_at": "2026-12-30T21:33:41Z"
+          "latest_at": "2026-12-31T05:46:46Z"
         }
       ],
       "feed_url": "https://www.9tv.co.il/rss/mainfeed",
-      "last_success_at": "2026-12-30T22:04:09Z",
-      "latest_at": "2026-12-30T21:33:41Z",
+      "last_success_at": "2026-12-31T06:12:29Z",
+      "latest_at": "2026-12-31T05:46:46Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "jta",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "ok",
       "items": 20,
       "error": null,
@@ -11201,38 +11155,33 @@
           "url": "https://www.jta.org/feed",
           "state": "valid",
           "items": 20,
-          "latest_at": "2026-12-30T21:30:35Z"
+          "latest_at": "2026-12-31T00:05:08Z"
         }
       ],
       "feed_url": "https://www.jta.org/feed",
-      "last_success_at": "2026-12-30T22:04:09Z",
-      "latest_at": "2026-12-30T21:30:35Z",
+      "last_success_at": "2026-12-31T06:12:29Z",
+      "latest_at": "2026-12-31T00:05:08Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yt-kan11",
-      "checked_at": "2026-12-30T22:04:09Z",
-      "state": "ok",
-      "items": 15,
-      "error": null,
+      "checked_at": "2026-12-31T06:12:29Z",
+      "state": "unavailable",
+      "items": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "attempts": [
         {
           "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKqFqiCe1dCUxRe0_YNZ6gg",
-          "state": "valid",
-          "items": 15,
-          "latest_at": "2026-12-30T19:45:08Z"
+          "state": "failed",
+          "error": "HTTPError: HTTP Error 503: Service Unavailable"
         }
       ],
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKqFqiCe1dCUxRe0_YNZ6gg",
-      "last_success_at": "2026-12-30T22:04:09Z",
-      "latest_at": "2026-12-30T19:45:08Z",
-      "recovered": false,
-      "recovery": "primary"
+      "last_success_at": "2026-12-30T22:04:09Z"
     },
     {
       "id": "yt-kannews",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -11245,34 +11194,29 @@
         }
       ],
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_HwfTAcjBESKZRJq6BTCpg",
-      "last_success_at": "2026-12-30T22:04:09Z",
+      "last_success_at": "2026-12-31T06:12:29Z",
       "latest_at": "2026-12-30T20:37:59Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yt-kankids",
-      "checked_at": "2026-12-30T22:04:09Z",
-      "state": "ok",
-      "items": 15,
-      "error": null,
+      "checked_at": "2026-12-31T06:12:29Z",
+      "state": "unavailable",
+      "items": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "attempts": [
         {
           "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_fUfLFo31WTFZPxgr1EcLA",
-          "state": "valid",
-          "items": 15,
-          "latest_at": "2026-12-30T15:50:27Z"
+          "state": "failed",
+          "error": "HTTPError: HTTP Error 503: Service Unavailable"
         }
       ],
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_fUfLFo31WTFZPxgr1EcLA",
-      "last_success_at": "2026-12-30T22:04:09Z",
-      "latest_at": "2026-12-30T15:50:27Z",
-      "recovered": false,
-      "recovery": "primary"
+      "last_success_at": "2026-12-30T22:04:09Z"
     },
     {
       "id": "yt-makan33",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "ok",
       "items": 15,
       "error": null,
@@ -11285,164 +11229,129 @@
         }
       ],
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0_B_wGJuCn9YktQ0mEuHAQ",
-      "last_success_at": "2026-12-30T22:04:09Z",
+      "last_success_at": "2026-12-31T06:12:29Z",
       "latest_at": "2026-12-30T17:16:46Z",
       "recovered": false,
       "recovery": "primary"
     },
     {
       "id": "yt-reshet13",
-      "checked_at": "2026-12-30T22:04:09Z",
-      "state": "ok",
-      "items": 15,
-      "error": null,
+      "checked_at": "2026-12-31T06:12:29Z",
+      "state": "unavailable",
+      "items": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "attempts": [
         {
           "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOyYs3ZtsGMmt3L5eaywsXA",
-          "state": "valid",
-          "items": 15,
-          "latest_at": "2026-12-30T18:24:30Z"
+          "state": "failed",
+          "error": "HTTPError: HTTP Error 503: Service Unavailable"
         }
       ],
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOyYs3ZtsGMmt3L5eaywsXA",
-      "last_success_at": "2026-12-30T22:04:09Z",
-      "latest_at": "2026-12-30T18:24:30Z",
-      "recovered": false,
-      "recovery": "primary"
+      "last_success_at": "2026-12-30T22:04:09Z"
     },
     {
       "id": "yt-channel9",
-      "checked_at": "2026-12-30T22:04:09Z",
-      "state": "ok",
-      "items": 15,
-      "error": null,
+      "checked_at": "2026-12-31T06:12:29Z",
+      "state": "unavailable",
+      "items": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "attempts": [
         {
           "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCixtbfonx_QIjS1DB96zcFg",
-          "state": "valid",
-          "items": 15,
-          "latest_at": "2026-12-30T20:10:06Z"
+          "state": "failed",
+          "error": "HTTPError: HTTP Error 503: Service Unavailable"
         }
       ],
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCixtbfonx_QIjS1DB96zcFg",
-      "last_success_at": "2026-12-30T22:04:09Z",
-      "latest_at": "2026-12-30T20:10:06Z",
-      "recovered": false,
-      "recovery": "primary"
+      "last_success_at": "2026-12-30T22:04:09Z"
     },
     {
       "id": "yt-i24en",
-      "checked_at": "2026-12-30T22:04:09Z",
-      "state": "ok",
-      "items": 15,
-      "error": null,
+      "checked_at": "2026-12-31T06:12:29Z",
+      "state": "unavailable",
+      "items": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "attempts": [
         {
           "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvHDpsWKADrDia0c99X37vg",
-          "state": "valid",
-          "items": 15,
-          "latest_at": "2026-12-30T20:56:19Z"
+          "state": "failed",
+          "error": "HTTPError: HTTP Error 503: Service Unavailable"
         }
       ],
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvHDpsWKADrDia0c99X37vg",
-      "last_success_at": "2026-12-30T22:04:09Z",
-      "latest_at": "2026-12-30T20:56:19Z",
-      "recovered": false,
-      "recovery": "primary"
+      "last_success_at": "2026-12-30T22:04:09Z"
     },
     {
       "id": "yt-knesset",
-      "checked_at": "2026-12-30T22:04:09Z",
-      "state": "ok",
-      "items": 15,
-      "error": null,
+      "checked_at": "2026-12-31T06:12:29Z",
+      "state": "unavailable",
+      "items": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "attempts": [
         {
           "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4elaDPpw25TipG2U33paLA",
-          "state": "valid",
-          "items": 15,
-          "latest_at": "2026-12-30T07:00:35Z"
+          "state": "failed",
+          "error": "HTTPError: HTTP Error 503: Service Unavailable"
         }
       ],
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4elaDPpw25TipG2U33paLA",
-      "last_success_at": "2026-12-30T22:04:09Z",
-      "latest_at": "2026-12-30T07:00:35Z",
-      "recovered": false,
-      "recovery": "primary"
+      "last_success_at": "2026-12-30T22:04:09Z"
     },
     {
       "id": "yt-n12",
-      "checked_at": "2026-12-30T22:04:09Z",
+      "checked_at": "2026-12-31T06:12:29Z",
       "state": "unavailable",
       "items": 0,
-      "error": "ValueError: No dated entries from the last 21 days",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "attempts": [
         {
           "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZH1ZFHSLSZEh_Ek2L-vrgA",
           "state": "failed",
-          "error": "ValueError: No dated entries from the last 21 days"
+          "error": "HTTPError: HTTP Error 503: Service Unavailable"
         }
       ]
     },
     {
       "id": "yt-now14",
-      "checked_at": "2026-12-30T22:04:09Z",
-      "state": "ok",
-      "items": 15,
-      "error": null,
+      "checked_at": "2026-12-31T06:12:29Z",
+      "state": "unavailable",
+      "items": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "attempts": [
         {
           "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKEImtWikw9usC1pl_9m1nQ",
-          "state": "valid",
-          "items": 15,
-          "latest_at": "2026-12-30T21:00:06Z"
+          "state": "failed",
+          "error": "HTTPError: HTTP Error 503: Service Unavailable"
         }
       ],
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKEImtWikw9usC1pl_9m1nQ",
-      "last_success_at": "2026-12-30T22:04:09Z",
-      "latest_at": "2026-12-30T21:00:06Z",
-      "recovered": false,
-      "recovery": "primary"
+      "last_success_at": "2026-12-30T22:04:09Z"
     },
     {
       "id": "yt-knesset-tv",
-      "checked_at": "2026-12-30T22:04:09Z",
-      "state": "ok",
-      "items": 15,
-      "error": null,
+      "checked_at": "2026-12-31T06:12:29Z",
+      "state": "unavailable",
+      "items": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "attempts": [
         {
           "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpjNXONNE-JUz7QACB1Cgcw",
-          "state": "valid",
-          "items": 15,
-          "latest_at": "2026-12-30T17:54:04Z"
+          "state": "failed",
+          "error": "HTTPError: HTTP Error 503: Service Unavailable"
         }
       ],
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpjNXONNE-JUz7QACB1Cgcw",
-      "last_success_at": "2026-12-30T22:04:09Z",
-      "latest_at": "2026-12-30T17:54:04Z",
-      "recovered": false,
-      "recovery": "primary"
+      "last_success_at": "2026-12-30T22:04:09Z"
     },
     {
       "id": "yt-i24he",
-      "checked_at": "2026-12-30T22:04:09Z",
-      "state": "ok",
-      "items": 15,
-      "error": null,
+      "checked_at": "2026-12-31T06:12:29Z",
+      "state": "unavailable",
+      "items": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "attempts": [
         {
           "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCisowXt5wZkp2sR3rFh9lnQ",
-          "state": "valid",
-          "items": 15,
-          "latest_at": "2026-12-30T20:23:48Z"
+          "state": "failed",
+          "error": "HTTPError: HTTP Error 503: Service Unavailable"
         }
       ],
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCisowXt5wZkp2sR3rFh9lnQ",
-      "last_success_at": "2026-12-30T22:04:09Z",
-      "latest_at": "2026-12-30T20:23:48Z",
-      "recovered": false,
-      "recovery": "primary"
+      "last_success_at": "2026-12-30T22:04:09Z"
     }
   ],
   "calendars": {
@@ -11454,7 +11363,7 @@
         "geonameid": 281184,
         "israel": true
       },
-      "fetched_at": "2026-12-30T22:04:09Z",
+      "fetched_at": "2026-12-31T06:12:29Z",
       "shabbat_date": "2027-01-02",
       "stale": false,
       "data": {
@@ -11552,7 +11461,7 @@
         "geonameid": 293397,
         "israel": true
       },
-      "fetched_at": "2026-12-30T22:04:09Z",
+      "fetched_at": "2026-12-31T06:12:29Z",
       "shabbat_date": "2027-01-02",
       "stale": false,
       "data": {
@@ -11650,7 +11559,7 @@
         "geonameid": 294801,
         "israel": true
       },
-      "fetched_at": "2026-12-30T22:04:09Z",
+      "fetched_at": "2026-12-31T06:12:29Z",
       "shabbat_date": "2027-01-02",
       "stale": false,
       "data": {
@@ -11748,7 +11657,7 @@
         "geonameid": 2761369,
         "israel": false
       },
-      "fetched_at": "2026-12-30T22:04:09Z",
+      "fetched_at": "2026-12-31T06:12:29Z",
       "shabbat_date": "2027-01-02",
       "stale": false,
       "data": {
@@ -11846,7 +11755,7 @@
         "geonameid": 2643743,
         "israel": false
       },
-      "fetched_at": "2026-12-30T22:04:09Z",
+      "fetched_at": "2026-12-31T06:12:29Z",
       "shabbat_date": "2027-01-02",
       "stale": false,
       "data": {
@@ -11944,7 +11853,7 @@
         "geonameid": 5128581,
         "israel": false
       },
-      "fetched_at": "2026-12-30T22:04:09Z",
+      "fetched_at": "2026-12-31T06:12:29Z",
       "shabbat_date": "2027-01-02",
       "stale": false,
       "data": {
@@ -12040,24 +11949,23 @@
   "counts": {
     "news": 360,
     "videos": 72,
-    "active_sources": 22,
+    "active_sources": 11,
     "configured_sources": 41,
-    "translated_news": 351
+    "translated_news": 349
   },
   "collection": {
-    "checked_at": "2026-12-30T22:04:09Z",
+    "checked_at": "2026-12-31T06:12:29Z",
     "state": "ok",
     "fresh_news_36h": 360,
-    "working_news_sources": 11,
-    "latest_news_at": "2026-12-30T21:56:16Z",
+    "working_news_sources": 9,
+    "latest_news_at": "2026-12-31T06:11:38Z",
     "recovered_sources": [
-      "ynetnews",
-      "yated"
+      "now14"
     ],
     "source_status": [
       {
         "id": "jpost",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "ok",
         "items": 30,
         "error": null,
@@ -12066,18 +11974,18 @@
             "url": "https://www.jpost.com/rss/rssfeedsisraelnews.aspx",
             "state": "valid",
             "items": 30,
-            "latest_at": "2026-12-30T21:54:23Z"
+            "latest_at": "2026-12-31T06:11:38Z"
           }
         ],
         "feed_url": "https://www.jpost.com/rss/rssfeedsisraelnews.aspx",
-        "last_success_at": "2026-12-30T22:04:09Z",
-        "latest_at": "2026-12-30T21:54:23Z",
+        "last_success_at": "2026-12-31T06:12:29Z",
+        "latest_at": "2026-12-31T06:11:38Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "jpost-judaism",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "ok",
         "items": 15,
         "error": null,
@@ -12090,14 +11998,14 @@
           }
         ],
         "feed_url": "https://www.jpost.com/rss/rssfeedsjudaism",
-        "last_success_at": "2026-12-30T22:04:09Z",
+        "last_success_at": "2026-12-31T06:12:29Z",
         "latest_at": "2026-12-30T01:30:41Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "jpost-culture",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "ok",
         "items": 30,
         "error": null,
@@ -12110,17 +12018,17 @@
           }
         ],
         "feed_url": "https://www.jpost.com/rss/rssfeedsculture.aspx",
-        "last_success_at": "2026-12-30T22:04:09Z",
+        "last_success_at": "2026-12-31T06:12:29Z",
         "latest_at": "2026-12-30T19:06:01Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "toi",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "unavailable",
         "items": 0,
-        "error": "HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden",
+        "error": "HTTPError: HTTP Error 403: Forbidden",
         "attempts": [
           {
             "url": "https://www.timesofisrael.com/feed/",
@@ -12128,16 +12036,14 @@
             "error": "HTTPError: HTTP Error 403: Forbidden"
           }
         ],
-        "discovery_at": "2026-12-30T22:04:09Z",
-        "discovered_urls": [],
         "last_success_at": "2026-10-24T11:07:07Z"
       },
       {
         "id": "zman",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "unavailable",
         "items": 0,
-        "error": "HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden",
+        "error": "HTTPError: HTTP Error 403: Forbidden",
         "attempts": [
           {
             "url": "https://www.zman.co.il/feed/",
@@ -12145,13 +12051,11 @@
             "error": "HTTPError: HTTP Error 403: Forbidden"
           }
         ],
-        "discovery_at": "2026-12-30T22:04:09Z",
-        "discovered_urls": [],
         "last_success_at": "2026-10-24T11:07:07Z"
       },
       {
         "id": "ynet",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "ok",
         "items": 30,
         "error": null,
@@ -12160,51 +12064,49 @@
             "url": "https://www.ynet.co.il/Integration/StoryRss2.xml",
             "state": "valid",
             "items": 30,
-            "latest_at": "2026-12-30T21:56:11Z"
+            "latest_at": "2026-12-31T05:34:17Z"
           }
         ],
         "feed_url": "https://www.ynet.co.il/Integration/StoryRss2.xml",
-        "last_success_at": "2026-12-30T22:04:09Z",
-        "latest_at": "2026-12-30T21:56:11Z",
+        "last_success_at": "2026-12-31T06:12:29Z",
+        "latest_at": "2026-12-31T05:34:17Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "ynetnews",
-        "checked_at": "2026-12-30T22:04:09Z",
-        "state": "ok",
+        "checked_at": "2026-12-31T06:12:29Z",
+        "state": "stale",
         "items": 30,
-        "error": null,
+        "error": "Publisher feed is reachable but its entries are old; alternatives were checked.",
         "attempts": [
           {
             "url": "https://www.ynetnews.com/Integration/StoryRss3082.xml",
             "state": "valid",
             "items": 30,
-            "latest_at": "2026-12-29T09:38:59Z"
+            "latest_at": "2026-12-25T06:31:07Z"
           }
         ],
         "feed_url": "https://www.ynetnews.com/Integration/StoryRss3082.xml",
         "last_success_at": "2026-12-30T22:04:09Z",
-        "latest_at": "2026-12-29T09:38:59Z",
-        "recovered": true,
+        "latest_at": "2026-12-25T06:31:07Z",
+        "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "yedioth",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "directory",
         "items": 0,
         "error": "No publisher-advertised feed found",
-        "attempts": [],
-        "discovery_at": "2026-12-30T22:04:09Z",
-        "discovered_urls": []
+        "attempts": []
       },
       {
         "id": "maariv",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "unavailable",
         "items": 0,
-        "error": "HTTPError: HTTP Error 403: Forbidden",
+        "error": "HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden",
         "attempts": [
           {
             "url": "https://www.maariv.co.il/Rss/RssFeedsNews",
@@ -12212,11 +12114,13 @@
             "error": "HTTPError: HTTP Error 403: Forbidden"
           }
         ],
+        "discovery_at": "2026-12-31T06:12:29Z",
+        "discovered_urls": [],
         "last_success_at": "2026-12-30T16:03:01Z"
       },
       {
         "id": "globes",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "ok",
         "items": 15,
         "error": null,
@@ -12225,21 +12129,21 @@
             "url": "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2",
             "state": "valid",
             "items": 15,
-            "latest_at": "2026-12-30T21:13:00Z"
+            "latest_at": "2026-12-31T05:46:00Z"
           }
         ],
         "feed_url": "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2",
-        "last_success_at": "2026-12-30T22:04:09Z",
-        "latest_at": "2026-12-30T21:13:00Z",
+        "last_success_at": "2026-12-31T06:12:29Z",
+        "latest_at": "2026-12-31T05:46:00Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "calcalist",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "unavailable",
         "items": 0,
-        "error": "HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found",
+        "error": "HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found",
         "attempts": [
           {
             "url": "https://www.calcalist.co.il/GeneralRSS/0,16335,L-6,00.xml",
@@ -12270,57 +12174,29 @@
             "url": "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3772,00.xml",
             "state": "failed",
             "error": "HTTPError: HTTP Error 404: Not Found"
-          },
-          {
-            "url": "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3783,00.xml",
-            "state": "failed",
-            "error": "HTTPError: HTTP Error 404: Not Found"
-          },
-          {
-            "url": "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3781,00.xml",
-            "state": "failed",
-            "error": "HTTPError: HTTP Error 404: Not Found"
-          },
-          {
-            "url": "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3791,00.xml",
-            "state": "failed",
-            "error": "HTTPError: HTTP Error 404: Not Found"
           }
-        ],
-        "discovery_at": "2026-12-30T22:04:09Z",
-        "discovered_urls": [
-          "https://www.calcalist.co.il/GeneralRSS/0,16335,L-8,00.xml",
-          "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3674,00.xml",
-          "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3673,00.xml",
-          "https://www.calcalist.co.il/GeneralRSS/0,16335,L-14,00.xml",
-          "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3772,00.xml",
-          "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3783,00.xml",
-          "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3781,00.xml",
-          "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3791,00.xml"
         ]
       },
       {
         "id": "themarker",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "unavailable",
         "items": 0,
-        "error": "ValueError: No dated entries from the last 21 days; Discovery: HTTPError: HTTP Error 403: Forbidden",
+        "error": "ValueError: No dated entries from the last 21 days",
         "attempts": [
           {
             "url": "https://www.themarker.com/cmlink/1.144",
             "state": "failed",
             "error": "ValueError: No dated entries from the last 21 days"
           }
-        ],
-        "discovery_at": "2026-12-30T22:04:09Z",
-        "discovered_urls": []
+        ]
       },
       {
         "id": "israelhayom",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "unavailable",
         "items": 0,
-        "error": "HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden",
+        "error": "HTTPError: HTTP Error 403: Forbidden",
         "attempts": [
           {
             "url": "https://www.israelhayom.co.il/rss",
@@ -12328,13 +12204,11 @@
             "error": "HTTPError: HTTP Error 403: Forbidden"
           }
         ],
-        "discovery_at": "2026-12-30T22:04:09Z",
-        "discovered_urls": [],
         "last_success_at": "2026-12-30T16:03:01Z"
       },
       {
         "id": "hamodia",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "unavailable",
         "items": 0,
         "error": "HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 404: Not Found",
@@ -12349,63 +12223,56 @@
             "state": "failed",
             "error": "HTTPError: HTTP Error 404: Not Found"
           }
-        ],
-        "discovery_at": "2026-12-30T22:04:09Z",
-        "discovered_urls": []
+        ]
       },
       {
         "id": "yated",
-        "checked_at": "2026-12-30T22:04:09Z",
-        "state": "ok",
-        "items": 10,
-        "error": null,
+        "checked_at": "2026-12-31T06:12:29Z",
+        "state": "unavailable",
+        "items": 0,
+        "error": "HTTPError: HTTP Error 403: Forbidden; HTTPError: HTTP Error 403: Forbidden",
         "attempts": [
           {
             "url": "https://yated.com/feed/",
-            "state": "valid",
-            "items": 10,
-            "latest_at": "2026-12-30T16:31:05Z"
+            "state": "failed",
+            "error": "HTTPError: HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://yated.com/comments/feed/",
+            "state": "failed",
+            "error": "HTTPError: HTTP Error 403: Forbidden"
           }
         ],
-        "feed_url": "https://yated.com/feed/",
-        "last_success_at": "2026-12-30T22:04:09Z",
-        "latest_at": "2026-12-30T16:31:05Z",
-        "recovered": true,
-        "recovery": "primary"
+        "last_success_at": "2026-12-30T22:04:09Z"
       },
       {
         "id": "besheva",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "directory",
         "items": 0,
-        "error": "Discovery: HTTPError: HTTP Error 403: Forbidden",
-        "attempts": [],
-        "discovery_at": "2026-12-30T22:04:09Z",
-        "discovered_urls": []
+        "error": "No publisher-advertised feed found",
+        "attempts": []
       },
       {
         "id": "arutz7",
-        "checked_at": "2026-12-30T22:04:09Z",
-        "state": "ok",
-        "items": 20,
-        "error": null,
+        "checked_at": "2026-12-31T06:12:29Z",
+        "state": "unavailable",
+        "items": 0,
+        "error": "HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden",
         "attempts": [
           {
             "url": "https://www.inn.co.il/Rss.aspx?act=.1",
-            "state": "valid",
-            "items": 20,
-            "latest_at": "2026-12-30T21:40:00Z"
+            "state": "failed",
+            "error": "HTTPError: HTTP Error 403: Forbidden"
           }
         ],
-        "feed_url": "https://www.inn.co.il/Rss.aspx?act=.1",
-        "last_success_at": "2026-12-30T22:04:09Z",
-        "latest_at": "2026-12-30T21:40:00Z",
-        "recovered": false,
-        "recovery": "primary"
+        "discovery_at": "2026-12-31T06:12:29Z",
+        "discovered_urls": [],
+        "last_success_at": "2026-12-30T22:04:09Z"
       },
       {
         "id": "inn-en",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "ok",
         "items": 10,
         "error": null,
@@ -12414,37 +12281,35 @@
             "url": "https://www.israelnationalnews.com/Rss.aspx",
             "state": "valid",
             "items": 10,
-            "latest_at": "2026-12-30T21:56:16Z"
+            "latest_at": "2026-12-31T05:42:42Z"
           }
         ],
         "feed_url": "https://www.israelnationalnews.com/Rss.aspx",
-        "last_success_at": "2026-12-30T22:04:09Z",
-        "latest_at": "2026-12-30T21:56:16Z",
+        "last_success_at": "2026-12-31T06:12:29Z",
+        "latest_at": "2026-12-31T05:42:42Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "makorrishon",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "unavailable",
         "items": 0,
-        "error": "HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden",
+        "error": "HTTPError: HTTP Error 403: Forbidden",
         "attempts": [
           {
             "url": "https://www.makorrishon.co.il/feed/",
             "state": "failed",
             "error": "HTTPError: HTTP Error 403: Forbidden"
           }
-        ],
-        "discovery_at": "2026-12-30T22:04:09Z",
-        "discovered_urls": []
+        ]
       },
       {
         "id": "kan",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "unavailable",
         "items": 0,
-        "error": "HTTPError: HTTP Error 403: Forbidden",
+        "error": "HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden",
         "attempts": [
           {
             "url": "https://www.kan.org.il/api/newsflash/v2/Newsflash",
@@ -12452,88 +12317,81 @@
             "error": "HTTPError: HTTP Error 403: Forbidden"
           }
         ],
+        "discovery_at": "2026-12-31T06:12:29Z",
+        "discovered_urls": [],
         "last_success_at": "2026-12-30T16:03:01Z"
       },
       {
         "id": "keshet12",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "directory",
         "items": 0,
         "error": "No publisher-advertised feed found",
-        "attempts": [],
-        "discovery_at": "2026-12-30T22:04:09Z",
-        "discovered_urls": []
+        "attempts": []
       },
       {
         "id": "reshet13",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "directory",
         "items": 0,
         "error": "No publisher-advertised feed found",
-        "attempts": [],
-        "discovery_at": "2026-12-30T22:04:09Z",
-        "discovered_urls": []
+        "attempts": []
       },
       {
         "id": "now14",
-        "checked_at": "2026-12-30T22:04:09Z",
-        "state": "unavailable",
-        "items": 0,
-        "error": "HTTPError: HTTP Error 403: Forbidden; Discovery: HTTPError: HTTP Error 403: Forbidden",
+        "checked_at": "2026-12-31T06:12:29Z",
+        "state": "ok",
+        "items": 10,
+        "error": null,
         "attempts": [
           {
             "url": "https://www.c14.co.il/feed/",
-            "state": "failed",
-            "error": "HTTPError: HTTP Error 403: Forbidden"
+            "state": "valid",
+            "items": 10,
+            "latest_at": "2026-12-31T06:11:08Z"
           }
         ],
-        "discovery_at": "2026-12-30T22:04:09Z",
-        "discovered_urls": [],
-        "last_success_at": "2026-12-13T00:02:31Z"
+        "feed_url": "https://www.c14.co.il/feed/",
+        "last_success_at": "2026-12-31T06:12:29Z",
+        "latest_at": "2026-12-31T06:11:08Z",
+        "recovered": true,
+        "recovery": "primary"
       },
       {
         "id": "kankids",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "directory",
         "items": 0,
         "error": "No publisher-advertised feed found",
-        "attempts": [],
-        "discovery_at": "2026-12-30T22:04:09Z",
-        "discovered_urls": []
+        "attempts": []
       },
       {
         "id": "makan",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "directory",
         "items": 0,
-        "error": "Discovery: HTTPError: HTTP Error 403: Forbidden",
-        "attempts": [],
-        "discovery_at": "2026-12-30T22:04:09Z",
-        "discovered_urls": []
+        "error": "No publisher-advertised feed found",
+        "attempts": []
       },
       {
         "id": "knesset-tv",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "directory",
         "items": 0,
         "error": "No publisher-advertised feed found",
-        "attempts": [],
-        "discovery_at": "2026-12-30T22:04:09Z",
-        "discovered_urls": []
+        "attempts": []
       },
       {
         "id": "i24news",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "directory",
         "items": 0,
         "error": "No publisher-advertised feed found",
-        "attempts": [],
-        "discovery_at": "2026-12-30T22:04:09Z",
-        "discovered_urls": []
+        "attempts": []
       },
       {
         "id": "channel9",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "ok",
         "items": 50,
         "error": null,
@@ -12542,18 +12400,18 @@
             "url": "https://www.9tv.co.il/rss/mainfeed",
             "state": "valid",
             "items": 50,
-            "latest_at": "2026-12-30T21:33:41Z"
+            "latest_at": "2026-12-31T05:46:46Z"
           }
         ],
         "feed_url": "https://www.9tv.co.il/rss/mainfeed",
-        "last_success_at": "2026-12-30T22:04:09Z",
-        "latest_at": "2026-12-30T21:33:41Z",
+        "last_success_at": "2026-12-31T06:12:29Z",
+        "latest_at": "2026-12-31T05:46:46Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "jta",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "ok",
         "items": 20,
         "error": null,
@@ -12562,38 +12420,33 @@
             "url": "https://www.jta.org/feed",
             "state": "valid",
             "items": 20,
-            "latest_at": "2026-12-30T21:30:35Z"
+            "latest_at": "2026-12-31T00:05:08Z"
           }
         ],
         "feed_url": "https://www.jta.org/feed",
-        "last_success_at": "2026-12-30T22:04:09Z",
-        "latest_at": "2026-12-30T21:30:35Z",
+        "last_success_at": "2026-12-31T06:12:29Z",
+        "latest_at": "2026-12-31T00:05:08Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "yt-kan11",
-        "checked_at": "2026-12-30T22:04:09Z",
-        "state": "ok",
-        "items": 15,
-        "error": null,
+        "checked_at": "2026-12-31T06:12:29Z",
+        "state": "unavailable",
+        "items": 0,
+        "error": "HTTPError: HTTP Error 503: Service Unavailable",
         "attempts": [
           {
             "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKqFqiCe1dCUxRe0_YNZ6gg",
-            "state": "valid",
-            "items": 15,
-            "latest_at": "2026-12-30T19:45:08Z"
+            "state": "failed",
+            "error": "HTTPError: HTTP Error 503: Service Unavailable"
           }
         ],
-        "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKqFqiCe1dCUxRe0_YNZ6gg",
-        "last_success_at": "2026-12-30T22:04:09Z",
-        "latest_at": "2026-12-30T19:45:08Z",
-        "recovered": false,
-        "recovery": "primary"
+        "last_success_at": "2026-12-30T22:04:09Z"
       },
       {
         "id": "yt-kannews",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "ok",
         "items": 15,
         "error": null,
@@ -12606,34 +12459,29 @@
           }
         ],
         "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_HwfTAcjBESKZRJq6BTCpg",
-        "last_success_at": "2026-12-30T22:04:09Z",
+        "last_success_at": "2026-12-31T06:12:29Z",
         "latest_at": "2026-12-30T20:37:59Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "yt-kankids",
-        "checked_at": "2026-12-30T22:04:09Z",
-        "state": "ok",
-        "items": 15,
-        "error": null,
+        "checked_at": "2026-12-31T06:12:29Z",
+        "state": "unavailable",
+        "items": 0,
+        "error": "HTTPError: HTTP Error 503: Service Unavailable",
         "attempts": [
           {
             "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_fUfLFo31WTFZPxgr1EcLA",
-            "state": "valid",
-            "items": 15,
-            "latest_at": "2026-12-30T15:50:27Z"
+            "state": "failed",
+            "error": "HTTPError: HTTP Error 503: Service Unavailable"
           }
         ],
-        "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_fUfLFo31WTFZPxgr1EcLA",
-        "last_success_at": "2026-12-30T22:04:09Z",
-        "latest_at": "2026-12-30T15:50:27Z",
-        "recovered": false,
-        "recovery": "primary"
+        "last_success_at": "2026-12-30T22:04:09Z"
       },
       {
         "id": "yt-makan33",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "ok",
         "items": 15,
         "error": null,
@@ -12646,164 +12494,129 @@
           }
         ],
         "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0_B_wGJuCn9YktQ0mEuHAQ",
-        "last_success_at": "2026-12-30T22:04:09Z",
+        "last_success_at": "2026-12-31T06:12:29Z",
         "latest_at": "2026-12-30T17:16:46Z",
         "recovered": false,
         "recovery": "primary"
       },
       {
         "id": "yt-reshet13",
-        "checked_at": "2026-12-30T22:04:09Z",
-        "state": "ok",
-        "items": 15,
-        "error": null,
+        "checked_at": "2026-12-31T06:12:29Z",
+        "state": "unavailable",
+        "items": 0,
+        "error": "HTTPError: HTTP Error 503: Service Unavailable",
         "attempts": [
           {
             "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOyYs3ZtsGMmt3L5eaywsXA",
-            "state": "valid",
-            "items": 15,
-            "latest_at": "2026-12-30T18:24:30Z"
+            "state": "failed",
+            "error": "HTTPError: HTTP Error 503: Service Unavailable"
           }
         ],
-        "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOyYs3ZtsGMmt3L5eaywsXA",
-        "last_success_at": "2026-12-30T22:04:09Z",
-        "latest_at": "2026-12-30T18:24:30Z",
-        "recovered": false,
-        "recovery": "primary"
+        "last_success_at": "2026-12-30T22:04:09Z"
       },
       {
         "id": "yt-channel9",
-        "checked_at": "2026-12-30T22:04:09Z",
-        "state": "ok",
-        "items": 15,
-        "error": null,
+        "checked_at": "2026-12-31T06:12:29Z",
+        "state": "unavailable",
+        "items": 0,
+        "error": "HTTPError: HTTP Error 503: Service Unavailable",
         "attempts": [
           {
             "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCixtbfonx_QIjS1DB96zcFg",
-            "state": "valid",
-            "items": 15,
-            "latest_at": "2026-12-30T20:10:06Z"
+            "state": "failed",
+            "error": "HTTPError: HTTP Error 503: Service Unavailable"
           }
         ],
-        "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCixtbfonx_QIjS1DB96zcFg",
-        "last_success_at": "2026-12-30T22:04:09Z",
-        "latest_at": "2026-12-30T20:10:06Z",
-        "recovered": false,
-        "recovery": "primary"
+        "last_success_at": "2026-12-30T22:04:09Z"
       },
       {
         "id": "yt-i24en",
-        "checked_at": "2026-12-30T22:04:09Z",
-        "state": "ok",
-        "items": 15,
-        "error": null,
+        "checked_at": "2026-12-31T06:12:29Z",
+        "state": "unavailable",
+        "items": 0,
+        "error": "HTTPError: HTTP Error 503: Service Unavailable",
         "attempts": [
           {
             "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvHDpsWKADrDia0c99X37vg",
-            "state": "valid",
-            "items": 15,
-            "latest_at": "2026-12-30T20:56:19Z"
+            "state": "failed",
+            "error": "HTTPError: HTTP Error 503: Service Unavailable"
           }
         ],
-        "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvHDpsWKADrDia0c99X37vg",
-        "last_success_at": "2026-12-30T22:04:09Z",
-        "latest_at": "2026-12-30T20:56:19Z",
-        "recovered": false,
-        "recovery": "primary"
+        "last_success_at": "2026-12-30T22:04:09Z"
       },
       {
         "id": "yt-knesset",
-        "checked_at": "2026-12-30T22:04:09Z",
-        "state": "ok",
-        "items": 15,
-        "error": null,
+        "checked_at": "2026-12-31T06:12:29Z",
+        "state": "unavailable",
+        "items": 0,
+        "error": "HTTPError: HTTP Error 503: Service Unavailable",
         "attempts": [
           {
             "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4elaDPpw25TipG2U33paLA",
-            "state": "valid",
-            "items": 15,
-            "latest_at": "2026-12-30T07:00:35Z"
+            "state": "failed",
+            "error": "HTTPError: HTTP Error 503: Service Unavailable"
           }
         ],
-        "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4elaDPpw25TipG2U33paLA",
-        "last_success_at": "2026-12-30T22:04:09Z",
-        "latest_at": "2026-12-30T07:00:35Z",
-        "recovered": false,
-        "recovery": "primary"
+        "last_success_at": "2026-12-30T22:04:09Z"
       },
       {
         "id": "yt-n12",
-        "checked_at": "2026-12-30T22:04:09Z",
+        "checked_at": "2026-12-31T06:12:29Z",
         "state": "unavailable",
         "items": 0,
-        "error": "ValueError: No dated entries from the last 21 days",
+        "error": "HTTPError: HTTP Error 503: Service Unavailable",
         "attempts": [
           {
             "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZH1ZFHSLSZEh_Ek2L-vrgA",
             "state": "failed",
-            "error": "ValueError: No dated entries from the last 21 days"
+            "error": "HTTPError: HTTP Error 503: Service Unavailable"
           }
         ]
       },
       {
         "id": "yt-now14",
-        "checked_at": "2026-12-30T22:04:09Z",
-        "state": "ok",
-        "items": 15,
-        "error": null,
+        "checked_at": "2026-12-31T06:12:29Z",
+        "state": "unavailable",
+        "items": 0,
+        "error": "HTTPError: HTTP Error 503: Service Unavailable",
         "attempts": [
           {
             "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKEImtWikw9usC1pl_9m1nQ",
-            "state": "valid",
-            "items": 15,
-            "latest_at": "2026-12-30T21:00:06Z"
+            "state": "failed",
+            "error": "HTTPError: HTTP Error 503: Service Unavailable"
           }
         ],
-        "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKEImtWikw9usC1pl_9m1nQ",
-        "last_success_at": "2026-12-30T22:04:09Z",
-        "latest_at": "2026-12-30T21:00:06Z",
-        "recovered": false,
-        "recovery": "primary"
+        "last_success_at": "2026-12-30T22:04:09Z"
       },
       {
         "id": "yt-knesset-tv",
-        "checked_at": "2026-12-30T22:04:09Z",
-        "state": "ok",
-        "items": 15,
-        "error": null,
+        "checked_at": "2026-12-31T06:12:29Z",
+        "state": "unavailable",
+        "items": 0,
+        "error": "HTTPError: HTTP Error 503: Service Unavailable",
         "attempts": [
           {
             "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpjNXONNE-JUz7QACB1Cgcw",
-            "state": "valid",
-            "items": 15,
-            "latest_at": "2026-12-30T17:54:04Z"
+            "state": "failed",
+            "error": "HTTPError: HTTP Error 503: Service Unavailable"
           }
         ],
-        "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpjNXONNE-JUz7QACB1Cgcw",
-        "last_success_at": "2026-12-30T22:04:09Z",
-        "latest_at": "2026-12-30T17:54:04Z",
-        "recovered": false,
-        "recovery": "primary"
+        "last_success_at": "2026-12-30T22:04:09Z"
       },
       {
         "id": "yt-i24he",
-        "checked_at": "2026-12-30T22:04:09Z",
-        "state": "ok",
-        "items": 15,
-        "error": null,
+        "checked_at": "2026-12-31T06:12:29Z",
+        "state": "unavailable",
+        "items": 0,
+        "error": "HTTPError: HTTP Error 503: Service Unavailable",
         "attempts": [
           {
             "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCisowXt5wZkp2sR3rFh9lnQ",
-            "state": "valid",
-            "items": 15,
-            "latest_at": "2026-12-30T20:23:48Z"
+            "state": "failed",
+            "error": "HTTPError: HTTP Error 503: Service Unavailable"
           }
         ],
-        "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCisowXt5wZkp2sR3rFh9lnQ",
-        "last_success_at": "2026-12-30T22:04:09Z",
-        "latest_at": "2026-12-30T20:23:48Z",
-        "recovered": false,
-        "recovery": "primary"
+        "last_success_at": "2026-12-30T22:04:09Z"
       }
     ]
   }
