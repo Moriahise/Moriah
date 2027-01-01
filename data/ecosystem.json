@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-31T16:22:36Z",
+  "checked_at": "2027-01-01T01:23:05Z",
   "links": {
     "schema": 1,
     "shiurim": "https://moriahise.github.io/Shiurim/",
@@ -13,25 +13,25 @@
     "qa_per_language": 9
   },
   "status": {
-    "daf": {
-      "state": "ok",
-      "checked_at": "2026-12-31T16:22:36Z"
-    },
     "zohar": {
       "state": "ok",
-      "checked_at": "2026-12-31T16:22:36Z"
+      "checked_at": "2027-01-01T01:23:05Z"
     },
-    "shiurim": {
+    "daf": {
       "state": "ok",
-      "checked_at": "2026-12-31T16:22:36Z"
+      "checked_at": "2027-01-01T01:23:05Z"
     },
     "music": {
       "state": "ok",
-      "checked_at": "2026-12-31T16:22:36Z"
+      "checked_at": "2027-01-01T01:23:05Z"
+    },
+    "shiurim": {
+      "state": "ok",
+      "checked_at": "2027-01-01T01:23:05Z"
     },
     "qa": {
       "state": "ok",
-      "checked_at": "2026-12-31T16:22:36Z"
+      "checked_at": "2027-01-01T01:23:05Z"
     }
   },
   "music": [
@@ -55960,378 +55960,378 @@
     "total": 71126,
     "cards": [
       {
-        "id": "ye-111991",
-        "title": "In the middle of cooking, someone realises the pot they are using was previously used for non kosher food",
+        "id": "ye-111947",
+        "title": "Who was Esther's \"father's house\"?",
         "titles": {
-          "en": "In the middle of cooking, someone realises the pot they are using was previously used for non kosher food",
+          "en": "Who was Esther's \"father's house\"?",
           "he": ""
         },
         "language": "en",
-        "question": "If someone accidentally starts to cook kosher food in a pot that was used to cook non-kosher food, but the pot wasn't used in 24 hours, may the person let the food finish cooking?",
-        "answer": "It is forbidden to cook in a pot once you know it is non-kosher but, after the fact, one can eat the food. The Shulchan Aruch ( YD 122:2 ) writes (Sefaria's translation with my slight adjustments) A vessel which is not ben yomo , meaning that the ves",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-111991",
-        "source_url": "https://judaism.stackexchange.com/questions/111991/in-the-middle-of-cooking-someone-realises-the-pot-they-are-using-was-previously",
-        "author": "mbloch",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
-      },
-      {
-        "id": "ye-94499",
-        "title": "Why give a non-useful example of blowing a Shofar on Shabbat in Shulchan Aruch 307:5?",
-        "titles": {
-          "en": "Why give a non-useful example of blowing a Shofar on Shabbat in Shulchan Aruch 307:5?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "In סימן תקפח - זמן תקיעת שופר the Mechaber codifies that one does not blow the Shofar on Shabbat. ה: יוֹם טוֹב שֶׁל רֹאשׁ הַשָּׁנָה שֶׁחָל לִהְיוֹת בְּשַׁבָּת אֵין תּוֹקְעִין בְּשׁוֹפָר. הגה: וְאָסוּר",
-        "answer": "Because that was the example that the Rambam gave here, and the Shulchan Aruch will often follow the Rambam's language. This is helpful because Rambam holds that in a place of Beis Din Kavuah, Shofar would be blown on Shabbos even nowadays. (Based on",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-94499",
-        "source_url": "https://judaism.stackexchange.com/questions/94499/why-give-a-non-useful-example-of-blowing-a-shofar-on-shabbat-in-shulchan-aruch-3",
-        "author": "רבות מחשבות",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
-      },
-      {
-        "id": "ye-78910",
-        "title": "May one patch a hole in a Sefer Torah?",
-        "titles": {
-          "en": "May one patch a hole in a Sefer Torah?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Let's say the Torah parchment has a hole such that a letter is missing where the hole is, making the entire Torah \"pasul\". May one use either of these methods to fix the problem? 1 - Get a small blank",
-        "answer": "The short answer is \"yes.\" The long answer is \"see Kesset hasofer siman 7 and chakira 5 for the laws of writing on patches.\"",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-78910",
-        "source_url": "https://judaism.stackexchange.com/questions/78910/may-one-patch-a-hole-in-a-sefer-torah",
-        "author": "Yitzchak",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
-      },
-      {
-        "id": "ye-61497",
-        "title": "Can one practice their Leining on Tisha Be'av?",
-        "titles": {
-          "en": "Can one practice their Leining on Tisha Be'av?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "One cannot learn Torah on Tisha Be'av. Is practicing one's leining considered 'learning'? To an extent if one understands the words one's saying automatically one will have learnt Torah.",
-        "answer": "Yes, one may practice the readings for Tisha b'Av. See Shulchan Arukh OC 554:4 and the commentaries there.",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-61497",
-        "source_url": "https://judaism.stackexchange.com/questions/61497/can-one-practice-their-leining-on-tisha-beav",
-        "author": "Double AA",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
-      },
-      {
-        "id": "ye-43654",
-        "title": "Walking in Front of Someone Davening Shemona Esrei",
-        "titles": {
-          "en": "Walking In-front of Someone Davening Shemona Esrei",
-          "he": ""
-        },
-        "language": "en",
-        "question": "I read somewhere that shtenders, chairs, tables and benches aren’t considered an interruption between the one davening and one passing before him unless the shtender is 10 טפחים tall by 4 טפחים wide. ",
-        "answer": "The halacha about passing in front of someone who is davening, where something is placed between the one davening and the one passing, is discussed in the Mishnah Berurah (102:2). The Mishnah Berurah's conclusion differs from that of the OP. The Mish",
-        "answer_count": 1,
-        "provider": "miyodeya",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-43654",
-        "source_url": "https://judaism.stackexchange.com/questions/43654/walking-in-front-of-someone-davening-shemona-esrei",
-        "author": "Yoreinu",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
-      },
-      {
-        "id": "ye-26638",
-        "title": "If a gentile commited murder and then converted, can he be executed?",
-        "titles": {
-          "en": "If a gentile commited murder and then converted, can he be executed?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "Assuming these are witnesses who warned him of the penalty immediately before he acted, as specified in Sanhedrin, if a gentile committed murder (or any other violation of the Noachide Law) and then c",
-        "answer": "Chemdas Yisroel (R' Meir Dan Plozky Zatzal) 42 says that in such a case the convert would not be executed.",
-        "answer_count": 2,
-        "provider": "miyodeya",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-26638",
-        "source_url": "https://judaism.stackexchange.com/questions/26638/if-a-gentile-commited-murder-and-then-converted-can-he-be-executed",
-        "author": "Gershon Gold",
-        "author_url": null,
-        "license": "CC BY-SA 3.0",
-        "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
-      },
-      {
-        "id": "ye-9579",
-        "title": "Why does Yalkut Yosef recommend women not do \"tashlich\"?",
-        "titles": {
-          "en": "Why does Yalkut Yosef recommend women not do \"tashlich\"?",
-          "he": ""
-        },
-        "language": "en",
-        "question": "I read in Yalkut Yossef that women don't need to go to Tashlikh and the Rav Y. Yossef shlit\"a concludes with \"Shev Veal Tasse Adif\" (trans. it's better to do nothing). Does anyone know the reason ? I ",
-        "answer": "The Aruch haShulchan 583:4 says that woman should not go where the men go for Tashlich. http://hebrewbooks.org/pdfpager.aspx?req=9102&st=&pgnum=284 I would imagine that the reason is in order to avoid mingling.",
+        "question": "Esther is warned when she resists visiting Achashverosh that, if she demures, salvation would come from another source and וְאַ֥תְּ וּבֵית־אָבִ֖יךְ תֹּאבֵ֑דוּ \"you and your father's house will perish.",
+        "answer": "R' Moshe Yitzchak Ashkenazi in Ho'il Moshe on the Megillot writes that Mordechai is referring to himself; that he will perish with Esther: \"ובית אביך. גם אני אבד עמך.\" And so writes Rabbi Yosef Nachmias: \"ואת ובית אביך...שבית אביה האמור כאן רמז למרדכ",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-9579",
-        "source_url": "https://judaism.stackexchange.com/questions/9579/why-does-yalkut-yosef-recommend-women-not-do-tashlich",
-        "author": "Gershon Gold",
+        "url": "https://shekhina.org/qa.html?id=ye-111947",
+        "source_url": "https://judaism.stackexchange.com/questions/111947/who-was-esthers-fathers-house",
+        "author": "Harel13",
         "author_url": null,
-        "license": "CC BY-SA 3.0",
+        "license": "CC BY-SA 4.0",
         "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
       },
       {
-        "id": "ye-151762",
-        "title": "Torah Reading On Sukkot",
+        "id": "ye-94467",
+        "title": "Lashon Hara about a business",
         "titles": {
-          "en": "Torah Reading On Sukkot",
+          "en": "Lashon Hara about a business",
           "he": ""
         },
         "language": "en",
-        "question": "In Eretz Yisroel, where there is no Sefeka Deyoma, for the krias hatorah we just read the day 4 times - ie, uv'ayom hashishi is read for all four olim. In Chutz La'aretz, we read the present day, the ",
-        "answer": "The only aliyah that has to be the correct day is the fourth, because that is the one added for Chol Hamoed. So we make sure that is the correct day by reading both. For the other three, it doesn't matter.",
+        "question": "Would it be Lashon Hara to say something bad about a business? For example, saying a certain school is bad or a restaurant serves bad food. Would this be considered speaking Lashon Hara?",
+        "answer": "The Chafetz Chaim in Hilchos Lashon Hora 5:7 writes: וְדַע דִּכְשֵׁם שֶׁאָסוּר לְהוֹצִּיא דִּבָּה עַל חֲבֵרוֹ כֵּן עַל חֲפָצָיו (י) אָסוּר לְהוֹצִּיא דִּבָּה {רבנו אליעזר ממיץ בספר יראים}. וְזֶה מָצוּי מְאֹד, בַּעֲוֹנוֹתֵינוּ הָרַבִּים, שֶׁחֶנְוָנִי ",
+        "answer_count": 2,
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-94467",
+        "source_url": "https://judaism.stackexchange.com/questions/94467/lashon-hara-about-a-business",
+        "author": "Salmononius2",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
+      },
+      {
+        "id": "ye-78864",
+        "title": "Memorising large swathes of Torah by heart",
+        "titles": {
+          "en": "Memorising large swathes of Torah by heart",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Before gemara was written down, (and a long time afterwards too, according to this lecture J. Woolf on rishonim and achronim ), people knew all of shas off by heart. According to the aforementioned le",
+        "answer": "I would suggest two points: Necessity is the mother of invention. We have gemara and meforshim written down, printed, and readily available, and even readily searchable via online repositories; so we feel less pressure to learn them by heart. In cont",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "tanach",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=ye-151762",
-        "source_url": "https://judaism.stackexchange.com/questions/151762/torah-reading-on-sukkot",
-        "author": "N.T.",
+        "url": "https://shekhina.org/qa.html?id=ye-78864",
+        "source_url": "https://judaism.stackexchange.com/questions/78864/memorising-large-swathes-of-torah-by-heart",
+        "author": "user20416",
         "author_url": null,
         "license": "CC BY-SA 4.0",
         "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
       },
       {
-        "id": "ye-131971",
-        "title": "Demon reproduction?",
+        "id": "ye-61457",
+        "title": "How exactly are the three tamei klipot the source of a forbidden thing?",
         "titles": {
-          "en": "Demon reproduction?",
+          "en": "How exactly are the three tamei klipot the source of a forbidden thing?",
           "he": ""
         },
         "language": "en",
-        "question": "How do demons reproduce? \"In three ways they are like ministering angels: They have wings like ministering angels; and they fly from one end of the world to the other like ministering angels; and they",
-        "answer": "The quote in Chagigah 16a seems self explanatory in this matter. Namely, the שדים -demons, took human form and just as humans procreate in a certain way, so to do שדים. Alhatorah cites Pirkei D'Rabbi Eliezer (22:5) which says the following: Rabbi Jos",
+        "question": "I often hear that something which is forbidden originates from the three tamei klipot - where no good comes from - and as such it cannot be used for good. However, that which is permitted originates f",
+        "answer": "See Sichos Kodesh Achron Shel Pesach 5736 number 10 and Achrei 5736 number 5 from the Lubavticher Rebbe. In short summation, an object that is connected to the three Klipot but is permissible to derive benefit from means that the object itself can be",
         "answer_count": 1,
         "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-61457",
+        "source_url": "https://judaism.stackexchange.com/questions/61457/how-exactly-are-the-three-tamei-klipot-the-source-of-a-forbidden-thing",
+        "author": "Yishai",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
+      },
+      {
+        "id": "ye-43632",
+        "title": "borei menei b’samim and perfume",
+        "titles": {
+          "en": "borei menei b’samim and perfume",
+          "he": ""
+        },
+        "language": "en",
+        "question": "I heard that few people bother to make borei menei b’samim when they open a perfume or cologne or an aftershave lotion bottle. Is there a halachic source for this? I heard that the beracha is not made",
+        "answer": "The answer to number 1 is in orach chaim siman 216 siff 6. Not pashut. Answer to number 2 is in siman 217 siff 4.",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-43632",
+        "source_url": "https://judaism.stackexchange.com/questions/43632/borei-menei-b-samim-and-perfume",
+        "author": "user6591",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
+      },
+      {
+        "id": "ye-26609",
+        "title": "What is a \"migu\"",
+        "titles": {
+          "en": "What is a \"migu\"",
+          "he": ""
+        },
+        "language": "en",
+        "question": "A popular topic discussed sometimes at length in Yeshivas I would like to pose the question here with a few additional points: What is a \"migu\"? How is it used in Shas? What is a \"classic\" (or the cla",
+        "answer": "Migu is a Rabbinic concept in which a witness establishes his reliability by his choice of defenses. It goes like this: a claimant has a sure-win claim, but instead offers an alternative defense which, on its own, we would not believe but for the fac",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-26609",
+        "source_url": "https://judaism.stackexchange.com/questions/26609/what-is-a-migu",
+        "author": "Bruce James",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
+      },
+      {
+        "id": "ye-9552",
+        "title": "What conditions must be met in order for voluntarily forgone income to count as tzedakah?",
+        "titles": {
+          "en": "What conditions must be met in order for voluntarily forgone income to count as tzedakah?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "Suppose one has done work of some value for a charitable organization in exchange for money. This organization would normally qualify as a destination for tzedakah, and perhaps you have also given thi",
+        "answer": "What I heard from Rabbi Yitzchak Breitowitz is as follows: If I provide a charity with $100 worth of services (let's assume that the standard going rate, had they paid for these services, is $100), I can take $90 off my maaser kesafim (tithing of fun",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-9552",
+        "source_url": "https://judaism.stackexchange.com/questions/9552/what-conditions-must-be-met-in-order-for-voluntarily-forgone-income-to-count-as",
+        "author": "Shalom",
+        "author_url": null,
+        "license": "CC BY-SA 3.0",
+        "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
+      },
+      {
+        "id": "ye-151710",
+        "title": "Maharik case on Arayot for Mashiach",
+        "titles": {
+          "en": "Maharik case on Arayot for Mashiach",
+          "he": ""
+        },
+        "language": "en",
+        "question": "I heard the Maharik wrote a teshuva about a case where a guy came to a married woman when her husband was out of town and told her they must have Biah and their union would result in mashiach, and the",
+        "answer": "It seems you are referring to the case that is brought in the Binyan Tzyion 154 where a women is \"coerced\" to have relations with a man claiming to be Eliyahu and promising the Mashiach will come forth and this is the divine plan. At first the Binyan",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=ye-151710",
+        "source_url": "https://judaism.stackexchange.com/questions/151710/maharik-case-on-arayot-for-mashiach",
+        "author": "sam",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
+      },
+      {
+        "id": "ye-131938",
+        "title": "Did the early generations do melacha on Chol Ha'moed?",
+        "titles": {
+          "en": "Did the early generations do melacha on Chol Ha'moed?",
+          "he": ""
+        },
+        "language": "en",
+        "question": "The Gemara in Chagiga says: that the Torah left it up to Chazal to figure out what constitutes as \"work\" on Chol Ha'moed. \"הא לא מסרן הכתוב אלא לחכמים, לומר לך אי זה יום אסור ואי זה יום מותר, אי זו מל",
+        "answer": "There is a major dispute in the medieval Rabbinic authorities about how to understand that Gemora. (see the Biur Halacha on Orach Chaim 530.) Some understand that the work on Chol Hamoed is rabbinically prohibited, with this Gemora being an asmachta.",
+        "answer_count": 1,
+        "provider": "miyodeya",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=ye-131938",
+        "source_url": "https://judaism.stackexchange.com/questions/131938/did-the-early-generations-do-melacha-on-chol-hamoed",
+        "author": "Schmerel",
+        "author_url": null,
+        "license": "CC BY-SA 4.0",
+        "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
+      },
+      {
+        "id": "up-din-2023040914682748",
+        "title": "אכילת שרויה לאישה יולדת",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "שלום וברכהאישה יולדת (אחרי שבוע), שבגלל בעלה נוהגים בביתם לא לאכול שרויה בפסח, האם יש מקום להקל לה? תודה. חג שמח!",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-din-2023040914682748",
+        "source_url": "https://din.org.il/2023/04/09/%d7%90%d7%9b%d7%99%d7%9c%d7%aa-%d7%a9%d7%a8%d7%95%d7%99%d7%94-%d7%9c%d7%90%d7%99%d7%a9%d7%94-%d7%99%d7%95%d7%9c%d7%93%d7%aa/",
+        "author": "רבני בית הוראה",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
+      },
+      {
+        "id": "ye-202010075421368",
+        "title": "שכח יעלה ויבוא בברכת המזון בחול המועד",
+        "titles": {
+          "en": "",
+          "he": "שכח יעלה ויבוא בברכת המזון בחול המועד"
+        },
+        "language": "he",
+        "question": "אדם שלא אמר בחוה\"מ שכח לומר יעלה ויבוא וסיים בונה ירושלים מה דינו? תודה מועדים לשמחה, בחול המועד אם הוא שכח יעלה ויבוא וכבר סיים בונה ירושלים אינו חוזר. אפילו אם היה מדובר על שבת חול המועד. ראה שו\"ע ס",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
         "category": "talmud",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-131971",
-        "source_url": "https://judaism.stackexchange.com/questions/131971/demon-reproduction",
-        "author": "Shmuel",
-        "author_url": null,
-        "license": "CC BY-SA 4.0",
-        "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
-      },
-      {
-        "id": "up-din-20230410462156",
-        "title": "תרופות חמץ לתינוק בפסח",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "יש לי תינוק בן שבועיים וחצי שיש לו ככל הנראה מה שנקרא ריפלוקס, והתרופה לזה היא סוג של תרחיף של אומפרדקס, ובבד\"ץ אומרים שיש בזה חששות חמץ, הרופא אומר שלא חייבים לתת את התרופה מיד, אבל התינוק מאוד כאוב,",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-20230410462156",
-        "source_url": "https://din.org.il/2023/04/10/%d7%aa%d7%a8%d7%95%d7%a4%d7%95%d7%aa-%d7%97%d7%9e%d7%a5-%d7%9c%d7%aa%d7%99%d7%a0%d7%95%d7%a7-%d7%91%d7%a4%d7%a1%d7%97/",
+        "url": "https://shekhina.org/qa.html?id=ye-202010075421368",
+        "source_url": "https://din.org.il/2020/10/07/%d7%a9%d7%9b%d7%97-%d7%99%d7%a2%d7%9c%d7%94-%d7%95%d7%99%d7%91%d7%95%d7%90-%d7%91%d7%91%d7%a8%d7%9b%d7%aa-%d7%94%d7%9e%d7%96%d7%95%d7%9f-%d7%91%d7%97%d7%95%d7%9c-%d7%94%d7%9e%d7%95%d7%a2%d7%93/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
         "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
       },
       {
-        "id": "ye-2020112814000509",
-        "title": "טיסה בחול המועד",
+        "id": "ye-140828",
+        "title": "האם ציון עובדה נחשב ללשון הרע?",
         "titles": {
           "en": "",
-          "he": "טיסה בחול המועד"
+          "he": "האם ציון עובדה נחשב ללשון הרע?"
         },
         "language": "he",
-        "question": "שבוע טוב,האם מותר לטוס לחו״ל באמצע חול המועד פסח? אין כל איסור לטוס בחול המועד, ככל שיש בזה צורך החג או צורך אחר שיש בו הפסד, אחרת כדאי להמתין כיון שהדבר כרוך בטירדה גדולה מאוד וביטול שמחת החג. שבוע ט",
+        "question": "בס״ד שלום כבוד הרב האם ציון עובדה על מישהו מאחורי הגב זה לשון הרע? שמן, רזה, חולה אני מדריכה בעמותה של צרכים מיוחדים, סיפרתי למדריכים על אתגרים שהיו לי ועל הדרך ציינתי שלחניכה שלי היו התקפי זעם. אם הי",
         "answer": "",
         "answer_count": 1,
-        "provider": "din",
+        "provider": "yeshiva",
         "category": "halacha",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-2020112814000509",
-        "source_url": "https://din.org.il/2020/11/28/%d7%98%d7%99%d7%a1%d7%94-%d7%91%d7%97%d7%95%d7%9c-%d7%94%d7%9e%d7%95%d7%a2%d7%93/",
-        "author": "רבני בית הוראה",
+        "url": "https://shekhina.org/qa.html?id=ye-140828",
+        "source_url": "https://www.yeshiva.org.il/ask/140828",
+        "author": "הרב נועם דביר מייזלס",
         "author_url": null,
         "license": "",
         "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
       },
       {
-        "id": "ye-140849",
-        "title": "אמירת תחנון שחרית ומנחה ערב חנוכה",
+        "id": "ye-147311",
+        "title": "הזכרת ראש חודש בתפילה כזמן כפירה",
         "titles": {
           "en": "",
-          "he": "אמירת תחנון שחרית ומנחה ערב חנוכה"
+          "he": "הזכרת ראש חודש בתפילה כזמן כפירה"
         },
         "language": "he",
-        "question": "האם אומרים תחנון בשחרית ומנחה של ערב חנוכה? שלום וברכה, אומרים תחנון בשחרית של ערב חנוכה. אמנם לא אומרים תחנון במנחה ערב חנוכה (שו\"ע קלא, ו, כף החיים ס\"ק קא). כל טוב!",
+        "question": "שלום לכבוד הרב בר\"ח במוסף בשנה מעוברת מוסיפים \"ולכפרת פשע\" . וכבר הסבירו למה דווקא בשנת העיבור כי זה קשור ל י\"ב הבקשות כנגד י\"ב חודשים ובשנת העיבור יש חודש נוסף. אבל לא על זה אני שואל. בתפילת מוסף של ",
         "answer": "",
         "answer_count": 1,
         "provider": "yeshiva",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-140849",
-        "source_url": "https://www.yeshiva.org.il/ask/140849",
-        "author": "הרב דניאל קירש",
+        "url": "https://shekhina.org/qa.html?id=ye-147311",
+        "source_url": "https://www.yeshiva.org.il/ask/147311",
+        "author": "הרב חיים שרייבר",
         "author_url": null,
         "license": "",
         "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
       },
       {
-        "id": "ye-147338",
-        "title": "בר מצווה",
+        "id": "ye-30020",
+        "title": "What is the רציפי of perek shira?",
         "titles": {
           "en": "",
-          "he": "בר מצווה"
+          "he": "What is the רציפי of perek shira?"
         },
         "language": "he",
-        "question": "שלום כבוד הרב, רציתי לשאול מה עושים במצב שבו לנער יהודי בן 13 יש בר מצווה אך אביו גוי? בר מצווה איננה רק טקס או מסיבה משפחתית, אלא קרבה לה' וקבלת אחריות על עצמו ועל קיומו של עם ישראל, יעשו לו בר מצווה",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "yeshiva",
-        "category": "tanach",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-147338",
-        "source_url": "https://www.yeshiva.org.il/ask/147338",
-        "author": "הרב יצחק בן יוסף",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
-      },
-      {
-        "id": "ye-30605",
-        "title": "\"דָּם נָקִי\" vs. \"דַּם־נָקִי\"",
-        "titles": {
-          "en": "",
-          "he": "\"דָּם נָקִי\" vs. \"דַּם־נָקִי\""
-        },
-        "language": "he",
-        "question": "Parashas Shof'tim , 19:10 : וְלֹא יִשָּׁפֵךְ דָּם נָקִי בְּקֶרֶב אַרְצְךָ And 21:8 : וְאַל־תִּתֵּן דָּם נָקִי בְּקֶרֶב עַמְּךָ יִשְׂרָאֵל And then Ki Savo 27:25 : לְהַכּוֹת נֶפֶשׁ דָּם נָקִי However, ",
-        "answer": "דָּם נָקִי means clean (innocent) blood, and דַּם־הַנָקִי means blood of the clean (innocent). Therefore in this context, וּבִעַרְתָּ דַם־הַנָּקִי מִיִּשְׂרָאֵל which is talking about a event in past-tense, (avenging an already murdered man) there is",
+        "question": "I am curious as to the identity of the רציפי, an animal identified in perek shira . From what I understand the translation of bat is erroneous , and I'm wondering what the correct translation is.",
+        "answer": "The man, Rabbi Slifikin, who originally erred in his publication of the word רציפי as bat, in a later volume corrected himself with the following blurb : In the first edition of this book, rather than positively identify the retzifi, it was simply ex",
         "answer_count": 1,
         "provider": "miyodeya",
         "category": "general",
         "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=ye-30605",
-        "source_url": "https://judaism.stackexchange.com/questions/30605/%d7%93%d6%bc%d6%b8%d7%9d-%d7%a0%d6%b8%d7%a7%d6%b4%d7%99-vs-%d7%93%d6%bc%d6%b7%d7%9d-%d7%a0%d6%b8%d7%a7%d6%b4%d7%99",
-        "author": "Math chiller",
+        "url": "https://shekhina.org/qa.html?id=ye-30020",
+        "source_url": "https://judaism.stackexchange.com/questions/30020/what-is-the-%d7%a8%d7%a6%d7%99%d7%a4%d7%99-of-perek-shira",
+        "author": "user18230",
         "author_url": null,
         "license": "CC BY-SA 4.0",
         "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
       },
       {
-        "id": "din-url-2db4bb1287122d3ed79ffab6",
-        "title": "ייבוש מגבת בשבת",
+        "id": "din-url-2cd2da24a75c6dc268f6661a",
+        "title": "חיתוך פירות בצורות יפות בשבת",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "שלום לבית ההוראה מגבת שמחמת שימוש בה כבר לחה מאד, האם מותר להוציאה למרפסת בשבת כדי שתתייבש? תודה רבה",
+        "question": "חיתוך פירות בצורות יפות בשבת",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=din-url-2db4bb1287122d3ed79ffab6",
-        "source_url": "https://din.org.il/2019/01/08/%d7%99%d7%99%d7%91%d7%95%d7%a9-%d7%9e%d7%92%d7%91%d7%aa-%d7%91%d7%a9%d7%91%d7%aa-2/",
-        "author": "רבני בית הדין",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
-      },
-      {
-        "id": "up-din-343068",
-        "title": "תיק לעגלה שמחובר אליו כניסה לUSB",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "שאלה לגבי תיק לעגלה, שמחובר אליו כניסה לUSB (לצורך הטענת פלאפונים וכד').האם יש בעיה להשתמש בתיק זה בשבת? אציין כי מטרת התיק העקרית אינה הUSB כמובן.תודה",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "din",
-        "category": "halacha",
-        "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-343068",
-        "source_url": "https://din.org.il/2021/08/25/%d7%aa%d7%99%d7%a7-%d7%9c%d7%a2%d7%92%d7%9c%d7%94-%d7%a9%d7%9e%d7%97%d7%95%d7%91%d7%a8-%d7%90%d7%9c%d7%99%d7%95-%d7%9b%d7%a0%d7%99%d7%a1%d7%94-%d7%9cusb/",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=din-url-2cd2da24a75c6dc268f6661a",
+        "source_url": "https://din.org.il/2021/08/10/%d7%97%d7%99%d7%aa%d7%95%d7%9a-%d7%a4%d7%99%d7%a8%d7%95%d7%aa-%d7%91%d7%a6%d7%95%d7%a8%d7%95%d7%aa-%d7%99%d7%a4%d7%95%d7%aa-%d7%91%d7%a9%d7%91%d7%aa/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
         "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
       },
       {
-        "id": "yeshiva-136994",
-        "title": "הלכות שבת",
+        "id": "up-din-342554",
+        "title": "מעשה שבת ותוצאותיו",
         "titles": {
           "en": "",
           "he": ""
         },
         "language": "he",
-        "question": "לכבוד גאון עוזנו ותפארתנו אשמח לב שאלות בהלכות שבת א. שיח סעיף יד, האם מותר לשים תבשיל לח על הפלטה סמוך לשקיעה כדי לחממו מעט לסעודה שלישית כשיודע שגם אם ישכח את הסיר אין בכוחה של הפלטה לחממו ליס\"ב עד ",
-        "answer": "",
-        "answer_count": 1,
-        "provider": "yeshiva",
-        "category": "general",
-        "needs_review": true,
-        "url": "https://shekhina.org/qa.html?id=yeshiva-136994",
-        "source_url": "https://www.yeshiva.org.il/ask/136994",
-        "author": "הרה\"ג יעקב אריאל",
-        "author_url": null,
-        "license": "",
-        "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
-      },
-      {
-        "id": "up-din-202307153770556",
-        "title": "קניית בגדים",
-        "titles": {
-          "en": "",
-          "he": ""
-        },
-        "language": "he",
-        "question": "שלום הרב. אשמח לסדר בכמה דברים בפרט שהרבה נשאלים ושואלים בדבר:א. מר\"ח אב אסור לקנות כל בגד? גם כזה שאין עליו ברכת שהחיינו?ב. מר\"ח אסור ללבוש כל בגד גם כזה שאין עליו ברכת שהחיינו?",
+        "question": "מהו מעשה שבת ומהם תוצאותיו?אודה לעזרתך מקרב לב.",
         "answer": "",
         "answer_count": 1,
         "provider": "din",
         "category": "halacha",
         "needs_review": false,
-        "url": "https://shekhina.org/qa.html?id=up-din-202307153770556",
-        "source_url": "https://din.org.il/2023/07/15/%d7%a7%d7%a0%d7%99%d7%99%d7%aa-%d7%91%d7%92%d7%93%d7%99%d7%9d-2/",
+        "url": "https://shekhina.org/qa.html?id=up-din-342554",
+        "source_url": "https://din.org.il/2021/08/21/%d7%9e%d7%a2%d7%a9%d7%94-%d7%a9%d7%91%d7%aa-%d7%95%d7%aa%d7%95%d7%a6%d7%90%d7%95%d7%aa%d7%99%d7%95/",
+        "author": "רבני בית הוראה",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
+      },
+      {
+        "id": "yeshiva-136831",
+        "title": "שבע שמיטות",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "שלום וברכה דניאל פרק ט פסוק כה: \"ותדע ותשכל מן מצא דבר להשיב ולבנות ירושלם עד משיח נגיד שבעים שבעה ושבעים ששים ושנים תשוב ונבנתה רחוב וחרוץ ובצוק העתים\" רש\"י ד\"ה \"שבועים שבעה\" - שבע שמטות שלימות יהיו ",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "yeshiva",
+        "category": "general",
+        "needs_review": true,
+        "url": "https://shekhina.org/qa.html?id=yeshiva-136831",
+        "source_url": "https://www.yeshiva.org.il/ask/136831",
+        "author": "הרב אביעד תפוחי",
+        "author_url": null,
+        "license": "",
+        "snapshot": "v1-bfafc28663c6f7db3e5fcc4e"
+      },
+      {
+        "id": "up-din-2023071214660469",
+        "title": "הכנה לתשעת הימים",
+        "titles": {
+          "en": "",
+          "he": ""
+        },
+        "language": "he",
+        "question": "בס\"דשלום רב1.ראש חודש אב חל ביום רביעי הבא. האם אישה יכולה לגלח שיער הגוף ולגזור ציפורניים ביום שישי ב' באב , לכבוד שבת קודש, או שעדיף שתעשה זאת ביום שלישי כט בתמוז ?2. מראש חודש אב אסור בשר ויין, זה ",
+        "answer": "",
+        "answer_count": 1,
+        "provider": "din",
+        "category": "halacha",
+        "needs_review": false,
+        "url": "https://shekhina.org/qa.html?id=up-din-2023071214660469",
+        "source_url": "https://din.org.il/2023/07/12/%d7%94%d7%9b%d7%a0%d7%94-%d7%9c%d7%aa%d7%a9%d7%a2%d7%aa-%d7%94%d7%99%d7%9e%d7%99%d7%9d/",
         "author": "רבני בית הוראה",
         "author_url": null,
         "license": "",
